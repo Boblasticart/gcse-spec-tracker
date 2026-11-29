@@ -2386,5 +2386,501 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-28T17:40:02.527Z"
+ },
+ "chem_ocra.7.5": {
+  "summary": "The pH scale is a numerical measure from 0 to 14 used to determine the acidity or alkalinity of an aqueous solution. At a constant temperature, a change of one unit on the pH scale represents a tenfold change in the concentration of hydrogen ions in solution. This logarithmic relationship means even small shifts in pH correspond to massive differences in acid strength and particle concentration.",
+  "core": [
+   {
+    "h": "1. Defining the pH Scale",
+    "p": "The pH scale ranges from 0 to 14 and is used to classify aqueous solutions as acidic, neutral, or alkaline. It provides a manageable way to express wide-ranging hydrogen ion concentrations without dealing with standard form numbers.",
+    "bullets": [
+     "A pH value of 7 is considered neutral, characteristic of pure water at 25 degrees Celsius.",
+     "Values from 0 up to 7 indicate an acidic solution, where lower numbers represent increasing acidity.",
+     "Values from above 7 up to 14 indicate an alkaline solution, where higher numbers represent increasing alkalinity.",
+     "The scale relies on the concentration of hydrogen ions, expressed in moles per decimetre cubed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "pH Scale Definition",
+      "p": "A numerical scale from 0 to 14 that measures the acidity or alkalinity of an aqueous solution based on its hydrogen ion concentration."
+     },
+     {
+      "k": "key",
+      "t": "Neutral Point",
+      "p": "A pH of exactly 7 means the concentration of hydrogen ions equals the concentration of hydroxide ions in pure water."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Overview of the pH scale showing the spectrum from strongly acidic solutions (pH 0) through neutral (pH 7) to strongly alkaline solutions (pH 14).",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" /><text x=\"200\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">The pH Scale Range</text><rect x=\"40\" y=\"60\" width=\"320\" height=\"40\" fill=\"url(#grad1)\" stroke=\"#1e293b\" stroke-width=\"1.5\" rx=\"5\" /><defs><linearGradient id=\"grad1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#ef4444\" /><stop offset=\"50%\" stop-color=\"#eab308\" /><stop offset=\"100%\" stop-color=\"#3b82f6\" /></linearGradient></defs><text x=\"50\" y=\"125\" font-size=\"12\" fill=\"#1e293b\">pH 0</text><text x=\"190\" y=\"125\" font-size=\"12\" fill=\"#1e293b\">pH 7 (Neutral)</text><text x=\"330\" y=\"125\" font-size=\"12\" fill=\"#1e293b\">pH 14</text><text x=\"50\" y=\"150\" font-size=\"11\" fill=\"#b91c1c\">Strong Acid</text><text x=\"320\" y=\"150\" font-size=\"11\" fill=\"#1d4ed8\">Strong Alkali</text><line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"4\" /><text x=\"200\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">[H+] decreases as pH increases</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Hydrogen Ion Concentration [H+]",
+    "p": "Acids are substances that dissociate or ionise in aqueous solutions to produce hydrogen ions, written as H+ ions. The chemical property of acidity is entirely caused by the presence of these aqueous hydrogen ions.",
+    "bullets": [
+     "Higher concentrations of hydrogen ions result in lower pH values.",
+     "Lower concentrations of hydrogen ions result in higher pH values.",
+     "The brackets around H+ denote concentration in units of moldm-3.",
+     "Alkalis produce hydroxide ions (OH-), which react with H+ to reduce its concentration."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Cause of Acidity",
+      "p": "It is the concentration of aqueous hydrogen ions that dictates how acidic a solution is."
+     },
+     {
+      "k": "tip",
+      "t": "Notation",
+      "p": "Always write [H+] using square brackets when discussing concentration in chemical equations and calculations."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. The Factor-of-Ten Relationship",
+    "p": "The pH scale is a logarithmic scale based on powers of 10. This means each single whole number change on the scale represents a tenfold change in the actual concentration of hydrogen ions.",
+    "bullets": [
+     "Moving down by 1 pH unit multiplies the hydrogen ion concentration by 10.",
+     "Moving up by 1 pH unit divides the hydrogen ion concentration by 10 (or multiplies by 0.1).",
+     "A change of 2 pH units represents a 10 x 10 equals 100-fold change in [H+].",
+     "A change of 3 pH units represents a 10 x 10 x 10 equals 1000-fold change in [H+]."
+    ],
+    "table": {
+     "head": [
+      "pH Value",
+      "Factor Change from pH 7",
+      "[H+] relative to pH 7"
+     ],
+     "rows": [
+      [
+       "7",
+       "1 (baseline)",
+       "1"
+      ],
+      [
+       "6",
+       "10^1",
+       "10 times higher"
+      ],
+      [
+       "5",
+       "10^2",
+       "100 times higher"
+      ],
+      [
+       "4",
+       "10^3",
+       "1000 times higher"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Logarithmic Relationship",
+      "p": "A relationship where a linear change in one variable (pH) corresponds to an exponential change in another ([H+])."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Visualising the tenfold factor relationship between consecutive whole pH values.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" /><text x=\"200\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">Tenfold Factor Relationship</text><rect x=\"50\" y=\"50\" width=\"80\" height=\"50\" fill=\"#fee2e2\" stroke=\"#b91c1c\" rx=\"5\" /><text x=\"90\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#b91c1c\">pH 3</text><text x=\"90\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">1000 [H+]</text><path d=\"M 140 75 L 200 75\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arrow)\" /><text x=\"170\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">x 10</text><rect x=\"210\" y=\"50\" width=\"80\" height=\"50\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"5\" /><text x=\"250\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#d97706\">pH 4</text><text x=\"250\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" fill=\"#d97706\">100 [H+]</text><path d=\"M 300 75 L 340\" stroke=\"#1e293b\" stroke-width=\"2\" /><text x=\"200\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Each step down increases [H+] by factor of 10</text><text x=\"200\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">pH 5 has 10 times fewer H+ ions than pH 4</text><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1e293b\" /></marker></defs></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Calculating Concentration Changes for Multi-Unit pH Shifts",
+    "p": "When a pH change involves more than one unit, you must apply the factor of 10 repeatedly using powers. For a decrease of n pH units, the hydrogen ion concentration is multiplied by 10 to the power of n.",
+    "bullets": [
+     "Decrease of 1 pH unit = multiply [H+] by 10^1 (10).",
+     "Decrease of 2 pH units = multiply [H+] by 10^2 (100).",
+     "Decrease of 3 pH units = multiply [H+] by 10^3 (1000).",
+     "Decrease of n pH units = multiply [H+] by 10^n."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Adding vs Multiplying",
+      "p": "Students often add 10 for each pH unit instead of multiplying. A 2 pH drop is 10 times 10 (100-fold), not 20."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Acid Strength versus Concentration",
+    "p": "It is vital to distinguish between acid strength and hydrogen ion concentration. Strength refers to the proportion of acid molecules that dissociate into ions, while concentration refers to the amount of acid dissolved in a given volume of water.",
+    "bullets": [
+     "Strong acids ionise completely in water (e.g., hydrochloric, sulfuric, nitric acid).",
+     "Weak acids only partially ionise in water (e.g., ethanoic, citric, carbonic acid).",
+     "A dilute strong acid can have the same pH as a concentrated weak acid due to differing [H+].",
+     "pH specifically measures the actual [H+] present, reflecting both strength and concentration combined."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Exam Distinction",
+      "p": "Strength is about ionization percentage; concentration is moles per volume. pH measures the resulting [H+]."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Hydrogen Ions and Neutralisation",
+    "p": "Neutralisation is the reaction between hydrogen ions from an acid and hydroxide ions from an alkali to form water. The pH changes towards 7 as the excess hydrogen ion concentration decreases.",
+    "bullets": [
+     "Ionic equation for neutralisation: H+(aq) + OH-(aq) -> H2O(l).",
+     "Adding an alkali increases pH by consuming H+ ions and lowering [H+].",
+     "Adding an acid decreases pH by increasing [H+] ions.",
+     "At exact neutralisation, [H+] equals [OH-] in the resulting solution."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Neutralisation",
+      "p": "The reaction of hydrogen ions with hydroxide ions to form water, bringing the pH closer to 7."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. How pH Probes Measure Concentration",
+    "p": "Digital pH meters and probes provide accurate, continuous numerical readings of pH rather than estimating colours. They measure the electrical potential difference created by hydrogen ions across a specialised glass membrane.",
+    "bullets": [
+     "Probes give quantitative data to one or two decimal places, removing human colour-matching error.",
+     "They can be linked to data loggers to record pH changes automatically during a titration.",
+     "The glass bulb at the tip is sensitive specifically to the activity of hydrogen ions.",
+     "Calibration using buffer solutions of known pH is required before precise measurements."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "PAG C6 Link",
+      "p": "Be familiar with using pH probes and universal indicator in required practical activities to monitor neutralisation."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Logarithmic Thinking in Chemistry",
+    "p": "Because chemical reactions can involve hydrogen ion concentrations spanning many orders of magnitude, linear scales become impractical. Logarithms compress this massive range into a neat 0 to 14 scale.",
+    "bullets": [
+     "A solution with [H+] of 0.1 moldm-3 has a pH of 1.",
+     "A solution with [H+] of 0.000001 moldm-3 has a pH of 6.",
+     "Each factor of 10 drop in [H+] increases the pH number by exactly 1 unit.",
+     "Logarithmic scales linearise exponential trends for easier analysis."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Inverse Relationship",
+      "p": "Remember that as [H+] goes UP, the pH number goes DOWN. This inverse relation catches many students out."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Comparing Strong and Weak Acids via pH",
+    "p": "At identical concentrations (e.g., 1.0 moldm-3), strong and weak acids show distinctly different pH values because of how many hydrogen ions are released into the solution.",
+    "bullets": [
+     "1.0 moldm-3 HCl (strong) has a pH around 0 because all molecules dissociate.",
+     "1.0 moldm-3 CH3COOH (weak) has a pH around 3 because only a small fraction dissociate.",
+     "Despite having the same concentration of acid molecules added, the [H+] is much higher in the strong acid.",
+     "This is why strong acids react much faster and have lower pH values."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Ionisation Difference",
+      "p": "Strong acids fully ionise; weak acids partially ionise. This leads to a massive difference in [H+] and pH."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Effect of Dilution on pH",
+    "p": "Diluting an acid with water decreases the concentration of hydrogen ions per unit volume, which causes the pH to increase towards 7. For strong acids, a tenfold dilution increases the pH by exactly 1 unit.",
+    "bullets": [
+     "Diluting a strong acid from pH 1 to pH 2 requires a 10-fold dilution with distilled water.",
+     "Diluting from pH 1 to pH 3 requires a 100-fold dilution.",
+     "Weak acids do not always follow a simple tenfold rule upon dilution because adding water shifts the position of equilibrium, causing more molecules to ionise.",
+     "Dilution never makes an acid neutral or alkaline; it only shifts the pH closer to 7."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Weak Acid Trap",
+      "p": "Do not assume weak acids change pH by exactly 1 unit per tenfold dilution; their partial ionisation percentage changes upon dilution."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Environmental and Industrial Importance of pH Control",
+    "p": "Controlling and measuring pH accurately is vital in agriculture, chemical manufacturing, and environmental monitoring, where even a small pH shift represents a massive change in ion concentration.",
+    "bullets": [
+     "Soil pH affects crop growth; farmers add lime (calcium oxide) to neutralise acidic soils.",
+     "Industrial waste acids must be neutralised before disposal to prevent aquatic ecosystem damage.",
+     "Enzymes in biological systems operate within strict, narrow pH ranges.",
+     "Aquatic life is sensitive to river pH drops caused by acid rain because of the exponential [H+] increase."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Real-World Context",
+      "p": "Examiners love asking 6-mark questions linking acid rain, pH changes, and environmental damage using the factor-of-ten rule."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "12. Summary of Higher Tier Mathematical Relationships",
+    "p": "Higher tier students must be confident manipulating powers of 10 to calculate unknown hydrogen ion concentrations or pH shifts when given comparative data.",
+    "bullets": [
+     "Formula for concentration change: Factor = 10^(pH difference).",
+     "If pH increases by x, [H+] is divided by 10^x.",
+     "If pH decreases by x, [H+] is multiplied by 10^x.",
+     "Always state units as moldm-3 for concentration calculations."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "key": "Mathematical Link",
+      "t": "Higher Tier Expectation",
+      "p": "Be prepared to calculate exact [H+] changes for multi-unit pH drops in exam calculations.",
+      "k": "key"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Richter Scale for Earthquakes",
+   "p": "The pH scale is analogous to the Richter scale used for earthquakes. Each whole number increase on the Richter scale represents roughly a 32-fold increase in energy release (or 10-fold for moment magnitude variants in some contexts), while each whole pH unit represents exactly a 10-fold change in hydrogen ion concentration. Just as a magnitude 7 earthquake is 10 times more powerful than a magnitude 6, a pH of 3 has 10 times more hydrogen ions than a pH of 4. Where the analogy breaks down is that earthquake energy is continuous and multidirectional, whereas pH is a static logarithmic measure of a specific chemical particle concentration in an aqueous solution."
+  },
+  "terms": [
+   {
+    "t": "pH Scale",
+    "d": "A numerical measure from 0 to 14 of the acidity or alkalinity of an aqueous solution."
+   },
+   {
+    "t": "Hydrogen Ion Concentration",
+    "d": "The amount of H+ ions present per unit volume of solution, measured in moldm-3."
+   },
+   {
+    "t": "Logarithmic Scale",
+    "d": "A scale where each step represents an exponential change (powers of 10) rather than a linear step."
+   },
+   {
+    "t": "Factor-of-Ten Relationship",
+    "d": "The rule that each whole pH unit change corresponds to a tenfold increase or decrease in [H+]."
+   },
+   {
+    "t": "Strong Acid",
+    "d": "An acid that is completely ionised in aqueous solution."
+   },
+   {
+    "t": "Weak Acid",
+    "d": "An acid that is only partially ionised in aqueous solution."
+   },
+   {
+    "t": "Concentration",
+    "d": "The amount of substance dissolved in a specified volume of liquid, expressed in moldm-3."
+   },
+   {
+    "t": "Neutralisation",
+    "d": "The reaction between hydrogen ions and hydroxide ions to form water."
+   },
+   {
+    "t": "Aqueous Solution",
+    "d": "A solution in which the solvent is water."
+   },
+   {
+    "t": "Dilute",
+    "d": "Having a relatively small amount of solute dissolved in a specific volume of solvent."
+   },
+   {
+    "t": "Concentrated",
+    "d": "Having a large amount of solute dissolved in a specific volume of solvent."
+   },
+   {
+    "t": "pH Probe",
+    "d": "An electronic instrument used to measure the pH of a solution accurately."
+   },
+   {
+    "t": "Ionisation",
+    "d": "The process by which molecules split into charged ions in solution."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Saying that a pH drop of 2 units means the acid is 20 times more concentrated.",
+    "r": "Each unit is a factor of 10, so a drop of 2 units is 10 x 10 = 100 times more concentrated."
+   },
+   {
+    "w": "Stating that pH measures acid concentration instead of hydrogen ion concentration.",
+    "r": "pH specifically measures the concentration of hydrogen ions [H+], not the total acid concentration."
+   },
+   {
+    "w": "Believing that a higher pH number means a higher concentration of hydrogen ions.",
+    "r": "Higher pH numbers mean lower hydrogen ion concentrations (alkaline solutions)."
+   },
+   {
+    "w": "Confusing acid strength with acid concentration.",
+    "r": "Strength is the percentage of molecules that ionise; concentration is how many moles are in a given volume."
+   },
+   {
+    "w": "Writing that weak acids have a pH of 7.",
+    "r": "Weak acids still have a pH below 7 (typically 3 to 6), just higher than strong acids of the same concentration."
+   },
+   {
+    "w": "Adding 10 for each pH unit change in calculations.",
+    "r": "You must multiply by 10 for each unit (or use powers of 10 for multiple units)."
+   },
+   {
+    "w": "Stating that dilution of a weak acid increases pH by 1 unit per tenfold dilution.",
+    "r": "Diluting weak acids alters their ionisation equilibrium, so they do not follow a simple tenfold rule."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by the term pH.",
+    "marks": 1,
+    "model": [
+     "A measure of the hydrogen ion concentration in an aqueous solution."
+    ],
+    "tip": "Keep definitions concise and ensure you mention hydrogen ions."
+   },
+   {
+    "q": "The pH of a hydrochloric acid solution changes from 3 to 1. Describe what happens to the hydrogen ion concentration.",
+    "marks": 2,
+    "model": [
+     "Increases by a factor of 10^2",
+     "Increases by 100 times"
+    ],
+    "tip": "For a 2-unit drop, calculate 10 x 10."
+   },
+   {
+    "q": "Explain the difference in pH between a strong acid and a weak acid of the same concentration.",
+    "marks": 3,
+    "model": [
+     "Strong acids completely ionise in water whereas weak acids only partially ionise.",
+     "Therefore, strong acids have a higher concentration of hydrogen ions ([H+]).",
+     "A higher [H+] results in a lower pH value."
+    ],
+    "tip": "Link ionisation to hydrogen ion concentration, and concentration to pH."
+   },
+   {
+    "q": "Calculate the factor by which the hydrogen ion concentration changes when the pH increases from 2 to 5.",
+    "marks": 2,
+    "model": [
+     "pH change is 3 units (5 - 2 = 3)",
+     "Concentration decreases by a factor of 10^3 (or 1000 times)"
+    ],
+    "tip": "State whether it increases or decreases, and give the numerical factor."
+   },
+   {
+    "q": "A student adds water to a strong acid, changing its pH from 2 to 4. Calculate the change in hydrogen ion concentration.",
+    "marks": 2,
+    "model": [
+     "pH increases by 2 units",
+     "Hydrogen ion concentration decreases by a factor of 100 (or 10^2)"
+    ],
+    "tip": "An increase in pH means a decrease in [H+]."
+   },
+   {
+    "q": "Explain why universal indicator gives an estimate of pH whereas a pH probe gives an accurate numerical value.",
+    "marks": 2,
+    "model": [
+     "Universal indicator relies on colour matching which is subjective.",
+     "A pH probe gives a digital reading to decimal places, removing human error."
+    ],
+    "tip": "Contrast subjective visual assessment with objective digital measurement."
+   },
+   {
+    "q": "Solution A has a pH of 2. Solution B has a pH of 5. Which solution has the greater hydrogen ion concentration and by what factor?",
+    "marks": 2,
+    "model": [
+     "Solution A has the greater hydrogen ion concentration.",
+     "It is greater by a factor of 1000 (10^3)."
+    ],
+    "tip": "Identify the more acidic solution first, then calculate the 3-unit difference."
+   },
+   {
+    "q": "Describe how the concentration of hydrogen ions changes when moving from pH 8 to pH 11.",
+    "marks": 2,
+    "model": [
+     "Hydrogen ion concentration decreases",
+     "By a factor of 1000 (10^3)"
+    ],
+    "tip": "Higher pH means fewer hydrogen ions."
+   },
+   {
+    "q": "Explain why 1.0 moldm-3 ethanoic acid has a higher pH than 1.0 moldm-3 hydrochloric acid.",
+    "marks": 3,
+    "model": [
+     "Hydrochloric acid is a strong acid and fully ionises.",
+     "Ethanoic acid is a weak acid and only partially ionises.",
+     "Hydrochloric acid therefore has a higher [H+] and a lower pH."
+    ],
+    "tip": "Mention both the name of the acid property (strong/weak) and ionisation extent."
+   },
+   {
+    "q": "A sample of acid has a hydrogen ion concentration of 0.01 moldm-3. Calculate its pH.",
+    "marks": 1,
+    "model": [
+     "pH = 2"
+    ],
+    "tip": "Count the decimal places or zeros for powers of 10."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Acid X has a pH of 1. Acid Y has a pH of 4. Calculate how many times greater the hydrogen ion concentration of Acid X is compared to Acid Y.",
+    "steps": [
+     "Identify the difference in pH units: 4 - 1 = 3 units.",
+     "Recall the factor-of-ten relationship: each pH unit represents a factor of 10 change in [H+].",
+     "Calculate the total factor change: 10 to the power of 3 (10^3).",
+     "Evaluate the final value: 10 x 10 x 10 = 1000 times greater."
+    ],
+    "ans": "Acid X has a hydrogen ion concentration 1000 times greater than Acid Y."
+   },
+   {
+    "q": "The pH of a solution decreases from 6 to 2. Determine the change in hydrogen ion concentration.",
+    "steps": [
+     "Find the difference in pH: 6 - 2 = 4 pH units.",
+     "Since the pH has decreased, the hydrogen ion concentration has increased.",
+     "Calculate the multiplication factor: 10 to the power of 4 (10^4).",
+     "Multiply out: 10 x 10 x 10 x 10 = 10,000 times."
+    ],
+    "ans": "The hydrogen ion concentration increases by a factor of 10,000."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Diagram illustrating the logarithmic factor-of-ten relationship across multiple pH units.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" /><text x=\"200\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">Logarithmic Factor-of-Ten Relationship</text><rect x=\"40\" y=\"50\" width=\"60\" height=\"40\" fill=\"#fee2e2\" stroke=\"#b91c1c\" rx=\"4\" /><text x=\"70\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">pH 1</text><path d=\"M 105 70 L 145 70\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arr)\" /><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">x 10</text><rect x=\"150\" y=\"50\" width=\"60\" height=\"40\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"4\" /><text x=\"180\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#d97706\">pH 2</text><path d=\"M 215 70 L 255 70\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#arr)\" /><text x=\"235\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e293b\">x 10</text><rect x=\"260\" y=\"50\" width=\"60\" height=\"40\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"4\" /><text x=\"290\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">pH 3</text><text x=\"200\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Total change from pH 1 to pH 3 = 10 x 10 = 100-fold</text><text x=\"200\" y=\"160\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Each unit step multiplies [H+] by 10 when pH decreases</text><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1e293b\" /></marker></defs></svg>"
+   }
+  ],
+  "pid": "chem_ocra.7.5",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.5-flash-lite",
+  "ts": "2026-11-29T17:35:16.949Z"
  }
 }

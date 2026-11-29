@@ -362,5 +362,408 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-11-28T17:43:03.687Z"
+ },
+ "chem_ocra.14.1": {
+  "summary": "Le Chatelier's principle states that if a system at dynamic equilibrium is subjected to a change in conditions, the position of equilibrium shifts to counteract that change. By deliberately altering temperature, pressure, or concentration, chemists can manipulate reversible reactions to maximise product yield in industrial processes like the Haber process. Understanding these shifts requires careful analysis of enthalpy changes, gas molecule stoichiometry, and the specific rules governing closed systems.",
+  "core": [
+   {
+    "h": "Introduction to Le Chatelier's Principle",
+    "p": "Le Chatelier's principle is a fundamental rule in physical chemistry used to predict the qualitative response of a dynamic equilibrium to external stressors.",
+    "bullets": [
+     "Applies strictly to systems already at dynamic equilibrium",
+     "States that the system reacts to minimise or counteract the applied change",
+     "Used extensively to optimise industrial processes for maximum yield",
+     "Enables chemists to predict whether products or reactants will be favoured"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Le Chatelier's Principle",
+      "p": "If a factor affecting the position of equilibrium is changed, the position of equilibrium shifts to minimise the effect of the change."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Effect of Changing Concentration",
+    "p": "Altering the concentration of a reactant or product forces the equilibrium to shift to consume the added substance or replace the removed one.",
+    "bullets": [
+     "Adding more reactant shifts the equilibrium to the right, increasing product yield",
+     "Removing a product as it forms shifts the equilibrium to the right, preventing the reverse reaction",
+     "Adding more product shifts the equilibrium to the left, forming more reactants",
+     "Concentration changes do not alter the value of the equilibrium constant (Kc)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Continuous Removal",
+      "p": "In industry, continuously removing products forces the equilibrium to shift entirely to the right, achieving near 100% conversion."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Diagram illustrating how changing concentration shifts the equilibrium position to the right or left.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"40\" width=\"320\" height=\"160\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"70\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Concentration Change Effect</text><line x1=\"80\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"240\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"160,115 175,120 160,125\" fill=\"#1b2540\"/><polygon points=\"240,115 225,120 240,125\" fill=\"#1b2540\"/><text x=\"120\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Reactants</text><text x=\"280\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Products</text><text x=\"200\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Add Reactant: Shifts Right</text><text x=\"200\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Add Product: Shifts Left</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Effect of Changing Temperature",
+    "p": "Temperature changes affect equilibria based on whether the forward reaction is exothermic or endothermic.",
+    "bullets": [
+     "Increasing temperature shifts equilibrium in the **endothermic** direction (absorbs heat)",
+     "Decreasing temperature shifts equilibrium in the **exothermic** direction (releases heat)",
+     "An exothermic forward reaction has an endothermic reverse reaction",
+     "Temperature is the only factor that changes the actual value of the equilibrium constant"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Exothermic confusion",
+      "p": "Never say 'temperature increases the rate so it shifts right'. Rate and equilibrium position are separate concepts."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Temperature and Yield Compromise",
+    "p": "Industrial processes often require a compromise temperature to balance reaction rate and percentage yield.",
+    "bullets": [
+     "Low temperatures give a high yield for exothermic reactions, but the rate is too slow",
+     "High temperatures give a fast rate, but the yield is very low due to the equilibrium shift",
+     "A **compromise temperature** is selected to give a reasonable yield at an acceptable rate",
+     "Catalysts are used alongside compromise temperatures to speed up the reaction without shifting equilibrium"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Effect of Changing Pressure",
+    "p": "Pressure changes only affect equilibria involving gases, depending on the stoichiometry (number of moles) of gaseous reactants and products.",
+    "bullets": [
+     "Increasing pressure shifts equilibrium towards the side with **fewer moles of gas**",
+     "Decreasing pressure shifts equilibrium towards the side with **more moles of gas**",
+     "Equal moles of gas on both sides means pressure change has **no effect** on equilibrium position",
+     "Pressure changes do not alter the value of the equilibrium constant"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Mole Ratio",
+      "p": "Count the large numbers (stoichiometric coefficients) in front of gas (g) species in the balanced equation."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Diagram showing how high pressure forces equilibrium towards the side with fewer gas molecules.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"40\" width=\"320\" height=\"160\" rx=\"10\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"70\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Pressure Change Effect</text><rect x=\"70\" y=\"100\" width=\"100\" height=\"70\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"120\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">4 Moles Gas</text><text x=\"120\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">(e.g., N2 + 3H2)</text><polygon points=\"185,130 215,130\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"230\" y=\"100\" width=\"100\" height=\"70\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"280\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">2 Moles Gas</text><text x=\"280\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">(e.g., 2NH3)</text><text x=\"200\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">High Pressure Shifts Right</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Pressure and Safety Compromise",
+    "p": "High pressures favour reactions with fewer moles of product gas, but extreme pressures carry severe economic and safety drawbacks.",
+    "bullets": [
+     "Very high pressures increase the yield of products if there are fewer moles on the right",
+     "High pressure requires immensely strong, expensive reaction vessels and thick pipes",
+     "Pumping gases to high pressures requires massive electrical energy and costly compressors",
+     "High pressure poses severe safety risks of explosive leaks or vessel rupture"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Effect of Catalysts on Equilibrium",
+    "p": "Catalysts alter reaction rates without affecting the position of equilibrium.",
+    "bullets": [
+     "A catalyst speeds up the forward and reverse reactions by the **same factor**",
+     "Adding a catalyst does **not** change the position of equilibrium or the yield",
+     "Catalysts allow equilibrium to be reached much faster at lower temperatures",
+     "Crucial for industrial economy by reducing energy costs and time required"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Catalyst Role",
+      "p": "Catalysts save money by lowering activation energy and operating temperatures, even though they do not shift equilibrium."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The Haber Process Application",
+    "p": "The Haber process produces ammonia from nitrogen and hydrogen, applying Le Chatelier's principle to optimise yield.",
+    "bullets": [
+     "Equation: N2(g) + 3H2(g) <=> 2NH3(g) (+ heat, forward is exothermic)",
+     "Forward reaction has 4 moles of gas on left and 2 moles of gas on right",
+     "High pressure shifts equilibrium to the right (fewer moles of gas)",
+     "Low temperature shifts equilibrium to the right (exothermic forward reaction)"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Haber Process Operating Conditions",
+    "p": "Real industrial conditions are a carefully engineered compromise rather than extreme theoretical maximums.",
+    "bullets": [
+     "Pressure used: **200 atmospheres** (high enough for good yield, low enough for safety and cost)",
+     "Temperature used: **450 degrees Celsius** (compromise between acceptable rate and reasonable yield)",
+     "Catalyst used: **Iron catalyst** to speed up the rate so equilibrium is reached quickly",
+     "Unreacted nitrogen and hydrogen gases are recycled back into the reactor"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "The Contact Process Application",
+    "p": "The Contact process manufactures sulfuric acid, featuring an exothermic reversible step influenced by conditions.",
+    "bullets": [
+     "Key reversible step: 2SO2(g) + O2(g) <=> 2SO3(g) (+ heat)",
+     "Forward reaction is exothermic, so low temperatures favour high sulfur trioxide yield",
+     "Forward reaction has 3 moles of gas on left and 2 moles of gas on right",
+     "High pressure favours the forward reaction, but atmospheric pressure is used because yield is already high (99%) and it is cheaper"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Summary flowchart for applying Le Chatelier's principle to industrial equilibrium processes.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"320\" height=\"180\" rx=\"10\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"55\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Industrial Compromise Factors</text><rect x=\"60\" y=\"75\" width=\"120\" height=\"45\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"120\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Temperature</text><text x=\"120\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Rate vs Yield</text><rect x=\"220\" y=\"75\" width=\"120\" height=\"45\" rx=\"5\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"280\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Pressure</text><text x=\"280\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Yield vs Cost/Safety</text><rect x=\"60\" y=\"135\" width=\"120\" height=\"45\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"120\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Catalyst</text><text x=\"120\" y=\"170\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Speed up Rate</text><rect x=\"220\" y=\"135\" width=\"120\" height=\"45\" rx=\"5\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"280\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Recycling</text><text x=\"280\" y=\"170\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Maximise Efficiency</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Hydrated and Anhydrous Equilibria",
+    "p": "Reversible colour changes in hydrated salts provide clear visual demonstrations of Le Chatelier's principle in action.",
+    "bullets": [
+     "Example: Copper(II) sulfate crystals <=> Anhydrous copper(II) sulfate + water",
+     "Hydrated copper(II) sulfate is blue; anhydrous copper(II) sulfate is white",
+     "Adding water shifts equilibrium to the left, turning the solid blue",
+     "Heating drives off water and shifts equilibrium to the right, turning the solid white"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A seesaw on a bouncy cushion",
+   "p": "Imagine a seesaw where friends on both ends are trying to balance. If someone pushes down heavily on the left side (adding reactant), the seesaw tilts, and the system automatically readjusts its weight distribution to push back up and restore balance. Where it breaks down: a chemical system actually changes the amounts of chemicals present, whereas children on a seesaw do not transform into different people."
+  },
+  "terms": [
+   {
+    "t": "Le Chatelier's Principle",
+    "d": "If a factor affecting the position of equilibrium is changed, the position of equilibrium shifts to minimise the effect of the change."
+   },
+   {
+    "t": "Position of Equilibrium",
+    "d": "The relative amounts of reactants and products in a reversible reaction at dynamic equilibrium."
+   },
+   {
+    "t": "Dynamic Equilibrium",
+    "d": "When the rate of the forward reaction equals the rate of the reverse reaction in a closed system, so concentrations remain constant."
+   },
+   {
+    "t": "Closed System",
+    "d": "A system where nothing can enter or leave, ensuring no reactants or products escape."
+   },
+   {
+    "t": "Exothermic Reaction",
+    "d": "A reaction that transfers thermal energy to the surroundings, having a negative enthalpy change."
+   },
+   {
+    "t": "Endothermic Reaction",
+    "d": "A reaction that takes in thermal energy from the surroundings, having a positive enthalpy change."
+   },
+   {
+    "t": "Compromise Temperature",
+    "d": "An operating temperature chosen to balance a reasonably high yield with an economically viable reaction rate."
+   },
+   {
+    "t": "Compromise Pressure",
+    "d": "An operating pressure chosen to give a good product yield without excessive equipment costs and safety risks."
+   },
+   {
+    "t": "Haber Process",
+    "d": "An industrial process used to manufacture ammonia from nitrogen and hydrogen gases."
+   },
+   {
+    "t": "Equilibrium Constant (Kc)",
+    "d": "A numerical value that expresses the relationship between products and reactants at equilibrium at a given temperature."
+   },
+   {
+    "t": "Stoichiometry",
+    "d": "The ratio of moles of each substance involved in a chemical reaction, shown by the large numbers in a balanced equation."
+   },
+   {
+    "t": "Hydrated Salt",
+    "d": "A salt containing chemically bound water molecules within its crystalline structure."
+   },
+   {
+    "t": "Anhydrous Salt",
+    "d": "A salt from which all water of crystallization has been removed."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Saying that a catalyst shifts the position of equilibrium to the right.",
+    "r": "A catalyst increases the rate of both forward and reverse reactions equally, so it has zero effect on the position of equilibrium."
+   },
+   {
+    "w": "Stating that high pressure increases yield for all reversible reactions.",
+    "r": "High pressure only increases yield if there are fewer moles of gas on the product side; if moles are equal, pressure has no effect."
+   },
+   {
+    "w": "Believing temperature changes affect equilibrium because of reaction rate.",
+    "r": "Temperature shifts equilibrium because it favours either the endothermic or exothermic direction, independent of how fast it gets there."
+   },
+   {
+    "w": "Forgetting to mention 'closed system' when describing equilibrium.",
+    "r": "Equilibrium can only be established and shifted in a closed system where substances cannot escape."
+   },
+   {
+    "w": "Writing that increasing temperature always increases product yield.",
+    "r": "Increasing temperature only increases yield for endothermic reactions; it decreases yield for exothermic reactions."
+   },
+   {
+    "w": "Counting all atoms instead of moles of gas when predicting pressure effects.",
+    "r": "You must count only the large stoichiometric numbers (moles) of gaseous (g) species."
+   },
+   {
+    "w": "Confusing 'yield' with 'rate'.",
+    "r": "Yield refers to the amount of product made, while rate refers to how fast the reaction occurs."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State Le Chatelier's principle.",
+    "marks": 2,
+    "model": [
+     "If a factor affecting equilibrium is changed",
+     "the position of equilibrium shifts to minimise the effect of the change"
+    ],
+    "tip": "Learn this exact definition word-for-word as it is a frequent direct recall question."
+   },
+   {
+    "q": "The equation for the Haber process is: N2(g) + 3H2(g) <=> 2NH3(g) (forward reaction is exothermic). Predict and explain the effect of increasing the temperature on the yield of ammonia.",
+    "marks": 4,
+    "model": [
+     "Yield of ammonia decreases",
+     "Because increasing temperature favours the endothermic reaction",
+     "The reverse reaction is endothermic",
+     "So equilibrium shifts to the left"
+    ],
+    "tip": "Always link the temperature change to the endothermic or exothermic direction."
+   },
+   {
+    "q": "Using the Haber equation above, explain why a pressure of 200 atmospheres is used rather than 1 atmosphere.",
+    "marks": 3,
+    "model": [
+     "Higher pressure shifts equilibrium to the right",
+     "Because there are fewer moles of gas on the right (2 moles) compared to the left (4 moles)",
+     "This increases the percentage yield of ammonia"
+    ],
+    "tip": "State clearly which side has fewer moles of gas and how the equilibrium shifts."
+   },
+   {
+    "q": "Explain why an iron catalyst is used in the Haber process if it does not change the position of equilibrium.",
+    "marks": 2,
+    "model": [
+     "It increases the rate of reaction",
+     "So equilibrium is reached faster / saves energy and money"
+    ],
+    "tip": "Remember that catalysts affect time and energy, not yield."
+   },
+   {
+    "q": "A student heats blue hydrated copper(II) sulfate to form white anhydrous copper(II) sulfate and water. Write a balanced equation including state symbols for this reversible reaction.",
+    "marks": 2,
+    "model": [
+     "CuSO4.5H2O(s) <=> CuSO4(s) + 5H2O(l)",
+     "Correct reversible arrows and state symbols"
+    ],
+    "tip": "Include state symbols (s) and (l) and the correct formula for hydrated copper sulfate."
+   },
+   {
+    "q": "Explain why changing the pressure in a reaction where all reactants and products are aqueous has no effect on the position of equilibrium.",
+    "marks": 2,
+    "model": [
+     "Pressure only affects gases",
+     "Aqueous solutions are incompressible / no moles of gas are present"
+    ],
+    "tip": "Always check state symbols before answering pressure questions."
+   },
+   {
+    "q": "In the reaction A(g) + 2B(g) <=> 3C(g), the forward reaction is endothermic. What happens to the position of equilibrium if the pressure is decreased and temperature is increased?",
+    "marks": 4,
+    "model": [
+     "Pressure decrease: shifts to the left",
+     "Because there are more moles of gas on the left (3 moles vs 3 moles? Wait, left = 1+2=3, right = 3. Moles are equal on both sides!)",
+     "Correction for moles: Left = 3 moles, Right = 3 moles, so pressure change has no effect on equilibrium position.",
+     "Temperature increase: shifts to the right because the forward reaction is endothermic."
+    ],
+    "tip": "Always double-count your moles of gas carefully before deciding on pressure effects."
+   },
+   {
+    "q": "Describe and explain the industrial compromise used for temperature in the Haber process.",
+    "marks": 3,
+    "model": [
+     "A moderate/compromise temperature of about 450 degrees C is used",
+     "Low temperature gives high yield but rate is too slow",
+     "High temperature gives fast rate but yield is too low"
+    ],
+    "tip": "Structure your answer around rate versus yield."
+   },
+   {
+    "q": "Explain what happens to the position of equilibrium if more product is continuously removed from a reaction vessel.",
+    "marks": 2,
+    "model": [
+     "Equilibrium shifts to the right",
+     "To replace the product that has been removed"
+    ],
+    "tip": "Think of removal as creating a deficit that the system tries to fill."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Consider the gaseous equilibrium: 2SO2(g) + O2(g) <=> 2SO3(g) (forward enthalpy change is -196 kJ/mol). Predict the conditions of temperature and pressure that would give the maximum theoretical yield of sulfur trioxide, and explain your reasoning using Le Chatelier's principle.",
+    "steps": [
+     "Identify the enthalpy change of the forward reaction: negative, meaning the forward reaction is exothermic.",
+     "Determine the temperature effect: to favour the exothermic forward reaction and maximise yield, a low temperature is required.",
+     "Count the moles of gas on each side: left side has 2 + 1 = 3 moles of gas; right side has 2 moles of gas.",
+     "Determine the pressure effect: to favour the side with fewer moles of gas, a high pressure is required."
+    ],
+    "ans": "Maximum theoretical yield requires a low temperature (because the forward reaction is exothermic) and a high pressure (because there are fewer moles of gas on the product side than the reactant side)."
+   },
+   {
+    "q": "A closed system at equilibrium contains the gases X2(g) and Y2(g) reacting to form 2XY(g). The forward reaction is endothermic. State and explain the two changes you could make to the system to increase the yield of XY.",
+    "steps": [
+     "Analyze the concentration/reactant change: add more X2 or Y2, or continuously remove XY.",
+     "Analyze the temperature change: since the forward reaction is endothermic, increase the temperature.",
+     "Analyze the pressure change: count moles of gas (left = 2 moles, right = 2 moles), so pressure changes have no effect."
+    ],
+    "ans": "1. Increase the temperature, because the forward reaction is endothermic, shifting equilibrium to the right. 2. Add more reactant (X2 or Y2) or remove XY as it forms, shifting equilibrium to the right."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Visual breakdown of Le Chatelier's principle showing how temperature, pressure, and concentration shifts operate.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\"/><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"55\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Le Chatelier's Stress Factors</text><circle cx=\"100\" cy=\"110\" r=\"35\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"100\" y=\"105\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Concentration</text><text x=\"100\" y=\"120\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Add/Remove</text><circle cx=\"200\" cy=\"110\" r=\"35\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"200\" y=\"105\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Temperature</text><text x=\"200\" y=\"120\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Exo/Endo</text><circle cx=\"300\" cy=\"110\" r=\"35\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"300\" y=\"105\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">Pressure</text><text x=\"300\" y=\"120\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1b2540\">Gas Moles</text><text x=\"200\" y=\"175\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1b2540\">System shifts to counteract the imposed change</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.14.1",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.5-flash-lite",
+  "ts": "2026-11-29T17:40:20.829Z"
  }
 }
