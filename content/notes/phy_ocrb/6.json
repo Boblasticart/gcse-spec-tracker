@@ -1745,5 +1745,617 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-28T17:55:46.138Z"
+ },
+ "phy_ocrb.6.0": {
+  "summary": "Planning an investigation means turning a scientific question into a **testable hypothesis**, then designing a method that will collect valid, accurate and repeatable data to test it. A good plan identifies the **independent, dependent and control variables**, chooses apparatus with a suitable resolution, sets a sensible range, interval and number of repeats (sample size), and includes a risk assessment. Finally, the method must be communicated clearly enough that someone else could repeat it exactly and get comparable results.",
+  "core": [
+   {
+    "h": "From question to hypothesis",
+    "p": "Investigations start with an observation or a question. A **hypothesis** is a proposed explanation for an observation, usually based on scientific ideas, which can be tested. A **prediction** is a statement of what you expect to observe if the hypothesis is correct. Physics hypotheses often take the form 'when X increases, Y increases because...'.",
+    "bullets": [
+     "Hypothesis: a tentative explanation that can be tested by experiment.",
+     "Prediction: a specific, testable statement derived from the hypothesis, e.g. 'doubling the load will double the extension'.",
+     "A good hypothesis gives a scientific reason (the 'because' part).",
+     "If the results match the prediction, confidence in the hypothesis increases; they do not prove it.",
+     "If results do not match, the hypothesis may need to be changed or rejected."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Hypothesis",
+      "p": "A hypothesis is a proposed explanation for an observation or phenomenon that can be tested by making predictions and collecting data."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Types of variable",
+    "p": "A variable is any quantity that can change. To test a hypothesis fairly, you change one variable, measure the effect on another, and keep every other variable that might affect the result the same.",
+    "bullets": [
+     "**Independent variable**: the one you deliberately change (choose the values of).",
+     "**Dependent variable**: the one you measure, which may change as a result.",
+     "**Control variables**: other variables kept constant so they cannot affect the dependent variable.",
+     "Continuous variables can take any value in a range (e.g. length, temperature); categoric variables have named categories (e.g. type of material).",
+     "Plot the independent variable on the x-axis and the dependent variable on the y-axis."
+    ],
+    "table": {
+     "head": [
+      "Investigation",
+      "Independent",
+      "Dependent",
+      "Control examples"
+     ],
+     "rows": [
+      [
+       "Spring stretch",
+       "force (load) added",
+       "extension",
+       "same spring, same starting length measurement"
+      ],
+      [
+       "Wire resistance",
+       "length of wire",
+       "resistance",
+       "same material, same diameter, same temperature"
+      ],
+      [
+       "Heating water",
+       "time of heating",
+       "temperature rise",
+       "same mass of water, same heater power"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Be specific",
+      "p": "Write 'the mass of water', not just 'the water'. Name the quantity, not the object."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "In a fair test the independent variable is changed, the dependent variable is measured, and the control variables are kept constant.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='v' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='0' y='0' width='400' height='240' fill='#f8fafc'/><rect x='20' y='70' width='110' height='60' rx='8' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><text x='32' y='95' font-size='12' fill='#166534'>Independent</text><text x='32' y='113' font-size='11' fill='#166534'>You change it</text><rect x='270' y='70' width='110' height='60' rx='8' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='282' y='95' font-size='12' fill='#1e3a8a'>Dependent</text><text x='282' y='113' font-size='11' fill='#1e3a8a'>You measure it</text><line x1='135' y1='100' x2='262' y2='100' stroke='#1b2540' stroke-width='2' marker-end='url(#v)'/><text x='160' y='92' font-size='11' fill='#1b2540'>Affects?</text><rect x='110' y='170' width='180' height='50' rx='8' fill='#fde68a' stroke='#92400e' stroke-width='2'/><text x='125' y='192' font-size='12' fill='#92400e'>Control variables</text><text x='125' y='208' font-size='11' fill='#92400e'>Kept the same</text><text x='120' y='30' font-size='13' fill='#1b2540'>A fair test</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Fair tests and validity",
+    "p": "A test is **fair** when only the independent variable affects the dependent variable. Results are **valid** if the method actually measures what it is meant to measure and answers the question. Uncontrolled variables reduce validity because you cannot tell which variable caused the change.",
+    "bullets": [
+     "Control every variable that could affect the outcome.",
+     "If a variable cannot be controlled (e.g. room temperature), monitor and record it.",
+     "Valid data: measured by a suitable method that tests the hypothesis.",
+     "Use a control experiment where needed, for comparison."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Valid",
+      "p": "A valid result or method is one that is suitable to answer the question being asked, with only the independent variable affecting the dependent variable."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing apparatus and techniques",
+    "p": "You must choose equipment that can measure each variable with a suitable **resolution** (the smallest change the instrument can detect) and over the needed range. Better resolution reduces uncertainty, but only if the instrument is used correctly.",
+    "bullets": [
+     "Length: metre rule (resolution 1 mm), vernier callipers (0.1 mm), micrometer (0.01 mm).",
+     "Mass: top-pan balance (e.g. 0.01 g).",
+     "Time: stopwatch (0.01 s, but human reaction time adds about 0.2 s), light gates and data logger for short times.",
+     "Temperature: thermometer (1 °C) or digital probe (0.1 °C).",
+     "Electrical: ammeter in series, voltmeter in parallel.",
+     "Choose an instrument whose resolution is small compared to the size of the measurement."
+    ],
+    "table": {
+     "head": [
+      "Measurement",
+      "Suggested instrument",
+      "Typical resolution"
+     ],
+     "rows": [
+      [
+       "extension of a spring",
+       "metre rule with pointer",
+       "1 mm"
+      ],
+      [
+       "thickness of a wire",
+       "micrometer",
+       "0.01 mm"
+      ],
+      [
+       "time for a trolley to pass",
+       "light gate and data logger",
+       "0.001 s"
+      ],
+      [
+       "temperature of water",
+       "digital thermometer",
+       "0.1 °C"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Resolution",
+      "p": "The resolution of an instrument is the smallest change in the quantity being measured that gives a change in the reading."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Reading a ruler at eye level avoids parallax error. Resolution is the smallest division, here 1 mm.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='240' fill='#f8fafc'/><rect x='60' y='120' width='300' height='40' fill='#fde68a' stroke='#92400e' stroke-width='2'/><g stroke='#1b2540'><line x1='80' y1='120' x2='80' y2='145'/><line x1='130' y1='120' x2='130' y2='145'/><line x1='180' y1='120' x2='180' y2='145'/><line x1='230' y1='120' x2='230' y2='145'/><line x1='280' y1='120' x2='280' y2='145'/><line x1='330' y1='120' x2='330' y2='145'/><line x1='85' y1='120' x2='85' y2='130'/><line x1='90' y1='120' x2='90' y2='130'/><line x1='95' y1='120' x2='95' y2='130'/><line x1='100' y1='120' x2='100' y2='130'/><line x1='105' y1='120' x2='105' y2='135'/><line x1='110' y1='120' x2='110' y2='130'/><line x1='115' y1='120' x2='115' y2='130'/><line x1='120' y1='120' x2='120' y2='130'/><line x1='125' y1='120' x2='125' y2='130'/></g><text x='76' y='157' font-size='11' fill='#1b2540'>0</text><text x='126' y='157' font-size='11' fill='#1b2540'>1</text><text x='176' y='157' font-size='11' fill='#1b2540'>2</text><text x='226' y='157' font-size='11' fill='#1b2540'>3</text><text x='276' y='157' font-size='11' fill='#1b2540'>4</text><text x='320' y='157' font-size='11' fill='#1b2540'>5 cm</text><circle cx='205' cy='40' r='12' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><line x1='205' y1='52' x2='205' y2='115' stroke='#166534' stroke-width='2' stroke-dasharray='4 3'/><text x='225' y='45' font-size='11' fill='#166534'>Eye level</text><text x='225' y='80' font-size='11' fill='#166534'>Look straight on</text><line x1='85' y1='185' x2='90' y2='185' stroke='#991b1b' stroke-width='3'/><text x='100' y='190' font-size='11' fill='#991b1b'>1 mm = resolution</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Range and interval",
+    "p": "The **range** is the spread from the lowest to the highest value of the independent variable. The **interval** is the gap between successive values. Choose a range wide enough to show the pattern clearly and enough values (usually at least 5) to draw a reliable line of best fit.",
+    "bullets": [
+     "A wider range shows more of the relationship and reveals limits (e.g. the limit of proportionality of a spring).",
+     "At least 5 to 6 different values of the independent variable are usually needed for a graph.",
+     "Use smaller intervals where the pattern changes quickly, e.g. near a peak or a curve.",
+     "A preliminary (trial) run helps choose a sensible range and interval and checks the method works."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Trial run",
+      "p": "Saying you will do a quick trial run to decide the range and to check the instrument resolution is good enough earns marks in planning questions."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A wide range with evenly spaced values, plus extra readings where the graph curves, shows the pattern clearly.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='240' fill='#f8fafc'/><line x1='60' y1='200' x2='370' y2='200' stroke='#1b2540' stroke-width='2'/><line x1='60' y1='200' x2='60' y2='25' stroke='#1b2540' stroke-width='2'/><path d='M60 200 L220 90 Q260 65 340 55' fill='none' stroke='#2563eb' stroke-width='2'/><g fill='#dc2626'><circle cx='100' cy='173' r='4'/><circle cx='140' cy='145' r='4'/><circle cx='180' cy='118' r='4'/><circle cx='220' cy='90' r='4'/><circle cx='240' cy='77' r='4'/><circle cx='260' cy='68' r='4'/><circle cx='300' cy='59' r='4'/><circle cx='340' cy='55' r='4'/></g><text x='120' y='228' font-size='12' fill='#1b2540'>Independent variable</text><text x='15' y='18' font-size='12' fill='#1b2540'>Dependent variable</text><text x='215' y='130' font-size='11' fill='#1e3a8a'>Closer readings</text><text x='215' y='145' font-size='11' fill='#1e3a8a'>where it curves</text><line x1='100' y1='210' x2='140' y2='210' stroke='#166534' stroke-width='2'/><text x='70' y='190' font-size='11' fill='#166534'>Interval</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Repeats and sample size",
+    "p": "Repeating measurements and taking a mean reduces the effect of **random errors** and lets you spot **outliers** (anomalous results). In some investigations, especially in biology or with natural variation, **sample size** is the number of individuals or items tested. A larger sample size makes the results more representative and conclusions more secure.",
+    "bullets": [
+     "Repeat each reading (often 3 times) and calculate a mean.",
+     "Repeatable: the same person, method and equipment give similar results.",
+     "Reproducible: a different person or different equipment gives similar results.",
+     "Ignore clear outliers when calculating a mean, and say why.",
+     "The spread of repeats (range) gives an idea of the uncertainty.",
+     "A larger sample is more representative but takes more time and resources: choose a sensible balance."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Repeats do not improve accuracy",
+      "p": "Repeating and averaging reduces random error and improves confidence; it does not remove a systematic error such as a zero error."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Errors: random and systematic",
+    "p": "Planning should reduce errors. **Random errors** make readings scatter unpredictably around the true value. **Systematic errors** shift all readings by the same amount or in the same direction, often because of the equipment or method.",
+    "bullets": [
+     "Random error examples: reaction time with a stopwatch, fluctuating readings, judging a level by eye.",
+     "Systematic error examples: a balance not zeroed (zero error), parallax from always reading a scale at an angle, heat losses to surroundings.",
+     "Reduce random error by repeating and averaging, or using data loggers.",
+     "Reduce systematic error by calibrating, zeroing instruments and improving the method (e.g. insulation)."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Effect",
+      "How to reduce"
+     ],
+     "rows": [
+      [
+       "random",
+       "scatter about the true value",
+       "repeat and calculate a mean"
+      ],
+      [
+       "systematic",
+       "all values shifted the same way",
+       "zero or calibrate, change method"
+      ],
+      [
+       "zero error",
+       "reading not zero when it should be",
+       "check and reset zero before use"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Accurate",
+      "p": "A measurement is accurate if it is close to the true value."
+     },
+     {
+      "k": "def",
+      "t": "Precise",
+      "p": "Measurements are precise if repeated values are close to each other (little spread)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Risk assessment",
+    "p": "Before carrying out a practical you must identify **hazards** (things that could cause harm), assess the **risk** (how likely harm is and how serious), and describe **control measures** to reduce the risk.",
+    "bullets": [
+     "Hazard: something that could cause harm, e.g. hot water, falling masses, mains electricity.",
+     "Risk: the chance of harm happening, combined with how serious it would be.",
+     "Control measure: an action that reduces the risk, e.g. wearing eye protection, keeping feet clear, using low voltages.",
+     "Risks must be balanced against the benefit of the investigation.",
+     "Name the specific hazard and specific precaution, not just 'be careful'."
+    ],
+    "table": {
+     "head": [
+      "Hazard",
+      "Possible harm",
+      "Control measure"
+     ],
+     "rows": [
+      [
+       "masses falling from a spring",
+       "injured feet",
+       "clamp stand weighted, keep feet clear, use a tray of sand"
+      ],
+      [
+       "stretched wire snapping",
+       "eye injury",
+       "wear eye protection"
+      ],
+      [
+       "hot water or immersion heater",
+       "burns",
+       "do not touch when on, let cool, stand while working"
+      ],
+      [
+       "electrical circuits",
+       "heating of wires, burns",
+       "low voltage supply, switch off between readings"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Hazard + harm + control",
+      "p": "For full marks give the hazard, what harm it could cause, and how you will reduce the risk."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Communicating a method",
+    "p": "A written method must be clear and detailed enough that someone else could follow it and **reproduce** your results. It is usually written as numbered steps in a logical order, and includes diagrams of the apparatus.",
+    "bullets": [
+     "List the apparatus, including instruments and their resolution.",
+     "Draw a labelled diagram of the set-up.",
+     "Give steps in order, in the present or imperative tense.",
+     "State what you will change, what you will measure (and how), and what you will keep the same.",
+     "Say how many values and repeats, and how the results will be recorded (results table with units in headings).",
+     "Say how the data will be processed and displayed (mean, graph) and the safety precautions."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Results table",
+      "p": "Independent variable in the first column, repeats then mean in later columns, units in the column headings only, consistent number of decimal places."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Planning cycle",
+    "p": "Planning is part of a cycle. Results are analysed, the hypothesis is evaluated, and the method may be improved and repeated. Evaluating a plan involves asking whether the data collected were good enough to support a conclusion.",
+    "bullets": [
+     "Question and hypothesis.",
+     "Prediction.",
+     "Plan: variables, apparatus, range, repeats, risk.",
+     "Collect and record data.",
+     "Analyse: tables, graphs, patterns, means.",
+     "Evaluate: errors, outliers, confidence, improvements."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The investigation cycle: a hypothesis leads to a plan; data are collected, analysed and evaluated, and the evaluation may lead to a better plan or a new hypothesis.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='c' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='0' y='0' width='400' height='240' fill='#f8fafc'/><rect x='140' y='10' width='120' height='36' rx='8' fill='#e9d5ff' stroke='#6b21a8' stroke-width='2'/><text x='160' y='33' font-size='12' fill='#6b21a8'>Hypothesis</text><rect x='275' y='90' width='110' height='36' rx='8' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><text x='305' y='113' font-size='12' fill='#166534'>Plan</text><rect x='140' y='190' width='120' height='36' rx='8' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='155' y='213' font-size='12' fill='#1e3a8a'>Collect data</text><rect x='15' y='90' width='110' height='36' rx='8' fill='#fde68a' stroke='#92400e' stroke-width='2'/><text x='30' y='113' font-size='12' fill='#92400e'>Analyse and</text><text x='30' y='140' font-size='12' fill='#92400e'>evaluate</text><line x1='262' y1='35' x2='320' y2='85' stroke='#1b2540' stroke-width='2' marker-end='url(#c)'/><line x1='320' y1='130' x2='265' y2='195' stroke='#1b2540' stroke-width='2' marker-end='url(#c)'/><line x1='136' y1='200' x2='75' y2='150' stroke='#1b2540' stroke-width='2' marker-end='url(#c)'/><line x1='75' y1='86' x2='135' y2='35' stroke='#1b2540' stroke-width='2' marker-end='url(#c)'/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Applying planning to an unfamiliar context",
+    "p": "Exam questions often give a new situation and ask you to write a plan. Use a fixed checklist so you do not miss marks, and make every point specific to the context.",
+    "bullets": [
+     "State the independent and dependent variables and how each is measured.",
+     "Name at least two control variables and how they are kept constant.",
+     "Give a sensible range, number of values and repeats.",
+     "Name apparatus with suitable resolution.",
+     "Describe how results will be processed (mean, graph of dependent against independent).",
+     "Include one specific hazard and precaution.",
+     "Say what result would support the hypothesis."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "6-mark plans",
+      "p": "Level 3 plans are detailed, logically ordered and could be followed by someone else to produce valid results."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A recipe for a cake competition",
+   "p": "A method is like a recipe written for a baking contest. The independent variable is the one ingredient you are testing, say the amount of sugar; the dependent variable is what the judges score, such as sweetness; control variables are everything else that must stay identical: oven temperature, baking time, tin size. Baking several cakes for each sugar amount is like repeating, and the recipe must be precise enough that another baker gets the same result, which is reproducibility. Where it breaks down: tasting is a matter of opinion, whereas physics measurements use instruments with a known resolution and give numerical data."
+  },
+  "terms": [
+   {
+    "t": "Hypothesis",
+    "d": "A proposed explanation for an observation that can be tested."
+   },
+   {
+    "t": "Prediction",
+    "d": "A statement of what will happen in an experiment if the hypothesis is correct."
+   },
+   {
+    "t": "Independent variable",
+    "d": "The variable deliberately changed by the investigator."
+   },
+   {
+    "t": "Dependent variable",
+    "d": "The variable measured, which may change as a result of changing the independent variable."
+   },
+   {
+    "t": "Control variable",
+    "d": "A variable kept constant so that it does not affect the dependent variable."
+   },
+   {
+    "t": "Fair test",
+    "d": "A test in which only the independent variable is allowed to affect the dependent variable."
+   },
+   {
+    "t": "Valid",
+    "d": "Suitable to answer the question; results come from a fair test measuring the right quantity."
+   },
+   {
+    "t": "Resolution",
+    "d": "The smallest change in a quantity that an instrument can detect."
+   },
+   {
+    "t": "Range",
+    "d": "The spread from the minimum to the maximum value of a variable."
+   },
+   {
+    "t": "Interval",
+    "d": "The difference between successive values of the independent variable."
+   },
+   {
+    "t": "Sample size",
+    "d": "The number of individuals, items or repeat measurements included in an investigation."
+   },
+   {
+    "t": "Repeatable",
+    "d": "Similar results are obtained when the same experimenter repeats the method with the same equipment."
+   },
+   {
+    "t": "Reproducible",
+    "d": "Similar results are obtained by a different person, or with different equipment or methods."
+   },
+   {
+    "t": "Random error",
+    "d": "An error that causes readings to vary unpredictably around the true value."
+   },
+   {
+    "t": "Systematic error",
+    "d": "An error that shifts all readings by the same amount or in the same direction."
+   },
+   {
+    "t": "Hazard",
+    "d": "Something that has the potential to cause harm."
+   },
+   {
+    "t": "Risk",
+    "d": "The likelihood that a hazard will cause harm, combined with how serious the harm would be."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "The control variable is the one you change.",
+    "r": "The independent variable is changed; control variables are kept the same."
+   },
+   {
+    "w": "Repeating the experiment makes it more accurate.",
+    "r": "Repeating and taking a mean reduces random error and makes results more repeatable; accuracy is about closeness to the true value."
+   },
+   {
+    "w": "Keep everything the same (no detail).",
+    "r": "Name specific control variables, e.g. the same length of wire, the same temperature."
+   },
+   {
+    "w": "Be careful with the equipment.",
+    "r": "Name the hazard, the harm it could cause and a specific control measure."
+   },
+   {
+    "w": "A hypothesis is a guess.",
+    "r": "A hypothesis is a testable explanation based on scientific ideas."
+   },
+   {
+    "w": "Measure the dependent variable with a ruler (any ruler).",
+    "r": "Name a suitable instrument and explain its resolution is small compared to the measurement."
+   },
+   {
+    "w": "Results prove the hypothesis.",
+    "r": "Results that match the prediction support the hypothesis and increase confidence in it."
+   },
+   {
+    "w": "Take two readings to draw a graph.",
+    "r": "Use at least 5 values across a suitable range, with repeats."
+   },
+   {
+    "w": "Confusing precise with accurate.",
+    "r": "Precise means little spread between repeats; accurate means close to the true value."
+   }
+  ],
+  "exam": [
+   {
+    "q": "What is meant by the independent variable?",
+    "marks": 1,
+    "model": [
+     "The variable that is deliberately changed by the investigator"
+    ],
+    "tip": "Use the word 'changed'."
+   },
+   {
+    "q": "A student investigates how the length of a wire affects its resistance. Name the dependent variable and one control variable.",
+    "marks": 2,
+    "model": [
+     "Dependent: resistance (of the wire)",
+     "Control: any one of diameter, material, temperature of wire"
+    ],
+    "tip": "Name quantities, not objects."
+   },
+   {
+    "q": "Suggest why the student should take a trial run before the main investigation.",
+    "marks": 2,
+    "model": [
+     "To find a suitable range and interval for the independent variable",
+     "To check the method works and the instruments have suitable resolution"
+    ],
+    "tip": "Two separate purposes."
+   },
+   {
+    "q": "Explain why repeating measurements and calculating a mean improves the results.",
+    "marks": 2,
+    "model": [
+     "Allows outliers (anomalous results) to be identified",
+     "Reduces the effect of random errors so the mean is closer to the true value"
+    ],
+    "tip": "Mention random error."
+   },
+   {
+    "q": "Define resolution of a measuring instrument.",
+    "marks": 1,
+    "model": [
+     "The smallest change in the quantity that gives a change in the reading"
+    ],
+    "tip": "Learn this word for word."
+   },
+   {
+    "q": "A student times a falling cupcake case with a stopwatch. Suggest one improvement to reduce error and explain it.",
+    "marks": 2,
+    "model": [
+     "Use a light gate and data logger (or video and frame-by-frame analysis)",
+     "Removes human reaction time error, reducing random error"
+    ],
+    "tip": "Improvement and reason."
+   },
+   {
+    "q": "Write a hypothesis for an investigation into how the temperature of a gas affects its pressure.",
+    "marks": 2,
+    "model": [
+     "As temperature increases, the pressure increases (at constant volume)",
+     "Because particles move faster, colliding with the walls more often and harder"
+    ],
+    "tip": "Include the scientific reason."
+   },
+   {
+    "q": "Identify one hazard in an experiment stretching a spring with masses and describe how to reduce the risk.",
+    "marks": 2,
+    "model": [
+     "Masses may fall and injure feet",
+     "Keep feet clear, put a box/tray under the masses, clamp the stand to the bench"
+    ],
+    "tip": "Hazard then control measure."
+   },
+   {
+    "q": "Explain the difference between a repeatable result and a reproducible result.",
+    "marks": 2,
+    "model": [
+     "Repeatable: the same person with the same method and equipment gets similar results",
+     "Reproducible: a different person or different method/equipment gets similar results"
+    ],
+    "tip": "Focus on who and what changes."
+   },
+   {
+    "q": "Plan an investigation to test the hypothesis that the extension of a rubber band is proportional to the force applied. Include variables, apparatus, how to make results valid and safety.",
+    "marks": 6,
+    "model": [
+     "Independent: force (weight of masses added, e.g. 1 N steps from 0 to 6 N); dependent: extension",
+     "Measure original length and new length with a metre rule (1 mm), extension = new length − original length",
+     "Read the ruler at eye level, use a pointer to reduce parallax",
+     "Control: same rubber band, same temperature, load measured from the same starting point",
+     "Repeat each reading (e.g. load and unload) and calculate means; at least 6 values",
+     "Plot extension against force; straight line through origin supports the hypothesis",
+     "Safety: eye protection in case the band snaps; keep feet clear of masses"
+    ],
+    "tip": "Order: variables, measurement, control, repeats, analysis, safety."
+   },
+   {
+    "q": "State two things that must be included when communicating a method so that others can reproduce it.",
+    "marks": 2,
+    "model": [
+     "Apparatus list (with instruments and resolution) / labelled diagram",
+     "Numbered steps including values of independent variable, repeats, control variables"
+    ],
+    "tip": "Think: what would another scientist need?"
+   }
+  ],
+  "worked": [
+   {
+    "q": "Plan the variables for an investigation: 'Does the thickness of insulation affect how fast a beaker of hot water cools?'",
+    "steps": [
+     "Hypothesis: thicker insulation reduces the rate of cooling because it reduces energy transfer by conduction and convection",
+     "Independent variable: thickness of insulation (e.g. 0, 1, 2, 3, 4, 5 layers)",
+     "Dependent variable: temperature drop in 10 minutes, measured with a digital thermometer (0.1 °C)",
+     "Control variables: same volume of water (e.g. 200 cm³ measured with a measuring cylinder), same starting temperature (e.g. 80 °C), same beaker, same insulating material, with a lid",
+     "Repeats: 3 runs for each thickness, mean calculated, outliers ignored",
+     "Safety: hot water can scald; carry beakers carefully, stand while pouring, mop spills"
+    ],
+    "ans": "A fair test changing only insulation thickness, measuring temperature drop over a fixed time, with volume, start temperature and container controlled."
+   },
+   {
+    "q": "A student measures the period of a pendulum by timing one swing with a stopwatch. Her results vary by up to 0.3 s. Suggest and explain improvements.",
+    "steps": [
+     "The variation is mostly due to reaction time (random error of about 0.2 s)",
+     "Time 10 swings and divide by 10: the reaction time error is shared over 10 swings",
+     "Repeat the timing 3 times and calculate a mean to reduce random error further",
+     "Use a fiducial marker at the centre of the swing to start and stop timing consistently",
+     "Alternatively use a light gate and data logger"
+    ],
+    "ans": "Timing many swings, repeating and averaging, and using a marker or light gate all reduce random error."
+   },
+   {
+    "q": "Choose a sensible range and interval for an investigation into how the length of a nichrome wire (up to 1 m available) affects its resistance.",
+    "steps": [
+     "The full available length is 1.00 m, so the range could be 0.10 m to 1.00 m",
+     "Very short lengths have tiny resistance and can heat quickly, so do not go below about 0.10 m",
+     "Use at least 6 values: 0.10, 0.25, 0.40, 0.55, 0.70, 0.85, 1.00 m (interval 0.15 m)",
+     "Measure length with a metre rule (1 mm resolution)",
+     "Repeat each reading and take means"
+    ],
+    "ans": "Range 0.10 to 1.00 m with intervals of about 0.15 m, giving 7 values."
+   }
+  ],
+  "svg": [],
+  "pid": "phy_ocrb.6.0",
+  "sid": "phy_ocrb",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-11-29T01:20:42.894Z"
  }
 }
