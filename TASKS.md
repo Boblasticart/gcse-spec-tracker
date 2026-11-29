@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
+RUN LOCK:       running since 2026-11-29T01:10Z, session 01Sm3c8gT1smW6GjFmdpGexg
 CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-11-28 UTC (nightly). Pipeline healthy (last run 27 Nov 19:28, 112 saved; 1656 of 5168 done before Claude's notes); 28 Nov pipeline run not started yet at 16:20 UTC (GitHub delays its schedule; still inside 26 h). Same 2 maths items stuck, left for now. Claude wrote 82 notes (phy_ocra 11.4-20.4, so phy_ocra is finished; phy_ocrb 0.0-3.10), all passed the gate; CI green. (The 27 Nov run wrote 80 notes, phy_edx 12.6-phy_ocra 11.2, but was cut off before releasing the lock.) Pipeline ~112 + Claude 82 = about 194 a day, about 306 short of 500. Next run: phy_ocrb 3.11 onwards (~29 left), then chem_ocrb / chem_ocra / bio_ocrb / bio_ocra gaps (the pipeline also works on these, so list what is missing first). Subagents: 4 points each, ~25k tokens per note; give each its own gen folder in the scratchpad.
