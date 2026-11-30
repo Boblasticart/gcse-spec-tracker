@@ -1282,5 +1282,473 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-28T17:42:58.369Z"
+ },
+ "chem_ocra.13.0": {
+  "summary": "The rate of a chemical reaction measures how rapidly reactants are converted into products over time. It can be measured experimentally by tracking the volume of gas produced, the loss of mass as a gas escapes, or the time taken for a precipitate to obscure a mark (turbidity). Graphically, the gradient of a quantity-against-time plot represents the rate of reaction, where drawing a tangent allows the calculation of the instantaneous rate at any specific time point.",
+  "core": [
+   {
+    "h": "1. Definition and Mathematical Expressions of Reaction Rate",
+    "p": "The **rate of reaction** is a quantitative measure of how fast reactants are consumed or how fast products are formed in a given period of time. In chemical manufacturing and research, controlling and measuring reaction speed is crucial for safety and economic yield.",
+    "bullets": [
+     "Rate can be calculated using either the consumption of reactants or the formation of products.",
+     "The fundamental equation for mean rate using product volume is: **mean rate = volume of product formed / time taken**.",
+     "The equation for mean rate using mass change is: **mean rate = mass of reactant used (or product formed) / time taken**.",
+     "Standard units for rate include **cm³/s** or **cm³/min** (for gas volume), **g/s** or **g/min** (for mass change), and **mol/s** (in advanced stoichiometry calculations).",
+     "A reaction is fastest at the very beginning ($t = 0\\text{ s}$) because the concentration of reactant particles is at its highest."
+    ],
+    "table": {
+     "head": [
+      "Measured Quantity",
+      "Typical Units",
+      "Common Equipment Used"
+     ],
+     "rows": [
+      [
+       "Volume of Gas",
+       "cm³/s or cm³/min",
+       "Gas syringe or Inverted measuring cylinder"
+      ],
+      [
+       "Mass of Flask System",
+       "g/s or g/min",
+       "Digital top-pan balance (2 decimal places)"
+      ],
+      [
+       "Amount of Substance",
+       "mol/s",
+       "Calculated from mass or volume data"
+      ],
+      [
+       "Turbidity / Opacity",
+       "1/s (or 1/time)",
+       "Light sensor or visual observation of printed cross"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Rate of Reaction",
+      "p": "The change in concentration, mass, or volume of a reactant or product per unit time."
+     },
+     {
+      "k": "tip",
+      "t": "Unit Precision",
+      "p": "Always check the units requested in the question. If time is recorded in minutes but the unit in the answer line is cm³/s, remember to convert minutes to seconds by multiplying by 60 before dividing."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Experimental Method 1: Gas Syringe Collection (PAG C8)",
+    "p": "Collecting gas using a **gas syringe** is one of the most accurate volumetric methods for measuring reaction rates when a gas is produced (for example, magnesium reacting with hydrochloric acid).",
+    "bullets": [
+     "**Apparatus setup**: A conical flask containing the reaction mixture connected via a rubber bung and delivery tube to a sealed gas syringe.",
+     "**Procedure**: Add the solid reactant to the acid, quickly fit the rubber bung, and start a stopwatch simultaneously.",
+     "Record the cumulative volume of gas collected in the syringe at regular time intervals (e.g., every 10 seconds).",
+     "**Advantages**: Highly precise; gas cannot dissolve in water because no water bath is used; works well for soluble gases like carbon dioxide ($CO_2$) or sulfur dioxide ($SO_2$).",
+     "**Key Precaution**: Ensure the gas syringe plunger moves smoothly without sticking, and ensure the capacity of the syringe (e.g., $100\\text{ cm}^3$) is not exceeded."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Source of Systematic Error",
+      "p": "Inserting the bung after adding the reactant can cause a small volume of gas to escape before the timer starts. Using a divided flask (woulfe bottle concept) or suspending the solid on a thread allows mixing inside a sealed system to prevent gas loss."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Experimental setup for measuring the volume of gas produced using a gas syringe connected to a sealed conical flask.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><path d=\"M 60,190 L 90,120 L 110,120 L 140,190 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"100\" cy=\"190\" rx=\"40\" ry=\"10\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 68,172 C 80,168 120,168 132,172 L 140,190 C 140,195 60,195 60,190 Z\" fill=\"#93c5fd\" opacity=\"0.7\"/><circle cx=\"85\" cy=\"180\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"105\" cy=\"183\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"178\" r=\"2\" fill=\"#1e293b\"/><rect x=\"92\" y=\"105\" width=\"16\" height=\"20\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 100,105 L 100,75 L 220,75 L 220,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"4\" border-radius=\"3\"/><rect x=\"210\" y=\"110\" width=\"150\" height=\"30\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" radius=\"4\"/><rect x=\"310\" y=\"113\" width=\"45\" height=\"24\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"125\" x2=\"380\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"4\"/><line x1=\"230\" y1=\"110\" x2=\"230\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"270\" y1=\"110\" x2=\"270\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"290\" y1=\"110\" x2=\"290\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"100\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Reaction Mixture</text><text x=\"100\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Delivery Tube</text><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Gas Syringe Scale</text><text x=\"345\" y=\"160\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Piston / Plunger</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "3. Experimental Method 2: Inverted Cylinder / Burette over Water",
+    "p": "An alternative volumetric method involves collecting gas by **downward displacement of water** in an inverted measuring cylinder or burette submerged in a water trough.",
+    "bullets": [
+     "**Apparatus setup**: Conical flask connected via delivery tube beneath an inverted measuring cylinder filled with water in a trough.",
+     "As gas bubbles into the inverted cylinder, it displaces the water downward.",
+     "**Best used for**: Insoluble or sparingly soluble gases such as hydrogen ($H_2$) or oxygen ($O_2$).",
+     "**Limitation**: Not suitable for highly soluble gases like carbon dioxide ($CO_2$), sulfur dioxide ($SO_2$), or ammonia ($NH_3$), because some gas dissolves in the water, resulting in an underestimated volume reading.",
+     "Using a calibrated **burette** instead of a measuring cylinder increases precision from $\\pm 1\\text{ cm}^3$ to $\\pm 0.05\\text{ cm}^3$."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Solubility Effect",
+      "p": "Carbon dioxide is moderately soluble in water. Measuring $CO_2$ over water will yield a lower rate than gas syringe collection unless the water is pre-saturated with $CO_2$."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Experimental Method 3: Mass Loss on a Balance (PAG C8)",
+    "p": "When a reaction produces a relatively heavy gas (such as carbon dioxide, $CO_2$, relative formula mass = 44), the progress of the reaction can be monitored using a **top-pan digital balance**.",
+    "bullets": [
+     "**Apparatus setup**: Place a conical flask containing acid on a high-precision digital balance ($0.01\\text{ g}$ resolution). Add carbonate marble chips and insert a **cotton wool plug** in the neck.",
+     "Start the timer and record the total mass of the flask system at set intervals (e.g., every 10 or 15 seconds).",
+     "As the gas escapes, the mass of the flask decreases over time.",
+     "**Function of Cotton Wool Plug**: Allows gas to escape freely while preventing liquid droplets/spray from spattering out, which would cause an artificially large mass loss.",
+     "**Limitation**: Hydrogen gas ($H_2$, $M_r = 2$) has too low a molar mass to produce a measurable decrease in mass on standard school balances."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cotton Wool Plug Function",
+      "p": "Prevents loss of liquid spray while allowing gas to escape, ensuring observed mass change is due solely to gas loss."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Experimental Method 4: Disappearing Cross / Turbidity (PAG C8)",
+    "p": "For reactions where a fine solid precipitate is formed, the rate can be determined by measuring how long it takes for the solution to become opaque (**turbid**).",
+    "bullets": [
+     "**Classic Reaction**: Sodium thiosulfate and hydrochloric acid react to form a yellow solid sulfur precipitate: $Na_2S_2O_3(aq) + 2HCl(aq) \\rightarrow 2NaCl(aq) + H_2O(l) + SO_2(g) + S(s)$.",
+     "**Procedure**: Place a conical flask containing sodium thiosulfate solution over a printed black cross on paper. Add acid, start timing, and look down through the flask until the cross is no longer visible.",
+     "**Rate proxy**: $\\text{Rate} \\approx \\frac{1}{\\text{time taken (s)}}$, with units of $\\text{s}^{-1}$.",
+     "**Major Error Source**: The exact point at which the cross 'disappears' is **subjective** and varies between human observers.",
+     "**Improvement**: Use a light sensor and data logger to measure the decrease in light intensity continuously over time, eliminating human judgment error."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Terminology",
+      "p": "Always describe this method as measuring 'turbidity' or 'time taken for a precipitate to obscure the cross'. Never just say 'to see when it turns cloudy'."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The disappearing cross experimental setup used to measure reaction rate via precipitate formation (turbidity).",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><rect x=\"120\" y=\"205\" width=\"160\" height=\"15\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"207\" x2=\"215\" y2=\"218\" stroke=\"#000000\" stroke-width=\"4\"/><line x1=\"215\" y1=\"207\" x2=\"185\" y2=\"218\" stroke=\"#000000\" stroke-width=\"4\"/><path d=\"M 140,205 L 165,130 L 175,130 L 175,100 L 225,100 L 225,130 L 235,130 L 260,205 Z\" fill=\"#fef08a\" opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 145,190 C 170,185 230,185 255,190 L 260,205 C 260,208 140,208 140,205 Z\" fill=\"#fde047\" opacity=\"0.9\"/><path d=\"M 190,30 Q 180,45 190,55 Q 200,45 190,30 Z\" fill=\"#0f172a\"/><circle cx=\"190\" cy=\"42\" r=\"5\" fill=\"#38bdf8\"/><line x1=\"190\" y1=\"60\" x2=\"190\" y2=\"90\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><text x=\"280\" y=\"115\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Viewing Position</text><text x=\"280\" y=\"160\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Sulfur Precipitate (S)</text><text x=\"290\" y=\"215\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Black Cross ('X')</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "6. Anatomy of a Volume or Mass Curve",
+    "p": "A typical rate graph plots the total volume of gas produced or mass lost on the $y$-axis against time on the $x$-axis. The shape of the curve reflects the changing rate throughout the reaction.",
+    "bullets": [
+     "**Phase 1 ($t = 0$ to early reaction)**: Steepest gradient. Rate is highest because concentration of reactant particles is maximal, leading to high collision frequency.",
+     "**Phase 2 (middle of reaction)**: Gradient becomes less steep (flattens). Rate decreases because reactants are consumed, reducing particle concentration and collision frequency.",
+     "**Phase 3 (end of reaction)**: Gradient becomes zero (horizontal line). Rate is zero because at least one reactant (the limiting reactant) is completely used up.",
+     "**Key Rule**: The gradient of the line at any point equals the instantaneous rate of reaction at that exact moment."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Horizontal Plateau",
+      "p": "The point where the curve becomes flat (gradient = 0) indicates the reaction has finished."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Determining Instantaneous Rate by Drawing a Tangent",
+    "p": "To calculate the exact rate of reaction at a specific time point $t$, you must construct a **tangent** to the curve at that point and calculate its gradient.",
+    "bullets": [
+     "**Step 1**: Locate the specified time $t$ on the $x$-axis and move up to the corresponding point on the curve.",
+     "**Step 2**: Place a ruler touching the curve ONLY at that single point, ensuring the angles between the ruler and the curve on both sides are visually balanced.",
+     "**Step 3**: Draw a long straight line extending across as much of the grid as possible.",
+     "**Step 4**: Construct a right-angled triangle using the tangent line as the hypotenuse.",
+     "**Step 5**: Calculate the gradient: **gradient = change in y (Δy) / change in x (Δx)**.",
+     "**Units**: If $y$ is volume ($\\text{cm}^3$) and $x$ is time ($\\text{s}$), the unit of rate is $\\text{cm}^3/\\text{s}$."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Tangent Drawing Errors",
+      "p": "Drawing a secant line (intersecting the curve at two points) or a line that crosses through the curve will lose full marks. Make sure the line only touches at one precise point."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "How to construct a tangent at time t to calculate the instantaneous gradient (rate = Δy / Δx).",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"50\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 50,200 Q 110,60 350,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"65\" y1=\"190\" x2=\"245\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"none\"/><circle cx=\"155\" cy=\"130\" r=\"4\" fill=\"#dc2626\"/><line x1=\"155\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"245\" y1=\"130\" x2=\"245\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"255\" y=\"105\" text-anchor=\"start\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Δy (Volume)</text><text x=\"200\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Δx (Time)</text><text x=\"155\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">Time t</text><line x1=\"155\" y1=\"200\" x2=\"155\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"20\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" transform=\"rotate(-90 20 115)\" font-weight=\"bold\">Volume (cm³)</text><text x=\"210\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Time (s)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "8. Calculating Initial Rate of Reaction",
+    "p": "The **initial rate** is the rate of reaction at $t = 0\\text{ s}$. It represents the fastest rate under the given experimental conditions.",
+    "bullets": [
+     "To calculate initial rate, draw a tangent touching the curve at the origin $(0,0)$ or $t = 0$.",
+     "Calculate the gradient of this initial tangent line: $\\text{Initial rate} = \\frac{\\Delta y}{\\Delta x}$ at $t = 0$.",
+     "Comparing initial rates between different experiments isolates variables before product accumulation or reactant depletion alters the mechanism.",
+     "In reactions with an induction period (delay), the steepest part near the beginning is used."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Why Initial Rate Matters",
+      "p": "At $t = 0$, the concentration of reactants is known precisely because no reaction has taken place yet."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Calculating Mean Rate over a Time Interval",
+    "p": "While instantaneous rate measures speed at one moment, the **mean (average) rate** measures overall progress over a chosen time span.",
+    "bullets": [
+     "To calculate mean rate between $t_1$ and $t_2$: **mean rate = (quantity at t₂ - quantity at t₁) / (t₂ - t₁)**.",
+     "To calculate mean rate for the entire reaction: **overall mean rate = total quantity of product formed / total time taken to finish**.",
+     "Do NOT draw a tangent when asked for a mean rate; simply read values directly off the $y$-axis and $x$-axis."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Mean vs Instantaneous",
+      "p": "Common Exam Confusion: Instantaneous rate requires a tangent line. Mean rate requires simple subtraction and division of coordinates."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Interpreting Graphs with Different Reaction Conditions",
+    "p": "Changing reaction parameters (concentration, temperature, surface area, catalyst) alters the shape of rate curves in predictable ways.",
+    "bullets": [
+     "**Faster Rate (e.g., higher concentration or catalyst)**: Steeper initial slope, reaches horizontal plateau earlier in time.",
+     "**Same amount of limiting reactant**: Both curves level off at the **exact same final volume or mass loss**.",
+     "**Double amount of limiting reactant**: Curve levels off at **double the final yield** (e.g., double the volume of gas).",
+     "If temperature increases: Initial rate is much faster (steeper gradient), but total volume of gas remains identical assuming equal moles of limiting reactant."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Two Independent Graph Features",
+      "p": "1. **Gradient** = Rate of reaction (speed).\n2. **Horizontal height** = Yield of product (determined solely by limiting reactant quantity)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Practical Errors, Uncertainty and Controls (PAG C8)",
+    "p": "Rigorous experimental work requires identifying sources of error and controlling extraneous variables to ensure valid, repeatable results.",
+    "bullets": [
+     "**Key Controlled Variables**: Temperature (use a thermostatically controlled water bath), total volume of solution, mass of catalyst, concentration of acid.",
+     "**Random Errors**: Timing errors on stopwatch start/stop, parallax error when reading gas syringe or measuring cylinder levels.",
+     "**Systematic Errors**: Gas escaping before bung insertion (resolvable by using a divided flask), gas dissolving in water bath.",
+     "**Improving Precision**: Use a balance reading to 3 decimal places ($0.001\\text{ g}$) or a digital gas pressure probe instead of manual fluid level readings."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Repeatability",
+      "p": "A measurement is repeatable if the original experimenter repeats the investigation using the same method and equipment and obtains the exact same results."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Marathon Runner Pace",
+   "p": "Measuring rate of reaction is like tracking a marathon runner's journey. Total distance divided by total time gives the mean pace. However, the runner starts rapidly (high initial rate), slows down as fatigue sets in (decreasing reactant concentration), and finally stops at the finish line (reaction complete, flat gradient). Drawing a tangent at any specific minute mark reveals the runner's exact instantaneous speed at that exact moment. The analogy breaks down because marathon runners may sprint at the finish line, whereas chemical reactions strictly decay in speed over time as reactants are consumed."
+  },
+  "terms": [
+   {
+    "t": "Rate of Reaction",
+    "d": "The change in concentration, mass, or volume of a reactant or product per unit time."
+   },
+   {
+    "t": "Tangent",
+    "d": "A straight line touching a curved graph at a single point, having the same slope as the curve at that point."
+   },
+   {
+    "t": "Gradient",
+    "d": "The steepness of a slope, calculated as change in y divided by change in x (Δy / Δx)."
+   },
+   {
+    "t": "Initial Rate",
+    "d": "The rate of a chemical reaction at the very start of the reaction (time t = 0 s)."
+   },
+   {
+    "t": "Mean Rate",
+    "d": "The average rate calculated over a specific time interval or over the whole reaction."
+   },
+   {
+    "t": "Gas Syringe",
+    "d": "A piece of glass apparatus used to collect and measure the volume of a gas produced in a reaction."
+   },
+   {
+    "t": "Disappearing Cross Method",
+    "d": "A turbidity experiment where the time taken for a sulfur precipitate to hide a black cross is measured."
+   },
+   {
+    "t": "Turbidity",
+    "d": "The cloudiness or opaqueness of a fluid caused by large numbers of individual particles (precipitate)."
+   },
+   {
+    "t": "Limiting Reactant",
+    "d": "The reactant that is completely consumed first in a reaction, determining the maximum yield of product."
+   },
+   {
+    "t": "Cotton Wool Plug",
+    "d": "A plug placed in the neck of a flask during mass loss tracking to stop liquid spray escaping while permitting gas escape."
+   },
+   {
+    "t": "Instantaneous Rate",
+    "d": "The rate of reaction at one exact moment in time, determined by calculating the gradient of a tangent."
+   },
+   {
+    "t": "Downward Displacement of Water",
+    "d": "A technique for collecting gas over water in an inverted container by forcing water out."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Saying the reaction stops because all reactants are used up.",
+    "r": "The reaction stops when at least ONE of the reactants (the limiting reactant) is completely used up."
+   },
+   {
+    "w": "Drawing a tangent that cuts right through the graph curve across two points.",
+    "r": "A tangent must touch the curve at only one precise point without intersecting or crossing the line."
+   },
+   {
+    "w": "Stating that cotton wool stops gas escaping during a mass loss practical.",
+    "r": "Cotton wool ALLOWS gas to escape while preventing liquid spray/droplets from splashing out."
+   },
+   {
+    "w": "Using an inverted measuring cylinder over water to measure carbon dioxide volume without mentioning solubility.",
+    "r": "Carbon dioxide is soluble in water, so collecting over water underestimates volume; a gas syringe should be used."
+   },
+   {
+    "w": "Assuming a faster reaction always produces a larger volume of gas.",
+    "r": "A faster reaction reaches the end point quicker (steeper slope), but the total volume of gas depends only on the moles of limiting reactant."
+   },
+   {
+    "w": "Calculating mean rate by drawing a tangent.",
+    "r": "Mean rate is calculated by dividing total change in quantity by time elapsed; tangents are only used for instantaneous rate."
+   },
+   {
+    "w": "Writing rate units as cm³/s² or g/s².",
+    "r": "Rate units are quantity per unit time: cm³/s or g/s (not squared, which is acceleration)."
+   }
+  ],
+  "exam": [
+   {
+    "q": "A student reacts 0.5 g of magnesium ribbon with excess dilute hydrochloric acid and collects the hydrogen gas in a gas syringe. Describe how the student could use this apparatus to find the initial rate of reaction.",
+    "marks": 4,
+    "model": [
+     "Measure the volume of gas in the gas syringe at regular time intervals (e.g. every 10 seconds).",
+     "Plot a graph of volume of gas (y-axis) against time (x-axis).",
+     "Draw a tangent to the curve at time t = 0 s (the origin).",
+     "Calculate the gradient of the tangent line by dividing the change in volume by the change in time (Δy / Δx)."
+    ],
+    "tip": "Be explicit about drawing the tangent at t = 0 s and showing how gradient is calculated."
+   },
+   {
+    "q": "Explain why cotton wool is placed in the neck of the conical flask when measuring loss of mass during a reaction between marble chips and acid.",
+    "marks": 2,
+    "model": [
+     "It allows the gas produced to escape freely from the flask.",
+     "It prevents liquid spray or droplets from escaping, which would cause an inaccurate larger loss of mass."
+    ],
+    "tip": "Never say cotton wool stops gas escaping!"
+   },
+   {
+    "q": "A reaction produced 48 cm³ of carbon dioxide gas in 2 minutes. Calculate the mean rate of reaction in cm³/s.",
+    "marks": 2,
+    "model": [
+     "Convert time from minutes to seconds: 2 minutes = 120 seconds.",
+     "Divide total volume by total time: 48 / 120 = 0.4 cm³/s."
+    ],
+    "tip": "Watch the units carefully! Always convert minutes to seconds if requested in cm³/s."
+   },
+   {
+    "q": "State two reasons why using a gas syringe is preferable to collecting gas over water in an inverted measuring cylinder for the reaction of sodium carbonate with acid.",
+    "marks": 2,
+    "model": [
+     "Carbon dioxide gas is soluble in water, so some gas would dissolve and reduce the measured volume over water.",
+     "A gas syringe provides higher precision/accuracy than a measuring cylinder."
+    ],
+    "tip": "Focus on gas solubility and apparatus precision."
+   },
+   {
+    "q": "Describe how a light sensor and data logger can be used to improve the disappearing cross experiment.",
+    "marks": 2,
+    "model": [
+     "A light sensor measures light intensity continuously passing through the reaction mixture over time.",
+     "This removes human visual subjectivity in deciding when the cross disappears."
+    ],
+    "tip": "Highlight the removal of human error/subjectivity."
+   },
+   {
+    "q": "A graph of volume of gas against time flattens out at 60 cm³ after 180 seconds. Explain what the flat horizontal section of the graph shows about the reaction.",
+    "marks": 2,
+    "model": [
+     "The reaction has stopped / finished (rate = 0).",
+     "Because one of the reactants (the limiting reactant) has been completely used up."
+    ],
+    "tip": "Mention both that the reaction has stopped AND why it stopped."
+   },
+   {
+    "q": "Explain in terms of particles why the rate of reaction is fastest at the start of a chemical reaction.",
+    "marks": 2,
+    "model": [
+     "The concentration of reactant particles is at its highest at the start.",
+     "Therefore, there is the highest frequency of successful collisions per unit time."
+    ],
+    "tip": "Always link rate back to collision frequency."
+   },
+   {
+    "q": "A student carries out two experiments reacting zinc with sulfuric acid. In Experiment 1, 0.1 mol of zinc is used. In Experiment 2, 0.2 mol of zinc is used with the same volume and concentration of excess acid. Contrast the resulting rate curves.",
+    "marks": 4,
+    "model": [
+     "Both curves will have the same initial gradient / initial rate (since acid concentration is unchanged).",
+     "Experiment 2 will level off at twice the final volume of hydrogen gas compared to Experiment 1.",
+     "Experiment 2 will take longer to reach completion.",
+     "Both curves will eventually reach a horizontal plateau (gradient = 0)."
+    ],
+    "tip": "Distinguish between initial rate (depends on concentration) and final yield (depends on moles of limiting reactant)."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A student measures the mass of a flask containing calcium carbonate and hydrochloric acid over time. The initial mass is 185.40 g. After 60 seconds, the mass is 184.80 g. After 120 seconds, the mass is 184.50 g. Calculate the mean rate of mass loss over the first 60 seconds and between 60 and 120 seconds. Include units.",
+    "steps": [
+     "Step 1: Mass loss in first 60 s = 185.40 g - 184.80 g = 0.60 g.",
+     "Step 2: Mean rate (0-60 s) = 0.60 g / 60 s = 0.01 g/s.",
+     "Step 3: Mass loss between 60 s and 120 s = 184.80 g - 184.50 g = 0.30 g.",
+     "Step 4: Time interval = 120 s - 60 s = 60 s.",
+     "Step 5: Mean rate (60-120 s) = 0.30 g / 60 s = 0.005 g/s."
+    ],
+    "ans": "Mean rate (0–60 s) = 0.01 g/s; Mean rate (60–120 s) = 0.005 g/s"
+   },
+   {
+    "q": "A tangent drawn on a volume-time curve at t = 30 s goes through the coordinates (10 s, 15 cm³) and (50 s, 45 cm³). Calculate the instantaneous rate of reaction at t = 30 s.",
+    "steps": [
+     "Step 1: Identify Δy = 45 cm³ - 15 cm³ = 30 cm³.",
+     "Step 2: Identify Δx = 50 s - 10 s = 40 s.",
+     "Step 3: Calculate gradient = Δy / Δx = 30 cm³ / 40 s = 0.75 cm³/s."
+    ],
+    "ans": "Instantaneous rate = 0.75 cm³/s"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Gas Syringe Method for measuring volume of gas produced over time.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><path d=\"M 60,190 L 90,120 L 110,120 L 140,190 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"100\" cy=\"190\" rx=\"40\" ry=\"10\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 68,172 C 80,168 120,168 132,172 L 140,190 C 140,195 60,195 60,190 Z\" fill=\"#93c5fd\" opacity=\"0.7\"/><circle cx=\"85\" cy=\"180\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"105\" cy=\"183\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"178\" r=\"2\" fill=\"#1e293b\"/><rect x=\"92\" y=\"105\" width=\"16\" height=\"20\" fill=\"#94a3b8\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 100,105 L 100,75 L 220,75 L 220,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"4\" border-radius=\"3\"/><rect x=\"210\" y=\"110\" width=\"150\" height=\"30\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\" radius=\"4\"/><rect x=\"310\" y=\"113\" width=\"45\" height=\"24\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"125\" x2=\"380\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"4\"/><line x1=\"230\" y1=\"110\" x2=\"230\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"270\" y1=\"110\" x2=\"270\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"290\" y1=\"110\" x2=\"290\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"100\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Reaction Mixture</text><text x=\"100\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Delivery Tube</text><text x=\"285\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Gas Syringe Scale</text><text x=\"345\" y=\"160\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Piston / Plunger</text></svg>"
+   },
+   {
+    "cap": "Calculating instantaneous rate using a tangent line to determine gradient (Δy/Δx).",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"50\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 50,200 Q 110,60 350,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"65\" y1=\"190\" x2=\"245\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"none\"/><circle cx=\"155\" cy=\"130\" r=\"4\" fill=\"#dc2626\"/><line x1=\"155\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"245\" y1=\"130\" x2=\"245\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"255\" y=\"105\" text-anchor=\"start\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Δy (Volume)</text><text x=\"200\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Δx (Time)</text><text x=\"155\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">Time t</text><line x1=\"155\" y1=\"200\" x2=\"155\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"20\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" transform=\"rotate(-90 20 115)\" font-weight=\"bold\">Volume (cm³)</text><text x=\"210\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\">Time (s)</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.13.0",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-11-30T21:55:20.871Z"
  }
 }

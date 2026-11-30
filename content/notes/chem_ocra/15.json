@@ -2317,5 +2317,2321 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-29T17:41:14.865Z"
+ },
+ "chem_ocra.15.4": {
+  "summary": "Life‑cycle assessment (LCA) evaluates the environmental impacts of a product from raw‑material extraction through manufacture, use and disposal. It helps chemists choose greener routes, minimise waste and carbon footprint, and meet legislation. By quantifying energy use, emissions and resource depletion, LCA informs decisions on raw materials, processes and product design, ensuring sustainable chemistry.",
+  "core": [
+   {
+    "h": "What is Life‑Cycle Assessment?",
+    "p": "LCA is a systematic method for assessing the **environmental impacts** of a product or process over its entire life‑cycle, from cradle (raw material extraction) to grave (disposal). It follows the ISO 14040/44 standards and is used to identify hot‑spots where improvements can be made.",
+    "bullets": [
+     "Four stages: Goal & scope definition, Inventory analysis, Impact assessment, Interpretation.",
+     "Functional unit – the quantified performance of the product (e.g., 1 kg of aluminium alloy).",
+     "System boundaries – decide which stages are included (cradle‑to‑gate, cradle‑to‑grave, gate‑to‑gate).",
+     "Data quality: primary (measured) vs secondary (literature) data; geographical, temporal, technological relevance."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Life‑Cycle Assessment (LCA)",
+      "p": "A technique to assess environmental impacts associated with all the stages of a product's life from raw material extraction through materials processing, manufacture, distribution, use, repair and maintenance, and disposal or recycling."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Goal & Scope Definition",
+    "p": "The first step sets the purpose of the LCA and defines the system boundaries, functional unit and impact categories.",
+    "bullets": [
+     "Goal: decision‑making (e.g., choose greener extraction method).",
+     "Scope: includes or excludes stages (e.g., ignore transport).",
+     "Impact categories: global warming potential (GWP), acidification, eutrophication, resource depletion, toxicity."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "A clear functional unit is essential – without it, results cannot be compared."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Life‑Cycle Inventory (LCI)",
+    "p": "Quantifies all inputs (energy, raw materials, water) and outputs (emissions, waste) for each stage defined in the scope.",
+    "bullets": [
+     "Data collection: mass and energy balances, emission factors.",
+     "Typical data sources: plant records, government databases, Ecoinvent.",
+     "Example: 1 kg Al requires 14 kWh electricity, 0.02 kg CO₂, 0.001 kg waste water."
+    ],
+    "table": {
+     "head": [
+      "Stage",
+      "Input (energy)",
+      "Input (material)",
+      "Output (emission)"
+     ],
+     "rows": [
+      [
+       "Extraction",
+       "5 kWh",
+       "0.5 kg bauxite",
+       "0.3 kg CO₂"
+      ],
+      [
+       "Refining",
+       "9 kWh",
+       "0.5 kg alumina",
+       "0.7 kg CO₂"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Use consistent units across all stages to avoid calculation errors."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Impact Assessment (LCIA)",
+    "p": "Transforms inventory data into potential environmental impacts using characterisation factors.",
+    "bullets": [
+     "Global warming potential (GWP) – CO₂‑equivalents (kg CO₂e).",
+     "Acidification potential – SO₂‑equivalents.",
+     "Eutrophication potential – PO₄³⁻‑equivalents.",
+     "Resource depletion – kg Sb (antimony) equivalents for metals."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not confuse impact *categories* with *end‑points* (e.g., health effects)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interpretation",
+    "p": "The final stage draws conclusions, makes recommendations and identifies uncertainties.",
+    "bullets": [
+     "Identify hot‑spots (stages with highest impacts).",
+     "Sensitivity analysis – test how results change with different assumptions.",
+     "Recommendations: process optimisation, material substitution, recycling."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "Interpretation must link back to the original goal – e.g., ‘reduce GWP by 20 %’."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Applying LCA to Metal Extraction",
+    "p": "LCA helps compare carbon‑intensive carbon reduction vs. electro‑extraction of metals such as aluminium or copper.",
+    "bullets": [
+     "Carbon reduction: high CO₂ from coke, low electricity.",
+     "Electrolysis: high electricity demand, potential for renewable power.",
+     "Result: LCA may show electrolysis has lower GWP if renewable electricity is used."
+    ],
+    "table": {
+     "head": [
+      "Method",
+      "Energy (kWh/kg)",
+      "CO₂ (kg/kg)",
+      "Key impact"
+     ],
+     "rows": [
+      [
+       "Carbon reduction",
+       "5",
+       "1.2",
+       "High GWP"
+      ],
+      [
+       "Electrolysis (grid)",
+       "14",
+       "0.8",
+       "Lower GWP if renewable"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Always state the electricity source when discussing electrolysis."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "LCA for Product Design – Example: Aluminium Can",
+    "p": "A cradle‑to‑grave LCA of a 15 g aluminium can shows the majority of GWP comes from primary aluminium production.",
+    "bullets": [
+     "Primary production: 14 kWh per kg Al → 0.21 kWh per can.",
+     "Recycling: only 5 % of primary energy needed.",
+     "Design recommendation: increase recycled content to cut GWP by ~70 %."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cradle‑to‑grave",
+      "p": "An LCA that includes all stages from raw‑material extraction to final disposal."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Limitations of LCA",
+    "p": "While powerful, LCA has constraints that must be acknowledged in interpretation.",
+    "bullets": [
+     "Data gaps – especially for emerging technologies.",
+     "Uncertainty – due to assumptions, allocation methods.",
+     "Time horizon – impacts may change with future energy mixes.",
+     "Impact weighting – subjective choices affect results."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Never claim an LCA gives an absolute ‘best’ answer; it provides a relative comparison."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "LCA in Legislation & Industry",
+    "p": "Regulatory bodies and companies use LCA to meet environmental targets and market demands.",
+    "bullets": [
+     "EU Eco‑Design Directive – requires LCA for energy‑using products.",
+     "Carbon Disclosure Project – companies report GWP from LCA.",
+     "Product Environmental Footprint (PEF) – standardised LCA for consumer goods."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "Understanding the relevant legislation can earn marks in exam questions about why LCA is important."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Practical: Carrying Out a Simple LCA in the Lab",
+    "p": "A typical OCR practical involves comparing two routes for synthesising a compound (e.g., copper sulphate by reaction of copper metal vs. copper oxide).",
+    "bullets": [
+     "Measure mass of reactants, energy used (heater power × time).",
+     "Calculate CO₂ emissions using standard factors (e.g., 0.5 kg CO₂ per kWh).",
+     "Plot a bar chart of GWP for each route.",
+     "Conclude which route is greener and suggest improvements."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Record all measurements to 2 sf; use the same functional unit for both routes."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Example bar chart comparing GWP of two synthesis routes.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"80\" y=\"150\" width=\"60\" height=\"60\" fill=\"#bbf7d0\"/><text x=\"85\" y=\"145\">Route A</text><rect x=\"200\" y=\"120\" width=\"60\" height=\"90\" fill=\"#fecaca\"/><text x=\"205\" y=\"115\">Route B</text><line x1=\"50\" y1=\"210\" x2=\"350\" y2=\"210\" stroke=\"#1b2540\"/><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"30\" stroke=\"#1b2540\"/><text x=\"30\" y=\"210\" font-size=\"10\">0</text><text x=\"30\" y=\"150\" font-size=\"10\">50</text><text x=\"30\" y=\"90\" font-size=\"10\">100</text></svg>"
+     }
+    ]
+   }
+  ],
+  "analogy": {
+   "t": "Life‑Cycle Assessment is like a full‑body health check‑up for a product.",
+   "p": "Just as a doctor measures blood pressure, cholesterol and organ function to see where the body is at risk, LCA measures energy, emissions and waste at each stage of a product’s life. The analogy breaks down because a product does not have a single ‘heartbeat’; impacts are spread across many processes and locations, not a single organism."
+  },
+  "terms": [
+   {
+    "t": "Functional unit",
+    "d": "A quantified description of the performance of the product system to which all inputs and outputs are related."
+   },
+   {
+    "t": "Cradle‑to‑gate",
+    "d": "LCA boundary that includes all stages from raw‑material extraction up to the factory gate, but not use or disposal."
+   },
+   {
+    "t": "Cradle‑to‑grave",
+    "d": "LCA boundary that includes all stages from raw‑material extraction through use to final disposal or recycling."
+   },
+   {
+    "t": "Global warming potential (GWP)",
+    "d": "A measure of how much heat a greenhouse gas traps in the atmosphere relative to CO₂ over a specific time horizon, expressed in kg CO₂‑equivalents."
+   },
+   {
+    "t": "Impact category",
+    "d": "A class of environmental effects (e.g., acidification, eutrophication, resource depletion) assessed in LCIA."
+   },
+   {
+    "t": "Allocation",
+    "d": "The method of dividing inputs and emissions between co‑products in an LCA."
+   },
+   {
+    "t": "Sensitivity analysis",
+    "d": "A technique to test how changes in data or assumptions affect LCA results."
+   },
+   {
+    "t": "Recycling loop",
+    "d": "The stage in an LCA where material is recovered and re‑entered into the production system, reducing virgin material demand."
+   },
+   {
+    "t": "Ecoinvent database",
+    "d": "A widely used life‑cycle inventory database providing background data for LCA."
+   },
+   {
+    "t": "Carbon footprint",
+    "d": "The total GWP of a product or process, expressed as kg CO₂‑e."
+   },
+   {
+    "t": "System boundary",
+    "d": "The limits set for which processes are included or excluded in the LCA."
+   },
+   {
+    "t": "Impact weighting",
+    "d": "Assigning relative importance to different impact categories during LCIA."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "LCA only looks at CO₂ emissions",
+    "r": "LCA assesses multiple impact categories, not just CO₂."
+   },
+   {
+    "w": "The functional unit can be any arbitrary number",
+    "r": "It must be a clearly defined, measurable unit that reflects the product’s function."
+   },
+   {
+    "w": "Cradle‑to‑gate includes use phase",
+    "r": "Cradle‑to‑gate stops at the factory gate; use phase is excluded."
+   },
+   {
+    "w": "Allocation is optional and can be ignored",
+    "r": "Allocation must be addressed when multiple products share inputs or emissions."
+   },
+   {
+    "w": "Higher GWP always means a worse product",
+    "r": "Context matters; a higher GWP may be offset by lower toxicity or resource use."
+   },
+   {
+    "w": "LCA results are exact numbers",
+    "r": "LCA provides estimates with uncertainty; sensitivity analysis is required."
+   },
+   {
+    "w": "Only primary data can be used",
+    "r": "Both primary and secondary data are acceptable; quality and relevance are key."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Explain the four stages of a life‑cycle assessment and why each is important when comparing two methods of metal extraction.",
+    "marks": 6,
+    "model": [
+     "Goal & scope definition – sets purpose, functional unit and system boundaries; ensures fair comparison.",
+     "Life‑cycle inventory – quantifies inputs/outputs for each stage; provides data for impact calculation.",
+     "Impact assessment – converts inventory data into environmental impacts (e.g., GWP, acidification).",
+     "Interpretation – identifies hot‑spots, draws conclusions and makes recommendations."
+    ],
+    "tip": "Use the exact wording ‘goal and scope definition’, ‘life‑cycle inventory’, ‘impact assessment’, ‘interpretation’."
+   },
+   {
+    "q": "A company produces 1 kg of copper by (i) carbon reduction and (ii) electrolytic reduction using grid electricity. The carbon route uses 3 kWh and emits 0.9 kg CO₂. The electrolytic route uses 12 kWh and the grid emits 0.5 kg CO₂ per kWh. Calculate the GWP for each route and state which is greener.",
+    "marks": 4,
+    "model": [
+     "Carbon route GWP = 0.9 kg CO₂.",
+     "Electrolytic route GWP = 12 kWh × 0.5 kg CO₂/kWh = 6 kg CO₂.",
+     "Carbon reduction has lower GWP, therefore greener."
+    ],
+    "tip": "Show units clearly and keep calculations to 2 sf."
+   },
+   {
+    "q": "State two limitations of life‑cycle assessment and explain how they can affect the reliability of the results.",
+    "marks": 4,
+    "model": [
+     "Data gaps – missing or low‑quality data lead to uncertainty.",
+     "Allocation choices – different allocation methods can change impact results.",
+     "Both can cause the LCA to over‑ or underestimate impacts, affecting decision‑making."
+    ],
+    "tip": "Link each limitation directly to its effect on reliability."
+   },
+   {
+    "q": "Define ‘functional unit’ and give an example relevant to metal production.",
+    "marks": 2,
+    "model": [
+     "Functional unit – a quantified description of the product’s function to which all inputs/outputs are related.",
+     "Example – ‘1 kg of aluminium alloy produced for aerospace use’."
+    ],
+    "tip": "Use the exact phrase ‘functional unit’ in the definition."
+   },
+   {
+    "q": "Why is it important to include the recycling stage in a cradle‑to‑grave LCA of aluminium cans?",
+    "marks": 2,
+    "model": [
+     "Recycling reduces the need for primary aluminium, lowering energy use and GWP; it therefore significantly changes the overall impact."
+    ],
+    "tip": "Mention both energy saving and GWP reduction."
+   },
+   {
+    "q": "List three impact categories that might be considered in an LCA of a polymer product.",
+    "marks": 3,
+    "model": [
+     "Global warming potential, acidification potential, eutrophication potential."
+    ],
+    "tip": "Any three from the specification are acceptable."
+   },
+   {
+    "q": "A student measured 0.8 kWh of electricity used to synthesise 20 g of copper sulphate. Using an emission factor of 0.5 kg CO₂ per kWh, calculate the GWP per gram of product.",
+    "marks": 3,
+    "model": [
+     "Total CO₂ = 0.8 kWh × 0.5 kg CO₂/kWh = 0.4 kg CO₂.",
+     "GWP per gram = 0.4 kg CO₂ ÷ 20 g = 0.02 kg CO₂ g⁻¹."
+    ],
+    "tip": "Convert kg to g if required; keep answer to 2 dp."
+   },
+   {
+    "q": "Explain how sensitivity analysis improves the interpretation of an LCA.",
+    "marks": 2,
+    "model": [
+     "It tests how results change when key data or assumptions vary, highlighting which inputs most affect the outcome."
+    ],
+    "tip": "Use the term ‘sensitivity analysis’ exactly."
+   },
+   {
+    "q": "Give one example of how legislation drives the use of LCA in industry.",
+    "marks": 1,
+    "model": [
+     "EU Eco‑Design Directive requires LCA for energy‑using products."
+    ],
+    "tip": "Mention the specific name of the legislation."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the GWP for producing 2 kg of aluminium using (i) carbon reduction (energy 10 kWh, CO₂ 0.6 kg kWh⁻¹) and (ii) electrolytic reduction (energy 30 kWh, CO₂ 0.4 kg kWh⁻¹).",
+    "steps": [
+     "Carbon route: 10 kWh × 0.6 kg CO₂/kWh = 6 kg CO₂.",
+     "Electrolytic route: 30 kWh × 0.4 kg CO₂/kWh = 12 kg CO₂.",
+     "Compare: carbon route has lower GWP."
+    ],
+    "ans": "Carbon reduction GWP = 6 kg CO₂; Electrolysis GWP = 12 kg CO₂ – carbon reduction is greener."
+   },
+   {
+    "q": "A product has a functional unit of ‘1 m² of glass window’. The LCI shows 5 MJ of electricity (0.2 kg CO₂ MJ⁻¹) and 2 kg of silica (0 kg CO₂). Calculate the GWP per functional unit.",
+    "steps": [
+     "Total CO₂ = 5 MJ × 0.2 kg CO₂/MJ = 1 kg CO₂.",
+     "Silica contributes 0 kg CO₂.",
+     "GWP per functional unit = 1 kg CO₂ per m²."
+    ],
+    "ans": "1 kg CO₂ per m² of glass window."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Bar chart comparing GWP of two synthesis routes (Route A and Route B).",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"80\" y=\"150\" width=\"60\" height=\"60\" fill=\"#bbf7d0\"/><text x=\"85\" y=\"145\">Route A</text><rect x=\"200\" y=\"120\" width=\"60\" height=\"90\" fill=\"#fecaca\"/><text x=\"205\" y=\"115\">Route B</text><line x1=\"50\" y1=\"210\" x2=\"350\" y2=\"210\" stroke=\"#1b2540\"/><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"30\" stroke=\"#1b2540\"/><text x=\"30\" y=\"210\" font-size=\"10\">0</text><text x=\"30\" y=\"150\" font-size=\"10\">50</text><text x=\"30\" y=\"90\" font-size=\"10\">100</text></svg>"
+   },
+   {
+    "cap": "Simple LCA flow for a laboratory synthesis showing inputs (reactants, electricity) and outputs (product, CO₂).",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"50\" y=\"50\" width=\"80\" height=\"40\" fill=\"#fde68a\"/><text x=\"55\" y=\"75\">Reactants</text><rect x=\"200\" y=\"50\" width=\"80\" height=\"40\" fill=\"#bbf7d0\"/><text x=\"210\" y=\"75\">Electricity</text><line x1=\"130\" y1=\"70\" x2=\"200\" y2=\"70\" stroke=\"#1b2540\"/><polygon points=\"190,65 200,70 190,75\" fill=\"#1b2540\"/><rect x=\"120\" y=\"130\" width=\"80\" height=\"40\" fill=\"#fecaca\"/><text x=\"130\" y=\"155\">Product</text><line x1=\"160\" y1=\"90\" x2=\"160\" y2=\"130\" stroke=\"#1b2540\"/><polygon points=\"155,120 160,130 165,120\" fill=\"#1b2540\"/><rect x=\"260\" y=\"130\" width=\"80\" height=\"40\" fill=\"#e9d5ff\"/><text x=\"270\" y=\"155\">CO₂</text><line x1=\"200\" y1=\"70\" x2=\"300\" y2=\"150\" stroke=\"#1b2540\"/><polygon points=\"290,140 300,150 290,160\" fill=\"#1b2540\"/></svg>"
+   }
+  ],
+  "pid": "chem_ocra.15.4",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:54:52.269Z"
+ },
+ "chem_ocra.15.0": {
+  "summary": "Metal extraction uses carbon reduction for reactive metals and electrolysis for very reactive metals. Carbon extraction relies on the metal's position in the reactivity series and produces a metal oxide that is reduced by carbon or coke, releasing CO or CO₂. Electrolysis extracts metals from molten salts or aqueous solutions, requiring a suitable electrolyte and appropriate electrode materials. Both methods are chosen based on the metal's reactivity, economic factors and environmental impact.",
+  "core": [
+   {
+    "h": "1. Position of metals in the reactivity series",
+    "p": "The reactivity series predicts which metals can be extracted using carbon and which require electrolysis.",
+    "bullets": [
+     "Metals above carbon (e.g., Fe, Cu, Zn) can be reduced by carbon.",
+     "Metals above water (e.g., Na, Mg, Al) cannot be reduced by carbon – they need electrolysis."
+    ],
+    "table": {
+     "head": [
+      "Metal",
+      "Standard reduction potential (V)",
+      "Extraction method"
+     ],
+     "rows": [
+      [
+       "Fe",
+       "-0.44",
+       "Carbon"
+      ],
+      [
+       "Cu",
+       "+0.34",
+       "Carbon (as ore)"
+      ],
+      [
+       "Zn",
+       "-0.76",
+       "Carbon"
+      ],
+      [
+       "Al",
+       "-1.66",
+       "Electrolysis"
+      ],
+      [
+       "Na",
+       "-2.71",
+       "Electrolysis"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Rule of thumb",
+      "p": "If E° > 0, metal is less reactive than hydrogen – can be extracted by carbon; if E° < 0, metal is more reactive – needs electrolysis."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Carbon reduction – general principle",
+    "p": "Carbon (or coke) reduces metal oxides at high temperature, producing CO or CO₂ as a by‑product.",
+    "bullets": [
+     "Metal oxide + C → Metal + CO (or CO₂).",
+     "Reaction is endothermic; heat supplied by furnace.",
+     "Coke provides both carbon and heat."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Carbon reduction",
+      "p": "A process where carbon acts as a reducing agent to remove oxygen from a metal oxide, forming the pure metal and carbon monoxide or dioxide."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Carbon reduction of iron ore in a blast furnace.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#fde68a\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" font-weight=\"bold\">Blast furnace</text> <line x1=\"80\" y1=\"180\" x2=\"120\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"70\" y=\"190\" font-size=\"11\">Fe₂O₃</text> <text x=\"130\" y=\"115\" font-size=\"11\">Fe</text> <line x1=\"120\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"160\" y=\"110\" font-size=\"11\">C</text> <line x1=\"200\" y1=\"120\" x2=\"240\" y2=\"180\" stroke=\"#1b2540\"/> <text x=\"250\" y=\"190\" font-size=\"11\">CO/CO₂</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "3. Extraction of iron – reduction of Fe₂O₃",
+    "p": "Iron is extracted from hematite (Fe₂O₃) using coke in a blast furnace.",
+    "bullets": [
+     "Fe₂O₃ + 3CO → 2Fe + 3CO₂ (overall).",
+     "Stepwise: Fe₂O₃ → Fe₃O₄ → FeO → Fe.",
+     "Coke also provides heat (≈ 1500 °C)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Write the overall equation first, then show the intermediate steps if asked."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Extraction of copper – carbon reduction of Cu₂O",
+    "p": "Copper can be obtained from copper(I) oxide using carbon or from copper(II) oxide using carbon monoxide.",
+    "bullets": [
+     "Cu₂O + C → 2Cu + CO.",
+     "CuO + CO → Cu + CO₂ (used in reverberatory furnace)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do NOT write CuO + C → Cu + CO₂; carbon does not reduce CuO directly under normal conditions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Electrolysis – basic principle",
+    "p": "Electrolysis uses electrical energy to drive a non‑spontaneous redox reaction, separating metal from its compound.",
+    "bullets": [
+     "Anode (positive) – oxidation occurs.",
+     "Cathode (negative) – reduction occurs.",
+     "Electrolyte must conduct ions (molten salt or aqueous solution)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Electrolysis",
+      "p": "A process in which electrical energy is used to cause a non‑spontaneous chemical change, usually the decomposition of an ionic compound."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Simple electrolytic cell showing anode, cathode and electrolyte.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#e9d5ff\"/> <line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"180\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"190\" y=\"55\" font-size=\"11\">Cathode</text> <text x=\"190\" y=\"190\" font-size=\"11\">Anode</text> <text x=\"150\" y=\"130\" font-size=\"11\">Electrolyte</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "6. Extraction of aluminium – Hall‑Héroult process",
+    "p": "Aluminium is extracted from molten cryolite (Na₃AlF₆) containing Al₂O₃ by electrolysis.",
+    "bullets": [
+     "Cathode: Al³⁺ + 3e⁻ → Al (liquid metal).",
+     "Anode: 2O²⁻ → O₂ + 4e⁻ (carbon anode forms CO₂).",
+     "Overall: 2Al₂O₃ + 3C → 4Al + 3CO₂."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why cryolite?",
+      "p": "Cryolite lowers the melting point of Al₂O₃ from 2072 °C to about 950 °C, making the process energy‑efficient."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Hall‑Héroult cell for aluminium extraction.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"#bbf7d0\"/> <text x=\"200\" y=\"45\" text-anchor=\"middle\" font-weight=\"bold\">Hall‑Héroult cell</text> <line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"180\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"190\" y=\"75\" font-size=\"11\">Cathode (Al)</text> <text x=\"190\" y=\"190\" font-size=\"11\">Carbon anode</text> <text x=\"120\" y=\"130\" font-size=\"11\">Cryolite melt</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "7. Extraction of sodium – Downs cell",
+    "p": "Sodium metal is produced by electrolysing molten NaCl mixed with CaCl₂ (to lower melting point).",
+    "bullets": [
+     "Cathode: Na⁺ + e⁻ → Na (liquid).",
+     "Anode: 2Cl⁻ → Cl₂ + 2e⁻.",
+     "Overall: 2NaCl → 2Na + Cl₂."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common mistake",
+      "p": "Do NOT write the anode reaction as Cl₂ + 2e⁻ → 2Cl⁻; that is the reverse (reduction) which does not occur at the anode."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Choosing between carbon reduction and electrolysis",
+    "p": "The decision depends on metal reactivity, energy cost, and environmental impact.",
+    "bullets": [
+     "Metals low in the series (Fe, Cu, Zn) → carbon is cheaper.",
+     "Metals high in the series (Al, Na, Mg) → electrolysis required.",
+     "Electrolysis produces pure metal but is energy‑intensive.",
+     "Carbon reduction releases CO₂ – environmental consideration."
+    ],
+    "table": {
+     "head": [
+      "Metal",
+      "Method",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Fe",
+       "Carbon",
+       "E° > -0.44 V, cheaper"
+      ],
+      [
+       "Al",
+       "Electrolysis",
+       "E° < -1.66 V, cannot be reduced by carbon"
+      ],
+      [
+       "Na",
+       "Electrolysis",
+       "Very negative E°, reacts with water"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Mark scheme cue",
+      "p": "Always link the choice of method to the metal's position in the reactivity series and standard electrode potential."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Practical considerations – furnace and cell design",
+    "p": "Both processes require specific equipment to control temperature, atmosphere and current.",
+    "bullets": [
+     "Blast furnace: tall, tap‑hole, continuous removal of slag.",
+     "Electrolytic cell: inert crucible, carbon anodes, cooling system.",
+     "Safety: high temperatures, toxic gases (CO, Cl₂)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Safety",
+      "p": "Always mention the need for proper ventilation when CO or Cl₂ are produced."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Environmental impact and sustainability",
+    "p": "Both methods have carbon footprints; modern industry seeks greener alternatives.",
+    "bullets": [
+     "Carbon reduction → CO₂ emissions; can be mitigated by carbon capture.",
+     "Electrolysis → high electricity demand; renewable electricity reduces impact.",
+     "Recycling metals (e.g., aluminium cans) saves up to 95 % of energy compared with primary extraction."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Life‑cycle assessment (LCA)",
+      "p": "A technique to evaluate the environmental impacts of a product from raw material extraction through disposal."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Metal extraction as cooking",
+   "p": "Think of carbon reduction like a chef using a hot oven (the furnace) to bake a cake (metal) from a batter (metal oxide). The heat drives off the water (oxygen) and the chef (carbon) also helps by turning the batter into a solid cake. Electrolysis is like using an electric oven where the electricity directly heats the batter, allowing you to bake metals that would burn in a normal oven. The analogy breaks down because in real extraction the reactions are chemical, not just physical heating, and electricity also moves ions, not just provides heat."
+  },
+  "terms": [
+   {
+    "t": "Reactivity series",
+    "d": "A list of metals arranged in order of decreasing tendency to lose electrons, used to predict extraction methods."
+   },
+   {
+    "t": "Carbon reduction",
+    "d": "A process where carbon acts as a reducing agent to remove oxygen from a metal oxide, forming the metal and CO/CO₂."
+   },
+   {
+    "t": "Electrolysis",
+    "d": "The use of electrical energy to drive a non‑spontaneous redox reaction, separating elements from an ionic compound."
+   },
+   {
+    "t": "Anode",
+    "d": "The positive electrode in an electrolytic cell where oxidation occurs."
+   },
+   {
+    "t": "Cathode",
+    "d": "The negative electrode in an electrolytic cell where reduction occurs."
+   },
+   {
+    "t": "Molten salt",
+    "d": "An ionic compound heated until it becomes a liquid, used as an electrolyte in high‑temperature electrolysis."
+   },
+   {
+    "t": "Standard electrode potential (E°)",
+    "d": "A measure of the tendency of a species to be reduced, expressed in volts under standard conditions."
+   },
+   {
+    "t": "Hall‑Héroult process",
+    "d": "The industrial electrolytic method for extracting aluminium from Al₂O₃ dissolved in cryolite."
+   },
+   {
+    "t": "Downs cell",
+    "d": "An electrolytic cell used for the extraction of sodium metal from molten NaCl."
+   },
+   {
+    "t": "Cryolite",
+    "d": "Na₃AlF₆, added to Al₂O₃ to lower its melting point and increase conductivity."
+   },
+   {
+    "t": "Carbon capture",
+    "d": "Technology to trap and store CO₂ emissions from processes such as carbon reduction."
+   },
+   {
+    "t": "Life‑cycle assessment (LCA)",
+    "d": "Evaluation of environmental impacts associated with all stages of a product's life."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Writing CuO + C → Cu + CO₂ as the reduction of copper oxide.",
+    "r": "Carbon does not reduce CuO directly; the correct reaction is CuO + CO → Cu + CO₂."
+   },
+   {
+    "w": "Stating that electrolysis always uses aqueous solutions.",
+    "r": "Many metals (e.g., Al, Na) are extracted from molten salts because they react with water."
+   },
+   {
+    "w": "Confusing anode and cathode reactions (e.g., writing Cl₂ + 2e⁻ → 2Cl⁻ at the anode).",
+    "r": "At the anode oxidation occurs: 2Cl⁻ → Cl₂ + 2e⁻."
+   },
+   {
+    "w": "Claiming that all metals can be extracted by carbon reduction.",
+    "r": "Only metals above carbon in the reactivity series can be extracted this way."
+   },
+   {
+    "w": "Omitting the production of CO as a by‑product in carbon reduction of Fe₂O₃.",
+    "r": "Both CO and CO₂ can be formed depending on temperature; the overall equation often uses CO."
+   },
+   {
+    "w": "Not mentioning the need for a high‑temperature furnace for carbon reduction.",
+    "r": "Heat is essential to drive the reduction; typical temperatures are 1200‑1500 °C."
+   },
+   {
+    "w": "Writing the overall equation for aluminium extraction as Al₂O₃ → Al + O₂.",
+    "r": "The correct overall reaction includes carbon anodes: 2Al₂O₃ + 3C → 4Al + 3CO₂."
+   },
+   {
+    "w": "Assuming electrolysis is always cheaper than carbon reduction.",
+    "r": "Electrolysis is energy‑intensive and usually more expensive; choice depends on reactivity and economics."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the overall equation for the extraction of iron from Fe₂O₃ using carbon and explain why carbon can be used as a reducing agent.",
+    "marks": 4,
+    "model": [
+     "Fe₂O₃ + 3CO → 2Fe + 3CO₂ (2 marks).",
+     "Carbon (as coke) is higher in the reactivity series than iron, so it can donate electrons to Fe₂O₃, reducing it (2 marks)."
+    ],
+    "tip": "Write the overall equation first, then link to the reactivity series."
+   },
+   {
+    "q": "Write the half‑equations that occur at the cathode and anode in the Hall‑Héroult process.",
+    "marks": 4,
+    "model": [
+     "Cathode: Al³⁺ + 3e⁻ → Al (liquid) (2 marks).",
+     "Anode: 2O²⁻ → O₂ + 4e⁻ (carbon anode forms CO₂) (2 marks)."
+    ],
+    "tip": "Remember oxidation occurs at the anode."
+   },
+   {
+    "q": "Explain why sodium cannot be extracted by carbon reduction but can be extracted by electrolysis.",
+    "marks": 6,
+    "model": [
+     "Sodium has a very negative standard electrode potential (E° = –2.71 V) – it is more reactive than carbon, so carbon cannot reduce Na₂O (2 marks).",
+     "In electrolysis, an external voltage forces the non‑spontaneous reduction of Na⁺ to Na at the cathode (2 marks).",
+     "The process uses molten NaCl (or NaCl/CaCl₂) to avoid water, which would react with Na (2 marks)."
+    ],
+    "tip": "Link reactivity series, E°, and the need for a molten electrolyte."
+   },
+   {
+    "q": "Compare the environmental impacts of extracting copper by carbon reduction and aluminium by electrolysis.",
+    "marks": 8,
+    "model": [
+     "Carbon reduction of CuO produces CO/CO₂ – contributes to greenhouse gases (2 marks).",
+     "Electrolysis of Al requires large electricity – impact depends on source; renewable electricity reduces impact (2 marks).",
+     "Both processes generate hazardous gases (CO, Cl₂) requiring treatment (2 marks).",
+     "Recycling copper and aluminium saves energy and reduces emissions – mention percentages if known (2 marks)."
+    ],
+    "tip": "Structure answer: emissions, energy use, waste, recycling benefit."
+   },
+   {
+    "q": "A metal X is extracted by electrolysis of its molten chloride MX. Write the overall reaction and state two practical considerations for the electrolytic cell.",
+    "marks": 5,
+    "model": [
+     "Overall: 2MX → 2M + X₂ (3 marks).",
+     "Practical considerations: (a) Cell must be kept at a temperature above the melting point of MX; (b) Inert crucible and carbon anodes to avoid reaction with the metal (2 marks)."
+    ],
+    "tip": "Identify metal X as the one reduced at the cathode."
+   },
+   {
+    "q": "Why is cryolite added to the Hall‑Héroult cell? State two advantages.",
+    "marks": 4,
+    "model": [
+     "Cryolite lowers the melting point of Al₂O₃ from 2072 °C to about 950 °C (2 marks).",
+     "Advantages: reduces energy consumption and increases conductivity of the melt (2 marks)."
+    ],
+    "tip": "Mention both temperature and electrical conductivity."
+   },
+   {
+    "q": "Describe the stepwise reduction of Fe₂O₃ in a blast furnace, giving the intermediate oxides formed.",
+    "marks": 6,
+    "model": [
+     "Fe₂O₃ → Fe₃O₄ (reduced by CO) (2 marks).",
+     "Fe₃O₄ → FeO (further reduction) (2 marks).",
+     "FeO → Fe (final reduction) (2 marks)."
+    ],
+    "tip": "Use the correct sequence of oxides."
+   },
+   {
+    "q": "Explain why copper can be extracted by carbon reduction but aluminium cannot.",
+    "marks": 6,
+    "model": [
+     "Copper has a positive E° (+0.34 V) – less reactive than carbon, so carbon can donate electrons (2 marks).",
+     "Aluminium has a very negative E° (–1.66 V) – more reactive than carbon; carbon cannot reduce Al₂O₃ (2 marks).",
+     "Therefore aluminium requires electrolysis (2 marks)."
+    ],
+    "tip": "Link directly to standard electrode potentials."
+   },
+   {
+    "q": "List three reasons why the Downs cell uses a mixture of NaCl and CaCl₂.",
+    "marks": 3,
+    "model": [
+     "CaCl₂ lowers the melting point of the mixture (1 mark).",
+     "It increases the conductivity of the melt (1 mark).",
+     "It reduces the corrosiveness of pure NaCl on the cell lining (1 mark)."
+    ],
+    "tip": "All three points are independent."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the mass of aluminium produced when 500 g of Al₂O₃ is electrolysed in the Hall‑Héroult process (assume 100 % current efficiency). M(Al₂O₃)=102 g mol⁻¹, M(Al)=27 g mol⁻¹.",
+    "steps": [
+     "Moles of Al₂O₃ = 500 g ÷ 102 g mol⁻¹ = 4.90 mol.",
+     "From the overall reaction 2Al₂O₃ → 4Al, 2 mol Al₂O₃ gives 4 mol Al, so 1 mol Al₂O₃ gives 2 mol Al.",
+     "Moles of Al produced = 4.90 mol × 2 = 9.80 mol.",
+     "Mass of Al = 9.80 mol × 27 g mol⁻¹ = 264.6 g."
+    ],
+    "ans": "≈ 2.65 × 10² g of aluminium"
+   },
+   {
+    "q": "A blast furnace uses 1.5 kg of coke (C) to reduce 2 kg of Fe₂O₃. Assuming the reaction Fe₂O₃ + 3CO → 2Fe + 3CO₂, calculate the theoretical mass of iron obtained.",
+    "steps": [
+     "Molar masses: Fe₂O₃ = 160 g mol⁻¹, C = 12 g mol⁻¹, CO = 28 g mol⁻¹, Fe = 56 g mol⁻¹.",
+     "Moles of Fe₂O₃ = 2000 g ÷ 160 g mol⁻¹ = 12.5 mol.",
+     "From the equation, 1 mol Fe₂O₃ gives 2 mol Fe, so moles of Fe = 12.5 mol × 2 = 25 mol.",
+     "Mass of Fe = 25 mol × 56 g mol⁻¹ = 1400 g = 1.40 kg."
+    ],
+    "ans": "1.40 kg of iron (the coke amount is excess, so Fe₂O₃ limits the yield)"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Carbon reduction of iron ore in a blast furnace.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#fde68a\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" font-weight=\"bold\">Blast furnace</text> <line x1=\"80\" y1=\"180\" x2=\"120\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"70\" y=\"190\" font-size=\"11\">Fe₂O₃</text> <text x=\"130\" y=\"115\" font-size=\"11\">Fe</text> <line x1=\"120\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"160\" y=\"110\" font-size=\"11\">C</text> <line x1=\"200\" y1=\"120\" x2=\"240\" y2=\"180\" stroke=\"#1b2540\"/> <text x=\"250\" y=\"190\" font-size=\"11\">CO/CO₂</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.15.0",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:55:52.836Z"
+ },
+ "chem_ocra.15.2": {
+  "summary": "Industrial chemical processes like the Haber and Contact processes require a careful balance between reaction rate and chemical equilibrium to maximise profit. By manipulating temperature, pressure and catalysts, manufacturers optimize yields while maintaining safe and economically viable operating conditions. Understanding Le Chatelier's principle allows chemists to predict how industrial systems respond to changes in external conditions.",
+  "core": [
+   {
+    "h": "Introduction to Industrial Processes and Economic Compromises",
+    "p": "Industrial manufacture requires balancing chemical theory with commercial viability. A high rate of reaction is desirable to produce chemicals quickly, but reversible reactions often reach an equilibrium that limits the total percentage conversion of reactants into products.",
+    "bullets": [
+     "Chemical plants must generate maximum profit, not just maximum scientific yield.",
+     "A fast rate means products are made quicker, reducing fixed factory overhead costs.",
+     "Reversible reactions never go to 100% completion in a closed system unless products are removed.",
+     "Compromise conditions are chosen to balance reaction speed against percentage yield."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Economic Balance",
+      "p": "Industrial conditions are always a compromise between high reaction rate, high equilibrium yield, safety, and equipment lifespan."
+     },
+     {
+      "k": "warn",
+      "t": "Yield vs Rate",
+      "p": "Do not confuse yield (how much product you get) with rate (how fast you get it)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Dynamic Equilibrium in Closed Systems",
+    "p": "Many industrial reactions are reversible. In a closed system, a dynamic equilibrium is established when the rate of the forward reaction equals the rate of the reverse reaction, and macroscopic properties remain constant.",
+    "bullets": [
+     "Dynamic means both forward and reverse reactions are continuing simultaneously.",
+     "Equilibrium means the concentrations of reactants and products remain constant.",
+     "Closed system means no substances can enter or escape from the reaction vessel.",
+     "Catalysts speed up both forward and reverse reactions equally, shifting nothing at equilibrium."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Dynamic Equilibrium",
+      "p": "The state reached in a closed system where the rate of the forward reaction equals the rate of the reverse reaction."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Le Chatelier's Principle and Position of Equilibrium",
+    "p": "Le Chatelier's principle is used to predict how a system at equilibrium responds to external changes in temperature, pressure, or concentration. The position of equilibrium shifts to counteract or oppose the imposed change.",
+    "bullets": [
+     "If a condition is changed, the system responds to reverse that change.",
+     "Increasing reactant concentration shifts equilibrium towards the products.",
+     "Understanding this principle allows chemical engineers to optimize industrial yields.",
+     "Only factors affecting rates unequally can change the equilibrium position."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Le Chatelier's Principle",
+      "p": "If a stress is applied to a system at equilibrium, the system shifts to counteract that stress."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Effect of Temperature on Equilibrium",
+    "p": "Temperature changes affect reversible reactions based on whether the forward reaction is exothermic or endothermic. The position of equilibrium shifts to absorb added heat or release required heat.",
+    "bullets": [
+     "Increasing temperature shifts equilibrium in the endothermic direction.",
+     "Decreasing temperature shifts equilibrium in the exothermic direction.",
+     "Higher temperatures increase reaction rate but reduce yield for exothermic processes.",
+     "Lower temperatures increase yield for exothermic reactions but make the reaction too slow."
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "Exothermic Forward",
+      "Endothermic Forward"
+     ],
+     "rows": [
+      [
+       "Increase Temperature",
+       "Shifts Left (less yield)",
+       "Shifts Right (more yield)"
+      ],
+      [
+       "Decrease Temperature",
+       "Shifts Right (more yield)",
+       "Shifts Left (less yield)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Temperature Rule",
+      "p": "Think of heat as a reactant in endothermic reactions and a product in exothermic reactions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Effect of Pressure on Equilibrium",
+    "p": "Pressure changes only affect equilibria involving gases. The position of equilibrium shifts in the direction that produces fewer moles of gas when pressure is increased, or more moles of gas when pressure is decreased.",
+    "bullets": [
+     "Increasing pressure shifts equilibrium to the side with fewer gas molecules.",
+     "Decreasing pressure shifts equilibrium to the side with more gas molecules.",
+     "If total moles of gas are equal on both sides, pressure change has no effect on yield.",
+     "High pressures require very strong, expensive equipment and high energy pumping costs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Gas Moles Only",
+      "p": "Always count only gaseous moles in the balanced equation when predicting pressure effects."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The Haber Process: Overview and Raw Materials",
+    "p": "The Haber process manufactures ammonia, NH3, which is vital for making nitrogen-based agricultural fertilisers. The raw materials are nitrogen gas and hydrogen gas, sourced sustainably and abundantly from the air and natural gas.",
+    "bullets": [
+     "Word equation: Nitrogen + Hydrogen <=> Ammonia",
+     "Balanced symbol equation: N2(g) + 3H2(g) <=> 2NH3(g)",
+     "Nitrogen is obtained by the fractional distillation of liquid air.",
+     "Hydrogen is mainly obtained from reacting methane from natural gas with steam."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Haber Process Equation",
+      "p": "N2(g) + 3H2(g) <=> 2NH3(g) (exothermic in the forward direction)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Overview of raw material sources and inputs for the industrial Haber process.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"40\" width=\"140\" height=\"60\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"90\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Air (Nitrogen N2)</text><rect x=\"20\" y=\"140\" width=\"140\" height=\"60\" rx=\"5\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"90\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Natural Gas (Hydrogen H2)</text><line x1=\"160\" y1=\"70\" x2=\"240\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"160\" y1=\"170\" x2=\"240\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"240\" y=\"90\" width=\"140\" height=\"60\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"310\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Reactor Vessel</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The Haber Process: Conditions and Compromise",
+    "p": "The forward reaction in the Haber process is exothermic, and 4 moles of gas react to form 2 moles of gas. Industrial conditions are carefully selected to give a reasonable yield at an economically viable rate.",
+    "bullets": [
+     "Temperature: 450 degrees Celsius (compromise between rate and yield).",
+     "Pressure: 200 atmospheres (high pressure increases yield and rate, limited by safety and cost).",
+     "Catalyst: Iron catalyst used to speed up the rate of attainment of equilibrium.",
+     "Unreacted nitrogen and hydrogen gases are recycled back into the reactor."
+    ],
+    "table": {
+     "head": [
+      "Condition",
+      "Chosen Value",
+      "Reasoning"
+     ],
+     "rows": [
+      [
+       "Temperature",
+       "450 C",
+       "Compromise for acceptable rate and decent yield"
+      ],
+      [
+       "Pressure",
+       "200 atm",
+       "High yield of gas moles, balanced against safety costs"
+      ],
+      [
+       "Catalyst",
+       "Iron",
+       "Speeds up reaction without being used up"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Recycling Gases",
+      "p": "Mentioning that unreacted N2 and H2 are recycled is crucial for full marks in Haber process questions."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Flow diagram showing the reactor, condenser separation, and gas recycling loop.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"90\" width=\"100\" height=\"60\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"70\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Iron Reactor</text><line x1=\"120\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"180\" y=\"90\" width=\"100\" height=\"60\" rx=\"5\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"230\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Condenser</text><line x1=\"230\" y1=\"150\" x2=\"230\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"290\" y=\"205\" font-size=\"11\" fill=\"#1b2540\">Liquid Ammonia</text><path d=\"M 230 90 Q 230 40 120 70\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"160\" y=\"50\" font-size=\"11\" fill=\"#1b2540\">Recycle Gases</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The Contact Process: Overview and Raw Materials",
+    "p": "The Contact process manufactures sulfuric acid, H2SO4, an important industrial chemical used in paints, detergents, and fertilizers. The primary raw materials are sulfur, air (oxygen), and water.",
+    "bullets": [
+     "Stage 1: Burning sulfur in air to make sulfur dioxide: S(s) + O2(g) -> SO2(g)",
+     "Stage 2: Catalytic oxidation of sulfur dioxide to sulfur trioxide: 2SO2(g) + O2(g) <=> 2SO3(g)",
+     "Stage 3: Dissolving sulfur trioxide in concentrated sulfuric acid to form oleum, then diluting with water.",
+     "Stage 2 is the key reversible step where equilibrium and rate conditions are applied."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Contact Process Equation",
+      "p": "2SO2(g) + O2(g) <=> 2SO3(g) (exothermic forward reaction)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The Contact Process: Conditions and Vanadium(V) Oxide",
+    "p": "The catalytic oxidation of sulfur dioxide to sulfur trioxide is exothermic, with 3 moles of gaseous reactants forming 2 moles of gaseous products. Compromise conditions are chosen for maximum economic efficiency.",
+    "bullets": [
+     "Temperature: 450 degrees Celsius (compromise for rate and yield).",
+     "Pressure: 1 to 2 atmospheres (low pressure is used because equilibrium yield is already very high at over 99%).",
+     "Catalyst: Vanadium(V) oxide, V2O5, is used to speed up the reaction rate.",
+     "Higher pressures are unnecessary and would increase capital equipment costs."
+    ],
+    "table": {
+     "head": [
+      "Condition",
+      "Contact Process Value",
+      "Haber Process Value"
+     ],
+     "rows": [
+      [
+       "Temperature",
+       "450 C",
+       "450 C"
+      ],
+      [
+       "Pressure",
+       "1 - 2 atm",
+       "200 atm"
+      ],
+      [
+       "Catalyst",
+       "Vanadium(V) oxide",
+       "Iron"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Pressure Trap",
+      "p": "Students often assume high pressure is always needed; in the Contact process, 1-2 atm is used because conversion is already near 99%."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Key stages of sulfur dioxide oxidation and catalytic conversion in the Contact process.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"30\" y=\"90\" width=\"100\" height=\"60\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"80\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">SO2 + O2</text><text x=\"80\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Furnace</text><line x1=\"130\" y1=\"120\" x2=\"190\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"190\" y=\"90\" width=\"120\" height=\"60\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"250\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">V2O5 Catalyst Bed</text><text x=\"250\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">(450 C, 2 atm)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Role of Catalysts in Industrial Processes",
+    "p": "Catalysts increase the rate of chemical reactions without being chemically changed or used up at the end of the reaction. They do not alter the position of equilibrium or the overall yield.",
+    "bullets": [
+     "Catalysts provide an alternative reaction pathway with a lower activation energy.",
+     "They allow industrial processes to operate at lower temperatures, saving huge amounts of energy.",
+     "Lower temperatures increase the equilibrium yield for exothermic forward reactions.",
+     "Iron is used in the Haber process; Vanadium(V) oxide is used in the Contact process."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Catalyst Fact",
+      "p": "A catalyst speeds up the forward and reverse reactions equally, so the equilibrium position does not change."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Atom Economy and Green Chemistry in Industry",
+    "p": "Industrial chemistry aims to maximize sustainability and resource efficiency by considering atom economy, percentage yield, energy requirements, and waste disposal.",
+    "bullets": [
+     "Atom economy measures the proportion of reactant atoms that end up in the desired product.",
+     "Processes with high atom economy produce less waste and conserve raw materials.",
+     "Recycling unreacted starting materials reduces chemical waste and costs.",
+     "Green chemistry evaluates the environmental impact across the entire manufacturing process."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Atom Economy",
+      "p": "Formula: (Mass of desired product / Total mass of all reactants) x 100"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Busy Restaurant Kitchen",
+   "p": "Running an industrial chemical process is like managing a popular restaurant kitchen during peak dinner service. You want to serve meals as fast as possible (high reaction rate), but if you rush too much, quality drops or orders get mixed up (lower yield/mistakes). You hire extra chefs (catalysts) to speed things up without changing recipes, and you adjust the oven temperatures to find the sweet spot where food cooks quickly and tastes great. The analogy breaks down because chemical molecules do not get tired or frustrated under high pressure!"
+  },
+  "terms": [
+   {
+    "t": "Dynamic Equilibrium",
+    "d": "The state in a closed system where the rate of the forward reaction equals the rate of the reverse reaction, and concentrations remain constant."
+   },
+   {
+    "t": "Le Chatelier's Principle",
+    "d": "If a stress is applied to a system at equilibrium, the system shifts to counteract that stress."
+   },
+   {
+    "t": "Closed System",
+    "d": "A system where nothing can enter or leave, allowing reversible reactions to reach equilibrium."
+   },
+   {
+    "t": "Haber Process",
+    "d": "Industrial manufacturing process for ammonia using nitrogen, hydrogen, an iron catalyst, 450 C and 200 atm."
+   },
+   {
+    "t": "Contact Process",
+    "d": "Industrial manufacturing process for sulfuric acid involving the catalytic oxidation of sulfur dioxide."
+   },
+   {
+    "t": "Catalyst",
+    "d": "A substance that increases the rate of a chemical reaction without being used up, by providing an alternative pathway with lower activation energy."
+   },
+   {
+    "t": "Exothermic",
+    "d": "A reaction that transfers thermal energy to the surroundings, increasing temperature."
+   },
+   {
+    "t": "Endothermic",
+    "d": "A reaction that takes in thermal energy from the surroundings, decreasing temperature."
+   },
+   {
+    "t": "Compromise Conditions",
+    "d": "Operating conditions chosen in industry to balance reaction rate, equilibrium yield, safety, and economic cost."
+   },
+   {
+    "t": "Atom Economy",
+    "d": "A measure of the amount of starting materials that end up as useful products."
+   },
+   {
+    "t": "Percentage Yield",
+    "d": "The actual amount of product obtained compared to the maximum theoretical amount, expressed as a percentage."
+   },
+   {
+    "t": "Recycling",
+    "d": "The reintroduction of unreacted starting materials back into the reactor vessel."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A catalyst increases the yield of ammonia in the Haber process.",
+    "r": "A catalyst speeds up both forward and reverse reactions equally; it has no effect on equilibrium yield."
+   },
+   {
+    "w": "Higher pressure is always better in industrial processes.",
+    "r": "High pressure costs immense energy and requires expensive thick-walled vessels; in the Contact process, low pressure (1-2 atm) is used."
+   },
+   {
+    "w": "At equilibrium, the amounts of reactants and products are equal.",
+    "r": "At equilibrium, their rates are equal and concentrations remain constant, but their actual amounts are rarely equal."
+   },
+   {
+    "w": "Increasing temperature always increases the rate and yield.",
+    "r": "Increasing temperature increases rate, but decreases yield for exothermic reversible reactions."
+   },
+   {
+    "w": "The Haber process uses a vanadium catalyst.",
+    "r": "The Haber process uses an iron catalyst; vanadium(V) oxide is used in the Contact process."
+   },
+   {
+    "w": "Reversible reactions stop when equilibrium is reached.",
+    "r": "Dynamic equilibrium means both forward and reverse reactions continue at equal rates."
+   },
+   {
+    "w": "Pressure changes affect all reactions at equilibrium.",
+    "r": "Pressure changes only affect equilibria involving gases with unequal numbers of moles on each side."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the word equation for the Haber process.",
+    "marks": 1,
+    "model": [
+     "Nitrogen + Hydrogen <=> Ammonia"
+    ],
+    "tip": "Always include the double arrow for reversible reactions."
+   },
+   {
+    "q": "Explain why a temperature of 450 degrees Celsius is used as a compromise in the Haber process rather than a much lower temperature.",
+    "marks": 2,
+    "model": [
+     "Lower temperatures give a higher yield because the forward reaction is exothermic.",
+     "However, lower temperatures make the rate of reaction too slow, so 450 C balances yield and rate."
+    ],
+    "tip": "Mention both rate and yield for full marks in compromise condition questions."
+   },
+   {
+    "q": "Name the catalyst used in the Contact process.",
+    "marks": 1,
+    "model": [
+     "Vanadium(V) oxide (or V2O5)"
+    ],
+    "tip": "Learn both chemical names and formulae for industrial catalysts."
+   },
+   {
+    "q": "Explain what happens to the position of equilibrium when pressure is increased in the reaction: N2(g) + 3H2(g) <=> 2NH3(g).",
+    "marks": 3,
+    "model": [
+     "Equilibrium shifts to the right.",
+     "Because there are 4 moles of gas on the left and 2 moles of gas on the right.",
+     "The system shifts to the side with fewer gas moles to reduce the pressure."
+    ],
+    "tip": "Always state which side has more or fewer moles of gas."
+   },
+   {
+    "q": "Describe the purpose of recycling unreacted gases in the Haber process.",
+    "marks": 2,
+    "model": [
+     "Percentage conversion per pass is low.",
+     "Recycling maximizes overall yield and prevents waste of raw materials."
+    ],
+    "tip": "Link recycling to efficiency and conservation of expensive raw materials."
+   },
+   {
+    "q": "Explain why a catalyst does not affect the position of equilibrium.",
+    "marks": 2,
+    "model": [
+     "A catalyst speeds up both the forward and reverse reactions equally.",
+     "Therefore, the relative concentrations of reactants and products at equilibrium remain unchanged."
+    ],
+    "tip": "Memorize this standard mark-scheme explanation word for word."
+   },
+   {
+    "q": "State the typical operating pressure used in the Contact process and give a reason why higher pressures are not used.",
+    "marks": 2,
+    "model": [
+     "1 to 2 atmospheres.",
+     "Higher pressures are unnecessary because percentage conversion is already very high (over 99%) and high pressure is expensive."
+    ],
+    "tip": "Contrast the Contact process pressure (low) with the Haber process pressure (high)."
+   },
+   {
+    "q": "In the Contact process, sulfur dioxide is converted into sulfur trioxide. Write a balanced symbol equation for this step.",
+    "marks": 2,
+    "model": [
+     "2SO2 + O2 -> 2SO3 (or with state symbols)",
+     "Correct balancing"
+    ],
+    "tip": "Check balancing carefully, especially with diatomic oxygen."
+   },
+   {
+    "q": "Explain how Le Chatelier's principle predicts the effect of decreasing temperature on an exothermic reversible reaction.",
+    "marks": 2,
+    "model": [
+     "Decreasing temperature removes thermal energy from the system.",
+     "Equilibrium shifts in the exothermic direction to replace the lost heat."
+    ],
+    "tip": "Think of heat as a product in exothermic reactions."
+   },
+   {
+    "q": "Discuss the economic factors that chemical companies consider when choosing conditions for the Haber process.",
+    "marks": 4,
+    "model": [
+     "Cost of energy for maintaining high temperatures and pressures.",
+     "Cost of thick-walled high-pressure reaction vessels.",
+     "Value of reaction rate vs percentage yield.",
+     "Savings from recycling unreacted nitrogen and hydrogen."
+    ],
+    "tip": "Structure 4-mark answers by grouping points into rate, yield, energy, and equipment costs."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the atom economy for the production of sulfur trioxide in the Contact process using the equation: 2SO2 + O2 -> 2SO3. (Relative atomic masses: S = 32, O = 16)",
+    "steps": [
+     "Find the Mr of SO2: 32 + (16 x 2) = 64. Total reactant mass = (2 x 64) + (16 x 2) = 128 + 32 = 160.",
+     "Find the Mr of SO3: 32 + (16 x 3) = 80. Total desired product mass = 2 x 80 = 160.",
+     "Calculate atom economy: (Mass of desired product / Total mass of reactants) x 100 = (160 / 160) x 100 = 100%."
+    ],
+    "ans": "100%"
+   },
+   {
+    "q": "A chemical plant produces 85 tonnes of ammonia in the Haber process when the maximum theoretical yield is 100 tonnes. Calculate the percentage yield.",
+    "steps": [
+     "Identify actual yield = 85 tonnes.",
+     "Identify maximum theoretical yield = 100 tonnes.",
+     "Calculate percentage yield: (Actual yield / Theoretical yield) x 100 = (85 / 100) x 100 = 85%."
+    ],
+    "ans": "85%"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Energy profile comparing uncatalysed and catalysed pathways in an industrial reactor.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><path d=\"M 40 200 L 120 80 Q 180 30 240 80 L 360 160\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M 40 200 L 140 120 Q 180 90 220 120 L 360 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"160\" y=\"20\" font-size=\"11\" fill=\"#1b2540\">Uncatalysed vs Catalysed Activation Energy</text><text x=\"260\" y=\"60\" font-size=\"11\" fill=\"#1b2540\">Uncatalysed</text><text x=\"260\" y=\"110\" font-size=\"11\" fill=\"#2563eb\">Catalysed</text></svg>"
+   },
+   {
+    "cap": "Le Chatelier's principle scale showing equilibrium balance under stress.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><line x1=\"100\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"4\"/><polygon points=\"200,100 190,120 210,120\" fill=\"#1b2540\"/><circle cx=\"120\" cy=\"120\" r=\"20\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"120\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Yield</text><circle cx=\"280\" cy=\"120\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"280\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Rate</text><text x=\"200\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Compromise Balance</text></svg>"
+   },
+   {
+    "cap": "Complete operational circuit for the Haber process showing recycling loops.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"80\" width=\"80\" height=\"80\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"60\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Reactor</text><line x1=\"100\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"160\" y=\"80\" width=\"80\" height=\"80\" rx=\"5\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Cooler</text><line x1=\"240\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"300\" y=\"80\" width=\"80\" height=\"80\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"340\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Separator</text><path d=\"M 340 160 Q 340 210 200 210 Q 60 210 60 160\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"200\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Recycle Unreacted Gases</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.15.2",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.5-flash-lite",
+  "ts": "2026-11-30T21:57:08.887Z"
+ },
+ "chem_ocra.15.3": {
+  "summary": "Fertilisers supply essential nutrients (N, P, K) to crops. The Haber process manufactures ammonia from nitrogen and hydrogen under high pressure, moderate temperature and an iron catalyst, with unreacted gases recycled to maximise yield. Ammonia is then converted into nitric acid (Ostwald process) and reacted to form ammonium nitrate, urea and other NPK compounds. Industrial production is continuous, high‑pressure, catalysed and recycles gases, whereas laboratory preparation is batch, low‑pressure, often uncatalysed and does not recycle. Understanding equilibrium shifts, rate‑versus‑yield trade‑offs and the environmental impact of nitrate leaching is crucial for grade‑9 answers.",
+  "core": [
+   {
+    "h": "1. Why fertilisers are needed – NPK basics",
+    "p": "Plants require three macronutrients in large amounts: nitrogen (N) for proteins and chlorophyll, phosphorus (P) for ATP and DNA, potassium (K) for enzyme activation and water balance. NPK fertilisers are formulated to deliver these in specific ratios (e.g. 20‑10‑10) expressed as mass percentages of N, P₂O₅ and K₂O.",
+    "bullets": [
+     "N promotes leaf growth; deficiency = yellowing (chlorosis).",
+     "P aids root development and flowering; deficiency = stunted roots.",
+     "K improves disease resistance and drought tolerance; deficiency = scorched leaf edges.",
+     "NPK numbers on bags = %N : %P₂O₅ : %K₂O by mass."
+    ],
+    "table": {
+     "head": [
+      "Nutrient",
+      "Common source in fertiliser",
+      "Typical % in NPK 20‑10‑10"
+     ],
+     "rows": [
+      [
+       "Nitrogen (N)",
+       "Ammonium nitrate, urea, ammonium sulfate",
+       "20"
+      ],
+      [
+       "Phosphorus (P)",
+       "Superphosphate, triple superphosphate",
+       "10 (as P₂O₅)"
+      ],
+      [
+       "Potassium (K)",
+       "Potassium chloride (muriate of potash), potassium sulfate",
+       "10 (as K₂O)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "NPK fertiliser",
+      "p": "A compound fertiliser containing nitrogen, phosphorus (as P₂O₅) and potassium (as K₂O) in a stated mass ratio."
+     },
+     {
+      "k": "key",
+      "t": "N‑P‑K ratio",
+      "p": "The three numbers on a fertiliser bag are mass percentages of N, P₂O₅ and K₂O respectively."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Diagram showing the three primary macronutrients and typical sources in an NPK fertiliser.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><linearGradient id=\"gradN\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#dbeafe\"/><stop offset=\"100%\" stop-color=\"#93c5fd\"/></linearGradient><linearGradient id=\"gradP\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#fde68a\"/><stop offset=\"100%\" stop-color=\"#fcd34d\"/></linearGradient><linearGradient id=\"gradK\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#bbf7d0\"/><stop offset=\"100%\" stop-color=\"#86efac\"/></linearGradient></defs><circle cx=\"80\" cy=\"120\" r=\"50\" fill=\"url(#gradN)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"80\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">N</text><text x=\"80\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">NH₄NO₃</text><circle cx=\"200\" cy=\"120\" r=\"50\" fill=\"url(#gradP)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">P</text><text x=\"200\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Ca(H₂PO₄)₂</text><circle cx=\"320\" cy=\"120\" r=\"50\" fill=\"url(#gradK)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"320\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">K</text><text x=\"320\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">KCl</text><text x=\"200\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\" font-weight=\"bold\">NPK Fertiliser Components</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. The Haber process – overall reaction and conditions",
+    "p": "Nitrogen from air and hydrogen from natural gas (steam reforming) react reversibly to form ammonia. The reaction is exothermic, so lower temperatures favour yield, but too low a temperature makes the rate impractically slow. A compromise temperature of 450 °C and a high pressure of 200 atm are used with an iron catalyst (promoted with K₂O and Al₂O₃). Unreacted N₂ and H₂ are recycled.",
+    "bullets": [
+     "Balanced equation: N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)   ΔH = –92 kJ mol⁻¹",
+     "Le Chatelier: high pressure → forward (fewer gas moles); low temperature → forward (exothermic).",
+     "Catalyst: finely divided Fe with K₂O/Al₂O₃ promoters – increases rate without affecting equilibrium.",
+     "Typical industrial conversion per pass ≈ 15 %; overall > 98 % after recycle.",
+     "Ammonia condensed at –33 °C and removed; unreacted gases compressed and returned."
+    ],
+    "table": {
+     "head": [
+      "Condition",
+      "Value",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Temperature",
+       "450 °C",
+       "Balance rate vs equilibrium yield"
+      ],
+      [
+       "Pressure",
+       "200 atm",
+       "Favours forward reaction (4 mol → 2 mol)"
+      ],
+      [
+       "Catalyst",
+       "Fe / K₂O / Al₂O₃",
+       "Speeds up attainment of equilibrium"
+      ],
+      [
+       "Recycle",
+       "Unreacted N₂, H₂",
+       "Improves overall atom economy"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Haber process",
+      "p": "Industrial synthesis of ammonia from nitrogen and hydrogen using an iron catalyst at 450 °C and 200 atm with gas recycle."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Always quote the temperature (450 °C) and pressure (200 atm) together; missing one loses a mark."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not say the catalyst increases yield – it only increases rate."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Equilibrium and rate considerations in the Haber process",
+    "p": "The Haber reaction is a classic compromise between thermodynamics (equilibrium yield) and kinetics (rate). Lowering temperature raises equilibrium constant (Kp) but slows the reaction; raising pressure increases both rate and equilibrium yield because there are fewer gas moles on the product side. The iron catalyst provides an alternative lower‑activation‑energy pathway, allowing the process to run at a temperature where the rate is acceptable while still keeping a reasonable equilibrium conversion.",
+    "bullets": [
+     "Kp expression: Kp = (P_NH₃)² / (P_N₂·P_H₂³)",
+     "At 450 °C, Kp ≈ 1.5 × 10⁻⁵ atm⁻² (low), so high pressure essential.",
+     "Increasing pressure from 100 to 200 atm roughly doubles single‑pass conversion.",
+     "Catalyst does not change Kp; only lowers Ea.",
+     "Industrial plants use multiple adiabatic beds with inter‑stage cooling to remove heat and shift equilibrium forward."
+    ],
+    "table": {
+     "head": [
+      "Change",
+      "Effect on rate",
+      "Effect on equilibrium yield"
+     ],
+     "rows": [
+      [
+       "Increase temperature",
+       "↑ (faster)",
+       "↓ (exothermic)"
+      ],
+      [
+       "Increase pressure",
+       "↑ (more collisions)",
+       "↑ (fewer moles)"
+      ],
+      [
+       "Add catalyst",
+       "↑ (lower Ea)",
+       "No change"
+      ],
+      [
+       "Remove NH₃ (condense)",
+       "–",
+       "↑ (Le Chatelier)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Compromise conditions",
+      "p": "450 °C and 200 atm are chosen because they give an acceptable rate (with catalyst) and a workable equilibrium yield (~15 % per pass)."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "When asked why not use 250 °C, answer: rate too slow even with catalyst; when asked why not 1000 atm, answer: equipment cost and safety."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Industrial ammonia production – scale, recycle and energy",
+    "p": "A modern Haber plant produces 1 000–2 000 tonnes NH₃ per day. Natural gas (CH₄) is steam‑reformed to give H₂ and CO; CO is shifted to CO₂ and more H₂ (water‑gas shift). CO₂ is removed (amine scrubbing) before the synthesis loop. The synthesis loop operates continuously; unreacted gases are compressed and recycled, giving an overall atom economy > 98 %. Heat from the exothermic reaction generates steam for turbines, improving energy efficiency.",
+    "bullets": [
+     "Steam reforming: CH₄ + H₂O → CO + 3 H₂ (ΔH = +206 kJ mol⁻¹)",
+     "Water‑gas shift: CO + H₂O → CO₂ + H₂ (ΔH = –41 kJ mol⁻¹)",
+     "CO₂ removal by monoethanolamine (MEA) absorption.",
+     "Synthesis loop: fresh feed + recycle → compressor → reactor → condenser → separator.",
+     "Energy integration: waste heat → steam → electricity (combined heat and power)."
+    ],
+    "table": {
+     "head": [
+      "Stage",
+      "Main reaction",
+      "Key feature"
+     ],
+     "rows": [
+      [
+       "Steam reforming",
+       "CH₄ + H₂O → CO + 3 H₂",
+       "Endothermic, nickel catalyst, 800 °C"
+      ],
+      [
+       "Water‑gas shift",
+       "CO + H₂O → CO₂ + H₂",
+       "Exothermic, Fe/Cr catalyst, 200–400 °C"
+      ],
+      [
+       "CO₂ removal",
+       "MEA absorption",
+       "Regenerated by heating"
+      ],
+      [
+       "Ammonia synthesis",
+       "N₂ + 3 H₂ ⇌ 2 NH₃",
+       "Fe catalyst, 450 °C, 200 atm, recycle"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Atom economy",
+      "p": "Mass of desired product ÷ total mass of reactants × 100 %; >98 % for modern Haber plants due to recycle."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Mention steam reforming and water‑gas shift when asked about the source of hydrogen."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Laboratory preparation of ammonia – differences from industry",
+    "p": "In the lab ammonia is usually made by heating an ammonium salt with a strong base (e.g. NH₄Cl + NaOH → NH₃ + NaCl + H₂O) or by the thermal decomposition of ammonium carbonate. The reaction is done in a test tube or small flask, at atmospheric pressure, without a catalyst, and the gas is collected by upward delivery. No recycle occurs; yields are low and the process is batch‑wise.",
+    "bullets": [
+     "Typical lab equation: NH₄Cl(s) + NaOH(aq) → NH₃(g) + NaCl(aq) + H₂O(l)",
+     "No high pressure, no iron catalyst, no recycle.",
+     "Gas dried over CaO, collected over water or by displacement of air.",
+     "Yield limited by equilibrium of NH₃ dissolution in water (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻).",
+     "Safety: NH₃ is toxic and corrosive; use fume cupboard."
+    ],
+    "table": {
+     "head": [
+      "Aspect",
+      "Industrial Haber",
+      "Laboratory prep"
+     ],
+     "rows": [
+      [
+       "Pressure",
+       "200 atm",
+       "1 atm"
+      ],
+      [
+       "Temperature",
+       "450 °C",
+       "~100 °C (gentle heating)"
+      ],
+      [
+       "Catalyst",
+       "Fe/K₂O/Al₂O₃",
+       "None"
+      ],
+      [
+       "Mode",
+       "Continuous with recycle",
+       "Batch, no recycle"
+      ],
+      [
+       "Scale",
+       "10⁶ kg day⁻¹",
+       "mmol scale"
+      ],
+      [
+       "Product collection",
+       "Condensed liquid NH₃",
+       "Gas collected over water"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not claim the lab method uses high pressure or a catalyst – it does not."
+     },
+     {
+      "k": "key",
+      "t": "Why lab method differs",
+      "p": "Lab lacks the equipment for high‑pressure continuous operation and the economic driver for recycle."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Comparison of industrial Haber loop vs laboratory ammonia preparation.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"20\" width=\"170\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\" font-weight=\"bold\">Industrial</text><text x=\"105\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">200 atm</text><text x=\"105\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">450 °C</text><text x=\"105\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Fe catalyst</text><text x=\"105\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Continuous</text><text x=\"105\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Recycle loop</text><text x=\"105\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">>10⁶ kg/day</text><rect x=\"210\" y=\"20\" width=\"170\" height=\"180\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"295\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\" font-weight=\"bold\">Laboratory</text><text x=\"295\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">1 atm</text><text x=\"295\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">~100 °C</text><text x=\"295\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">No catalyst</text><text x=\"295\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Batch</text><text x=\"295\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">No recycle</text><text x=\"295\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">mmol scale</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "6. From ammonia to nitrate fertilisers – Ostwald process and neutralisation",
+    "p": "Ammonia is oxidised to nitric acid (Ostwald process) which is then neutralised with ammonia to give ammonium nitrate, or with CO₂ to give urea. The Ostwald process: 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O (Pt/Rh catalyst, 900 °C); 2 NO + O₂ → 2 NO₂; 3 NO₂ + H₂O → 2 HNO₃ + NO (NO recycled). Ammonium nitrate: NH₃ + HNO₃ → NH₄NO₃ (exothermic, prilled). Urea: 2 NH₃ + CO₂ → (NH₂)₂CO + H₂O (high pressure, 150 atm, 180 °C).",
+    "bullets": [
+     "Ostwald catalyst: Pt‑Rh gauze, 900 °C, high surface area.",
+     "NO recycled in absorption tower to improve atom economy.",
+     "Ammonium nitrate prilled (molten droplets solidified) for solid fertiliser.",
+     "Urea production uses high pressure to drive equilibrium toward product.",
+     "Both NH₄NO₃ and urea are high‑N (34 % and 46 % N respectively)."
+    ],
+    "table": {
+     "head": [
+      "Product",
+      "Reaction",
+      "N % (mass)",
+      "Key condition"
+     ],
+     "rows": [
+      [
+       "Ammonium nitrate",
+       "NH₃ + HNO₃ → NH₄NO₃",
+       "34",
+       "Neutralisation, prilling"
+      ],
+      [
+       "Urea",
+       "2 NH₃ + CO₂ → (NH₂)₂CO + H₂O",
+       "46",
+       "150 atm, 180 °C"
+      ],
+      [
+       "Calcium ammonium nitrate",
+       "NH₄NO₃ + CaCO₃",
+       "~27",
+       "Adds Ca, reduces explosivity"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Ostwald process",
+      "p": "Catalytic oxidation of ammonia to nitric acid via NO and NO₂, with NO recycled."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Remember the three steps: NH₃ → NO → NO₂ → HNO₃; NO is recycled."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. NPK compound fertilisers – formulation, granulation and labelling",
+    "p": "Compound NPK fertilisers are made by blending or chemically reacting straight N, P and K sources to give a uniform granule where each particle contains the declared ratio. Granulation (e.g. drum granulation) ensures even distribution, reduces segregation and improves handling. The label must show the N‑P‑K numbers (mass % N, P₂O₅, K₂O) and the total nutrient content. Examples: 20‑10‑10 (balanced), 15‑30‑15 (high P for root crops), 10‑10‑30 (high K for fruit).",
+    "bullets": [
+     "Straight fertilisers: single nutrient (e.g. urea, triple superphosphate, KCl).",
+     "Compound fertilisers: two or more nutrients in each granule.",
+     "Granulation methods: drum, pan, fluidised‑bed; binder (e.g. lignosulfonate) may be used.",
+     "Label law (EU/UK): N‑P‑K numbers, secondary nutrients, trace elements, net weight.",
+     "Blending vs complex: blended = physical mix; complex = chemical reaction (e.g. nitrophosphate)."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Example",
+      "Advantage"
+     ],
+     "rows": [
+      [
+       "Straight N",
+       "Urea (46 % N)",
+       "High N, low cost"
+      ],
+      [
+       "Straight P",
+       "Triple superphosphate (46 % P₂O₅)",
+       "High P, water‑soluble"
+      ],
+      [
+       "Straight K",
+       "Muriate of potash (60 % K₂O)",
+       "Cheap K source"
+      ],
+      [
+       "Compound NPK",
+       "20‑10‑10 granules",
+       "Uniform nutrient delivery"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Compound fertiliser",
+      "p": "A fertiliser in which each granule contains two or more of the primary nutrients N, P, K in a fixed ratio."
+     },
+     {
+      "k": "key",
+      "t": "N‑P‑K numbers",
+      "p": "Always quoted as %N : %P₂O₅ : %K₂O by mass; not elemental P or K."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Environmental impact – eutrophication, nitrate leaching and mitigation",
+    "p": "Excess nitrate (NO₃⁻) from fertilisers leaches into waterways, causing algal blooms, oxygen depletion and dead zones (eutrophication). Ammonia volatilisation (NH₃ loss) also occurs from surface‑applied urea. Mitigation: split applications, nitrification inhibitors (e.g. DCD), controlled‑release coatings, precision farming (GPS‑guided variable rate), buffer strips. Legislation (NVZs in UK) limits N application rates.",
+    "bullets": [
+     "Leaching: NO₃⁻ is mobile in soil water; reaches groundwater and rivers.",
+     "Eutrophication: N and P enrichment → algal bloom → decomposition → hypoxia.",
+     "Ammonia volatilisation: NH₄⁺ + OH⁻ → NH₃↑ + H₂O (high pH, warm, windy).",
+     "Nitrification inhibitors slow NH₄⁺ → NO₃⁻ conversion, keeping N as less‑mobile NH₄⁺.",
+     "Controlled‑release fertilisers (polymer‑coated) match crop uptake."
+    ],
+    "table": {
+     "head": [
+      "Problem",
+      "Cause",
+      "Mitigation"
+     ],
+     "rows": [
+      [
+       "Nitrate leaching",
+       "Excess NO₃⁻, heavy rain",
+       "Split dosing, cover crops, NVZ limits"
+      ],
+      [
+       "Eutrophication",
+       "N & P runoff",
+       "Buffer strips, precision application"
+      ],
+      [
+       "Ammonia loss",
+       "Surface urea, high pH",
+       "Urease inhibitors, incorporation"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not confuse eutrophication (nutrient enrichment) with acid rain (SO₂/NOₓ)."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Link leaching to the high solubility of nitrate and the negative charge preventing soil adsorption."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Life‑cycle assessment (LCA) of fertilisers – brief overview",
+    "p": "LCA evaluates environmental burdens from raw material extraction (natural gas for H₂, phosphate rock mining, potash mining) through production, transport, application and end‑of‑life (runoff). Key impact categories: global warming potential (CO₂ from steam reforming), acidification (NH₃, NOₓ), eutrophication (NO₃⁻, PO₄³⁻), resource depletion. Comparative LCA shows urea has lower GWP per kg N than ammonium nitrate because it avoids nitric acid production, but higher volatilisation risk.",
+    "bullets": [
+     "System boundary: cradle‑to‑gate (production) or cradle‑to‑grave (including field emissions).",
+     "Functional unit: 1 kg N delivered to crop.",
+     "Major GWP source: steam reforming of CH₄ (CO₂).",
+     "Phosphate rock mining → radioactive tailings, habitat loss.",
+     "Potash mining → brine disposal, land subsidence."
+    ],
+    "table": {
+     "head": [
+      "Impact category",
+      "Main contributor in fertiliser LCA"
+     ],
+     "rows": [
+      [
+       "Global warming",
+       "CH₄ reforming (CO₂)"
+      ],
+      [
+       "Acidification",
+       "NH₃ volatilisation, NOₓ from nitric acid plant"
+      ],
+      [
+       "Eutrophication",
+       "NO₃⁻ leaching, PO₄³⁻ runoff"
+      ],
+      [
+       "Resource depletion",
+       "Phosphate rock, potash ore"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Life‑cycle assessment (LCA)",
+      "p": "A systematic analysis of the environmental impacts of a product from raw material extraction to disposal."
+     },
+     {
+      "k": "key",
+      "t": "Functional unit",
+      "p": "The basis for comparison in LCA; for fertilisers usually 1 kg of nutrient (N, P₂O₅ or K₂O)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Required practical – preparation and analysis of ammonium nitrate (PAG C2 link)",
+    "p": "Although the spec lists PAG C2 for metal extraction, a common practical for fertilisers is the preparation of ammonium nitrate by neutralising dilute nitric acid with ammonia solution, followed by crystallisation. Students must record masses, calculate theoretical yield, percentage yield and test for nitrate (brown ring test) and ammonium (NaOH + heat → NH₃ smell). Safety: wear goggles, use dilute acids, handle NH₃ in fume cupboard.",
+    "bullets": [
+     "Equation: NH₃(aq) + HNO₃(aq) → NH₄NO₃(aq)",
+     "Measure 25 cm³ 1 M HNO₃, add NH₃ dropwise until pH ≈ 7.",
+     "Evaporate to dryness, weigh crystals.",
+     "Theoretical yield = moles limiting reagent × molar mass NH₄NO₃ (80 g mol⁻¹).",
+     "% yield = (actual mass / theoretical mass) × 100."
+    ],
+    "table": {
+     "head": [
+      "Step",
+      "Observation",
+      "Calculation"
+     ],
+     "rows": [
+      [
+       "Neutralisation",
+       "Temperature rise, pH ~7",
+       "Moles HNO₃ = C×V"
+      ],
+      [
+       "Crystallisation",
+       "White crystals form",
+       "Mass crystals recorded"
+      ],
+      [
+       "Brown ring test",
+       "Brown ring at interface",
+       "Confirms NO₃⁻"
+      ],
+      [
+       "Ammonia test",
+       "Pungent smell with NaOH",
+       "Confirms NH₄⁺"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "In yield questions, always identify the limiting reagent first; use the 1:1 mole ratio."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Forgetting to convert cm³ to dm³ when calculating moles."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Exam technique – structuring 6‑mark answers on fertilisers",
+    "p": "Six‑mark questions often ask to ‘explain how the conditions of the Haber process are chosen’ or ‘compare industrial and laboratory ammonia production’. Use a clear structure: (1) state the principle (Le Chatelier, rate), (2) give the actual condition, (3) explain the effect on equilibrium and rate, (4) mention catalyst/recycle, (5) conclude with the compromise. For comparison questions, use a table or bullet pairs and explicitly link each difference to scale, economics or equipment.",
+    "bullets": [
+     "Identify command word: ‘explain’ → give reasons; ‘compare’ → similarities and differences.",
+     "Use chemical equations where relevant (e.g. N₂ + 3 H₂ ⇌ 2 NH₃).",
+     "Quote numbers: 450 °C, 200 atm, Fe catalyst, recycle.",
+     "For NPK: define N‑P‑K numbers, give example ratio, explain why compound fertilisers are used.",
+     "Always link environmental points to solubility/charge of ions."
+    ],
+    "table": {
+     "head": [
+      "Command word",
+      "What to include"
+     ],
+     "rows": [
+      [
+       "Explain",
+       "Reason + effect on equilibrium/rate + condition"
+      ],
+      [
+       "Compare",
+       "Paired statements for each aspect (pressure, catalyst, scale…)"
+      ],
+      [
+       "Evaluate",
+       "Pros/cons + judgement (e.g. ‘overall, industrial process is more sustainable because…’)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Write in full sentences; bullet points alone may not gain full marks on ‘explain’ questions."
+     },
+     {
+      "k": "key",
+      "t": "Mark‑scheme language",
+      "p": "‘Shifts equilibrium to the right’ = ‘increases yield’; ‘increases rate of attainment of equilibrium’ = ‘faster’."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "12. Quick‑fire facts checklist for grade 9",
+    "p": "Memorise these exact statements – they appear verbatim in mark schemes.",
+    "bullets": [
+     "Haber process: N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)  ΔH = –92 kJ mol⁻¹.",
+     "Conditions: 450 °C, 200 atm, Fe catalyst (K₂O/Al₂O₃ promoters).",
+     "High pressure favours forward reaction (4 mol → 2 mol).",
+     "Low temperature favours yield but slows rate; 450 °C is compromise.",
+     "Catalyst increases rate only; does not change equilibrium position.",
+     "Unreacted N₂ and H₂ are recycled → overall conversion >98 %.",
+     "Ostwald process: 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O (Pt/Rh, 900 °C).",
+     "Ammonium nitrate: NH₃ + HNO₃ → NH₄NO₃ (34 % N).",
+     "Urea: 2 NH₃ + CO₂ → (NH₂)₂CO + H₂O (46 % N, 150 atm, 180 °C).",
+     "NPK numbers = %N : %P₂O₅ : %K₂O by mass.",
+     "Compound fertiliser = each granule contains all three nutrients.",
+     "Nitrate leaching → eutrophication; mitigation = split dosing, inhibitors, buffer strips.",
+     "LCA functional unit = 1 kg nutrient delivered."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Eutrophication",
+      "p": "Enrichment of water bodies with nutrients (N, P) causing excessive algal growth and oxygen depletion."
+     },
+     {
+      "k": "key",
+      "t": "Atom economy >98 %",
+      "p": "Achieved by recycling unreacted gases in the Haber loop."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Haber process is like a busy restaurant kitchen",
+   "p": "Nitrogen and hydrogen are raw ingredients delivered in bulk (high pressure = crowded kitchen). The iron catalyst is the head chef who speeds up cooking without changing the recipe. The temperature (450 °C) is the oven heat: too low and dishes take forever; too high and they burn (equilibrium shifts back). The condenser is the plating area where finished ammonia dishes are removed, and the recycle loop is the waiter returning unused ingredients to the prep station. In a laboratory, you’re cooking a single portion in a microwave (low pressure, no chef, no recycling) – you get a tiny amount and can’t reuse leftovers. The analogy breaks down because a kitchen doesn’t have a true reversible reaction; the ‘uncooked’ ingredients don’t spontaneously revert to raw form once plated."
+  },
+  "terms": [
+   {
+    "t": "Haber process",
+    "d": "Industrial synthesis of ammonia from nitrogen and hydrogen using an iron catalyst at 450 °C and 200 atm with gas recycle."
+   },
+   {
+    "t": "Le Chatelier’s principle",
+    "d": "If a dynamic equilibrium is disturbed by changing conditions, the position of equilibrium shifts to counteract the change."
+   },
+   {
+    "t": "Equilibrium constant (Kp)",
+    "d": "For gas‑phase reactions, the ratio of partial pressures of products to reactants, each raised to the power of its stoichiometric coefficient, at equilibrium."
+   },
+   {
+    "t": "Atom economy",
+    "d": "Mass of desired product divided by total mass of reactants, expressed as a percentage; measures efficiency of a process."
+   },
+   {
+    "t": "Ostwald process",
+    "d": "Catalytic oxidation of ammonia to nitric acid via nitrogen monoxide and nitrogen dioxide, with NO recycled."
+   },
+   {
+    "t": "NPK fertiliser",
+    "d": "A compound fertiliser containing nitrogen, phosphorus (as P₂O₅) and potassium (as K₂O) in a stated mass ratio."
+   },
+   {
+    "t": "Compound fertiliser",
+    "d": "Fertiliser in which each granule contains two or more primary nutrients in a fixed proportion."
+   },
+   {
+    "t": "Straight fertiliser",
+    "d": "Fertiliser supplying only one primary nutrient (e.g. urea, triple superphosphate, KCl)."
+   },
+   {
+    "t": "Eutrophication",
+    "d": "Nutrient enrichment of water bodies leading to excessive algal growth, subsequent decomposition and oxygen depletion."
+   },
+   {
+    "t": "Nitrification inhibitor",
+    "d": "Chemical (e.g. DCD) that slows the bacterial conversion of ammonium to nitrate, reducing leaching."
+   },
+   {
+    "t": "Controlled‑release fertiliser",
+    "d": "Fertiliser coated with a polymer or sulphur layer that releases nutrients slowly to match crop uptake."
+   },
+   {
+    "t": "Life‑cycle assessment (LCA)",
+    "d": "Systematic evaluation of environmental impacts of a product from raw material extraction to disposal."
+   },
+   {
+    "t": "Functional unit",
+    "d": "The quantified performance of a product system used as a reference in LCA (e.g. 1 kg N delivered)."
+   },
+   {
+    "t": "Percentage yield",
+    "d": "Actual mass of product obtained divided by theoretical maximum mass, multiplied by 100."
+   },
+   {
+    "t": "Limiting reagent",
+    "d": "Reactant that is completely consumed first, determining the maximum amount of product formed."
+   },
+   {
+    "t": "Brown ring test",
+    "d": "Qualitative test for nitrate: addition of FeSO₄ and concentrated H₂SO₄ produces a brown ring of [Fe(NO)]²⁺ at the liquid interface."
+   },
+   {
+    "t": "Ammonia volatilisation",
+    "d": "Loss of NH₃ gas from soil or fertiliser surface, favoured by high pH, temperature and wind."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Catalyst increases the yield of ammonia.",
+    "r": "Catalyst only increases the rate; it does not change the equilibrium position or yield."
+   },
+   {
+    "w": "The Haber process uses low pressure to save energy.",
+    "r": "It uses high pressure (200 atm) because the forward reaction reduces gas moles."
+   },
+   {
+    "w": "NPK numbers refer to elemental P and K percentages.",
+    "r": "NPK numbers are %N : %P₂O₅ : %K₂O by mass."
+   },
+   {
+    "w": "Ammonium nitrate is made by reacting ammonia with sulfuric acid.",
+    "r": "Ammonium nitrate is made by neutralising nitric acid with ammonia."
+   },
+   {
+    "w": "Eutrophication is caused by sulfur dioxide emissions.",
+    "r": "Eutrophication is caused by excess nitrogen and phosphorus nutrients in water."
+   },
+   {
+    "w": "In the lab, ammonia is made at 200 atm with an iron catalyst.",
+    "r": "Lab preparation uses atmospheric pressure, no catalyst, and a simple acid‑base reaction."
+   },
+   {
+    "w": "Percentage yield = (theoretical mass / actual mass) × 100.",
+    "r": "Percentage yield = (actual mass / theoretical mass) × 100."
+   },
+   {
+    "w": "The Ostwald process produces ammonia from nitric acid.",
+    "r": "The Ostwald process oxidises ammonia to nitric acid."
+   },
+   {
+    "w": "Urea contains 34 % nitrogen.",
+    "r": "Urea contains 46 % nitrogen; ammonium nitrate contains 34 %."
+   },
+   {
+    "w": "Life‑cycle assessment only covers the manufacturing stage.",
+    "r": "LCA covers the whole life cycle from raw material extraction to disposal (cradle‑to‑grave)."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the balanced symbol equation for the Haber process and give the sign of ΔH.",
+    "marks": 2,
+    "model": [
+     "N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)",
+     "ΔH = –92 kJ mol⁻¹ (exothermic)"
+    ],
+    "tip": "Include state symbols and the reversible arrow."
+   },
+   {
+    "q": "Explain why a temperature of 450 °C and a pressure of 200 atm are used in the Haber process.",
+    "marks": 4,
+    "model": [
+     "Low temperature favours equilibrium yield (exothermic) but slows rate.",
+     "High temperature increases rate but reduces yield; 450 °C is a compromise.",
+     "High pressure favours forward reaction (4 mol gas → 2 mol) increasing both rate and yield.",
+     "200 atm is high enough for good conversion but not so high as to make equipment uneconomic."
+    ],
+    "tip": "Mention Le Chatelier for both temperature and pressure."
+   },
+   {
+    "q": "Describe the role of the iron catalyst in the Haber process.",
+    "marks": 2,
+    "model": [
+     "Provides an alternative reaction pathway with lower activation energy.",
+     "Increases the rate at which equilibrium is reached without changing the equilibrium position."
+    ],
+    "tip": "Do not say it increases yield."
+   },
+   {
+    "q": "Compare the industrial Haber process with the laboratory preparation of ammonia in terms of pressure, catalyst, scale and recycling.",
+    "marks": 6,
+    "model": [
+     "Industrial: 200 atm, Fe catalyst, continuous, >10⁶ kg day⁻¹, unreacted gases recycled.",
+     "Laboratory: 1 atm, no catalyst, batch, mmol scale, no recycling.",
+     "Industrial uses high pressure to shift equilibrium; lab cannot.",
+     "Industrial uses catalyst to achieve viable rate at 450 °C; lab relies on simple acid‑base reaction at low temperature.",
+     "Industrial recycle gives >98 % overall conversion; lab yield limited by single pass.",
+     "Industrial process is economically driven; lab is for demonstration."
+    ],
+    "tip": "Use a table or paired bullet points for clear comparison."
+   },
+   {
+    "q": "Write the equation for the formation of ammonium nitrate from ammonia and nitric acid. Calculate the theoretical mass of NH₄NO₃ produced from 17 g of NH₃ (Mᵣ NH₃ = 17, Mᵣ NH₄NO₃ = 80).",
+    "marks": 3,
+    "model": [
+     "NH₃ + HNO₃ → NH₄NO₃",
+     "Moles NH₃ = 17 g / 17 g mol⁻¹ = 1 mol",
+     "1 mol NH₃ gives 1 mol NH₄NO₃ → mass = 1 mol × 80 g mol⁻¹ = 80 g"
+    ],
+    "tip": "1:1 mole ratio; use molar masses given."
+   },
+   {
+    "q": "A fertiliser bag is labelled 20‑10‑10. What mass of nitrogen, phosphorus (as P₂O₅) and potassium (as K₂O) is in a 50 kg bag?",
+    "marks": 3,
+    "model": [
+     "N = 20 % of 50 kg = 10 kg",
+     "P₂O₅ = 10 % of 50 kg = 5 kg",
+     "K₂O = 10 % of 50 kg = 5 kg"
+    ],
+    "tip": "Percentages are by mass; multiply by total mass."
+   },
+   {
+    "q": "Explain how nitrate leaching leads to eutrophication in rivers.",
+    "marks": 4,
+    "model": [
+     "Nitrate (NO₃⁻) is highly soluble and not held by soil particles.",
+     "Rainwater carries NO₃⁻ through drainage into rivers.",
+     "In water, nitrate acts as a nutrient for algae, causing rapid algal growth (bloom).",
+     "When algae die, decomposition by bacteria consumes dissolved oxygen, creating hypoxic conditions that kill aquatic life."
+    ],
+    "tip": "Link solubility → transport → nutrient enrichment → oxygen depletion."
+   },
+   {
+    "q": "Describe two methods farmers can use to reduce ammonia volatilisation from urea fertiliser.",
+    "marks": 2,
+    "model": [
+     "Incorporate urea into the soil (e.g. by ploughing) soon after application.",
+     "Use urease inhibitors (e.g. NBPT) that slow the enzymatic hydrolysis of urea to ammonia."
+    ],
+    "tip": "Mention both physical and chemical mitigation."
+   },
+   {
+    "q": "Define ‘atom economy’ and state the approximate atom economy of a modern Haber plant.",
+    "marks": 2,
+    "model": [
+     "Atom economy = (mass of desired product ÷ total mass of reactants) × 100 %.",
+     "Modern Haber plants achieve >98 % atom economy due to recycling of unreacted N₂ and H₂."
+    ],
+    "tip": "Quote the >98 % figure."
+   },
+   {
+    "q": "A student prepares ammonium nitrate by neutralising 25 cm³ of 1 mol dm⁻³ HNO₃ with excess NH₃ solution. The crystals obtained weigh 1.6 g. Calculate the percentage yield.",
+    "marks": 3,
+    "model": [
+     "Moles HNO₃ = 1 mol dm⁻³ × 0.025 dm³ = 0.025 mol",
+     "Theoretical mass NH₄NO₃ = 0.025 mol × 80 g mol⁻¹ = 2.0 g",
+     "% yield = (1.6 g / 2.0 g) × 100 = 80 %"
+    ],
+    "tip": "Identify limiting reagent (HNO₃) and use 1:1 mole ratio."
+   },
+   {
+    "q": "Evaluate the environmental advantages and disadvantages of using urea versus ammonium nitrate as a nitrogen fertiliser.",
+    "marks": 6,
+    "model": [
+     "Urea advantages: higher N content (46 % vs 34 %), lower GWP per kg N (no nitric acid production), cheaper to transport.",
+     "Urea disadvantages: risk of ammonia volatilisation (loss as NH₃), requires urease inhibitors or incorporation.",
+     "Ammonium nitrate advantages: less volatilisation, immediately available nitrate for uptake.",
+     "Ammonium nitrate disadvantages: higher GWP (nitric acid production), explosive hazard, stricter storage regulations.",
+     "Overall judgement: urea often preferred for cost and carbon footprint if volatilisation managed; ammonium nitrate used where rapid nitrate supply needed and safety managed."
+    ],
+    "tip": "Structure as pros/cons for each, then a concluding evaluation."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the percentage yield of ammonia if a Haber plant feeds 1000 mol N₂ and 3000 mol H₂ per cycle and obtains 250 mol NH₃ per cycle.",
+    "steps": [
+     "Theoretical yield from stoichiometry: N₂ + 3 H₂ → 2 NH₃. Limiting reagent is N₂ (1000 mol) → max NH₃ = 2 × 1000 = 2000 mol.",
+     "Actual yield = 250 mol.",
+     "% yield = (actual / theoretical) × 100 = (250 / 2000) × 100 = 12.5 %."
+    ],
+    "ans": "12.5 %"
+   },
+   {
+    "q": "A 20‑10‑10 NPK fertiliser is applied at 200 kg ha⁻¹. How many kg of elemental phosphorus (P) are applied per hectare? (Mᵣ P₂O₅ = 142, Mᵣ P = 31)",
+    "steps": [
+     "Mass of P₂O₅ applied = 10 % of 200 kg = 20 kg.",
+     "Moles of P₂O₅ = 20 000 g / 142 g mol⁻¹ ≈ 140.8 mol.",
+     "Each mole P₂O₅ contains 2 mol P → moles P = 2 × 140.8 = 281.6 mol.",
+     "Mass of elemental P = 281.6 mol × 31 g mol⁻¹ ≈ 8730 g = 8.73 kg."
+    ],
+    "ans": "≈ 8.7 kg P ha⁻¹"
+   },
+   {
+    "q": "Write a balanced equation for the Ostwald process step where nitrogen monoxide is oxidised to nitrogen dioxide, and state the conditions.",
+    "steps": [
+     "Reactants: 2 NO(g) + O₂(g) → 2 NO₂(g).",
+     "Conditions: gas‑phase, no catalyst required, occurs spontaneously at 200–400 °C in the absorption tower."
+    ],
+    "ans": "2 NO(g) + O₂(g) → 2 NO₂(g)  (200–400 °C)"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Diagram showing the three primary macronutrients and typical sources in an NPK fertiliser.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><defs><linearGradient id=\"gradN\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#dbeafe\"/><stop offset=\"100%\" stop-color=\"#93c5fd\"/></linearGradient><linearGradient id=\"gradP\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#fde68a\"/><stop offset=\"100%\" stop-color=\"#fcd34d\"/></linearGradient><linearGradient id=\"gradK\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#bbf7d0\"/><stop offset=\"100%\" stop-color=\"#86efac\"/></linearGradient></defs><circle cx=\"80\" cy=\"120\" r=\"50\" fill=\"url(#gradN)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"80\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">N</text><text x=\"80\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">NH₄NO₃</text><circle cx=\"200\" cy=\"120\" r=\"50\" fill=\"url(#gradP)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">P</text><text x=\"200\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Ca(H₂PO₄)₂</text><circle cx=\"320\" cy=\"120\" r=\"50\" fill=\"url(#gradK)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"320\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">K</text><text x=\"320\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">KCl</text><text x=\"200\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\" font-weight=\"bold\">NPK Fertiliser Components</text></svg>"
+   },
+   {
+    "cap": "Comparison of industrial Haber loop vs laboratory ammonia preparation.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"20\" width=\"170\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\" font-weight=\"bold\">Industrial</text><text x=\"105\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">200 atm</text><text x=\"105\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">450 °C</text><text x=\"105\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Fe catalyst</text><text x=\"105\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Continuous</text><text x=\"105\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Recycle loop</text><text x=\"105\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">>10⁶ kg/day</text><rect x=\"210\" y=\"20\" width=\"170\" height=\"180\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"295\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\" font-weight=\"bold\">Laboratory</text><text x=\"295\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">1 atm</text><text x=\"295\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">~100 °C</text><text x=\"295\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">No catalyst</text><text x=\"295\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Batch</text><text x=\"295\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">No recycle</text><text x=\"295\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">mmol scale</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.15.3",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "ts": "2026-11-30T21:58:39.741Z"
  }
 }

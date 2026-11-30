@@ -870,5 +870,476 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-11-28T17:40:31.470Z"
+ },
+ "chem_ocra.8.0": {
+  "summary": "Electrolysis of molten binary ionic compounds using inert electrodes separates the constituent elements by passing a direct current through the liquid salt. Cations migrate to the cathode where they gain electrons (reduction) and anions migrate to the anode where they lose electrons (oxidation). The products depend on the relative reactivity of the ions and the electrode material, and the process is described by half‑equations that must be balanced for charge and mass.",
+  "core": [
+   {
+    "h": "What is electrolysis?",
+    "p": "Electrolysis is the **forced redox reaction** that occurs when an electric current is passed through an electrolyte, causing non‑spontaneous oxidation‑reduction at the electrodes.",
+    "bullets": [
+     "Electrolyte must be able to conduct electricity (contain mobile ions).",
+     "Direct current (DC) is required – alternating current would reverse the reactions each half‑cycle.",
+     "Inert electrodes (e.g. graphite, platinum) do not take part in the reaction; they only provide a surface for electron transfer."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Electrolysis",
+      "p": "The passage of a direct electric current through a molten or aqueous ionic substance to bring about a chemical change."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why use molten salts?",
+    "p": "In the molten state the ionic compound is completely dissociated into its constituent ions, giving a clear pathway for ion migration.",
+    "bullets": [
+     "Solid ionic compounds have ions locked in a lattice – no conduction.",
+     "Heating breaks the lattice, producing a liquid of free cations and anions.",
+     "Molten salts therefore give a **pure** system where only the ions of the compound are present."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "Only molten binary ionic compounds are covered in C3.4a‑b; aqueous solutions are a separate sub‑point."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Molten NaCl in an electrolytic cell with inert graphite electrodes.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#fff\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"#1b2540\">Molten NaCl</text> <line x1=\"100\" y1=\"180\" x2=\"100\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"95,120 105,120 100,110\" fill=\"#1b2540\"/> <text x=\"80\" y=\"190\" fill=\"#1b2540\">Cathode (‑)</text> <line x1=\"300\" y1=\"180\" x2=\"300\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"295,120 305,120 300,110\" fill=\"#1b2540\"/> <text x=\"320\" y=\"190\" fill=\"#1b2540\">Anode (+)</text> <text x=\"200\" y=\"150\" text-anchor=\"middle\" fill=\"#1b2540\">Na⁺   Cl⁻</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Ion movement in the cell",
+    "p": "When the cell is switched on, cations move towards the cathode and anions towards the anode.",
+    "bullets": [
+     "Cations (positive) are attracted to the negative electrode (cathode).",
+     "Anions (negative) are attracted to the positive electrode (anode).",
+     "The movement of ions completes the external circuit."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Remember: **cathode = reduction, anode = oxidation** – this holds for inert electrodes as well as for metal electrodes."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Half‑equations at the cathode",
+    "p": "At the cathode the cation gains electrons (reduction). The exact half‑equation depends on the metal’s reactivity.",
+    "bullets": [
+     "If the metal is **more reactive than hydrogen**, the cation is reduced to the metal: Mⁿ⁺ + n e⁻ → M(s).",
+     "If the metal is **less reactive than hydrogen**, the cation may be reduced to hydrogen gas instead (but this does not occur in molten salts – only in aqueous solutions)."
+    ],
+    "table": {
+     "head": [
+      "Metal",
+      "Reaction at cathode (molten)"
+     ],
+     "rows": [
+      [
+       "Na⁺",
+       "Na⁺ + e⁻ → Na(l)"
+      ],
+      [
+       "Mg²⁺",
+       "Mg²⁺ + 2 e⁻ → Mg(l)"
+      ],
+      [
+       "Al³⁺",
+       "Al³⁺ + 3 e⁻ → Al(l)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Reduction",
+      "p": "Gain of electrons."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Half‑equations at the anode",
+    "p": "At the anode the anion loses electrons (oxidation). For halide ions the product is a halogen gas.",
+    "bullets": [
+     "Cl⁻ → Cl₂(g) + 2 e⁻",
+     "Br⁻ → Br₂(l) + 2 e⁻",
+     "I⁻ → I₂(s) + 2 e⁻",
+     "Oxide ions (O²⁻) would give O₂(g) but are not present in binary halide salts."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Oxidation",
+      "p": "Loss of electrons."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Overall cell reaction",
+    "p": "The overall reaction is obtained by adding the cathode and anode half‑equations and cancelling electrons.",
+    "bullets": [
+     "Example for NaCl:",
+     "Cathode: Na⁺ + e⁻ → Na(l)",
+     "Anode: 2 Cl⁻ → Cl₂(g) + 2 e⁻",
+     "Multiply cathode by 2 to balance electrons:",
+     "2 Na⁺ + 2 e⁻ → 2 Na(l)",
+     "Overall: 2 NaCl(l) → 2 Na(l) + Cl₂(g)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "The number of electrons lost at the anode must equal the number gained at the cathode."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Overall reaction for molten NaCl electrolysis.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#fde68a\" stroke=\"#1b2540\" font-size=\"12\"><text x=\"20\" y=\"30\" fill=\"#1b2540\">2 NaCl(l) → 2 Na(l) + Cl₂(g)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Energy considerations",
+    "p": "Electrolysis requires a minimum voltage (the decomposition potential) equal to the difference between the electrode potentials of the half‑reactions.",
+    "bullets": [
+     "Ecell = Eanode – Ecathode (both expressed as reduction potentials).",
+     "If the applied voltage is lower than the decomposition potential, no reaction occurs.",
+     "In practice an extra “over‑potential” is needed to overcome resistance and gas bubble formation."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not confuse the decomposition potential with the standard electrode potential of a single half‑reaction."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Practical set‑up (OCR practical)",
+    "p": "The OCR specification expects you to know the standard laboratory arrangement for molten salt electrolysis.",
+    "bullets": [
+     "A crucible or ceramic tube holds the molten salt.",
+     "Two inert graphite rods are inserted from opposite sides and connected to the terminals of a DC power supply.",
+     "The apparatus is heated with a Bunsen‑type burner or electric heater to keep the salt molten.",
+     "Collect gases over water (Cl₂) or in an inverted gas jar (if the gas is heavier than air).",
+     "The metal product collects at the cathode and can be drawn off with a metal rod."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Inert electrode",
+      "p": "An electrode that does not react chemically with the electrolyte or the products; typical examples are graphite and platinum."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Typical OCR set‑up for molten NaCl electrolysis.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#bbf7d0\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"80\" y=\"60\" width=\"240\" height=\"120\" fill=\"#fff\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"#1b2540\">Molten NaCl</text> <line x1=\"120\" y1=\"180\" x2=\"120\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"115,130 125,130 120,120\" fill=\"#1b2540\"/> <text x=\"100\" y=\"190\" fill=\"#1b2540\">Cathode</text> <line x1=\"280\" y1=\"180\" x2=\"280\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"275,130 285,130 280,120\" fill=\"#1b2540\"/> <text x=\"300\" y=\"190\" fill=\"#1b2540\">Anode</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Link to reactivity series",
+    "p": "The metal produced at the cathode reflects its position in the reactivity series – only metals **more reactive than hydrogen** can be isolated from molten salts.",
+    "bullets": [
+     "Metals above hydrogen (e.g. Na, Mg, Al, Ca) are obtained as pure elements.",
+     "Metals below hydrogen (e.g. Cu, Ag, Au) are not isolated from molten salts; they would be reduced from aqueous solutions instead."
+    ],
+    "table": {
+     "head": [
+      "Metal",
+      "Position vs H",
+      "Product from molten salt"
+     ],
+     "rows": [
+      [
+       "Na",
+       "Above",
+       "Na(l)"
+      ],
+      [
+       "Mg",
+       "Above",
+       "Mg(l)"
+      ],
+      [
+       "Al",
+       "Above",
+       "Al(l)"
+      ],
+      [
+       "Cu",
+       "Below",
+       "Not obtained – would need aqueous electrolysis"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "The reactivity series explains why only certain metals appear as cathode products in molten‑salt electrolysis."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Safety considerations",
+    "p": "Both the metal and the halogen gas are hazardous; appropriate precautions are required.",
+    "bullets": [
+     "Molten salts are extremely hot – wear heat‑resistant gloves and goggles.",
+     "Chlorine gas is toxic and corrosive – conduct the experiment in a fume hood and use gas‑scrubbing if possible.",
+     "Graphite electrodes can fracture; handle with care to avoid sharp fragments."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Never assume that the metal product is safe to touch; many are highly reactive (e.g. sodium reacts violently with water)."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Electrolysis as a subway system",
+   "p": "Imagine the molten salt as a busy subway station where positively charged passengers (cations) always head for the platform marked ‘‑’ (cathode) and negatively charged passengers (anions) rush to the platform marked ‘+’ (anode). The power supply is the train driver pushing the crowd in one direction. At each platform the passengers ‘exchange tickets’ – cations give up an electron and become neutral passengers (metal atoms), while anions hand over an electron and turn into a pair of halogen ‘bubbles’ that leave the station as gas. The analogy breaks down because real electrons are not people, the ‘exchange’ is a chemical change, and the energy needed to push the crowd (over‑potential) has no exact counterpart in a subway."
+  },
+  "terms": [
+   {
+    "t": "Electrolysis",
+    "d": "The passage of a direct electric current through a molten or aqueous ionic substance to bring about a chemical change."
+   },
+   {
+    "t": "Inert electrode",
+    "d": "An electrode that does not take part in the chemical reaction; typical examples are graphite and platinum."
+   },
+   {
+    "t": "Cathode",
+    "d": "The negative electrode where reduction (gain of electrons) occurs."
+   },
+   {
+    "t": "Anode",
+    "d": "The positive electrode where oxidation (loss of electrons) occurs."
+   },
+   {
+    "t": "Reduction",
+    "d": "Gain of electrons by a species."
+   },
+   {
+    "t": "Oxidation",
+    "d": "Loss of electrons by a species."
+   },
+   {
+    "t": "Molten salt",
+    "d": "An ionic compound heated above its melting point so that it exists as a liquid of free ions."
+   },
+   {
+    "t": "Decomposition potential",
+    "d": "The minimum voltage required to drive the electrolysis of a particular electrolyte."
+   },
+   {
+    "t": "Over‑potential",
+    "d": "Extra voltage beyond the theoretical decomposition potential needed to overcome kinetic barriers."
+   },
+   {
+    "t": "Reactivity series",
+    "d": "A ranking of metals according to their tendency to lose electrons; metals above hydrogen can be isolated from molten salts."
+   },
+   {
+    "t": "Half‑equation",
+    "d": "A balanced equation showing either the oxidation or reduction occurring at one electrode, including electrons."
+   },
+   {
+    "t": "Balancing charge",
+    "d": "Ensuring the total number of electrons lost equals the total number gained in the overall cell reaction."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "The metal produced at the cathode is always the metal of the electrolyte.",
+    "r": "Only metals **more reactive than hydrogen** are produced from molten salts; less reactive metals are not isolated in this process."
+   },
+   {
+    "w": "Chlorine gas is produced at the cathode.",
+    "r": "Chlorine is produced at the **anode** (oxidation of Cl⁻)."
+   },
+   {
+    "w": "Water is required for electrolysis of molten salts.",
+    "r": "Molten salts are water‑free; the electrolyte is the liquid ionic compound itself."
+   },
+   {
+    "w": "The electrode material appears in the overall equation.",
+    "r": "With inert electrodes the electrode material does **not** appear in the overall reaction."
+   },
+   {
+    "w": "The voltage applied equals the standard electrode potential of the metal.",
+    "r": "The required voltage is the **difference** between the anode and cathode potentials plus any over‑potential."
+   },
+   {
+    "w": "All halide ions give liquid halogen at the anode.",
+    "r": "Only chlorine is a gas at room temperature; bromine is a liquid and iodine a solid under standard conditions."
+   },
+   {
+    "w": "Electrolysis can occur with alternating current.",
+    "r": "Electrolysis requires **direct current**; alternating current would reverse the reactions each half‑cycle."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Write the balanced overall equation for the electrolysis of molten calcium bromide (CaBr₂).",
+    "marks": 4,
+    "model": [
+     "Ca²⁺ + 2 e⁻ → Ca(l) (cathode)",
+     "2 Br⁻ → Br₂(l) + 2 e⁻ (anode)",
+     "Multiply cathode by 1 and combine: CaBr₂(l) → Ca(l) + Br₂(l)"
+    ],
+    "tip": "Show both half‑equations, balance electrons, then cancel to give the overall reaction."
+   },
+   {
+    "q": "Explain why graphite is used as the electrode material in the electrolysis of molten sodium chloride.",
+    "marks": 6,
+    "model": [
+     "Graphite is chemically inert – it does not react with Na⁺ or Cl⁻",
+     "It can withstand the high temperature of molten NaCl",
+     "It conducts electricity well, allowing electrons to flow",
+     "Using a reactive metal electrode would introduce side‑reactions and contaminate the products"
+    ],
+    "tip": "Link the definition of inert electrode to the practical requirements of high temperature and purity."
+   },
+   {
+    "q": "A student claims that the overall reaction for molten aluminium oxide electrolysis is Al₂O₃ → Al + O₂. State two reasons why this statement is incorrect.",
+    "marks": 2,
+    "model": [
+     "Aluminium oxide is not a binary ionic compound (it contains O²⁻ and Al³⁺) – the point only covers binary salts",
+     "In practice Al₂O₃ is electrolysed in molten cryolite, not as pure molten Al₂O₃; the products are Al and O₂ only under special conditions."
+    ],
+    "tip": "Remember the specification limits the point to binary ionic compounds; Al₂O₃ is a ternary oxide."
+   },
+   {
+    "q": "Identify the electrode reactions occurring at each electrode when molten potassium iodide is electrolysed.",
+    "marks": 2,
+    "model": [
+     "Cathode: K⁺ + e⁻ → K(l)",
+     "Anode: 2 I⁻ → I₂(s) + 2 e⁻"
+    ],
+    "tip": "Write reduction at cathode, oxidation at anode; include state symbols."
+   },
+   {
+    "q": "Calculate the minimum voltage required to electrolyse molten magnesium chloride (MgCl₂) if the standard reduction potentials are: Mg²⁺ + 2 e⁻ → Mg, E° = –2.37 V; Cl₂ + 2 e⁻ → 2 Cl⁻, E° = +1.36 V. (Ignore over‑potential.)",
+    "marks": 4,
+    "model": [
+     "Ecell = Eanode – Ecathode = (+1.36) – (–2.37) = 3.73 V",
+     "Therefore at least 3.73 V must be applied."
+    ],
+    "tip": "Convert the anode oxidation potential by reversing the sign of the reduction potential, then subtract."
+   },
+   {
+    "q": "Describe one practical method for collecting the chlorine gas produced at the anode during molten NaCl electrolysis.",
+    "marks": 2,
+    "model": [
+     "Pass the gas through a delivery tube into an inverted gas jar over water; chlorine displaces the water and is collected."
+    ],
+    "tip": "Mention that chlorine is denser than air and will collect at the bottom of the inverted jar."
+   },
+   {
+    "q": "State why the metal produced at the cathode of molten NaCl electrolysis is liquid at the operating temperature.",
+    "marks": 1,
+    "model": [
+     "The temperature required to keep NaCl molten (≈801 °C) is above the melting point of sodium (≈98 °C), so sodium is liquid."
+    ],
+    "tip": "Link the operating temperature to the metal’s melting point."
+   },
+   {
+    "q": "What would happen if a copper electrode were used instead of graphite in the electrolysis of molten NaCl? Explain.",
+    "marks": 4,
+    "model": [
+     "Copper would dissolve, forming Cu⁺/Cu²⁺ ions, contaminating the melt",
+     "The copper could be reduced at the cathode, competing with Na⁺",
+     "Overall the products would no longer be pure Na and Cl₂",
+     "Thus inert electrodes are required."
+    ],
+    "tip": "Focus on the reactivity of copper with Na⁺/Cl⁻ and the need for inertness."
+   },
+   {
+    "q": "List three pieces of evidence that a student has successfully carried out the electrolysis of molten KCl.",
+    "marks": 3,
+    "model": [
+     "Observation of a pale‑yellow gas (Cl₂) at the anode",
+     "Collection of metallic potassium (liquid) at the cathode",
+     "A rise in temperature of the apparatus indicating current flow"
+    ],
+    "tip": "Use observable products and physical changes."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Write the balanced overall equation for the electrolysis of molten calcium fluoride (CaF₂).",
+    "steps": [
+     "Cathode (reduction): Ca²⁺ + 2 e⁻ → Ca(l)",
+     "Anode (oxidation): 2 F⁻ → F₂(g) + 2 e⁻",
+     "Combine the half‑equations, electrons cancel: CaF₂(l) → Ca(l) + F₂(g)"
+    ],
+    "ans": "CaF₂(l) → Ca(l) + F₂(g)"
+   },
+   {
+    "q": "Calculate the theoretical mass of sodium produced when 5.0 g of molten NaCl is electrolysed. (Molar mass NaCl = 58.44 g mol⁻¹, Na = 22.99 g mol⁻¹.)",
+    "steps": [
+     "Moles of NaCl = 5.0 g ÷ 58.44 g mol⁻¹ = 0.0856 mol",
+     "From the overall equation 2 NaCl → 2 Na, mole ratio Na : NaCl = 1 : 1",
+     "Moles of Na produced = 0.0856 mol",
+     "Mass of Na = 0.0856 mol × 22.99 g mol⁻¹ = 1.97 g (≈2.0 g)"
+    ],
+    "ans": "≈2.0 g of sodium"
+   },
+   {
+    "q": "A student observes that no chlorine gas is collected during the electrolysis of molten NaCl. Suggest two possible reasons.",
+    "steps": [
+     "The cell voltage may be below the decomposition potential – insufficient to oxidise Cl⁻.",
+     "The apparatus may be leaking, allowing the chlorine to escape before collection."
+    ],
+    "ans": "Insufficient voltage or faulty gas‑collection set‑up."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Molten NaCl in an electrolytic cell with inert graphite electrodes.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#fff\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"#1b2540\">Molten NaCl</text> <line x1=\"100\" y1=\"180\" x2=\"100\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"95,120 105,120 100,110\" fill=\"#1b2540\"/> <text x=\"80\" y=\"190\" fill=\"#1b2540\">Cathode (‑)</text> <line x1=\"300\" y1=\"180\" x2=\"300\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"295,120 305,120 300,110\" fill=\"#1b2540\"/> <text x=\"320\" y=\"190\" fill=\"#1b2540\">Anode (+)</text> <text x=\"200\" y=\"150\" text-anchor=\"middle\" fill=\"#1b2540\">Na⁺   Cl⁻</text></svg>"
+   },
+   {
+    "cap": "Overall reaction for molten NaCl electrolysis.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#fde68a\" stroke=\"#1b2540\" font-size=\"12\"><text x=\"20\" y=\"120\" fill=\"#1b2540\">2 NaCl(l) → 2 Na(l) + Cl₂(g)</text></svg>"
+   },
+   {
+    "cap": "Typical OCR set‑up for molten NaCl electrolysis.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#bbf7d0\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"80\" y=\"60\" width=\"240\" height=\"120\" fill=\"#fff\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"#1b2540\">Molten NaCl</text> <line x1=\"120\" y1=\"180\" x2=\"120\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"115,130 125,130 120,120\" fill=\"#1b2540\"/> <text x=\"100\" y=\"190\" fill=\"#1b2540\">Cathode</text> <line x1=\"280\" y1=\"180\" x2=\"280\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"275,130 285,130 280,120\" fill=\"#1b2540\"/> <text x=\"300\" y=\"190\" fill=\"#1b2540\">Anode</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.8.0",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:48:52.307Z"
  }
 }

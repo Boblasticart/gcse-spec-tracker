@@ -2882,5 +2882,489 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-29T17:35:16.949Z"
+ },
+ "chem_ocra.7.4": {
+  "summary": "Acids can be classified by strength (strong or weak) and by concentration (dilute or concentrated). Strong acids dissociate completely in water, giving a high concentration of H⁺ ions, whereas weak acids only partially dissociate. Dilute solutions contain a low amount of acid per unit volume, while concentrated solutions contain a high amount. Understanding these differences is crucial for predicting pH, reactivity with metals, carbonates and bases, and for safely handling chemicals in the laboratory.",
+  "core": [
+   {
+    "h": "Definitions",
+    "p": "Clear definitions are essential for the exam. Use the exact wording from the OCR specification.",
+    "bullets": [
+     "Strong acid – an acid that **completely ionises** in aqueous solution.",
+     "Weak acid – an acid that **partially ionises** in aqueous solution.",
+     "Concentrated acid – a solution that contains **a large amount of acid per unit volume** (high molarity).",
+     "Dilute acid – a solution that contains **a small amount of acid per unit volume** (low molarity)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Strong acid",
+      "p": "An acid that dissociates 100 % in water to give H⁺ ions."
+     },
+     {
+      "k": "def",
+      "t": "Weak acid",
+      "p": "An acid that dissociates only partially in water, establishing an equilibrium between undissociated acid and H⁺ ions."
+     },
+     {
+      "k": "def",
+      "t": "Concentrated solution",
+      "p": "A solution with a high molarity (e.g., >1 mol dm⁻³ for many acids)."
+     },
+     {
+      "k": "def",
+      "t": "Dilute solution",
+      "p": "A solution with a low molarity (e.g., <0.1 mol dm⁻³ for many acids)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Ionisation of Strong Acids",
+    "p": "Strong acids give a **complete dissociation** equation. This is the basis for calculating pH directly from concentration.",
+    "bullets": [
+     "HCl → H⁺ + Cl⁻",
+     "H₂SO₄ (first proton) → H⁺ + HSO₄⁻ (complete)",
+     "HNO₃ → H⁺ + NO₃⁻",
+     "HBr → H⁺ + Br⁻",
+     "HI → H⁺ + I⁻"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "All strong acids listed in the OCR spec are: HCl, HBr, HI, HNO₃, H₂SO₄ (first proton only)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Complete ionisation of a strong acid in water.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">HCl (aq)</text> <line x1=\"200\" y1=\"60\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\"/> <line x1=\"200\" y1=\"60\" x2=\"250\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"130\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">H⁺</text> <text x=\"260\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">Cl⁻</text> <text x=\"200\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Complete dissociation</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Ionisation of Weak Acids",
+    "p": "Weak acids establish an equilibrium; the acid dissociation constant (Kₐ) quantifies the extent of ionisation.",
+    "bullets": [
+     "General equation: HA ⇌ H⁺ + A⁻",
+     "Acetic acid: CH₃COOH ⇌ H⁺ + CH₃COO⁻ (Kₐ = 1.8 × 10⁻⁵)",
+     "Formic acid: HCOOH ⇌ H⁺ + HCOO⁻ (Kₐ = 1.8 × 10⁻⁴)",
+     "Hydrofluoric acid: HF ⇌ H⁺ + F⁻ (Kₐ = 6.6 × 10⁻⁴)"
+    ],
+    "table": {
+     "head": [
+      "Weak Acid",
+      "Kₐ (at 25 °C)"
+     ],
+     "rows": [
+      [
+       "Acetic acid (CH₃COOH)",
+       "1.8 × 10⁻⁵"
+      ],
+      [
+       "Formic acid (HCOOH)",
+       "1.8 × 10⁻⁴"
+      ],
+      [
+       "Hydrofluoric acid (HF)",
+       "6.6 × 10⁻⁴"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "For a weak acid, [H⁺] = √(Kₐ × c) where c = initial concentration (mol dm⁻³)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Equilibrium representation for a weak acid.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">CH₃COOH (aq)</text> <line x1=\"200\" y1=\"60\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\"/> <line x1=\"200\" y1=\"60\" x2=\"250\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"130\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">H⁺</text> <text x=\"260\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">CH₃COO⁻</text> <text x=\"200\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">⇌ equilibrium</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Concentration and pH Relationship",
+    "p": "pH is calculated from the hydrogen‑ion concentration. The relationship is the same for both strong and weak acids, but the way [H⁺] is obtained differs.",
+    "bullets": [
+     "pH = –log[H⁺]",
+     "For a strong acid, [H⁺] ≈ c (the molarity of the acid).",
+     "For a weak acid, calculate [H⁺] using Kₐ and c (or use ICE tables).",
+     "Dilute solution → higher pH (less acidic).",
+     "Concentrated solution → lower pH (more acidic)."
+    ],
+    "table": {
+     "head": [
+      "Acid type",
+      "How to find [H⁺]"
+     ],
+     "rows": [
+      [
+       "Strong, dilute",
+       "c (mol dm⁻³)"
+      ],
+      [
+       "Strong, concentrated",
+       "c (mol dm⁻³)"
+      ],
+      [
+       "Weak, dilute",
+       "√(Kₐ·c)"
+      ],
+      [
+       "Weak, concentrated",
+       "Solve equilibrium expression"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Remember: pH < 7 = acidic, pH = 7 = neutral, pH > 7 = basic."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "pH scale showing typical pH values for dilute and concentrated acids.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <line x1=\"60\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#1b2540\"/> <text x=\"60\" y=\"200\" font-size=\"11\" fill=\"#1b2540\">pH 0</text> <text x=\"120\" y=\"200\" font-size=\"11\" fill=\"#1b2540\">pH 2</text> <text x=\"180\" y=\"200\" font-size=\"11\" fill=\"#1b2540\">pH 4</text> <text x=\"240\" y=\"200\" font-size=\"11\" fill=\"#1b2540\">pH 6</text> <text x=\"300\" y=\"200\" font-size=\"11\" fill=\"#1b2540\">pH 8</text> <text x=\"200\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Concentrated strong acid ≈ pH 0‑1</text> <text x=\"200\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Dilute weak acid ≈ pH 5‑6</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Practical: Preparing Dilute Acid from Concentrated Acid",
+    "p": "The OCR practical tests the ability to safely dilute a strong acid and to calculate the resulting concentration.",
+    "bullets": [
+     "Always add acid **to** water, never the reverse.",
+     "Use a clean, dry 250 mL beaker, add ~200 mL cold water.",
+     "Measure the required volume of concentrated acid with a pipette.",
+     "Slowly add acid to water while stirring with a glass rod.",
+     "Label the new solution with concentration and hazard symbols."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do NOT add water to concentrated acid – the mixture can boil violently."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Safe dilution set‑up.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"#e9d5ff\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Beaker with water</text> <rect x=\"150\" y=\"120\" width=\"100\" height=\"30\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Acid pipette</text> <line x1=\"200\" y1=\"150\" x2=\"200\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#arrow)\"/> <defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L0,10 L10,5 z\" fill=\"#1b2540\"/></marker></defs></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Effect of Dilution on pH",
+    "p": "Diluting an acid reduces the concentration of H⁺ ions, raising the pH (making the solution less acidic).",
+    "bullets": [
+     "For a strong acid: pH change = –log(c₁) → –log(c₂) after dilution.",
+     "For a weak acid: dilution also reduces the degree of ionisation, but the relationship is not linear.",
+     "Example: 0.1 M HCl (pH 1) diluted to 0.01 M gives pH 2."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "A ten‑fold dilution of a strong acid raises the pH by exactly 1 unit."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Concentrated Strong Acids – Safety and Reactivity",
+    "p": "Concentrated strong acids are highly corrosive and can react violently with metals and organic material.",
+    "bullets": [
+     "Can cause severe burns – wear goggles, gloves, lab coat.",
+     "Release heat on dilution (exothermic).",
+     "React with metals to give hydrogen gas (e.g., Zn + 2 HCl → ZnCl₂ + H₂).",
+     "Can dehydrate carbohydrates (concentrated H₂SO₄)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Never store concentrated acids in glass bottles that are not acid‑resistant."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Weak Acid – Buffer Behaviour (Higher Tier)",
+    "p": "A weak acid together with its conjugate base forms a buffer that resists pH change on small additions of strong acid or base.",
+    "bullets": [
+     "Buffer equation: pH = pKₐ + log([A⁻]/[HA]).",
+     "Dilute weak acid alone has no buffer capacity.",
+     "Concentrated weak acid can be used to prepare a buffer by adding a salt of its conjugate base."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Remember that the Henderson–Hasselbalch equation only applies when [A⁻] and [HA] are both >0.01 M."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Key Differences – Summary Table",
+    "p": "A quick visual comparison to aid recall.",
+    "bullets": [],
+    "table": {
+     "head": [
+      "Property",
+      "Strong Acid",
+      "Weak Acid"
+     ],
+     "rows": [
+      [
+       "Degree of ionisation",
+       "≈100 % (complete)",
+       "Partial (Kₐ < 1)"
+      ],
+      [
+       "pH calculation",
+       "[H⁺] = c",
+       "[H⁺] = √(Kₐ·c) or equilibrium"
+      ],
+      [
+       "Effect of dilution",
+       "pH rises 1 unit per ten‑fold dilution",
+       "pH rises but less predictably"
+      ],
+      [
+       "Reactivity",
+       "Very reactive, strong oxidiser",
+       "Less reactive, may act as weak oxidiser"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Acid Strength as Light Switches",
+   "p": "Think of a strong acid as a light switch that is **always on** – every molecule instantly releases its light (hydrogen ion) when you flip the switch (put it in water). A weak acid is like a dimmer switch; only a fraction of the bulbs turn on, and the brightness (H⁺ concentration) depends on how far you turn the dimmer (the equilibrium constant). The analogy breaks down because, unlike a switch, a weak acid’s ‘dimmer’ can shift when you add more water (dilution) or other ions, changing the equilibrium position."
+  },
+  "terms": [
+   {
+    "t": "Strong acid",
+    "d": "An acid that completely ionises in aqueous solution, giving a high concentration of H⁺ ions."
+   },
+   {
+    "t": "Weak acid",
+    "d": "An acid that only partially ionises in aqueous solution, establishing an equilibrium characterised by a Ka value."
+   },
+   {
+    "t": "Concentrated solution",
+    "d": "A solution that contains a relatively large amount of solute per unit volume, usually expressed as a high molarity."
+   },
+   {
+    "t": "Dilute solution",
+    "d": "A solution that contains a relatively small amount of solute per unit volume, expressed as a low molarity."
+   },
+   {
+    "t": "Ionisation",
+    "d": "The process by which an acid molecule loses a proton to form H⁺ and its conjugate base."
+   },
+   {
+    "t": "Acid dissociation constant (Ka)",
+    "d": "A quantitative measure of the strength of a weak acid; the larger the Ka, the stronger the acid."
+   },
+   {
+    "t": "pH",
+    "d": "A logarithmic measure of the hydrogen‑ion concentration: pH = –log[H⁺]."
+   },
+   {
+    "t": "Exothermic dilution",
+    "d": "The release of heat when a concentrated acid is mixed with water."
+   },
+   {
+    "t": "Buffer",
+    "d": "A solution containing a weak acid and its conjugate base that resists changes in pH."
+   },
+   {
+    "t": "Henderson–Hasselbalch equation",
+    "d": "pH = pKa + log([A⁻]/[HA]), used for buffer calculations."
+   },
+   {
+    "t": "Conjugate base",
+    "d": "The species formed when an acid loses a proton (e.g., Cl⁻ from HCl)."
+   },
+   {
+    "t": "Equilibrium constant expression",
+    "d": "For HA ⇌ H⁺ + A⁻, Ka = [H⁺][A⁻]/[HA]."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "All acids are strong because they contain H⁺",
+    "r": "Only the acids listed in the OCR spec are strong; others are weak and only partially ionise."
+   },
+   {
+    "w": "Dilution does not affect pH of a strong acid",
+    "r": "Diluting a strong acid reduces [H⁺] and raises pH; a ten‑fold dilution raises pH by exactly 1 unit."
+   },
+   {
+    "w": "pH = [H⁺]",
+    "r": "pH is the negative logarithm of [H⁺]; pH = –log[H⁺]."
+   },
+   {
+    "w": "Concentrated acid means high pH",
+    "r": "Concentrated acids have low pH (very acidic)."
+   },
+   {
+    "w": "Weak acids have no H⁺ ions",
+    "r": "Weak acids do produce H⁺ ions, just fewer because ionisation is incomplete."
+   },
+   {
+    "w": "Add water to acid to dilute safely",
+    "r": "Always add acid to water; adding water to acid can cause violent boiling."
+   },
+   {
+    "w": "Ka > 1 means strong acid",
+    "r": "Ka > 1 indicates a relatively strong weak acid; a strong acid is defined by complete ionisation, not Ka value."
+   },
+   {
+    "w": "All strong acids are oxidising agents",
+    "r": "Only some (e.g., H₂SO₄) are strong oxidisers; HCl is not a strong oxidiser."
+   },
+   {
+    "w": "A buffer works with any concentration",
+    "r": "Buffers are effective only when both the weak acid and its conjugate base are present in appreciable (>0.01 M) concentrations."
+   },
+   {
+    "w": "pH of 7 always means neutral solution",
+    "r": "pH 7 is neutral only at 25 °C; temperature changes shift the neutral point."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the difference between a strong acid and a weak acid, giving one example of each.",
+    "marks": 2,
+    "model": [
+     "Strong acid: completely ionises in water (e.g., HCl).",
+     "Weak acid: only partially ionises in water (e.g., CH₃COOH)."
+    ],
+    "tip": "Use the exact OCR wording ‘completely ionises’ and ‘partially ionises’."
+   },
+   {
+    "q": "A 0.10 mol dm⁻³ solution of HCl has a pH of 1.00. What will be the pH after a ten‑fold dilution? Show your calculation.",
+    "marks": 2,
+    "model": [
+     "New concentration = 0.010 mol dm⁻³.",
+     "pH = –log(0.010) = 2.00."
+    ],
+    "tip": "Remember that a ten‑fold dilution of a strong acid raises pH by exactly 1."
+   },
+   {
+    "q": "Calculate the pH of a 0.20 mol dm⁻³ solution of acetic acid (Ka = 1.8 × 10⁻⁵). Show all steps.",
+    "marks": 4,
+    "model": [
+     "Set up ICE table: HA ⇌ H⁺ + A⁻; initial c = 0.20, change = x, equilibrium = 0.20‑x, x, x.",
+     "Ka = x²/(0.20‑x) ≈ x²/0.20 (since x ≪ 0.20).",
+     "x = √(Ka·0.20) = √(1.8×10⁻⁵ × 0.20) = √(3.6×10⁻⁶) = 1.9×10⁻³ mol dm⁻³.",
+     "[H⁺] = 1.9×10⁻³ → pH = –log(1.9×10⁻³) = 2.72."
+    ],
+    "tip": "Assume x is small compared with 0.20 to simplify the calculation."
+   },
+   {
+    "q": "Explain why concentrated sulphuric acid feels hotter when diluted with water.",
+    "marks": 2,
+    "model": [
+     "Dilution of concentrated H₂SO₄ is highly exothermic – heat is released as the acid ionises and hydrates.",
+     "The released heat raises the temperature of the solution, giving the sensation of ‘heat’."
+    ],
+    "tip": "Mention the exothermic nature of the hydration of H₂SO₄."
+   },
+   {
+    "q": "Write the balanced equation for the reaction of zinc metal with dilute hydrochloric acid and state the type of reaction.",
+    "marks": 2,
+    "model": [
+     "Zn + 2 HCl → ZnCl₂ + H₂ (g)",
+     "This is a single‑replacement (metal‑acid) reaction."
+    ],
+    "tip": "Include the state symbols if you wish; the mark scheme accepts them."
+   },
+   {
+    "q": "A student prepares 250 cm³ of 0.5 M H₂SO₄ from concentrated acid (98 % w/w, density 1.84 g cm⁻³). Calculate the volume of concentrated acid required. (Molar mass H₂SO₄ = 98 g mol⁻¹).",
+    "marks": 6,
+    "model": [
+     "Moles required = 0.250 L × 0.5 mol L⁻¹ = 0.125 mol.",
+     "Mass of H₂SO₄ needed = 0.125 mol × 98 g mol⁻¹ = 12.25 g.",
+     "Mass of concentrated acid containing 12.25 g H₂SO₄ = 12.25 g ÷ 0.98 = 12.5 g.",
+     "Volume = mass ÷ density = 12.5 g ÷ 1.84 g cm⁻³ = 6.8 cm³ (≈ 7 cm³).",
+     "Answer: about 7 cm³ of concentrated acid."
+    ],
+    "tip": "Show each conversion step clearly; the mark scheme awards marks for each correct step."
+   },
+   {
+    "q": "State two reasons why a concentrated strong acid must be handled with more precautions than a dilute weak acid.",
+    "marks": 2,
+    "model": [
+     "It is highly corrosive and can cause severe burns.",
+     "Dilution is exothermic – heat can cause splashing or boiling."
+    ],
+    "tip": "Use specific wording: ‘corrosive’, ‘exothermic dilution’."
+   },
+   {
+    "q": "Explain, using the Henderson–Hasselbalch equation, why a solution of acetic acid and sodium acetate resists pH change when a small amount of NaOH is added.",
+    "marks": 4,
+    "model": [
+     "Addition of NaOH converts some HA to A⁻, increasing [A⁻] and decreasing [HA].",
+     "pH = pKa + log([A⁻]/[HA]) – the ratio changes only slightly, so pH changes only a little.",
+     "Thus the mixture acts as a buffer.",
+     "The larger the concentrations of both components, the better the resistance."
+    ],
+    "tip": "State the equation and explain the effect of the ratio."
+   },
+   {
+    "q": "Distinguish between a dilute strong acid and a concentrated weak acid in terms of pH and ion concentration.",
+    "marks": 3,
+    "model": [
+     "Dilute strong acid: lower [H⁺] than a concentrated strong acid, but still fully ionised; pH higher than concentrated strong acid.",
+     "Concentrated weak acid: higher total acid concentration but only partially ionised; [H⁺] may be similar to or lower than the dilute strong acid, giving a pH that can be higher than the dilute strong acid.",
+     "Key point: ionisation degree vs total concentration determines pH."
+    ],
+    "tip": "Compare both ionisation degree and total concentration."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Find the pH of 0.025 M HCl.",
+    "steps": [
+     "Strong acid → [H⁺] = concentration = 0.025 mol dm⁻³.",
+     "pH = –log(0.025) = 1.60."
+    ],
+    "ans": "pH = 1.60"
+   },
+   {
+    "q": "Calculate the pH of 0.050 M formic acid (Ka = 1.8 × 10⁻⁴).",
+    "steps": [
+     "Set up ICE: HA ⇌ H⁺ + A⁻; initial 0.050, change x, equilibrium 0.050‑x, x, x.",
+     "Ka = x²/(0.050‑x) ≈ x²/0.050.",
+     "x = √(Ka·0.050) = √(1.8×10⁻⁴ × 0.050) = √(9.0×10⁻⁶) = 3.0×10⁻³ mol dm⁻³.",
+     "[H⁺] = 3.0×10⁻³ → pH = –log(3.0×10⁻³) = 2.52."
+    ],
+    "ans": "pH ≈ 2.52"
+   }
+  ],
+  "pid": "chem_ocra.7.4",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:47:52.852Z"
  }
 }

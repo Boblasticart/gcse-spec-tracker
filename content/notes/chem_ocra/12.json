@@ -1874,5 +1874,1064 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-29T17:38:28.099Z"
+ },
+ "chem_ocra.12.4": {
+  "summary": "Atom economy is a measure of the proportion of starting materials that end up as useful desired products in a chemical reaction. Achieving a high atom economy is a central goal of green chemistry because it reduces industrial waste, conserves finite raw materials, and lowers production costs. Evaluating an industrial reaction pathway requires balancing atom economy alongside percentage yield, reaction rate, equilibrium position, energy consumption, and environmental impact.",
+  "core": [
+   {
+    "h": "Introduction to Atom Economy and Sustainable Chemistry",
+    "p": "In traditional industrial chemistry, efficiency was measured almost entirely by **percentage yield**, which looks at how close the actual mass of product obtained is to the theoretical maximum. However, percentage yield alone does not account for the amount of unwanted waste produced during the reaction. **Atom economy** was developed as a key concept in **green chemistry** to evaluate how many of the reactant atoms actually end up in the final **desired product** rather than being wasted as undesirable **by-products**.",
+    "bullets": [
+     "**Sustainable development** requires industrial processes that minimise non-renewable resource usage and chemical pollution.",
+     "A reaction can have a **100% percentage yield** but still be highly inefficient and polluting if it has a **low atom economy**.",
+     "High atom economy processes preserve finite raw materials and minimise costly waste treatment.",
+     "Green chemistry aims to design chemical products and processes that reduce or eliminate the use and generation of hazardous substances."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Atom Economy Definition",
+      "p": "Atom economy is the percentage of the total mass of reactants that is converted into the desired useful product."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The Mathematical Formula for Atom Economy",
+    "p": "Atom economy is calculated directly from the balanced chemical equation using the **relative formula masses ($M_r$)** of the substances involved. Because mass is conserved in chemical reactions, the total mass of reactants equals the total mass of products.",
+    "bullets": [
+     "Standard formula: **Atom Economy = ( $M_r$ of desired product / sum of $M_r$ of ALL reactants ) $\\times$ 100**",
+     "Alternative valid formula: **Atom Economy = ( $M_r$ of desired product / sum of $M_r$ of ALL products ) $\\times$ 100**",
+     "Crucial calculation rule: You **must multiply** the $M_r$ of each compound by its **balancing coefficient** (the big number in front of the formula) from the balanced equation.",
+     "Atom economy is expressed as a **percentage (%)** ranging from >0% up to 100%."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Balancing Numbers Count!",
+      "p": "Unlike calculating $M_r$ for simple formula mass, when calculating atom economy you MUST include the stoichiometric numbers in the equation (e.g. for $2H_2O$, mass is $2 \\times 18 = 36$)."
+     },
+     {
+      "k": "warn",
+      "t": "Common Calculation Error",
+      "p": "Never divide by only the waste product mass. The denominator is ALWAYS the combined mass of ALL reactants (or ALL products)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Step-by-Step Guide to Calculating Atom Economy",
+    "p": "To gain full marks in calculation questions, follow a strict step-by-step structure to calculate relative formula masses and final percentages accurately.",
+    "bullets": [
+     "**Step 1:** Write out or identify the balanced chemical equation.",
+     "**Step 2:** Clearly identify which substance is the **desired product**.",
+     "**Step 3:** Calculate the relative formula mass ($M_r$) of the desired product, taking into account its balancing number.",
+     "**Step 4:** Calculate the sum of the $M_r$ values for **all reactants** (or all products combined), including all balancing numbers.",
+     "**Step 5:** Divide the desired product $M_r$ total by the total reactant $M_r$ sum and multiply by 100."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Checking Technique",
+      "p": "Check that the sum of $M_r$ of reactants equals the sum of $M_r$ of products before doing the final division. If they do not match, your stoichiometric math is incorrect."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How Reaction Types Dictate Atom Economy",
+    "p": "The inherent mechanism and stoichiometry of a chemical reaction fundamentally limit its maximum possible atom economy.",
+    "bullets": [
+     "**Addition Reactions:** Two or more molecules combine to form a **single product**. These always have an atom economy of **100%** because no atoms are wasted.",
+     "**Direct Synthesis:** Reactions where elements combine to form a single compound (e.g., $N_2 + 3H_2 \\rightarrow 2NH_3$) also have an atom economy of **100%**.",
+     "**Substitution Reactions:** An atom or group of atoms is replaced by another group, inherently producing at least one unwanted **by-product**, leading to atom economy **< 100%**.",
+     "**Elimination & Thermal Decomposition Reactions:** A large reactant breaks down into smaller parts, producing unwanted secondary products alongside the target product."
+    ],
+    "table": {
+     "head": [
+      "Reaction Type",
+      "Example Equation",
+      "Number of Products",
+      "Atom Economy"
+     ],
+     "rows": [
+      [
+       "Addition",
+       "C2H4 + H2O -> C2H5OH",
+       "1 desired",
+       "100%"
+      ],
+      [
+       "Synthesis",
+       "N2 + 3H2 -> 2NH3",
+       "1 desired",
+       "100%"
+      ],
+      [
+       "Substitution",
+       "CH4 + Cl2 -> CH3Cl + HCl",
+       "1 desired + 1 waste",
+       "58.1%"
+      ],
+      [
+       "Decomposition",
+       "CaCO3 -> CaO + CO2",
+       "1 desired + 1 waste",
+       "56.0% (if CaO desired)"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Figure 1: Comparison of an addition reaction (100% atom economy) with a substitution reaction (low atom economy showing waste atoms).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"360\" height=\"90\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.5\"/><text x=\"30\" y=\"45\" fill=\"#166534\" font-size=\"12\" font-weight=\"bold\">Addition Reaction: 100% Atom Economy</text><text x=\"30\" y=\"68\" fill=\"#1e293b\" font-size=\"11\">Ethene (C2H4) + Steam (H2O) --&gt; Ethanol (C2H5OH)</text><rect x=\"30\" y=\"80\" width=\"340\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"110\" y=\"95\" fill=\"#14532d\" font-size=\"11\" font-weight=\"bold\">ALL REACTANT ATOMS IN DESIRED PRODUCT</text><rect x=\"20\" y=\"130\" width=\"360\" height=\"90\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/><text x=\"30\" y=\"150\" fill=\"#991b1b\" font-size=\"12\" font-weight=\"bold\">Substitution Reaction: Low Atom Economy</text><text x=\"30\" y=\"173\" fill=\"#1e293b\" font-size=\"11\">CH4 + Cl2 --&gt; CH3Cl (Desired) + HCl (By-product Waste)</text><rect x=\"30\" y=\"185\" width=\"200\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"40\" y=\"200\" fill=\"#14532d\" font-size=\"11\" font-weight=\"bold\">Desired Mass (58.1%)</text><rect x=\"235\" y=\"185\" width=\"135\" height=\"22\" rx=\"4\" fill=\"#fecaca\" stroke=\"#ef4444\" stroke-width=\"1\"/><text x=\"245\" y=\"200\" fill=\"#7f1d1d\" font-size=\"11\" font-weight=\"bold\">Waste Mass (41.9%)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Atom Economy vs Percentage Yield: Key Distinctions",
+    "p": "Students frequently confuse atom economy with percentage yield, but they measure fundamentally different aspects of chemical efficiency.",
+    "bullets": [
+     "**Percentage Yield:** Measures practical efficiency and experimental loss. It compares the **actual mass obtained** in an experiment against the **maximum theoretical mass**.",
+     "**Atom Economy:** Measures theoretical efficiency based on the chemical equation. It compares the **mass of desired product** against the **total mass of all products formed**.",
+     "A reaction can have a **100% percentage yield** but a **20% atom economy** if 80% of the theoretical product mass is unwanted waste.",
+     "Conversely, a reaction can have a **100% atom economy** but a **20% percentage yield** if the chemical reaction is incomplete or product is lost during filtration."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Atom Economy",
+      "Percentage Yield"
+     ],
+     "rows": [
+      [
+       "Basis",
+       "Theoretical balanced equation",
+       "Experimental real-world data"
+      ],
+      [
+       "Focus",
+       "How many reactant atoms are in desired product",
+       "How much expected product was successfully collected"
+      ],
+      [
+       "Affected by",
+       "Reaction pathway & stoichiometry",
+       "Incomplete reactions, side reactions, practical losses"
+      ],
+      [
+       "Can it be 100%?",
+       "Yes (if only 1 product is formed)",
+       "Rarely (due to practical losses)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Examiner Warning",
+      "p": "Never use 'yield' and 'atom economy' interchangeably in exam answers. Explain clearly that yield depends on experimental performance, whereas atom economy depends on the stoichiometry of the chemical pathway."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 2: Conceptual difference between Atom Economy (theoretical green/red mass split) and Percentage Yield (experimental loss during production).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><g transform=\"translate(25, 30)\"><rect x=\"0\" y=\"0\" width=\"165\" height=\"180\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><text x=\"10\" y=\"22\" fill=\"#1e40af\" font-size=\"12\" font-weight=\"bold\">ATOM ECONOMY</text><text x=\"10\" y=\"40\" fill=\"#334155\" font-size=\"11\">Theoretical Equation</text><rect x=\"15\" y=\"55\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"22\" y=\"78\" fill=\"#14532d\" font-size=\"11\">Desired Product Mass</text><rect x=\"15\" y=\"105\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#ef4444\" stroke-width=\"1\"/><text x=\"22\" y=\"128\" fill=\"#7f1d1d\" font-size=\"11\">Unwanted By-products</text><text x=\"10\" y=\"165\" fill=\"#1e40af\" font-size=\"11\" font-weight=\"bold\">Fixed by Reaction</text></g><g transform=\"translate(210, 30)\"><rect x=\"0\" y=\"0\" width=\"165\" height=\"180\" rx=\"6\" fill=\"#fefce8\" stroke=\"#fde047\" stroke-width=\"1.5\"/><text x=\"10\" y=\"22\" fill=\"#854d0e\" font-size=\"12\" font-weight=\"bold\">PERCENTAGE YIELD</text><text x=\"10\" y=\"40\" fill=\"#334155\" font-size=\"11\">Practical Experiment</text><rect x=\"15\" y=\"55\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#fed7aa\" stroke=\"#f97316\" stroke-width=\"1\"/><text x=\"22\" y=\"78\" fill=\"#7c2d12\" font-size=\"11\">Actual Mass Isolated</text><rect x=\"15\" y=\"105\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"22\" y=\"128\" fill=\"#334155\" font-size=\"11\">Lost in Process / Incomplete</text><text x=\"10\" y=\"165\" fill=\"#854d0e\" font-size=\"11\" font-weight=\"bold\">Varies by Technique</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Economic Advantages of High Atom Economy",
+    "p": "In industrial chemical manufacturing, maximizing atom economy directly leads to significant financial efficiency.",
+    "bullets": [
+     "**Reduced Raw Material Costs:** Less starting material needs to be bought to produce a given mass of target product.",
+     "**Lower Disposal Expenses:** Generating fewer waste products drastically cuts down on toxic waste treatment and landfill disposal fees.",
+     "**Higher Production Capacity:** Processing less useless bulk material allows industrial reactors to operate at higher throughput for useful product.",
+     "**Regulatory Compliance:** Avoids costly environmental taxes and penalties imposed on waste production."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The Bottom Line",
+      "p": "Waste represents money spent buying atoms that end up being discarded, plus additional money spent disposing of those discarded atoms safely."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Environmental Benefits and Green Chemistry",
+    "p": "High atom economy is a cornerstone of sustainable manufacturing aimed at protecting ecosystems and natural resources.",
+    "bullets": [
+     "**Conservation of Resources:** Uses fewer non-renewable fossil fuels, ores, and minerals.",
+     "**Prevention of Pollution:** Reduces the release of harmful, toxic, or greenhouse-gas by-products into the atmosphere, waterways, and soil.",
+     "**Energy Conservation:** Less energy is consumed isolating, separating, and destroying chemical waste.",
+     "**Greener Products:** Encourages synthetic routes that eliminate hazardous chemicals at the source rather than treating pollution after it is made."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Turning Waste into Wealth: By-Product Utilisation",
+    "p": "A reaction pathway with an inherently low atom economy can become economically and environmentally viable if a useful commercial application is found for the **by-product**.",
+    "bullets": [
+     "If a by-product can be **sold or used in another industrial process**, it ceases to be useless waste.",
+     "**Example - Carbon Dioxide in Fermentation:** $CO_2$ produced during ethanol fermentation can be captured and sold to the carbonated drinks industry or greenhouse agriculture.",
+     "**Example - Calcium Sulfate in Acid Neutralisation:** $CaSO_4$ produced as a by-product is collected and purified to manufacture plasterboard for construction.",
+     "**Example - Hydrogen Gas in Chlor-Alkali Industry:** $H_2$ gas released during chlorine manufacture is collected to produce ammonia or used as fuel in fuel cells."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Industrial Synergies",
+      "p": "Finding a profitable use for a by-product improves the overall economic sustainability of the pathway, effectively offsetting the disadvantage of a lower calculated atom economy."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating Reaction Pathways: Yield and Atom Economy",
+    "p": "Industrial chemists rarely choose a synthetic route based on atom economy alone. They must balance atom economy against **percentage yield**.",
+    "bullets": [
+     "A route with **100% atom economy** may be unsuitable if its actual **percentage yield is extremely low** (e.g., 10%), leading to massive recycling costs.",
+     "A route with **60% atom economy** might be preferred if it achieves a **98% percentage yield** and its by-product can be sold.",
+     "The ideal industrial route combines **both high atom economy AND high percentage yield**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Evaluating Pathways: Reaction Rate, Equilibrium, and Energy",
+    "p": "Kinetic and thermodynamic parameters heavily influence whether a chemical pathway is industrially feasible.",
+    "bullets": [
+     "**Rate of Reaction:** A reaction with 100% atom economy is useless industrially if it takes months to reach completion. High rates require lower catalyst costs or reasonable operational conditions.",
+     "**Position of Equilibrium:** Reversible reactions may have incomplete conversion due to equilibrium position. Conditions (temperature, pressure) must be optimized to shift equilibrium toward products.",
+     "**Energy Consumption:** Pathways requiring extremely high temperatures or pressures incur high fuel bills and high carbon footprints, even if atom economy is high."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Evaluation Questions",
+      "p": "In 6-mark evaluation questions, structure your answer by explicitly evaluating: 1. Atom Economy, 2. Yield, 3. Rate & Energy, 4. Environmental/Safety aspects."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating Pathways: Safety, Toxicity, and Raw Material Sustainability",
+    "p": "The safety of reactants, environmental hazards of waste, and raw material availability are key decision factors.",
+    "bullets": [
+     "**Raw Material Sustainability:** Renewable feedstocks (e.g., glucose from crops) are preferred over non-renewable feedstocks (e.g., crude oil ethene).",
+     "**Toxicity and Safety:** Using toxic catalysts or explosive intermediates increases hazard controls, safety equipment, and insurance costs.",
+     "**Separation Costs:** High energy is required to separate products from complex reaction mixtures, favoring routes with fewer products."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Practical Case Study: Industrial Routes to Ethanol",
+    "p": "Ethanol ($C_2H_5OH$) can be produced by two distinct industrial routes. Comparing these demonstrates how chemists select pathways based on multiple competing criteria.",
+    "bullets": [
+     "**Route 1: Hydration of Ethene** ($C_2H_4 + H_2O \\rightarrow C_2H_5OH$)",
+     "• **Atom Economy:** **100%** (Addition reaction, single product).",
+     "• **Raw Material:** Non-renewable crude oil (ethene).",
+     "• **Conditions & Energy:** High temperature ($300^\\circ C$), high pressure ($60-70\\text{ atm}$), phosphoric acid catalyst. High energy costs.",
+     "• **Rate & Yield:** Fast continuous process, high percentage yield.",
+     "**Route 2: Fermentation of Glucose** ($C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2$)",
+     "• **Atom Economy:** **51.1%** ($CO_2$ is unwanted by-product).",
+     "• **Raw Material:** Renewable plant sugars/crops.",
+     "• **Conditions & Energy:** Low temperature ($30-40^\\circ C$), atmospheric pressure, yeast enzyme. Low energy costs.",
+     "• **Rate & Yield:** Slow batch process, lower concentration ethanol requiring distillation."
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "Hydration of Ethene",
+      "Fermentation of Glucose"
+     ],
+     "rows": [
+      [
+       "Atom Economy",
+       "100%",
+       "51.1%"
+      ],
+      [
+       "Raw Material",
+       "Ethene (Non-renewable oil)",
+       "Glucose (Renewable sugar)"
+      ],
+      [
+       "Energy Need",
+       "High (300°C, 60 atm)",
+       "Low (35°C, 1 atm)"
+      ],
+      [
+       "Reaction Rate",
+       "Very fast",
+       "Slow (days)"
+      ],
+      [
+       "Purity / Yield",
+       "Pure product / High yield",
+       "Dilute solution / Low yield"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Industrial Outcome",
+      "p": "Hydration is chosen for industrial solvent ethanol (fast, pure, 100% atom economy). Fermentation is chosen for alcoholic beverages and bio-ethanol fuel in countries with rich agricultural land."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 3: Decision matrix comparing the two major reaction pathways for producing ethanol.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"170\" height=\"190\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"30\" y=\"45\" fill=\"#1e40af\" font-size=\"12\" font-weight=\"bold\">Hydration Route</text><text x=\"30\" y=\"65\" fill=\"#1e293b\" font-size=\"11\">C2H4 + H2O --&gt; C2H5OH</text><text x=\"30\" y=\"90\" fill=\"#166534\" font-size=\"11\">+ 100% Atom Economy</text><text x=\"30\" y=\"110\" fill=\"#166534\" font-size=\"11\">+ Fast continuous process</text><text x=\"30\" y=\"130\" fill=\"#166534\" font-size=\"11\">+ High purity product</text><text x=\"30\" y=\"150\" fill=\"#991b1b\" font-size=\"11\">- Finite crude oil resource</text><text x=\"30\" y=\"170\" fill=\"#991b1b\" font-size=\"11\">- High energy needed</text><rect x=\"210\" y=\"25\" width=\"170\" height=\"190\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#22c55e\" stroke-width=\"1.5\"/><text x=\"220\" y=\"45\" fill=\"#166534\" font-size=\"12\" font-weight=\"bold\">Fermentation Route</text><text x=\"220\" y=\"65\" fill=\"#1e293b\" font-size=\"11\">C6H12O6 --&gt; 2C2H5OH + 2CO2</text><text x=\"220\" y=\"90\" fill=\"#166534\" font-size=\"11\">+ Renewable feedstock</text><text x=\"220\" y=\"110\" fill=\"#166534\" font-size=\"11\">+ Low energy (35 deg C)</text><text x=\"220\" y=\"130\" fill=\"#991b1b\" font-size=\"11\">- 51.1% Atom Economy</text><text x=\"220\" y=\"150\" fill=\"#991b1b\" font-size=\"11\">- Slow batch process</text><text x=\"220\" y=\"170\" fill=\"#991b1b\" font-size=\"11\">- Needs distillation</text></svg>"
+     }
+    ]
+   }
+  ],
+  "analogy": {
+   "t": "The Bakery Analogy for Atom Economy vs Yield",
+   "p": "Imagine baking a cake where you buy 1 kg of ingredients (flour, eggs, sugar). If your cake recipe produces 600g of edible cake and 400g of unconsumed eggshells and flour dust that must be thrown away, the recipe's ATOM ECONOMY is 60%. If during baking you spill half the mixture on the floor and end up with only 300g of cake instead of the planned 600g, your PERCENTAGE YIELD is 50%. The analogy breaks down because in chemical reactions, atoms are conserved precisely according to nuclear mass rather than messy kitchen spills."
+  },
+  "terms": [
+   {
+    "t": "Atom Economy",
+    "d": "The percentage of the total mass of reactants converted into the desired product in a balanced chemical equation."
+   },
+   {
+    "t": "Percentage Yield",
+    "d": "The percentage ratio of the actual mass of product obtained in an experiment compared to the theoretical maximum mass."
+   },
+   {
+    "t": "Desired Product",
+    "d": "The specific chemical compound that a chemical process is designed to manufacture."
+   },
+   {
+    "t": "By-product",
+    "d": "An unwanted chemical substance formed alongside the desired product during a chemical reaction."
+   },
+   {
+    "t": "Green Chemistry",
+    "d": "The design of chemical products and processes that reduce or eliminate the use and generation of hazardous substances."
+   },
+   {
+    "t": "Addition Reaction",
+    "d": "A reaction in which two or more reactant molecules combine to form a single product molecule, resulting in 100% atom economy."
+   },
+   {
+    "t": "Substitution Reaction",
+    "d": "A reaction in which an atom or group of atoms in a molecule is replaced by another atom or group, creating secondary by-products."
+   },
+   {
+    "t": "Theoretical Yield",
+    "d": "The maximum mass of product that could be formed from a given mass of reactant, calculated from the balanced equation."
+   },
+   {
+    "t": "Relative Formula Mass (Mr)",
+    "d": "The sum of the relative atomic masses of all the atoms present in a chemical formula."
+   },
+   {
+    "t": "Sustainable Development",
+    "d": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs."
+   },
+   {
+    "t": "Feedstock",
+    "d": "A raw material used to supply an industrial chemical process."
+   },
+   {
+    "t": "Batch Process",
+    "d": "A production method where reactants are processed in distinct groups or lots rather than continuously."
+   },
+   {
+    "t": "Continuous Process",
+    "d": "A production method where reactants are constantly fed into the reactor and products are continuously removed."
+   },
+   {
+    "t": "Thermal Decomposition",
+    "d": "A chemical breakdown reaction caused by heating, which often produces gas by-products."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Calculating atom economy using only one molecule of reactant when the balanced equation has a coefficient like 2 or 3.",
+    "r": "Multiply the relative formula mass of every reactant and product by its balancing number in the balanced equation."
+   },
+   {
+    "w": "Confusing atom economy with percentage yield in explanation questions.",
+    "r": "State clearly that atom economy measures wasted mass from reaction stoichiometry, while percentage yield measures practical loss during the experiment."
+   },
+   {
+    "w": "Dividing the desired product mass by the mass of the waste by-product.",
+    "r": "Divide the desired product mass by the TOTAL mass of ALL reactants (or ALL products combined)."
+   },
+   {
+    "w": "Assuming a reaction with 100% atom economy is always chosen industrially.",
+    "r": "Explain that industrial choice depends on multiple factors including yield, rate, energy costs, feedstock sustainability, and equilibrium."
+   },
+   {
+    "w": "Thinking by-products are always worthless waste that must be thrown away.",
+    "r": "Note that by-products can often be sold or used in other industrial processes, improving the overall economic viability of the reaction."
+   },
+   {
+    "w": "Rounding relative atomic masses to integers during intermediate calculation steps.",
+    "r": "Use exact Ar values given in the periodic table (e.g. Cl = 35.5) and only round your final answer."
+   },
+   {
+    "w": "Stating that addition reactions have an atom economy less than 100%.",
+    "r": "Recognize that addition reactions combine all reactants into a single product, giving an atom economy of exactly 100%."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term 'atom economy'.",
+    "marks": 2,
+    "model": [
+     "A measure of the percentage of reactant atoms (1)",
+     "that become part of the desired useful product (1)"
+    ],
+    "tip": "Do not just state 'the efficiency of a reaction'. Specify atoms/mass of reactants converted into the useful/desired product."
+   },
+   {
+    "q": "Ethene reacts with steam to form ethanol according to the equation: C2H4 + H2O -> C2H5OH. State the atom economy of this reaction and explain your answer.",
+    "marks": 2,
+    "model": [
+     "100% (1)",
+     "Because there is only one product formed / it is an addition reaction (1)"
+    ],
+    "tip": "Whenever there is only one product written on the right side of the arrow, the atom economy is automatically 100%."
+   },
+   {
+    "q": "Calculate the atom economy for the production of hydrogen gas in the following reaction: CH4 + H2O -> CO + 3H2. Relative atomic masses: C = 12, H = 1, O = 16.",
+    "marks": 3,
+    "model": [
+     "Mr of desired product (3H2) = 3 x (1 x 2) = 6 (1)",
+     "Sum of Mr of reactants = (12 + 4) + (2 + 16) = 16 + 18 = 34 (1)",
+     "Atom Economy = (6 / 34) x 100 = 17.6% (or 18%) (1)"
+    ],
+    "tip": "Remember to multiply the H2 by its balancing coefficient 3 to get 6!"
+   },
+   {
+    "q": "Explain one economic advantage and one environmental advantage of using a reaction with a high atom economy in industrial manufacturing.",
+    "marks": 2,
+    "model": [
+     "Economic: Uses fewer raw materials / spends less money buying reactants / reduces waste disposal costs (1)",
+     "Environmental: Reduces the amount of chemical waste produced / conserves natural resources (1)"
+    ],
+    "tip": "Make sure to separate economic (money/cost) from environmental (nature/waste/pollution)."
+   },
+   {
+    "q": "Glucose ferments to form ethanol: C6H12O6 -> 2C2H5OH + 2CO2. Calculate the atom economy for producing ethanol. (Ar: C=12, H=1, O=16)",
+    "marks": 3,
+    "model": [
+     "Mr of 2C2H5OH = 2 x [(12x2) + (1x5) + 16 + 1] = 2 x 46 = 92 (1)",
+     "Total Mr of reactants (C6H12O6) = (12x6) + (1x12) + (16x6) = 180 (1)",
+     "Atom Economy = (92 / 180) x 100 = 51.1% (1)"
+    ],
+    "tip": "Show full working step-by-step so you can still earn process marks even if a calculation error occurs."
+   },
+   {
+    "q": "Distinguish between the terms 'percentage yield' and 'atom economy'.",
+    "marks": 2,
+    "model": [
+     "Percentage yield measures the amount of product actually obtained compared to the theoretical maximum possible (1)",
+     "Atom economy measures the proportion of reactant atoms that end up in the desired product based on the equation (1)"
+    ],
+    "tip": "Focus on actual vs theoretical mass for yield, and desired product vs total product mass for atom economy."
+   },
+   {
+    "q": "Explain how finding a commercial use for a waste by-product affects the viability of an industrial pathway.",
+    "marks": 2,
+    "model": [
+     "The by-product can be sold, bringing in extra revenue / offsetting raw material costs (1)",
+     "Waste disposal costs and landfill environmental impacts are reduced (1)"
+    ],
+    "tip": "Keywords to use: commercial value, revenue, reduced waste disposal costs."
+   },
+   {
+    "q": "Titanium is extracted from titanium chloride using magnesium: TiCl4 + 2Mg -> Ti + 2MgCl2. Calculate the atom economy for producing titanium metal. (Ar: Ti=47.9, Cl=35.5, Mg=24.3)",
+    "marks": 3,
+    "model": [
+     "Desired product mass (Ti) = 47.9 (1)",
+     "Total mass of reactants = (47.9 + [4 x 35.5]) + (2 x 24.3) = 189.9 + 48.6 = 238.5 (1)",
+     "Atom Economy = (47.9 / 238.5) x 100 = 20.1% (1)"
+    ],
+    "tip": "Keep atomic mass decimals as given in the Periodic Table for accurate percentages."
+   },
+   {
+    "q": "Ethanol can be produced either by fermentation of sugars or by hydration of ethene. Evaluate both synthetic pathways to decide which is better for industrial production. Include atom economy, raw materials, energy demands, and reaction conditions in your answer.",
+    "marks": 6,
+    "model": [
+     "Level 3 (5-6 marks): Comprehensive evaluation covering both processes in detail across atom economy, raw materials, energy, and conditions, leading to a logical conclusion.",
+     "Hydration has 100% atom economy as it is an addition reaction; Fermentation has ~51% atom economy because CO2 is lost.",
+     "Hydration uses non-renewable crude oil (ethene); Fermentation uses renewable plant carbohydrates/sugar crops.",
+     "Hydration requires high temperatures (300°C) and pressure (60 atm) leading to high energy costs; Fermentation uses low temperature (35°C) and normal pressure.",
+     "Hydration is a fast continuous process producing pure ethanol; Fermentation is a slow batch process producing dilute ethanol requiring distillation.",
+     "Conclusion: Hydration is preferred for industrial chemical purity, but Fermentation is preferred for carbon-neutral fuel production."
+    ],
+    "tip": "Structure 6-mark questions using clear subheadings or bullet points covering both methods, then provide a justified conclusion."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the atom economy for making copper(II) sulfate from copper oxide and sulfuric acid: CuO + H2SO4 -> CuSO4 + H2O. (Ar values: Cu = 63.5, O = 16, H = 1, S = 32.1)",
+    "steps": [
+     "Step 1: Identify the desired product. Here, the desired product is copper sulfate (CuSO4).",
+     "Step 2: Calculate the Mr of CuSO4: 63.5 + 32.1 + (4 x 16) = 159.6",
+     "Step 3: Calculate the Mr of reactants: CuO = 63.5 + 16 = 79.5; H2SO4 = (2 x 1) + 32.1 + (4 x 16) = 98.1. Total Reactant Mr = 79.5 + 98.1 = 177.6",
+     "Step 4: Calculate Atom Economy: (159.6 / 177.6) x 100 = 89.865%"
+    ],
+    "ans": "89.9%"
+   },
+   {
+    "q": "A chemical manufacturer converts methane to methanol via two steps: Step 1 generates synthesis gas (CO + 3H2) with 17.6% atom economy. Step 2 reacts CO + 2H2 -> CH3OH. Calculate the overall atom economy of Step 2 for producing methanol.",
+    "steps": [
+     "Step 1: Identify the balanced equation for Step 2: CO + 2H2 -> CH3OH",
+     "Step 2: Identify desired product: CH3OH (methanol).",
+     "Step 3: Count the number of products formed in the equation. There is only ONE product (CH3OH).",
+     "Step 4: Recognize that a reaction producing only a single product has no unwanted by-products, giving an atom economy of 100%."
+    ],
+    "ans": "100%"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 1: Comparison of an addition reaction (100% atom economy) with a substitution reaction (low atom economy showing waste atoms).",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"360\" height=\"90\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.5\"/><text x=\"30\" y=\"45\" fill=\"#166534\" font-size=\"12\" font-weight=\"bold\">Addition Reaction: 100% Atom Economy</text><text x=\"30\" y=\"68\" fill=\"#1e293b\" font-size=\"11\">Ethene (C2H4) + Steam (H2O) --&gt; Ethanol (C2H5OH)</text><rect x=\"30\" y=\"80\" width=\"340\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"110\" y=\"95\" fill=\"#14532d\" font-size=\"11\" font-weight=\"bold\">ALL REACTANT ATOMS IN DESIRED PRODUCT</text><rect x=\"20\" y=\"130\" width=\"360\" height=\"90\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/><text x=\"30\" y=\"150\" fill=\"#991b1b\" font-size=\"12\" font-weight=\"bold\">Substitution Reaction: Low Atom Economy</text><text x=\"30\" y=\"173\" fill=\"#1e293b\" font-size=\"11\">CH4 + Cl2 --&gt; CH3Cl (Desired) + HCl (By-product Waste)</text><rect x=\"30\" y=\"185\" width=\"200\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"40\" y=\"200\" fill=\"#14532d\" font-size=\"11\" font-weight=\"bold\">Desired Mass (58.1%)</text><rect x=\"235\" y=\"185\" width=\"135\" height=\"22\" rx=\"4\" fill=\"#fecaca\" stroke=\"#ef4444\" stroke-width=\"1\"/><text x=\"245\" y=\"200\" fill=\"#7f1d1d\" font-size=\"11\" font-weight=\"bold\">Waste Mass (41.9%)</text></svg>"
+   },
+   {
+    "cap": "Figure 2: Conceptual difference between Atom Economy (theoretical green/red mass split) and Percentage Yield (experimental loss during production).",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><g transform=\"translate(25, 30)\"><rect x=\"0\" y=\"0\" width=\"165\" height=\"180\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/><text x=\"10\" y=\"22\" fill=\"#1e40af\" font-size=\"12\" font-weight=\"bold\">ATOM ECONOMY</text><text x=\"10\" y=\"40\" fill=\"#334155\" font-size=\"11\">Theoretical Equation</text><rect x=\"15\" y=\"55\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#22c55e\" stroke-width=\"1\"/><text x=\"22\" y=\"78\" fill=\"#14532d\" font-size=\"11\">Desired Product Mass</text><rect x=\"15\" y=\"105\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#ef4444\" stroke-width=\"1\"/><text x=\"22\" y=\"128\" fill=\"#7f1d1d\" font-size=\"11\">Unwanted By-products</text><text x=\"10\" y=\"165\" fill=\"#1e40af\" font-size=\"11\" font-weight=\"bold\">Fixed by Reaction</text></g><g transform=\"translate(210, 30)\"><rect x=\"0\" y=\"0\" width=\"165\" height=\"180\" rx=\"6\" fill=\"#fefce8\" stroke=\"#fde047\" stroke-width=\"1.5\"/><text x=\"10\" y=\"22\" fill=\"#854d0e\" font-size=\"12\" font-weight=\"bold\">PERCENTAGE YIELD</text><text x=\"10\" y=\"40\" fill=\"#334155\" font-size=\"11\">Practical Experiment</text><rect x=\"15\" y=\"55\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#fed7aa\" stroke=\"#f97316\" stroke-width=\"1\"/><text x=\"22\" y=\"78\" fill=\"#7c2d12\" font-size=\"11\">Actual Mass Isolated</text><rect x=\"15\" y=\"105\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"22\" y=\"128\" fill=\"#334155\" font-size=\"11\">Lost in Process / Incomplete</text><text x=\"10\" y=\"165\" fill=\"#854d0e\" font-size=\"11\" font-weight=\"bold\">Varies by Technique</text></g></svg>"
+   },
+   {
+    "cap": "Figure 3: Decision matrix comparing the two major reaction pathways for producing ethanol.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"170\" height=\"190\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"30\" y=\"45\" fill=\"#1e40af\" font-size=\"12\" font-weight=\"bold\">Hydration Route</text><text x=\"30\" y=\"65\" fill=\"#1e293b\" font-size=\"11\">C2H4 + H2O --&gt; C2H5OH</text><text x=\"30\" y=\"90\" fill=\"#166534\" font-size=\"11\">+ 100% Atom Economy</text><text x=\"30\" y=\"110\" fill=\"#166534\" font-size=\"11\">+ Fast continuous process</text><text x=\"30\" y=\"130\" fill=\"#166534\" font-size=\"11\">+ High purity product</text><text x=\"30\" y=\"150\" fill=\"#991b1b\" font-size=\"11\">- Finite crude oil resource</text><text x=\"30\" y=\"170\" fill=\"#991b1b\" font-size=\"11\">- High energy needed</text><rect x=\"210\" y=\"25\" width=\"170\" height=\"190\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#22c55e\" stroke-width=\"1.5\"/><text x=\"220\" y=\"45\" fill=\"#166534\" font-size=\"12\" font-weight=\"bold\">Fermentation Route</text><text x=\"220\" y=\"65\" fill=\"#1e293b\" font-size=\"11\">C6H12O6 --&gt; 2C2H5OH + 2CO2</text><text x=\"220\" y=\"90\" fill=\"#166534\" font-size=\"11\">+ Renewable feedstock</text><text x=\"220\" y=\"110\" fill=\"#166534\" font-size=\"11\">+ Low energy (35 deg C)</text><text x=\"220\" y=\"130\" fill=\"#991b1b\" font-size=\"11\">- 51.1% Atom Economy</text><text x=\"220\" y=\"150\" fill=\"#991b1b\" font-size=\"11\">- Slow batch process</text><text x=\"220\" y=\"170\" fill=\"#991b1b\" font-size=\"11\">- Needs distillation</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.12.4",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-11-30T21:54:21.801Z"
+ },
+ "chem_ocra.12.5": {
+  "summary": "Choosing a reaction pathway involves selecting the most efficient, safe and environmentally friendly route to produce a desired product. You must compare alternative routes using criteria such as yield, atom economy, cost, energy requirements and hazards, then justify the optimal choice with quantitative data where possible. This decision‑making skill is essential for designing industrial processes and for answering OCR exam questions that test your ability to evaluate and select the best synthetic route.",
+  "core": [
+   {
+    "h": "What is a reaction pathway?",
+    "p": "A reaction pathway (or synthetic route) is the series of individual chemical reactions that convert starting materials into a target product.",
+    "bullets": [
+     "Each step has its own reagents, conditions, yields and by‑products.",
+     "The overall pathway is judged by the combined effect of all steps.",
+     "In OCR terminology the term *reaction pathway* is used interchangeably with *synthetic route*."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Reaction pathway",
+      "p": "A sequence of chemical reactions that transforms reactants into a desired product, including all intermediate steps, reagents, conditions and yields."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why must we choose a pathway?",
+    "p": "Choosing the most appropriate pathway ensures the process is economically viable, environmentally sustainable and safe for operators.",
+    "bullets": [
+     "Higher overall yield → lower raw‑material cost.",
+     "Better atom economy → less waste.",
+     "Fewer hazardous reagents → safer laboratory/plant.",
+     "Lower energy input → cheaper operation and reduced CO₂ emissions."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "The pathway with the highest **overall percentage yield** and **best atom economy** is usually preferred, unless safety or cost overrides."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Calculating overall percentage yield",
+    "p": "Overall yield is the product of the percentage yields of each step expressed as a decimal.",
+    "bullets": [
+     "Step 1 yield = 80 % → 0.80",
+     "Step 2 yield = 75 % → 0.75",
+     "Overall yield = 0.80 × 0.75 = 0.60 → 60 %."
+    ],
+    "table": {
+     "head": [
+      "Step",
+      "Yield (%)",
+      "Decimal"
+     ],
+     "rows": [
+      [
+       "1",
+       "80",
+       "0.80"
+      ],
+      [
+       "2",
+       "75",
+       "0.75"
+      ],
+      [
+       "Overall",
+       "60",
+       "0.60"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Never convert the final percentage back to a decimal before multiplying – keep each step as a decimal, then convert the final product back to a percentage."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Atom economy – definition and calculation",
+    "p": "Atom economy measures how much of the reactant atoms are incorporated into the desired product.",
+    "bullets": [
+     "Formula: \\(AE = \\frac{M_{desired\\ product}}{\\sum M_{all\\ reactants}} \\times 100\\)",
+     "Only the stoichiometric masses of reactants are used – catalysts are ignored.",
+     "Higher AE means less waste."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Atom economy",
+      "p": "The percentage of the total mass of reactants that ends up in the desired product, calculated using stoichiometric masses only."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing two pathways – a worked example",
+    "p": "Consider the synthesis of ethyl acetate from ethanol.",
+    "bullets": [
+     "Pathway A: Ethanol + Acetic acid → Ethyl acetate + Water (1 step, 85 % yield).",
+     "Pathway B: Ethanol → Acetaldehyde → Acetic acid → Ethyl acetate (3 steps, yields 90 %, 80 %, 75 %)."
+    ],
+    "table": {
+     "head": [
+      "Pathway",
+      "Overall % yield",
+      "Atom economy (%)",
+      "Key hazards"
+     ],
+     "rows": [
+      [
+       "A",
+       "85",
+       "84",
+       "Corrosive acid"
+      ],
+      [
+       "B",
+       "54",
+       "78",
+       "Multiple steps, more waste"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not forget to include *all* reagents in the atom‑economy denominator, even solvents if they act as reactants."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Energy and temperature considerations",
+    "p": "Reactions that require extreme temperatures or pressures increase operational cost and risk.",
+    "bullets": [
+     "Exothermic steps may need cooling to control rate.",
+     "Endothermic steps may need heating – assess energy input versus yield gain.",
+     "Catalysts can lower activation energy, reducing temperature requirements."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "A pathway that uses a catalyst to achieve a comparable yield at a lower temperature is usually preferred."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Safety and environmental impact",
+    "p": "The OCR specification expects you to comment on hazards and waste.",
+    "bullets": [
+     "Identify toxic, flammable or corrosive reagents.",
+     "Consider the volume and nature of by‑products (e.g., H₂SO₄ waste).",
+     "Mention waste‑treatment options or greener alternatives."
+    ],
+    "table": {
+     "head": [
+      "Reagent",
+      "Hazard",
+      "Green alternative"
+     ],
+     "rows": [
+      [
+       "H₂SO₄",
+       "Corrosive, generates waste",
+       "Use solid acid catalyst"
+      ],
+      [
+       "CH₃I",
+       "Toxic, volatile",
+       "Use dimethyl carbonate"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "In exam answers, a short sentence such as *‘Pathway A is safer because it avoids the use of toxic methyl iodide’* gains marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Cost of reagents and equipment",
+    "p": "Economic viability is judged by the price of raw materials, catalysts and any specialised apparatus.",
+    "bullets": [
+     "Bulk chemicals (e.g., NaOH) are cheaper than specialty reagents (e.g., pyridine).",
+     "Recycling of catalysts can offset high initial cost.",
+     "Special equipment (e.g., high‑pressure reactors) adds capital expense."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cost‑effectiveness",
+      "p": "A pathway that gives a high overall yield using inexpensive, readily available reagents and simple apparatus."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Decision‑making flow‑chart",
+    "p": "A systematic approach helps examiners see your reasoning.",
+    "bullets": [
+     "1. List all possible pathways.",
+     "2. Calculate overall yield and atom economy for each.",
+     "3. Assess safety, waste and cost.",
+     "4. Rank pathways and justify the choice."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "Mark schemes award points for *clear justification* using at least two quantitative criteria."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Flow‑chart for selecting the optimum reaction pathway.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"120\" height=\"40\" fill=\"#fde68a\"/><text x=\"20\" y=\"30\">List pathways</text><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"70\"/><rect x=\"10\" y=\"70\" width=\"120\" height=\"40\" fill=\"#bbf7d0\"/><text x=\"20\" y=\"90\">Calc yields &amp; AE</text><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"130\"/><rect x=\"10\" y=\"130\" width=\"120\" height=\"40\" fill=\"#fecaca\"/><text x=\"20\" y=\"150\">Assess safety &amp; cost</text><line x1=\"70\" y1=\"170\" x2=\"70\" y2=\"190\"/><rect x=\"10\" y=\"190\" width=\"120\" height=\"40\" fill=\"#e9d5ff\"/><text x=\"20\" y=\"210\">Rank &amp; justify</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Example exam answer structure (4‑mark)",
+    "p": "A concise, mark‑maximising answer follows a clear order.",
+    "bullets": [
+     "State the two pathways being compared.",
+     "Give the overall % yields (show calculation).",
+     "Give the atom economies (show formula).",
+     "State which pathway is preferred and why (e.g., higher yield + better AE + safer)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Use the exact phrase *‘overall percentage yield’* and *‘atom economy’* – the mark scheme looks for these keywords."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Common pitfalls to avoid",
+    "p": "Examiners deduct marks for specific errors.",
+    "bullets": [
+     "Confusing *theoretical yield* with *overall percentage yield*.",
+     "Omitting the mass of a catalyst in the atom‑economy denominator (catalysts are excluded).",
+     "Only mentioning one criterion (e.g., yield) when the question asks for *both* yield and safety.",
+     "Leaving calculations unfinished or not showing working."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Never write ‘high yield = good’ without giving the numeric value."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Choosing a reaction pathway is like planning a road trip.",
+   "p": "Each possible route (pathway) has a different distance (overall yield), fuel efficiency (atom economy), tolls (cost of reagents) and road conditions (safety). You pick the route that gets you to the destination fastest, cheapest and safest. The analogy breaks down when you consider that, unlike a road trip, chemical routes can produce waste that must be disposed of, which has no direct parallel in driving."
+  },
+  "terms": [
+   {
+    "t": "Reaction pathway",
+    "d": "A series of individual reactions that convert reactants into a desired product, including all reagents, conditions and yields."
+   },
+   {
+    "t": "Overall percentage yield",
+    "d": "The product of the percentage yields of each step expressed as a percentage of the theoretical maximum."
+   },
+   {
+    "t": "Atom economy",
+    "d": "The proportion of the total mass of reactants that ends up in the desired product, calculated using stoichiometric masses only."
+   },
+   {
+    "t": "Theoretical yield",
+    "d": "The maximum amount of product that could be formed from the given quantities of reactants, assuming 100 % conversion."
+   },
+   {
+    "t": "Catalyst",
+    "d": "A substance that increases the rate of a reaction without being consumed, thereby often lowering temperature or pressure requirements."
+   },
+   {
+    "t": "Hazard rating",
+    "d": "A classification (e.g., corrosive, toxic, flammable) used to assess the safety of reagents and by‑products."
+   },
+   {
+    "t": "Cost‑effectiveness",
+    "d": "A measure of how economically a pathway produces the desired product, considering raw‑material cost, yield and equipment expense."
+   },
+   {
+    "t": "Yield loss",
+    "d": "The difference between theoretical yield and actual yield, expressed as a percentage."
+   },
+   {
+    "t": "Stoichiometric mass",
+    "d": "The mass of a reactant calculated from its mole ratio in the balanced equation."
+   },
+   {
+    "t": "By‑product",
+    "d": "Any substance formed in a reaction that is not the desired product."
+   },
+   {
+    "t": "Green chemistry principle – atom economy",
+    "d": "Design chemical syntheses to maximise incorporation of all materials used into the final product."
+   },
+   {
+    "t": "Energy efficiency",
+    "d": "The ratio of useful product formed to the energy input required for the reaction."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Overall yield is the average of the step yields.",
+    "r": "Overall yield is the product of the step yields (as decimals), not the arithmetic mean."
+   },
+   {
+    "w": "Catalysts are included in the atom‑economy calculation.",
+    "r": "Catalysts are excluded from the atom‑economy denominator because they are not consumed."
+   },
+   {
+    "w": "Only the final step’s yield matters for choosing a pathway.",
+    "r": "All step yields affect the overall percentage yield; a low‑yield early step can dominate the overall result."
+   },
+   {
+    "w": "Higher theoretical yield always means a better pathway.",
+    "r": "Practical considerations such as safety, cost and atom economy may outweigh a higher theoretical yield."
+   },
+   {
+    "w": "Safety is not assessed in the OCR exam for this point.",
+    "r": "The specification explicitly asks you to comment on hazards and waste when choosing a pathway."
+   },
+   {
+    "w": "You can ignore the mass of solvents when calculating atom economy.",
+    "r": "Only solvents that act as reactants are ignored; if a solvent participates (e.g., as a reagent), its mass must be included."
+   },
+   {
+    "w": "If two pathways have the same overall yield, the one with more steps is automatically worse.",
+    "r": "More steps can be acceptable if they give a higher atom economy, lower cost or safer reagents; the decision is multi‑factorial."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Two routes are proposed for the synthesis of compound X. Route 1: A + B → X (85 % yield, AE = 82 %). Route 2: A → C (90 % yield) then C + B → X (80 % yield, AE = 78 %). Calculate the overall percentage yield for each route and state which route is preferred, giving two reasons.",
+    "marks": 4,
+    "model": [
+     "Overall yield Route 1 = 85 % (single step).",
+     "Overall yield Route 2 = 0.90 × 0.80 = 0.72 → 72 %.",
+     "Route 1 gives a higher overall yield (85 % > 72 %).",
+     "Route 1 also has a higher atom economy (82 % > 78 %)."
+    ],
+    "tip": "Show the decimal multiplication for Route 2 and explicitly write the percentages."
+   },
+   {
+    "q": "Explain why a pathway that uses a solid acid catalyst is generally preferred to one that uses concentrated H₂SO₄, even if the yields are similar.",
+    "marks": 2,
+    "model": [
+     "The solid acid catalyst can be recovered and reused, reducing waste and cost.",
+     "Concentrated H₂SO₄ is highly corrosive, posing greater safety and environmental hazards."
+    ],
+    "tip": "Mention both waste reduction (atom economy) and safety."
+   },
+   {
+    "q": "A student proposes the following synthetic route: 2 Na + Cl₂ → 2 NaCl (100 % yield). Calculate the atom economy and comment on its suitability as a commercial process.",
+    "marks": 4,
+    "model": [
+     "Molar masses: Na = 23 g mol⁻¹, Cl₂ = 71 g mol⁻¹, NaCl = 58.5 g mol⁻¹.",
+     "Total mass of reactants = 2 × 23 + 71 = 117 g.",
+     "Mass of desired product (2 NaCl) = 2 × 58.5 = 117 g.",
+     "AE = (117/117) × 100 = 100 %.",
+     "Very high atom economy, but the reaction is highly exothermic and requires careful temperature control, making industrial scale‑up hazardous."
+    ],
+    "tip": "Include the calculation steps; the comment should address safety despite perfect atom economy."
+   },
+   {
+    "q": "List three factors, other than yield, that you should consider when choosing a reaction pathway.",
+    "marks": 3,
+    "model": [
+     "Atom economy.",
+     "Safety/hazards of reagents and by‑products.",
+     "Cost of raw materials and equipment."
+    ],
+    "tip": "Use bullet‑point style; each point earns one mark."
+   },
+   {
+    "q": "A synthesis involves three steps with yields of 95 %, 80 % and 70 %. The overall percentage yield is:",
+    "marks": 1,
+    "model": [
+     "Overall yield = 0.95 × 0.80 × 0.70 = 0.532 → 53.2 %."
+    ],
+    "tip": "Convert each % to a decimal before multiplying."
+   },
+   {
+    "q": "Why might a chemist choose a lower‑yielding pathway that uses water as the only by‑product over a higher‑yielding pathway that generates hazardous waste?",
+    "marks": 2,
+    "model": [
+     "The greener pathway has a higher atom economy and produces less hazardous waste, aligning with green‑chemistry principles.",
+     "Reduced waste disposal costs and lower health‑safety risks make it more sustainable."
+    ],
+    "tip": "Link atom economy and safety directly to the decision."
+   },
+   {
+    "q": "Given the following data, calculate the atom economy for the reaction: C₂H₄ + H₂O → C₂H₅OH (85 % yield). Molar masses: C₂H₄ = 28 g mol⁻¹, H₂O = 18 g mol⁻¹, C₂H₅OH = 46 g mol⁻¹.",
+    "marks": 3,
+    "model": [
+     "Total mass of reactants = 28 + 18 = 46 g.",
+     "Mass of desired product = 46 g.",
+     "AE = (46/46) × 100 = 100 %."
+    ],
+    "tip": "Even though the yield is 85 %, atom economy is based only on stoichiometry."
+   },
+   {
+    "q": "State one advantage of using a catalyst in a synthetic pathway.",
+    "marks": 1,
+    "model": [
+     "A catalyst lowers the activation energy, allowing the reaction to proceed at a lower temperature."
+    ],
+    "tip": "Keep the answer concise; the keyword *catalyst* must appear."
+   },
+   {
+    "q": "A route to product Y requires heating to 250 °C, whereas an alternative route works at 80 °C using a catalyst. Discuss which route is preferable, citing at least two reasons.",
+    "marks": 6,
+    "model": [
+     "Lower temperature reduces energy cost (economic advantage).",
+     "Lower temperature improves safety (less risk of thermal runaway).",
+     "Use of a catalyst may increase overall yield.",
+     "The high‑temperature route may require specialised equipment, increasing capital cost.",
+     "Overall, the lower‑temperature catalytic route is preferable for cost, safety and equipment reasons."
+    ],
+    "tip": "Structure the answer: first mention energy, then safety, then equipment/cost."
+   },
+   {
+    "q": "Define *overall percentage yield* in one sentence.",
+    "marks": 1,
+    "model": [
+     "Overall percentage yield is the actual mass of product obtained from a multi‑step synthesis expressed as a percentage of the theoretical maximum mass."
+    ],
+    "tip": "Include the words *overall* and *percentage yield*."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the overall percentage yield for the following two‑step synthesis: Step 1 – 80 % yield, Step 2 – 75 % yield.",
+    "steps": [
+     "Convert each percentage to a decimal: 80 % → 0.80, 75 % → 0.75.",
+     "Multiply the decimals: 0.80 × 0.75 = 0.60.",
+     "Convert back to a percentage: 0.60 × 100 = 60 %."
+    ],
+    "ans": "60 % overall percentage yield"
+   },
+   {
+    "q": "Determine the atom economy for the reaction: 2 CH₃Cl + 2 Na → C₂H₆ + 2 NaCl.",
+    "steps": [
+     "Molar masses: CH₃Cl = 50.5 g mol⁻¹, Na = 23 g mol⁻¹, C₂H₆ = 30 g mol⁻¹, NaCl = 58.5 g mol⁻¹.",
+     "Total mass of reactants = 2 × 50.5 + 2 × 23 = 147 g.",
+     "Mass of desired product (C₂H₆) = 30 g.",
+     "AE = (30 / 147) × 100 ≈ 20.4 %."
+    ],
+    "ans": "≈ 20 % atom economy"
+   },
+   {
+    "q": "Two synthetic routes to compound Z are given. Route A: overall yield 68 %, atom economy 85 %. Route B: overall yield 72 %, atom economy 70 %. Which route should be chosen and why?",
+    "steps": [
+     "Compare overall yields: Route B (72 %) > Route A (68 %).",
+     "Compare atom economies: Route A (85 %) > Route B (70 %).",
+     "Weigh the importance of each factor – typically a higher yield is preferred, but a much lower atom economy indicates more waste.",
+     "If waste reduction is a priority (green chemistry), Route A may be chosen despite the slightly lower yield.",
+     "State the decision with justification."
+    ],
+    "ans": "Choice depends on priority – for maximum product choose Route B; for greener process choose Route A."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Flow‑chart for selecting the optimum reaction pathway.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"120\" height=\"40\" fill=\"#fde68a\"/><text x=\"20\" y=\"30\">List pathways</text><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"70\"/><rect x=\"10\" y=\"70\" width=\"120\" height=\"40\" fill=\"#bbf7d0\"/><text x=\"20\" y=\"90\">Calc yields &amp; AE</text><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"130\"/><rect x=\"10\" y=\"130\" width=\"120\" height=\"40\" fill=\"#fecaca\"/><text x=\"20\" y=\"150\">Assess safety &amp; cost</text><line x1=\"70\" y1=\"170\" x2=\"70\" y2=\"190\"/><rect x=\"10\" y=\"190\" width=\"120\" height=\"40\" fill=\"#e9d5ff\"/><text x=\"20\" y=\"210\">Rank &amp; justify</text></svg>"
+   },
+   {
+    "cap": "Comparison of two synthetic routes for ethyl acetate.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"150\" height=\"80\" fill=\"#fde68a\"/><text x=\"30\" y=\"45\">Pathway A</text><text x=\"30\" y=\"60\">85 % yield</text><text x=\"30\" y=\"75\">AE = 84 %</text><rect x=\"230\" y=\"20\" width=\"150\" height=\"80\" fill=\"#bbf7d0\"/><text x=\"240\" y=\"45\">Pathway B</text><text x=\"240\" y=\"60\">54 % yield</text><text x=\"240\" y=\"75\">AE = 78 %</text><line x1=\"170\" y1=\"60\" x2=\"230\" y2=\"60\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 z\" fill=\"#1b2540\"/></marker></defs></svg>"
+   },
+   {
+    "cap": "Energy and temperature considerations in a catalytic vs non‑catalytic route.",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"30\" y=\"30\" width=\"150\" height=\"60\" fill=\"#fecaca\"/><text x=\"40\" y=\"55\">No catalyst</text><text x=\"40\" y=\"70\">250 °C</text><rect x=\"220\" y=\"30\" width=\"150\" height=\"60\" fill=\"#e9d5ff\"/><text x=\"230\" y=\"55\">Catalyst used</text><text x=\"230\" y=\"70\">80 °C</text><line x1=\"180\" y1=\"60\" x2=\"220\" y2=\"60\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 z\" fill=\"#1b2540\"/></marker></defs></svg>"
+   }
+  ],
+  "pid": "chem_ocra.12.5",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:56:52.661Z"
  }
 }
