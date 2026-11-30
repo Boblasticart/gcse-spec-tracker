@@ -5388,5 +5388,462 @@
   "src": "pre",
   "by": "groq/openai/gpt-oss-120b",
   "ts": "2026-11-29T17:16:51.689Z"
+ },
+ "bio_ocrb.2.9": {
+  "summary": "Trophic levels show how energy and biomass flow through an ecosystem, with each level containing organisms that feed on the level below. Pyramids of biomass illustrate the decreasing amount of living material at higher levels, while the efficiency of biomass transfer (usually about 10 %) explains why only a small fraction of energy is passed on, limiting the number of trophic levels. Understanding these concepts helps explain ecosystem productivity, the impact of human activity and why top predators are few.",
+  "core": [
+   {
+    "h": "What is a trophic level?",
+    "p": "A trophic level is a step in the food chain that groups organisms with the same feeding position. The level is defined by the source of energy and nutrients they obtain.",
+    "bullets": [
+     "Primary producers – autotrophs that make their own food (e.g., plants, algae).",
+     "Primary consumers – herbivores that eat producers.",
+     "Secondary consumers – carnivores that eat primary consumers.",
+     "Tertiary (and quaternary) consumers – top‑level predators that eat other carnivores."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Trophic level",
+      "p": "A group of organisms that occupy the same position in a food chain, obtaining energy from the same source."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Simple food chain showing four trophic levels.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"grad1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" style=\"stop-color:#dbeafe;stop-opacity:1\"/><stop offset=\"100%\" style=\"stop-color:#bbf7d0;stop-opacity:1\"/></linearGradient></defs><rect x=\"20\" y=\"30\" width=\"360\" height=\"180\" fill=\"url(#grad1)\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Primary producers</text> <text x=\"200\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Primary consumers</text> <text x=\"200\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Secondary consumers</text> <text x=\"200\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Tertiary consumers</text> <line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"80\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/> <line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/> <line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"160\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/> <defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L0,10 L10,5 Z\" fill=\"#1b2540\"/></marker></defs></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Pyramid of biomass – definition and shape",
+    "p": "A pyramid of biomass shows the total mass of living material (dry weight) at each trophic level in an ecosystem.",
+    "bullets": [
+     "Usually upright because each level contains less living material than the one below.",
+     "In aquatic ecosystems the pyramid can be inverted – phytoplankton reproduce rapidly, so their standing biomass is low despite high productivity."
+    ],
+    "table": {
+     "head": [
+      "Trophic level",
+      "Typical biomass (g m⁻²)"
+     ],
+     "rows": [
+      [
+       "Producers",
+       "1000–5000"
+      ],
+      [
+       "Primary consumers",
+       "100–500"
+      ],
+      [
+       "Secondary consumers",
+       "10–50"
+      ],
+      [
+       "Tertiary consumers",
+       "1–10"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why biomass pyramids are usually upright",
+      "p": "Because energy is lost as heat at each transfer, so less material can be supported at higher levels."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Typical upright pyramid of biomass for a terrestrial ecosystem.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"30\" width=\"100\" height=\"180\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Producers</text> <rect x=\"165\" y=\"80\" width=\"70\" height=\"130\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"200\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Primary consumers</text> <rect x=\"180\" y=\"130\" width=\"40\" height=\"80\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"200\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Secondary consumers</text> <rect x=\"190\" y=\"190\" width=\"20\" height=\"20\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"200\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Tertiary consumers</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Efficiency of biomass transfer (Ecological efficiency)",
+    "p": "Ecological efficiency is the proportion of biomass (or energy) transferred from one trophic level to the next.",
+    "bullets": [
+     "Calculated as (Biomass of consumer ÷ Biomass of its food) × 100.",
+     "Typical value is about 10 % (the 10 % rule).",
+     "The remaining 90 % is lost as heat, used for metabolism, excreted as waste, or not assimilated."
+    ],
+    "table": {
+     "head": [
+      "Transfer",
+      "Biomass in",
+      "Biomass out",
+      "Efficiency"
+     ],
+     "rows": [
+      [
+       "Producers → Primary consumers",
+       "1000 g",
+       "100 g",
+       "10 %"
+      ],
+      [
+       "Primary → Secondary",
+       "100 g",
+       "10 g",
+       "10 %"
+      ],
+      [
+       "Secondary → Tertiary",
+       "10 g",
+       "1 g",
+       "10 %"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Ecological efficiency",
+      "p": "The percentage of energy or biomass that is transferred from one trophic level to the next."
+     },
+     {
+      "k": "tip",
+      "t": "",
+      "p": "When asked to calculate efficiency, always use dry weight biomass to avoid water‑weight distortion."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Energy flow diagram showing 10 % transfer efficiency.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"50\" y=\"30\" width=\"300\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">1000 kJ (Producers)</text> <line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"80\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/> <rect x=\"150\" y=\"80\" width=\"100\" height=\"30\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">100 kJ (Primary consumers)</text> <line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/> <rect x=\"175\" y=\"130\" width=\"50\" height=\"30\" fill=\"#fecaca\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">10 kJ (Secondary consumers)</text> <defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L0,10 L10,5 Z\" fill=\"#1b2540\"/></marker></defs></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why efficiency is low – the 90 % loss",
+    "p": "Most of the energy taken in by an organism is not stored as biomass.",
+    "bullets": [
+     "Metabolic processes (respiration) release heat (thermodynamics).",
+     "Only a fraction of ingested material is assimilated; the rest is excreted as faeces or urine.",
+     "Some energy is used for movement, growth, reproduction – all of which expend energy."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not confuse ecological efficiency with the 100 % of energy that enters a trophic level; the 10 % rule applies to the *transfer* between levels."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Implications of low transfer efficiency",
+    "p": "Because only about 10 % of biomass moves up each level, ecosystems can support only a few trophic levels.",
+    "bullets": [
+     "Top predators are few in number and require large areas of habitat.",
+     "Human agriculture must produce large amounts of primary producer biomass to feed the population.",
+     "Removal of a lower level (e.g., over‑fishing plankton) can collapse higher levels."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Maximum trophic levels",
+      "p": "Most natural ecosystems have 4–5 trophic levels; beyond that the energy supply becomes insufficient."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Factors that can alter the shape of biomass pyramids",
+    "p": "While the 10 % rule is a good average, real ecosystems vary.",
+    "bullets": [
+     "High productivity but low standing biomass (e.g., phytoplankton) → inverted pyramid.",
+     "Seasonal changes – biomass may peak at different times for different levels.",
+     "Human harvesting removes biomass from a specific level, flattening the pyramid."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Link to carbon flow",
+    "p": "Biomass is a proxy for stored carbon; the same 10 % rule applies to carbon transfer.",
+    "bullets": [
+     "Carbon fixed by producers → carbon in herbivores → carbon in carnivores.",
+     "Decomposition returns most carbon to the atmosphere as CO₂."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Practical investigation – measuring biomass at each trophic level",
+    "p": "A typical OCR practical involves sampling a pond ecosystem and calculating dry‑weight biomass for producers, herbivores and carnivores.",
+    "bullets": [
+     "Collect a known volume of water.",
+     "Filter to collect phytoplankton – dry and weigh.",
+     "Use a net to capture zooplankton – dry and weigh.",
+     "Identify and weigh any small fish or macro‑invertebrates.",
+     "Calculate efficiency using the formula."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Always dry samples at 60 °C for a constant time (e.g., 24 h) to obtain comparable dry weights."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Higher‑tier (triple) extension – energy flow vs biomass flow",
+    "p": "Higher tier expects you to compare energy pyramids with biomass pyramids and explain why they differ.",
+    "bullets": [
+     "Energy pyramids are always upright because energy cannot be stored as heat.",
+     "Biomass pyramids can be inverted in aquatic systems where producers have rapid turnover.",
+     "Explain using the concept of turnover rate and standing stock."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Turnover rate",
+      "p": "The rate at which the biomass of a population is replaced over a given period."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Ecosystem as a business supply chain",
+   "p": "Think of an ecosystem like a factory that makes a product. The raw material (sunlight) is turned into a basic component (plant biomass) by the factory (producers). Each subsequent department (herbivores, carnivores) takes the component and adds value, but only about 10 % of the material makes it to the next department because most is used up as waste heat, defective parts, or discarded. The analogy breaks down when you consider that in a factory the waste can be recycled, whereas in nature the lost energy is irretrievably dissipated as heat."
+  },
+  "terms": [
+   {
+    "t": "Trophic level",
+    "d": "A group of organisms that occupy the same position in a food chain, obtaining energy from the same source."
+   },
+   {
+    "t": "Biomass",
+    "d": "The total mass of living material in a given area, usually expressed as dry weight."
+   },
+   {
+    "t": "Ecological efficiency",
+    "d": "The percentage of energy or biomass transferred from one trophic level to the next."
+   },
+   {
+    "t": "Primary producer",
+    "d": "An autotroph that synthesises its own food from sunlight (or chemical energy)."
+   },
+   {
+    "t": "Primary consumer",
+    "d": "An herbivore that feeds on primary producers."
+   },
+   {
+    "t": "Secondary consumer",
+    "d": "A carnivore that feeds on primary consumers."
+   },
+   {
+    "t": "Tertiary consumer",
+    "d": "A top‑level carnivore that feeds on secondary consumers."
+   },
+   {
+    "t": "Pyramid of biomass",
+    "d": "A graphical representation showing the total biomass at each trophic level."
+   },
+   {
+    "t": "Inverted pyramid",
+    "d": "A pyramid where the biomass of the lower trophic level is less than that of the level above, typical of some aquatic systems."
+   },
+   {
+    "t": "Turnover rate",
+    "d": "The rate at which the standing stock of biomass is replaced over time."
+   },
+   {
+    "t": "Dry weight",
+    "d": "Biomass measured after all water has been removed, giving a consistent basis for comparison."
+   },
+   {
+    "t": "Energy loss as heat",
+    "d": "The portion of energy used in metabolic processes that is released as heat, in accordance with the second law of thermodynamics."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Efficiency = (Biomass of consumer ÷ Biomass of producer) × 100",
+    "r": "Efficiency must be calculated between *adjacent* trophic levels, not producer to consumer across several levels."
+   },
+   {
+    "w": "All energy is transferred up the food chain",
+    "r": "Only about 10 % is transferred; the rest is lost as heat, waste, or used in metabolism."
+   },
+   {
+    "w": "Biomass pyramids are always upright",
+    "r": "Aquatic ecosystems can have inverted biomass pyramids due to rapid turnover of phytoplankton."
+   },
+   {
+    "w": "Use wet weight for efficiency calculations",
+    "r": "Use dry weight to avoid water content distortion."
+   },
+   {
+    "w": "Energy pyramids can be inverted",
+    "r": "Energy pyramids are always upright because energy cannot be stored as heat."
+   },
+   {
+    "w": "Ecological efficiency is the same as photosynthetic efficiency",
+    "r": "Ecological efficiency refers to transfer between trophic levels, not the conversion of light energy to chemical energy in photosynthesis."
+   },
+   {
+    "w": "More trophic levels mean a healthier ecosystem",
+    "r": "Too many levels reduce overall productivity; most natural systems have 4–5 levels."
+   },
+   {
+    "w": "All waste is recycled back to producers",
+    "r": "Only a proportion is returned via decomposition; much is lost as gases."
+   },
+   {
+    "w": "The 10 % rule is exact for every ecosystem",
+    "r": "It is an average; actual efficiencies can range from 5–20 % depending on conditions."
+   },
+   {
+    "w": "Biomass = number of individuals",
+    "r": "Biomass is mass, not count; a few large animals can outweigh many small ones."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the definition of ecological efficiency and explain why it is usually about 10 %.",
+    "marks": 4,
+    "model": [
+     "Ecological efficiency is the percentage of biomass (or energy) transferred from one trophic level to the next.",
+     "It is usually about 10 % because most energy is used for metabolism and lost as heat, only a small proportion is stored as new biomass."
+    ],
+    "tip": "Use the phrase 'lost as heat, waste and used in metabolism' – examiners look for three loss routes."
+   },
+   {
+    "q": "A grassland has 2000 g m⁻² of plant biomass. Herbivores that eat the grass have a total biomass of 250 g m⁻². Calculate the ecological efficiency of the transfer from producers to primary consumers.",
+    "marks": 2,
+    "model": [
+     "Efficiency = (250 ÷ 2000) × 100 = 12.5 %."
+    ],
+    "tip": "Remember to keep units consistent and use dry weight."
+   },
+   {
+    "q": "Explain why an aquatic ecosystem may show an inverted pyramid of biomass but an upright pyramid of energy.",
+    "marks": 6,
+    "model": [
+     "Aquatic producers (phytoplankton) have very rapid turnover, so standing biomass is low – giving an inverted pyramid.",
+     "Energy is continuously supplied by sunlight; each level loses 90 % as heat, so the amount of energy at each level always decreases – giving an upright energy pyramid.",
+     "Thus biomass and energy pyramids can have different shapes."
+    ],
+    "tip": "Mention turnover rate and the second law of thermodynamics."
+   },
+   {
+    "q": "List three reasons why only a small proportion of the energy taken in by a consumer is stored as biomass.",
+    "marks": 3,
+    "model": [
+     "Energy used for respiration (heat).",
+     "Energy lost in excretion of waste.",
+     "Energy required for movement, growth and reproduction."
+    ],
+    "tip": "Use bullet‑point style in the answer – each point gains one mark."
+   },
+   {
+    "q": "A pond investigation measured 0.8 g of dry phytoplankton, 0.05 g of zooplankton and 0.004 g of small fish per litre. Calculate the ecological efficiency from producers to secondary consumers.",
+    "marks": 4,
+    "model": [
+     "First transfer: (0.05 ÷ 0.8) × 100 = 6.25 %.",
+     "Second transfer: (0.004 ÷ 0.05) × 100 = 8 %.",
+     "Overall efficiency = 6.25 % × 8 % ≈ 0.5 % (or state each step separately for 2 + 2 marks)."
+    ],
+    "tip": "Show each step clearly; examiners award marks for the correct formula and correct calculation."
+   },
+   {
+    "q": "Why are there usually only 4–5 trophic levels in a natural ecosystem? Give two reasons.",
+    "marks": 4,
+    "model": [
+     "Because only about 10 % of energy is transferred up each level, so by the fourth or fifth level there is insufficient energy to support many individuals.",
+     "Higher levels would require a very large area of lower‑level biomass, which is rarely available."
+    ],
+    "tip": "Link the 10 % rule directly to the limited number of levels."
+   },
+   {
+    "q": "Describe a practical method for measuring the biomass of each trophic level in a grassland.",
+    "marks": 6,
+    "model": [
+     "1. Choose a 1 m² quadrat and harvest all above‑ground plant material. Dry at 60 °C for 24 h and weigh – gives producer biomass.",
+     "2. Use a sweep net within the same quadrat to collect herbivorous insects. Dry and weigh – gives primary consumer biomass.",
+     "3. Capture any small vertebrates (e.g., lizards) within the quadrat, humanely euthanise, dry and weigh – gives secondary consumer biomass.",
+     "4. Record all masses as dry weight per m²."
+    ],
+    "tip": "Include the need for drying to constant weight – a common mark‑scheme requirement."
+   },
+   {
+    "q": "State two ways in which human activity can alter the shape of a biomass pyramid.",
+    "marks": 2,
+    "model": [
+     "Over‑fishing removes top predators, flattening the upper part of the pyramid.",
+     "Deforestation reduces producer biomass, lowering the base of the pyramid."
+    ],
+    "tip": "Both points must be clearly linked to the pyramid shape."
+   },
+   {
+    "q": "Compare an energy pyramid with a biomass pyramid in terms of shape and what they represent.",
+    "marks": 6,
+    "model": [
+     "Energy pyramid: always upright; shows the flow of energy (joules) between trophic levels; each level loses ~90 % as heat.",
+     "Biomass pyramid: shows the total mass of living material; can be upright or inverted depending on ecosystem; reflects standing stock, not flow.",
+     "Thus shape differs because energy cannot be stored as heat, whereas biomass can be low at the base if turnover is rapid."
+    ],
+    "tip": "Use the terms 'upright', 'inverted', 'standing stock' and 'flow' – examiners look for these keywords."
+   },
+   {
+    "q": "Explain why the 10 % rule is an average and not a fixed value.",
+    "marks": 4,
+    "model": [
+     "The proportion of energy transferred varies with the type of organism, temperature, and the quality of the food.",
+     "For example, ectotherms are more efficient than endotherms, and cold‑water ecosystems may have lower efficiencies.",
+     "Therefore 10 % is a useful approximation but actual efficiencies can range from 5–20 %."
+    ],
+    "tip": "Give at least one specific example of a factor that changes efficiency."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the ecological efficiency from producers to primary consumers if the producer biomass is 1500 g m⁻² and the herbivore biomass is 120 g m⁻².",
+    "steps": [
+     "Write the formula: Efficiency = (Biomass of consumer ÷ Biomass of producer) × 100.",
+     "Substitute the values: (120 ÷ 1500) × 100.",
+     "Calculate: 120 ÷ 1500 = 0.08.",
+     "0.08 × 100 = 8 %."
+    ],
+    "ans": "8 %"
+   },
+   {
+    "q": "In a lake, 0.5 g of phytoplankton, 0.04 g of zooplankton and 0.003 g of small fish are found per litre. Find the overall efficiency from producers to tertiary consumers.",
+    "steps": [
+     "First transfer (producers → primary consumers): (0.04 ÷ 0.5) × 100 = 8 %.",
+     "Second transfer (primary → secondary): (0.003 ÷ 0.04) × 100 = 7.5 %.",
+     "Overall efficiency = 8 % × 7.5 % = 0.6 % (or 0.08 × 0.075 = 0.006)."
+    ],
+    "ans": "0.6 % (approximately)"
+   },
+   {
+    "q": "A forest has 4000 g m⁻² of leaf biomass. Herbivores have a total biomass of 300 g m⁻² and carnivores 30 g m⁻². Calculate the efficiency of each transfer and the overall efficiency.",
+    "steps": [
+     "Producer → primary consumer: (300 ÷ 4000) × 100 = 7.5 %.",
+     "Primary → secondary: (30 ÷ 300) × 100 = 10 %.",
+     "Overall efficiency = 7.5 % × 10 % = 0.75 %."
+    ],
+    "ans": "7.5 % (first), 10 % (second), overall 0.75 %."
+   }
+  ],
+  "svg": [],
+  "pid": "bio_ocrb.2.9",
+  "sid": "bio_ocrb",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-11-30T21:37:52.973Z"
  }
 }

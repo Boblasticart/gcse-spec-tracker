@@ -2697,5 +2697,622 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-29T17:37:40.964Z"
+ },
+ "chem_ocra.9.4": {
+  "summary": "PAG C5 covers the qualitative chemical tests and instrumental methods used to identify unknown cations and anions in aqueous or solid samples. Cations are identified using flame tests (for metal ions such as lithium, sodium, potassium, calcium, and copper), reaction with aqueous sodium hydroxide (forming characteristic coloured or white hydroxide precipitates, with ammonium releasing ammonia gas on warming), or flame emission spectroscopy. Anions are identified by specific wet-chemistry precipitation and effervescence tests: dilute acid and limewater for carbonates, dilute hydrochloric acid and barium chloride for sulfates, and dilute nitric acid and silver nitrate for halides (chlorides, bromides, and iodides). Mastering these tests requires precise chemical equations, net ionic equations with state symbols, exact colour descriptions, and procedural reasoning for acidifying samples to prevent false positives.",
+  "core": [
+   {
+    "h": "1. Qualitative Analysis & Flame Test Procedure",
+    "p": "Flame tests are thermal decomposition and atomic emission techniques used to detect specific **metal cations** based on the characteristic spectrum of light emitted when valence electrons are thermally excited.",
+    "bullets": [
+     "**Wire Selection**: A **nichrome** or **platinum** wire is used because these metals have high melting points and are chemically unreactive, producing no characteristic flame colour of their own.",
+     "**Cleaning Procedure**: The wire loop is dipped into **concentrated hydrochloric acid (HCl)** and held in a roaring **non-luminous (blue) Bunsen flame** until no colour is observed. This removes residual surface contaminants (e.g. sodium contamination from fingers).",
+     "**Sampling & Testing**: The clean loop is dipped into the unknown metal compound (or concentrated sample solution) and placed into the edge of a non-luminous Bunsen flame to observe the flame color.",
+     "**Why a non-luminous flame?**: A yellow (luminous) flame is cooler, contains unburnt soot, and masks the specific light emissions of the metal cations."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Qualitative Analysis",
+      "p": "Experimental methods used to determine the chemical identity of species present in a sample, rather than their concentration or amount."
+     },
+     {
+      "k": "warn",
+      "t": "Sodium Contamination Trap",
+      "p": "Sodium produces an intense yellow flame that easily masks other cation colours. Always clean the wire thoroughly between tests until the flame remains completely clear blue."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 1: Standard flame test procedure showing wire cleaning in HCl and flame testing in a non-luminous Bunsen flame.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"40\" y=\"140\" width=\"70\" height=\"70\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"75\" y=\"175\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">Conc. HCl</text><text x=\"75\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\">(Cleaning)</text><path d=\"M160,190 L160,150 L180,150 L180,190 Z\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M150,190 L190,190 L190,200 L150,200 Z\" fill=\"#64748b\"/><path d=\"M170,150 C160,120 160,90 170,70 C180,90 180,120 170,150 Z\" fill=\"#60a5fa\" opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M170,140 C165,120 165,105 170,90 C175,105 175,120 170,140 Z\" fill=\"#bfdbfe\" opacity=\"0.9\"/><path d=\"M80,130 L165,85\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"167\" cy=\"84\" r=\"4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M260,190 L260,150 L280,150 L280,190 Z\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M250,190 L290,190 L290,200 L250,200 Z\" fill=\"#64748b\"/><path d=\"M270,150 C250,110 250,80 270,60 C290,80 290,110 270,150 Z\" fill=\"#f87171\" opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><path d=\"M280,130 L267,72\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"70\" r=\"4\" fill=\"#ef4444\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"75\" y=\"40\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">1. Clean Loop</text><text x=\"270\" y=\"40\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">2. Test Sample</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Cation Flame Colours & Identification",
+    "p": "Distinct metal ions impart specific colours to a flame when heated. The heat excites electrons to higher energy levels; as they return to ground state, they emit light energy at specific wavelengths within the visible spectrum.",
+    "bullets": [
+     "**Lithium (Li⁺)**: **Crimson** (crimson-red).",
+     "**Sodium (Na⁺)**: **Yellow** (intense bright yellow).",
+     "**Potassium (K⁺)**: **Lilac** (light purple/violet).",
+     "**Calcium (Ca²⁺)**: **Orange-red** (brick red).",
+     "**Copper(II) (Cu²⁺)**: **Green** (blue-green)."
+    ],
+    "table": {
+     "head": [
+      "Metal Cation",
+      "Formula",
+      "Observed Flame Colour"
+     ],
+     "rows": [
+      [
+       "Lithium",
+       "Li⁺",
+       "Crimson"
+      ],
+      [
+       "Sodium",
+       "Na⁺",
+       "Yellow"
+      ],
+      [
+       "Potassium",
+       "K⁺",
+       "Lilac"
+      ],
+      [
+       "Calcium",
+       "Ca²⁺",
+       "Orange-red"
+      ],
+      [
+       "Copper(II)",
+       "Cu²⁺",
+       "Green"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Terminology Precision",
+      "p": "Always use exact OCR colours: Calcium is 'orange-red' (not just red), Lithium is 'crimson' (not just red), Sodium is 'yellow' (not orange)."
+     },
+     {
+      "k": "warn",
+      "t": "Mixtures of Ions",
+      "p": "If a sample contains a mixture of cations, flame test colours mask each other (especially Na⁺ yellow). Flame tests are only suitable for pure single-ion samples."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Cation Testing with Sodium Hydroxide Solution (Part 1: Transition Metals)",
+    "p": "Transition metal cations in aqueous solution form insoluble **metal hydroxide precipitates** when aqueous sodium hydroxide (NaOH) is added dropwise. The colours of these precipitates are diagnostic.",
+    "bullets": [
+     "**Copper(II) (Cu²⁺)**: Forms a **blue precipitate** of copper(II) hydroxide.",
+     "Equation: Cu²⁺(aq) + 2OH⁻(aq) → **Cu(OH)₂(s)**",
+     "**Iron(II) (Fe²⁺)**: Forms a **green precipitate** of iron(II) hydroxide.",
+     "Equation: Fe²⁺(aq) + 2OH⁻(aq) → **Fe(OH)₂(s)**",
+     "**Iron(III) (Fe³⁺)**: Forms a **brown** (or red-brown) precipitate of iron(III) hydroxide.",
+     "Equation: Fe³⁺(aq) + 3OH⁻(aq) → **Fe(OH)₃(s)**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Precipitation Reactions",
+      "p": "A precipitate is an insoluble solid formed by the reaction of two aqueous solutions. Always include the state symbol (s) for the precipitate product in net ionic equations."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 2: Characteristic precipitate colours formed when NaOH(aq) is added to Cu²⁺, Fe²⁺, and Fe³⁺ solutions.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"50\" y=\"80\" width=\"50\" height=\"110\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M51,130 L99,130 L99,189 L51,189 Z\" fill=\"#3b82f6\" opacity=\"0.85\"/><text x=\"75\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e3a8a\">Cu²⁺</text><text x=\"75\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1d4ed8\">Blue ppt</text><rect x=\"175\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M176,130 L224,130 L224,189 L176,189 Z\" fill=\"#22c55e\" opacity=\"0.85\"/><text x=\"200\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#14532d\">Fe²⁺</text><text x=\"200\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#15803d\">Green ppt</text><rect x=\"300\" y=\"80\" width=\"50\" height=\"110\" fill=\"#fff7ed\" stroke=\"#7c2d12\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M301,130 L349,130 L349,189 L301,189 Z\" fill=\"#b45309\" opacity=\"0.9\"/><text x=\"325\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7c2d12\">Fe³⁺</text><text x=\"325\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#9a3412\">Brown ppt</text><text x=\"200\" y=\"30\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Precipitate Colours with NaOH(aq)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Cation Testing with Sodium Hydroxide (Part 2: Group 2 & Aluminium)",
+    "p": "Aluminium (Al³⁺), Calcium (Ca²⁺), and Magnesium (Mg²⁺) ions all produce **white precipitates** when reacted with initial drops of sodium hydroxide solution. Distinguishing between them requires adding **excess NaOH**.",
+    "bullets": [
+     "**Aluminium (Al³⁺)**: Forms a **white precipitate** of Al(OH)₃ on initial addition of NaOH.",
+     "Equation: Al³⁺(aq) + 3OH⁻(aq) → **Al(OH)₃(s)**",
+     "**Excess NaOH effect on Al³⁺**: The white precipitate **redissolves** in excess NaOH to form a clear, **colourless solution** of aluminate ions [Al(OH)₄]⁻.",
+     "**Calcium (Ca²⁺)**: Forms a **white precipitate** of Ca(OH)₂ which **remains insoluble** in excess NaOH.",
+     "Equation: Ca²⁺(aq) + 2OH⁻(aq) → **Ca(OH)₂(s)**",
+     "**Magnesium (Mg²⁺)**: Forms a **white precipitate** of Mg(OH)₂ which **remains insoluble** in excess NaOH.",
+     "Equation: Mg²⁺(aq) + 2OH⁻(aq) → **Mg(OH)₂(s)**",
+     "**Distinguishing Ca²⁺ vs Mg²⁺**: Perform a **flame test** on the original sample: Calcium gives an **orange-red flame**, while Magnesium gives **no flame colour**."
+    ],
+    "table": {
+     "head": [
+      "Cation",
+      "Initial NaOH(aq) Addition",
+      "Excess NaOH(aq) Added",
+      "Flame Test Confirmation"
+     ],
+     "rows": [
+      [
+       "Aluminium (Al³⁺)",
+       "White precipitate",
+       "Dissolves (colourless solution)",
+       "No flame colour"
+      ],
+      [
+       "Calcium (Ca²⁺)",
+       "White precipitate",
+       "Insoluble (remains white ppt)",
+       "Orange-red flame"
+      ],
+      [
+       "Magnesium (Mg²⁺)",
+       "White precipitate",
+       "Insoluble (remains white ppt)",
+       "No flame colour"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Amphoteric Hydroxide",
+      "p": "Aluminium hydroxide is amphoteric (reacts with both acids and bases). This causes Al(OH)₃ to react further with excess hydroxide ions to form a soluble complex, redissolving the precipitate."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Ammonium Ion (NH₄⁺) Identification",
+    "p": "The test for ammonium ions (NH₄⁺) does not produce a precipitate. Instead, it relies on a gas-evolution reaction followed by chemical gas testing.",
+    "bullets": [
+     "**Procedure**: Add sodium hydroxide solution (NaOH) to the test sample and **warm gently** using a Bunsen burner.",
+     "**Observation**: **Ammonia gas (NH₃)** is produced.",
+     "**Gas Testing**: Hold **damp red litmus paper** at the mouth of the test tube.",
+     "**Result**: Damp red litmus paper turns **blue** due to the alkaline nature of dissolved ammonia gas.",
+     "**Chemical Equation**: NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)",
+     "**Why damp?**: The litmus paper must be moist so that ammonia gas dissolves in the water layer to produce hydroxide ions (OH⁻) which alter the indicator colour."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Litmus Moisture Necessity",
+      "p": "Always state **DAMP** red litmus paper in exam answers. Dry litmus paper will not react with dry ammonia gas!"
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Anion Identification: Carbonate Ions (CO₃²⁻)",
+    "p": "Carbonates react with dilute acids to undergo neutralization and decomposition, liberating carbon dioxide gas.",
+    "bullets": [
+     "**Procedure**: Add **dilute hydrochloric acid (HCl)** (or dilute nitric acid) to the unknown solid or solution.",
+     "**Observation**: **Effervescence** (fizzing / bubbling of gas).",
+     "**Gas Confirmation**: Bubble the evolved gas through **limewater** (aqueous calcium hydroxide, Ca(OH)₂).",
+     "**Result**: Limewater turns **cloudy / milky** due to the formation of a fine white precipitate of calcium carbonate.",
+     "**Ionic Equation**: CO₃²⁻(aq) + 2H⁺(aq) → **CO₂(g)** + H₂O(l)",
+     "**Limewater Equation**: Ca(OH)₂(aq) + CO₂(g) → **CaCO₃(s)** + H₂O(l)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Effervescence vs Gas Evolution",
+      "p": "Use the word 'effervescence' or 'fizzing' for the visible liquid reaction, and specify 'gas turns limewater cloudy' to confirm CO₂."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 3: Carbonate test apparatus showing acid addition and gas delivery through limewater.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"60\" y=\"90\" width=\"40\" height=\"110\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M61,160 L99,160 L99,199 L61,199 Z\" fill=\"#e2e8f0\"/><circle cx=\"75\" cy=\"175\" r=\"3\" fill=\"#94a3b8\"/><circle cx=\"85\" cy=\"165\" r=\"2\" fill=\"#94a3b8\"/><circle cx=\"70\" cy=\"150\" r=\"2.5\" fill=\"#94a3b8\"/><path d=\"M80,90 L80,50 L250,50 L250,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"90\" width=\"40\" height=\"110\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M231,150 L269,150 L269,199 L231,199 Z\" fill=\"#cbd5e1\" opacity=\"0.9\"/><circle cx=\"245\" cy=\"165\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"255\" cy=\"175\" r=\"3\" fill=\"#ffffff\"/><text x=\"80\" y=\"220\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Sample + Acid</text><text x=\"250\" y=\"220\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Milky Limewater</text><text x=\"165\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2563eb\">CO₂ Gas</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "7. Anion Identification: Sulfate Ions (SO₄²⁻)",
+    "p": "Sulfate ions are detected in solution by forming an insoluble barium sulfate precipitate under acidic conditions.",
+    "bullets": [
+     "**Procedure**: Add a few drops of **dilute hydrochloric acid (HCl)** to acidify the solution, followed by **barium chloride solution (BaCl₂)**.",
+     "**Observation**: A **dense white precipitate** forms.",
+     "**Ionic Equation**: Ba²⁺(aq) + SO₄²⁻(aq) → **BaSO₄(s)**",
+     "**Why Acidify with HCl?**: Acidification removes any **carbonate (CO₃²⁻)** or **sulfite** ions present in the sample. Carbonate ions would react with barium ions to form barium carbonate (BaCO₃), which is also a white precipitate and would give a **false positive**.",
+     "**Why HCl instead of H₂SO₄?**: Hydrochloric acid does not contain sulfate ions. Acidifying with sulfuric acid (H₂SO₄) would introduce SO₄²⁻ ions into the solution, producing a false positive white precipitate with BaCl₂ regardless of whether the sample contained sulfates."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Acid Choice Trap",
+      "p": "Never use sulfuric acid to acidify a sulfate test, as sulfuric acid supplies sulfate ions (SO₄²⁻) and guarantees a white precipitate."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Anion Identification: Halide Ions (Cl⁻, Br⁻, I⁻)",
+    "p": "Halide ions (chlorides, bromides, iodides) form insoluble silver halides with distinct colours when treated with silver nitrate solution in acidic media.",
+    "bullets": [
+     "**Procedure**: Acidify the unknown sample solution with **dilute nitric acid (HNO₃)**, then add **silver nitrate solution (AgNO₃)**.",
+     "**Chloride (Cl⁻)**: Forms a **white precipitate** of silver chloride (AgCl).",
+     "Ionic Equation: Ag⁺(aq) + Cl⁻(aq) → **AgCl(s)**",
+     "**Bromide (Br⁻)**: Forms a **cream precipitate** of silver bromide (AgBr).",
+     "Ionic Equation: Ag⁺(aq) + Br⁻(aq) → **AgBr(s)**",
+     "**Iodide (I⁻)**: Forms a **yellow precipitate** of silver iodide (AgI).",
+     "Ionic Equation: Ag⁺(aq) + I⁻(aq) → **AgI(s)**",
+     "**Role of Dilute Nitric Acid**: HNO₃ reacts with and removes any carbonate or hydroxide ions present in the sample, which would otherwise form silver carbonate or silver oxide precipitates (giving false positive results).",
+     "**Why not HCl or H₂SO₄ for acidification?**: HCl adds chloride ions (Cl⁻), turning ALL tests positive for AgCl white ppt. H₂SO₄ adds sulfate ions, which can precipitate out silver sulfate if concentrated."
+    ],
+    "table": {
+     "head": [
+      "Halide Ion",
+      "Precipitate Formula",
+      "Precipitate Colour"
+     ],
+     "rows": [
+      [
+       "Chloride (Cl⁻)",
+       "AgCl(s)",
+       "White"
+      ],
+      [
+       "Bromide (Br⁻)",
+       "AgBr(s)",
+       "Cream"
+      ],
+      [
+       "Iodide (I⁻)",
+       "AgI(s)",
+       "Yellow"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Mnemonic for Halide Colours",
+      "p": "**Milk, Cream, Butter**: White (Chloride), Cream (Bromide), Yellow (Iodide)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 4: Distinctive silver halide precipitate colours: AgCl (white), AgBr (cream), and AgI (yellow).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"45\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M46,130 L94,130 L94,189 L46,189 Z\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"70\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Cl⁻</text><text x=\"70\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">White ppt</text><rect x=\"175\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M176,130 L224,130 L224,189 L176,189 Z\" fill=\"#fef3c7\"/><text x=\"200\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Br⁻</text><text x=\"200\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#b45309\">Cream ppt</text><rect x=\"305\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M306,130 L354,130 L354,189 L306,189 Z\" fill=\"#fde047\"/><text x=\"330\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">I⁻</text><text x=\"330\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#854d0e\">Yellow ppt</text><text x=\"200\" y=\"30\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Silver Halide Precipitates (AgNO₃ + HNO₃)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "9. Systematic Identification Strategy for Unknown Ionic Compounds",
+    "p": "When analyzing an unknown ionic compound containing one cation and one anion, chemical tests must be carried out in a logical sequence to avoid false identification.",
+    "bullets": [
+     "**Step 1: Anion Analysis (Sequence is vital)**",
+     "1a. Carbonate test first: Add HCl. If effervescence occurs and gas turns limewater cloudy, the anion is **CO₃²⁻**.",
+     "1b. Sulfate test second: To a fresh sample, add HCl then BaCl₂. If a white precipitate forms, the anion is **SO₄²⁻**.",
+     "1c. Halide test third: To a fresh sample, add HNO₃ then AgNO₃. Identify Cl⁻ (white), Br⁻ (cream), or I⁻ (yellow).",
+     "**Step 2: Cation Analysis**",
+     "2a. Flame test: Check for Li⁺ (crimson), Na⁺ (yellow), K⁺ (lilac), Ca²⁺ (orange-red), Cu²⁺ (green).",
+     "2b. Sodium Hydroxide test: If flame test is inconclusive or for transition metals / Mg²⁺ / Al³⁺ / NH₄⁺, add NaOH(aq). Observe precipitate colour or test gas evolved upon warming."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Fresh Samples Required",
+      "p": "Always perform separate tests on **fresh portions** of the unknown sample to prevent reagent cross-contamination."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Instrumental Analysis: Flame Emission Spectroscopy (FES)",
+    "p": "Flame Emission Spectroscopy is an instrumental analytical technique used to detect and measure concentrations of metal ions in aqueous solutions.",
+    "bullets": [
+     "**Principles of Operation**: The sample solution is passed into a flame. Thermal energy excites metal ions, causing them to emit light. The emitted light is passed through a spectroscope.",
+     "**Line Spectrum**: The spectroscope splits emitted light into distinct wavelengths, producing a characteristic **emission spectrum** (line spectrum).",
+     "**Qualitative Identification**: Each metal ion produces a unique line spectrum (like an atomic fingerprint). Comparing line positions against a database identifies the cations present.",
+     "**Quantitative Determination**: The **intensity** (brightness) of the spectral lines is directly proportional to the concentration of the metal ion in solution.",
+     "**Analyzing Mixtures**: Unlike flame tests, FES can successfully identify multiple different metal ions within a complex mixture because each ion's unique spectrum can be resolved simultaneously."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Flame Emission Spectroscopy",
+      "p": "An instrumental method that measures the intensity of light of specific wavelengths emitted by metal ions in a flame to determine identity and concentration."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Instrumental Methods vs Chemical Tests",
+    "p": "Modern chemical labs frequently use instrumental methods (such as Flame Emission Spectroscopy) instead of wet-chemistry qualitative tests.",
+    "bullets": [
+     "**Sensitivity**: Instrumental methods can detect extremely small amounts (trace quantities) of species in minute sample volumes.",
+     "**Accuracy & Precision**: Instruments give reliable, highly precise quantitative concentration data and eliminate human error in judging faint colours.",
+     "**Speed & Automation**: Instrumental analysis can run rapidly and continuously via automated processing.",
+     "**Mixture Analysis**: Instruments can distinguish multiple components in a complex mixture, whereas wet chemical tests often interfere with one another.",
+     "**Disadvantages of Instrumental Methods**: Equipment is expensive, non-portable, and requires specialized trained personnel."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Chemical Tests (PAG C5)",
+      "Instrumental Methods (FES)"
+     ],
+     "rows": [
+      [
+       "Sensitivity",
+       "Low (requires visible amount)",
+       "Very High (detects trace amounts)"
+      ],
+      [
+       "Speed",
+       "Slower (manual steps)",
+       "Extremely Fast / Instant"
+      ],
+      [
+       "Mixtures",
+       "Poor (colours overlap/mask)",
+       "Excellent (resolves spectral lines)"
+      ],
+      [
+       "Cost & Portability",
+       "Cheap, simple test tubes",
+       "Expensive, stationary equipment"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "3 Key Instrumental Advantages",
+      "p": "Memorize the 'Big Three' advantages for 2-3 mark exam questions: **Rapid**, **Accurate**, and **Sensitive**."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "12. Required Practical Risk Assessment & Hazard Management",
+    "p": "Safe execution of PAG C5 requires managing hazards associated with corrosive acids, alkalis, toxic gas release, and high-temperature flames.",
+    "bullets": [
+     "**Concentrated / Dilute Acids (HCl, HNO₃)**: Corrosive and irritant. Wear eye protection (safety goggles) and wipe up spills immediately.",
+     "**Sodium Hydroxide Solution (NaOH)**: Corrosive to skin and eyes. Wear gloves and eye protection.",
+     "**Ammonia Gas (NH₃)**: Toxic and irritating to respiratory system. Warm solutions gently under a fume cupboard or in a well-ventilated room; do not inhale directly.",
+     "**Bunsen Flame & Hot Wire**: Risk of thermal burns. Tie long hair back and handle nichrome wires using insulated holders or tongs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Safety First",
+      "p": "When testing for ammonium ions, never boil the solution vigorously; gentle warming is required to avoid splashing corrosive NaOH solution."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Airport Security & Fingerprint Scanning Analogy",
+   "p": "Identifying ions via qualitative chemical tests is like checking physical passports and luggage tags at airport customs: each test acts as a specific checkpoint looking for a single characteristic feature (like checking for a blue cover or a specific stamp). Instrumental flame emission spectroscopy, by contrast, is like advanced biometric facial and fingerprint scanning. Every individual metal ion has a unique electron energy transition pattern that emits a totally unique spectral line barcode. Just as a fingerprint scanner can instantly separate and identify individual fingerprints from a group photo, FES reads the distinct wavelengths of light to identify multiple ions in a mixture and measures light intensity to determine exactly how many people (concentration) are present. The analogy breaks down because biometrics scan physical macro structures, whereas spectroscopy measures quantized energy photons emitted during subatomic electron relaxation."
+  },
+  "terms": [
+   {
+    "t": "Cation",
+    "d": "A positively charged ion formed by the loss of electrons."
+   },
+   {
+    "t": "Anion",
+    "d": "A negatively charged ion formed by the gain of electrons."
+   },
+   {
+    "t": "Precipitate",
+    "d": "An insoluble solid product formed from the reaction of two aqueous solutions."
+   },
+   {
+    "t": "Flame Test",
+    "d": "A procedure used to identify metal cations based on the specific colour they produce in a non-luminous flame."
+   },
+   {
+    "t": "Effervescence",
+    "d": "The visible fizzing or bubbling in a liquid caused by the rapid release of a gas."
+   },
+   {
+    "t": "Flame Emission Spectroscopy",
+    "d": "An instrumental analytical technique that measures the line spectrum and light intensity of elements in a flame."
+   },
+   {
+    "t": "Non-luminous Flame",
+    "d": "A hot, clean blue Bunsen burner flame produced when the air hole is fully open, essential for flame testing."
+   },
+   {
+    "t": "Amphoteric Hydroxide",
+    "d": "A hydroxide (such as Al(OH)₃) that reacts with both acids and bases, dissolving in excess alkali."
+   },
+   {
+    "t": "Limewater",
+    "d": "A saturated aqueous solution of calcium hydroxide used to test for carbon dioxide gas (turns milky/cloudy)."
+   },
+   {
+    "t": "Spectroscope",
+    "d": "An optical instrument used to split light into its constituent wavelengths to produce a spectrum."
+   },
+   {
+    "t": "Sensitivity",
+    "d": "The ability of an analytical method to detect very small concentrations or amounts of a substance."
+   },
+   {
+    "t": "Net Ionic Equation",
+    "d": "A chemical equation showing only the species directly participating in the chemical change, omitting spectator ions."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Calcium gives a red flame test.",
+    "r": "Calcium gives an **orange-red** (or brick-red) flame test; lithium gives a **crimson** flame test."
+   },
+   {
+    "w": "Adding HCl before testing with AgNO3 for halides.",
+    "r": "Nitric acid (HNO₃) must be added; adding HCl introduces chloride ions, producing a false positive white precipitate of AgCl."
+   },
+   {
+    "w": "Adding H2SO4 to acidify the sample before testing for sulfate ions with BaCl2.",
+    "r": "Hydrochloric acid (HCl) must be added; H₂SO₄ supplies sulfate ions, causing a false positive white precipitate of BaSO4."
+   },
+   {
+    "w": "Aluminium, calcium, and magnesium all dissolve in excess NaOH.",
+    "r": "Only **aluminium hydroxide** dissolves in excess NaOH to form a colourless solution; calcium and magnesium hydroxides remain as white precipitates."
+   },
+   {
+    "w": "Ammonia gas turns dry red litmus paper blue.",
+    "r": "Ammonia gas turns **DAMP** red litmus paper blue because water is needed to form hydroxide ions."
+   },
+   {
+    "w": "Flame tests can easily identify ions in a mixture.",
+    "r": "Flame tests only work on pure single-ion samples because intense colours (like sodium's yellow) mask other flame colours. Flame emission spectroscopy is required for mixtures."
+   },
+   {
+    "w": "Carbonate gas test: gas turns limewater white.",
+    "r": "The gas (CO₂) turns limewater **cloudy** or **milky** (due to a white precipitate of CaCO₃ forming)."
+   },
+   {
+    "w": "Iron(II) forms a brown precipitate with NaOH.",
+    "r": "Iron(II) forms a **green precipitate** [Fe(OH)₂], whereas Iron(III) forms a **brown precipitate** [Fe(OH)₃]."
+   }
+  ],
+  "exam": [
+   {
+    "q": "A student carries out a flame test on an unknown solid sample and observes a lilac flame. Identify the metal ion present.",
+    "marks": 1,
+    "model": [
+     "Potassium ion / K⁺"
+    ],
+    "tip": "Memorize exact cation flame colours: Lilac is uniquely Potassium."
+   },
+   {
+    "q": "Describe the test to confirm the presence of sulfate ions (SO₄²⁻) in an aqueous solution. Include the expected observation and the ionic equation.",
+    "marks": 4,
+    "model": [
+     "Add dilute hydrochloric acid (HCl)",
+     "Add barium chloride solution (BaCl₂)",
+     "Observation: White precipitate formed",
+     "Ionic equation: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)"
+    ],
+    "tip": "Must state acidifying with HCl FIRST to gain full marks for the procedure."
+   },
+   {
+    "q": "A solution contains either aluminium ions (Al³⁺) or magnesium ions (Mg²⁺). Describe how a student could use sodium hydroxide solution to determine which ion is present.",
+    "marks": 3,
+    "model": [
+     "Add sodium hydroxide solution dropwise until in excess",
+     "Both form a white precipitate initially",
+     "If Al³⁺ is present, the white precipitate dissolves in excess NaOH to form a colourless solution (if Mg²⁺, the white precipitate remains)"
+    ],
+    "tip": "Clearly explain both initial addition and the effect of excess NaOH."
+   },
+   {
+    "q": "Explain why dilute nitric acid is added before adding silver nitrate solution when testing for halide ions.",
+    "marks": 2,
+    "model": [
+     "To react with and remove any carbonate / hydroxide ions present in the sample",
+     "To prevent false positive precipitates (such as silver carbonate) from forming"
+    ],
+    "tip": "Do not state 'to clean the sample'. The acid chemically destroys interfering anions."
+   },
+   {
+    "q": "A green solid X reacts with dilute hydrochloric acid to produce a gas that turns limewater cloudy. When X is dissolved in acid and reacted with sodium hydroxide solution, a green precipitate Y is formed. Identify solid X and precipitate Y.",
+    "marks": 2,
+    "model": [
+     "Solid X: Iron(II) carbonate / FeCO₃",
+     "Precipitate Y: Iron(II) hydroxide / Fe(OH)₂"
+    ],
+    "tip": "Break the question into anion test (CO₃²⁻ from CO₂/limewater) and cation test (Fe²⁺ from green ppt with NaOH)."
+   },
+   {
+    "q": "Give two advantages of using Flame Emission Spectroscopy rather than chemical tests to identify metal ions in a sample.",
+    "marks": 2,
+    "model": [
+     "Any two from: More sensitive (can detect tiny amounts) / More accurate / Faster analysis / Can identify ions in mixtures"
+    ],
+    "tip": "State concise advantages: Rapid, sensitive, accurate, or handles mixtures."
+   },
+   {
+    "q": "Describe the test for ammonium ions (NH₄⁺) in solution, including the reagent used, practical conditions, and positive result.",
+    "marks": 3,
+    "model": [
+     "Add sodium hydroxide solution (NaOH)",
+     "Warm the mixture gently",
+     "Ammonia gas is given off which turns damp red litmus paper blue"
+    ],
+    "tip": "Always mention 'warm' and 'damp' red litmus paper."
+   },
+   {
+    "q": "Write the net ionic equation, including state symbols, for the reaction between silver ions and iodide ions.",
+    "marks": 2,
+    "model": [
+     "Ag⁺(aq) + I⁻(aq) → AgI(s)",
+     "Correct state symbols: (aq) for reactants and (s) for precipitate"
+    ],
+    "tip": "State symbols are worth 1 mark in ionic equation questions."
+   },
+   {
+    "q": "An unknown solution contains copper(II) chloride. Describe two chemical tests, with their observations, to confirm both the cation and the anion present.",
+    "marks": 4,
+    "model": [
+     "Cation test: Add sodium hydroxide solution (NaOH) -> Blue precipitate forms (or flame test gives green flame)",
+     "Anion test: Add dilute nitric acid (HNO₃) followed by silver nitrate solution (AgNO₃)",
+     "Anion observation: White precipitate forms (AgCl)",
+     "Correct matching of tests to respective cations and anions"
+    ],
+    "tip": "Organize your response clearly under Cation Test and Anion Test."
+   }
+  ],
+  "worked": [
+   {
+    "q": "An unlabelled bottle contains a solid white hydrated salt. A student carries out three tests:\nTest 1: Flame test produces an orange-red flame.\nTest 2: Dissolving the solid in water and adding dilute HNO₃ followed by AgNO₃ gives a cream precipitate.\nIdentify the formula and full chemical name of the unknown white salt.",
+    "steps": [
+     "Step 1: Analyze Test 1 (Flame test). An orange-red flame indicates the presence of Calcium ions (Ca²⁺).",
+     "Step 2: Analyze Test 2 (Halide test). Acidification with HNO₃ followed by AgNO₃ producing a cream precipitate confirms Bromide ions (Br⁻).",
+     "Step 3: Combine the cation (Ca²⁺) and anion (Br⁻) balancing charges: Ca²⁺ requires 2 x Br⁻ to form a neutral compound.",
+     "Step 4: Formula is CaBr₂."
+    ],
+    "ans": "Chemical Name: Calcium bromide; Formula: CaBr₂"
+   },
+   {
+    "q": "A solution X was tested using wet chemistry. Adding NaOH(aq) produced a green precipitate. Adding HCl(aq) produced effervescence, and the gas produced turned limewater cloudy. Write the full formula of compound X and write the net ionic equation for the reaction with NaOH(aq).",
+    "steps": [
+     "Step 1: Green precipitate with NaOH confirms Iron(II) cation (Fe²⁺).",
+     "Step 2: Effervescence with acid producing gas that turns limewater cloudy confirms Carbonate anion (CO₃²⁻).",
+     "Step 3: Compound X is Iron(II) carbonate, FeCO₃.",
+     "Step 4: Write net ionic equation for precipitation of Iron(II) hydroxide: Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)."
+    ],
+    "ans": "Compound X formula: FeCO₃; Ionic equation: Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 1: Standard flame test procedure showing wire cleaning in HCl and flame testing in a non-luminous Bunsen flame.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"40\" y=\"140\" width=\"70\" height=\"70\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"75\" y=\"175\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">Conc. HCl</text><text x=\"75\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\">(Cleaning)</text><path d=\"M160,190 L160,150 L180,150 L180,190 Z\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M150,190 L190,190 L190,200 L150,200 Z\" fill=\"#64748b\"/><path d=\"M170,150 C160,120 160,90 170,70 C180,90 180,120 170,150 Z\" fill=\"#60a5fa\" opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M170,140 C165,120 165,105 170,90 C175,105 175,120 170,140 Z\" fill=\"#bfdbfe\" opacity=\"0.9\"/><path d=\"M80,130 L165,85\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"167\" cy=\"84\" r=\"4\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M260,190 L260,150 L280,150 L280,190 Z\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M250,190 L290,190 L290,200 L250,200 Z\" fill=\"#64748b\"/><path d=\"M270,150 C250,110 250,80 270,60 C290,80 290,110 270,150 Z\" fill=\"#f87171\" opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><path d=\"M280,130 L267,72\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"70\" r=\"4\" fill=\"#ef4444\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"75\" y=\"40\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">1. Clean Loop</text><text x=\"270\" y=\"40\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">2. Test Sample</text></svg>"
+   },
+   {
+    "cap": "Figure 2: Characteristic precipitate colours formed when NaOH(aq) is added to Cu²⁺, Fe²⁺, and Fe³⁺ solutions.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"50\" y=\"80\" width=\"50\" height=\"110\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M51,130 L99,130 L99,189 L51,189 Z\" fill=\"#3b82f6\" opacity=\"0.85\"/><text x=\"75\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e3a8a\">Cu²⁺</text><text x=\"75\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1d4ed8\">Blue ppt</text><rect x=\"175\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M176,130 L224,130 L224,189 L176,189 Z\" fill=\"#22c55e\" opacity=\"0.85\"/><text x=\"200\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#14532d\">Fe²⁺</text><text x=\"200\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#15803d\">Green ppt</text><rect x=\"300\" y=\"80\" width=\"50\" height=\"110\" fill=\"#fff7ed\" stroke=\"#7c2d12\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M301,130 L349,130 L349,189 L301,189 Z\" fill=\"#b45309\" opacity=\"0.9\"/><text x=\"325\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#7c2d12\">Fe³⁺</text><text x=\"325\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#9a3412\">Brown ppt</text><text x=\"200\" y=\"30\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Precipitate Colours with NaOH(aq)</text></svg>"
+   },
+   {
+    "cap": "Figure 3: Carbonate test apparatus showing acid addition and gas delivery through limewater.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"60\" y=\"90\" width=\"40\" height=\"110\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M61,160 L99,160 L99,199 L61,199 Z\" fill=\"#e2e8f0\"/><circle cx=\"75\" cy=\"175\" r=\"3\" fill=\"#94a3b8\"/><circle cx=\"85\" cy=\"165\" r=\"2\" fill=\"#94a3b8\"/><circle cx=\"70\" cy=\"150\" r=\"2.5\" fill=\"#94a3b8\"/><path d=\"M80,90 L80,50 L250,50 L250,110\" fill=\"none\" stroke=\"#475569\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"90\" width=\"40\" height=\"110\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M231,150 L269,150 L269,199 L231,199 Z\" fill=\"#cbd5e1\" opacity=\"0.9\"/><circle cx=\"245\" cy=\"165\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"255\" cy=\"175\" r=\"3\" fill=\"#ffffff\"/><text x=\"80\" y=\"220\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Sample + Acid</text><text x=\"250\" y=\"220\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Milky Limewater</text><text x=\"165\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2563eb\">CO₂ Gas</text></svg>"
+   },
+   {
+    "cap": "Figure 4: Distinctive silver halide precipitate colours: AgCl (white), AgBr (cream), and AgI (yellow).",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"45\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M46,130 L94,130 L94,189 L46,189 Z\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"70\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Cl⁻</text><text x=\"70\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">White ppt</text><rect x=\"175\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M176,130 L224,130 L224,189 L176,189 Z\" fill=\"#fef3c7\"/><text x=\"200\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Br⁻</text><text x=\"200\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#b45309\">Cream ppt</text><rect x=\"305\" y=\"80\" width=\"50\" height=\"110\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.5\" rx=\"3\"/><path d=\"M306,130 L354,130 L354,189 L306,189 Z\" fill=\"#fde047\"/><text x=\"330\" y=\"65\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">I⁻</text><text x=\"330\" y=\"215\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#854d0e\">Yellow ppt</text><text x=\"200\" y=\"30\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Silver Halide Precipitates (AgNO₃ + HNO₃)</text></svg>"
+   }
+  ],
+  "pid": "chem_ocra.9.4",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-11-30T21:54:18.796Z"
  }
 }

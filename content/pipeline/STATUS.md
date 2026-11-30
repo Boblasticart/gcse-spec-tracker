@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-11-29 18:15 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-11-30 23:03 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**2030 of 5168 done** (39%). This run: 117 saved, 183 failed the checks.
+**2156 of 5168 done** (41%). This run: 126 saved, 174 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -22,17 +22,18 @@ Last run finished: 2026-11-29 18:15 UTC. This file is written by the pipeline af
 | englit_ocr (finished) | 147 | 147 |
 | bio_edx (finished) | 127 | 127 |
 | bio_ocra (finished) | 93 | 93 |
-| bio_ocrb | 73 | 85 |
+| bio_ocrb | 79 | 85 |
 | chem_edx (finished) | 117 | 117 |
-| chem_ocra | 75 | 96 |
+| chem_ocra | 89 | 96 |
 | chem_ocrb (finished) | 71 | 71 |
 | phy_edx (finished) | 133 | 133 |
 | phy_ocra (finished) | 107 | 107 |
 | phy_ocrb (finished) | 69 | 69 |
-| hist_aqa | 78 | 151 |
-| hist_eduqas | 37 | 112 |
+| hist_aqa | 124 | 151 |
+| hist_eduqas | 75 | 112 |
+| hist_edx | 22 | 233 |
 
-Not started yet: 29 specs. Waiting for another try: 183 items.
+Not started yet: 28 specs. Waiting for another try: 174 items.
 
 **Stuck (failed 6 runs, needs a person to look): 2**
 
@@ -43,23 +44,23 @@ Not started yet: 29 specs. Waiting for another try: 183 items.
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 316 |
-| groq | 77 |
+| gemini | 306 |
+| groq | 92 |
 | openrouter | 45 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-3.5-flash-lite | 185 | 484 |  |
+| gemini/gemini-3.5-flash-lite | 240 | 681 |  |
+| groq/openai/gpt-oss-120b | 175 | 76 |  |
 | gemini/gemini-flash-lite-latest | 174 | 444 |  |
-| groq/openai/gpt-oss-120b | 162 | 60 |  |
-| groq/openai/gpt-oss-20b | 102 | 155 |  |
-| gemini/gemini-3-flash-preview | 57 | 61 |  |
-| gemini/gemini-3.6-flash | 50 | 36 |  |
-| gemini/gemini-3.5-flash | 8 | 6 |  |
-| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 7 | 16 |  |
-| openrouter/baidu/ernie-5.5-flash-preview:free | 4 | 8 |  |
-| groq/qwen/qwen3.8-27b | 4 | 3 |  |
-| gemini/gemini-3.8-flash | 4 | 0 |  |
+| groq/openai/gpt-oss-20b | 132 | 177 |  |
+| gemini/gemini-3-flash-preview | 61 | 71 |  |
+| gemini/gemini-3.6-flash | 59 | 44 |  |
+| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 16 | 39 |  |
+| groq/qwen/qwen3.8-27b | 9 | 5 |  |
+| gemini/gemini-3.5-flash | 8 | 7 |  |
+| gemini/gemini-3.8-flash | 5 | 1 |  |
+| openrouter/baidu/ernie-5.5-flash-preview:free | 4 | 9 |  |
 | openrouter/particle-ai/particle-1:free | 2 | 13 | skipped for now |
 | openrouter/inclusionai/ling-3.2-flash:free | 1 | 0 |  |
 | gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
