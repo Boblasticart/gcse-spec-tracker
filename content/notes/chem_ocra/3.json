@@ -2152,5 +2152,517 @@
   "src": "pre",
   "by": "groq/openai/gpt-oss-120b",
   "ts": "2026-11-30T21:45:52.824Z"
+ },
+ "chem_ocra.3.0": {
+  "summary": "Metals and non‑metals are arranged in the modern Periodic Table according to increasing atomic number. Their electronic structure – the distribution of electrons in shells and subshells – determines their position, chemical properties and the type of bonding they can form. Understanding how atomic number, electron configuration and periodic trends interrelate is essential for predicting reactivity and the nature of bonds in GCSE Chemistry.",
+  "core": [
+   {
+    "h": "1. Atomic number (Z) and the modern Periodic Table",
+    "p": "The atomic number is the number of protons in the nucleus and uniquely identifies an element. The modern table is ordered by increasing Z, which also gives the order of electron filling.",
+    "bullets": [
+     "Z = number of protons = number of electrons in a neutral atom",
+     "Elements are placed in periods (rows) and groups (columns)",
+     "Groups 1, 2, 13‑18 are the main‑group elements (metals on the left, non‑metals on the right)",
+     "Transition metals occupy the d‑block (Groups 3‑12)",
+     "Lanthanides and actinides are placed below the main table"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Atomic number",
+      "p": "The number of protons in the nucleus of an atom; it determines the element’s identity and position in the Periodic Table."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Modern Periodic Table showing groups and periods",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"30\" y=\"30\" font-size=\"12\" fill=\"#1b2540\">H</text> <text x=\"70\" y=\"30\" font-size=\"12\" fill=\"#1b2540\">He</text> <text x=\"30\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">Li</text> <text x=\"70\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">Be</text> <text x=\"110\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">B</text> <text x=\"150\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">C</text> <text x=\"190\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">N</text> <text x=\"230\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">O</text> <text x=\"270\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">F</text> <text x=\"310\" y=\"70\" font-size=\"12\" fill=\"#1b2540\">Ne</text> <!-- simplified for brevity --> </svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Electron shells, subshells and the Aufbau principle",
+    "p": "Electrons occupy energy levels (shells) labelled n = 1, 2, 3…; each shell contains subshells (s, p, d, f) that fill in the order dictated by the Aufbau principle.",
+    "bullets": [
+     "1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s …",
+     "Maximum electrons: s = 2, p = 6, d = 10, f = 14",
+     "The valence shell is the outermost occupied shell",
+     "Elements in the same group have the same number of valence electrons"
+    ],
+    "table": {
+     "head": [
+      "Shell (n)",
+      "Sub‑shell",
+      "Maximum electrons",
+      "Order of filling"
+     ],
+     "rows": [
+      [
+       "1",
+       "1s",
+       "2",
+       "1s"
+      ],
+      [
+       "2",
+       "2s",
+       "2",
+       "2s"
+      ],
+      [
+       "2",
+       "2p",
+       "6",
+       "2p"
+      ],
+      [
+       "3",
+       "3s",
+       "2",
+       "3s"
+      ],
+      [
+       "3",
+       "3p",
+       "6",
+       "3p"
+      ],
+      [
+       "4",
+       "4s",
+       "2",
+       "4s"
+      ],
+      [
+       "3",
+       "3d",
+       "10",
+       "3d"
+      ],
+      [
+       "4",
+       "4p",
+       "6",
+       "4p"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Valence electrons",
+      "p": "Electrons in the outermost shell; they control chemical reactivity and bonding type."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Determining electron configuration",
+    "p": "Write the configuration by filling subshells in the correct order, using the noble‑gas shorthand for brevity.",
+    "bullets": [
+     "Identify the total number of electrons (equal to Z for a neutral atom)",
+     "Fill subshells following the Aufbau order",
+     "Use superscripts for the number of electrons in each subshell",
+     "Example: Z = 15 (P): 1s² 2s² 2p⁶ 3s² 3p³ or [Ne] 3s² 3p³"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Remember that 4s fills before 3d – this explains why Ca (Z=20) has configuration …4s², while Sc (Z=21) begins filling 3d."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Metals vs non‑metals – electronic structure",
+    "p": "Metals typically have few valence electrons (1‑3) and low ionisation energies; non‑metals have higher valence electron counts (4‑7) and higher ionisation energies.",
+    "bullets": [
+     "Metals: outer s‑electrons are easily lost → form cations",
+     "Non‑metals: need to gain or share electrons to achieve octet → form anions or covalent bonds",
+     "Group 1 (alkali) metals: ns¹, highly reactive, form +1 ions",
+     "Group 17 (halogens): ns²np⁵, need one electron, form –1 ions"
+    ],
+    "table": {
+     "head": [
+      "Property",
+      "Metals",
+      "Non‑metals"
+     ],
+     "rows": [
+      [
+       "Valence electrons",
+       "1‑3 (ns)",
+       "4‑7 (ns²npⁿ)"
+      ],
+      [
+       "Ionisation energy",
+       "Low",
+       "High"
+      ],
+      [
+       "Electronegativity",
+       "Low",
+       "High"
+      ],
+      [
+       "Typical ion",
+       "Cation (+)",
+       "Anion (–) or covalent"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Metal",
+      "p": "An element that tends to lose electrons, forming positive ions and exhibiting metallic bonding."
+     },
+     {
+      "k": "def",
+      "t": "Non‑metal",
+      "p": "An element that tends to gain or share electrons, forming negative ions or covalent bonds."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Periodic trends linked to electronic structure",
+    "p": "Trends across periods and down groups arise from changes in nuclear charge, shielding and distance of valence electrons from the nucleus.",
+    "bullets": [
+     "Atomic radius ↓ across a period (increasing nuclear charge pulls electrons closer)",
+     "Atomic radius ↑ down a group (additional shells added)",
+     "Ionisation energy ↑ across a period, ↓ down a group",
+     "Electronegativity ↑ across a period, ↓ down a group",
+     "Metallic character ↓ across a period, ↑ down a group"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not confuse ionisation energy trend with electron affinity – they are related but not identical."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Example: Sodium (Na) – a metal",
+    "p": "Sodium has Z = 11. Its electron configuration shows a single valence electron, explaining its metallic behaviour.",
+    "bullets": [
+     "Configuration: 1s² 2s² 2p⁶ 3s¹ or [Ne] 3s¹",
+     "Valence shell = 3s, 1 electron",
+     "Low ionisation energy → loses 1 e⁻ to form Na⁺",
+     "Forms metallic lattice with delocalised electrons"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why Na is a metal",
+      "p": "Only one loosely held valence electron → easy loss → metallic bonding."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Sodium atom showing electron configuration and loss of 3s electron",
+      "svg": "<svg viewBox=\"0 0 400 240\"><circle cx=\"200\" cy=\"120\" r=\"80\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <text x=\"190\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">Na</text> <text x=\"180\" y=\"135\" font-size=\"10\" fill=\"#1b2540\">3s¹</text> <line x1=\"200\" y1=\"120\" x2=\"260\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"265\" y=\"125\" font-size=\"10\" fill=\"#1b2540\">e⁻ lost</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "7. Example: Chlorine (Cl) – a non‑metal",
+    "p": "Chlorine has Z = 17. Its electron configuration shows seven valence electrons, so it readily gains one to achieve an octet.",
+    "bullets": [
+     "Configuration: 1s² 2s² 2p⁶ 3s² 3p⁵ or [Ne] 3s² 3p⁵",
+     "Valence shell = 3p, 7 electrons",
+     "High electron affinity and electronegativity",
+     "Gains one electron → Cl⁻ ion"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why Cl is a non‑metal",
+      "p": "One electron short of octet → high tendency to gain electrons."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Chlorine atom gaining an electron to form Cl⁻",
+      "svg": "<svg viewBox=\"0 0 400 240\"><circle cx=\"200\" cy=\"120\" r=\"80\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <text x=\"190\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">Cl</text> <text x=\"180\" y=\"135\" font-size=\"10\" fill=\"#1b2540\">3p⁵</text> <line x1=\"260\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"325\" y=\"125\" font-size=\"10\" fill=\"#1b2540\">e⁻ added</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "8. Relationship between electronic structure and bonding type",
+    "p": "The number of valence electrons predicts the predominant bonding model for an element.",
+    "bullets": [
+     "Metals (1‑3 valence e⁻) → metallic bonding (delocalised sea of electrons)",
+     "Group 1‑2 metals + Group 16‑17 non‑metals → ionic bonding (transfer of electrons)",
+     "Non‑metals with 4‑7 valence e⁻ → covalent bonding (sharing of electrons)",
+     "Carbon (2s²2p²) forms giant covalent networks (diamond, graphite) due to ability to form four bonds"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Do not assume all metals form only metallic bonds; many form ionic compounds with non‑metals."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Higher‑tier content – transition metals and variable oxidation states",
+    "p": "Transition metals have partially filled d‑subshells, giving them multiple possible oxidation states and complex bonding.",
+    "bullets": [
+     "Electron configuration includes (n‑1)d electrons",
+     "Variable oxidation states arise from loss of both s‑ and d‑electrons",
+     "Example: Fe: [Ar] 3d⁶ 4s² → Fe²⁺ ([Ar] 3d⁶) or Fe³⁺ ([Ar] 3d⁵)",
+     "Often form coordination complexes with covalent character"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why transition metals have variable oxidation states",
+      "p": "Energy difference between (n‑1)d and ns electrons is small, allowing either set to be lost."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Practical: Determining the group of an unknown element",
+    "p": "A simple qualitative test uses flame colour and reaction with dilute HCl to infer metallic vs non‑metallic nature and likely group.",
+    "bullets": [
+     "Flame test: Na → yellow, K → lilac, Ca → brick‑red, Cu → green/blue",
+     "Reaction with HCl:",
+     "  • Metal → effervescence (H₂ gas) and metal chloride solution",
+     "  • Non‑metal → no gas, may dissolve forming acidic solution",
+     "Combine observations with periodic trends to assign a probable group"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Record the colour precisely; use cobalt glass to filter out sodium yellow when testing for potassium."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Periodic Table as a Library",
+   "p": "Think of the Periodic Table like a library where each book (element) has a unique call number (atomic number). The shelves (periods) represent the floor level – the higher the floor, the more rooms (electron shells) the book occupies. Within each floor, books are ordered by genre (group) because they share the same number of chapters (valence electrons). The analogy breaks down when you consider that books can be borrowed (electrons transferred) and sometimes a book belongs to more than one genre (transition metals with variable oxidation states)."
+  },
+  "terms": [
+   {
+    "t": "Atomic number",
+    "d": "Number of protons in the nucleus; defines the element and its position in the Periodic Table."
+   },
+   {
+    "t": "Electron configuration",
+    "d": "Notation showing how electrons are distributed among shells and subshells (e.g., 1s² 2s² 2p⁶)."
+   },
+   {
+    "t": "Valence electrons",
+    "d": "Electrons in the outermost occupied shell; determine chemical reactivity."
+   },
+   {
+    "t": "Metal",
+    "d": "Element that tends to lose electrons, forming positive ions and metallic bonds."
+   },
+   {
+    "t": "Non‑metal",
+    "d": "Element that tends to gain or share electrons, forming negative ions or covalent bonds."
+   },
+   {
+    "t": "Ionisation energy",
+    "d": "Energy required to remove the most‑loosely bound electron from a gaseous atom."
+   },
+   {
+    "t": "Electronegativity",
+    "d": "A measure of an atom’s ability to attract electrons in a chemical bond."
+   },
+   {
+    "t": "Metallic bonding",
+    "d": "Bonding model where valence electrons are delocalised over a lattice of positive metal ions."
+   },
+   {
+    "t": "Ionic bonding",
+    "d": "Bond formed by complete transfer of electrons from a metal to a non‑metal, producing oppositely charged ions."
+   },
+   {
+    "t": "Covalent bonding",
+    "d": "Bond formed by sharing of electrons between non‑metal atoms."
+   },
+   {
+    "t": "Transition metal",
+    "d": "Element in the d‑block that has partially filled (n‑1)d subshells and exhibits variable oxidation states."
+   },
+   {
+    "t": "Noble‑gas shorthand",
+    "d": "Abbreviation of electron configuration using the symbol of the preceding noble gas in brackets."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Metals have high electronegativity because they lose electrons easily.",
+    "r": "Metals have low electronegativity; high electronegativity is a property of non‑metals."
+   },
+   {
+    "w": "Atomic number is the same as mass number.",
+    "r": "Atomic number is the number of protons; mass number is protons + neutrons."
+   },
+   {
+    "w": "All elements in the same period have the same number of valence electrons.",
+    "r": "Elements in the same group have the same number of valence electrons; across a period the number increases from 1 to 8."
+   },
+   {
+    "w": "Transition metals only form ionic bonds.",
+    "r": "Transition metals can form metallic, ionic and covalent (coordination) bonds; they often show covalent character."
+   },
+   {
+    "w": "Electron configuration ends with the highest energy subshell first (e.g., 3d⁶ 4s²).",
+    "r": "Write configurations in order of increasing energy: 4s² before 3d⁶."
+   },
+   {
+    "w": "Ionisation energy increases down a group because the nucleus gets stronger.",
+    "r": "Ionisation energy decreases down a group due to increased distance and shielding."
+   },
+   {
+    "w": "Metals always have exactly one valence electron.",
+    "r": "Only Group 1 metals have one valence electron; other metals have 2‑3 valence electrons."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the electronic configuration of chlorine and explain why it is a non‑metal.",
+    "marks": 4,
+    "model": [
+     "Write configuration: 1s² 2s² 2p⁶ 3s² 3p⁵ (or [Ne] 3s² 3p⁵).",
+     "Identify 7 valence electrons (3s² 3p⁵).",
+     "Explain that being one electron short of an octet gives a high electron affinity and electronegativity, so it tends to gain an electron → non‑metal behaviour."
+    ],
+    "tip": "Use the noble‑gas shorthand to save time and be sure to mention the octet rule."
+   },
+   {
+    "q": "Explain why sodium metal forms a metallic lattice rather than ionic bonds with itself.",
+    "marks": 4,
+    "model": [
+     "Sodium has one valence electron (3s¹).",
+     "In a metal, these electrons are delocalised over a lattice of Na⁺ ions.",
+     "Delocalisation gives metallic properties (conductivity, malleability).",
+     "Ionic bonds require a transfer to a more electronegative partner; there is none in pure Na."
+    ],
+    "tip": "Highlight the concept of a ‘sea of electrons’."
+   },
+   {
+    "q": "Using the periodic trends, predict which element – magnesium or aluminium – will have the higher first ionisation energy and give a brief reason.",
+    "marks": 2,
+    "model": [
+     "Mg (Group 2) has higher IE than Al (Group 13) because ionisation energy generally decreases down a group and increases across a period; Al has one more proton but also a higher nuclear charge attracting the same shell, however the added p‑electron experiences more shielding, so Mg > Al."
+    ],
+    "tip": "Remember IE rises across a period but the jump from Group 2 to Group 13 is small; focus on shielding."
+   },
+   {
+    "q": "Describe how the electronic structure of a transition metal allows it to exhibit more than one oxidation state. Use iron as an example.",
+    "marks": 6,
+    "model": [
+     "State iron’s ground‑state configuration: [Ar] 3d⁶ 4s².",
+     "Explain that the 4s electrons are lost first (Fe²⁺: [Ar] 3d⁶).",
+     "Because the energy difference between 4s and 3d is small, a further 3d electron can be removed (Fe³⁺: [Ar] 3d⁵).",
+     "Thus Fe shows +2 and +3 oxidation states.",
+     "Link to variable oxidation states of other transition metals."
+    ],
+    "tip": "Mention the small energy gap between (n‑1)d and ns electrons."
+   },
+   {
+    "q": "A student writes ‘the atomic number of chlorine is 35’. Identify the error and give the correct statement.",
+    "marks": 1,
+    "model": [
+     "Error: atomic number of chlorine is 17, not 35 (35 is the mass number of a common isotope)."
+    ],
+    "tip": "Recall that atomic number = number of protons."
+   },
+   {
+    "q": "Explain why the atomic radius decreases across period 2 from lithium to neon.",
+    "marks": 4,
+    "model": [
+     "Across the period, protons increase → greater nuclear charge.",
+     "Electrons added to the same principal energy level (n=2) do not significantly increase shielding.",
+     "Increased attraction pulls the electron cloud closer, reducing radius."
+    ],
+    "tip": "Emphasise constant shielding across a period."
+   },
+   {
+    "q": "State two properties that differentiate metals from non‑metals and link each to electronic structure.",
+    "marks": 2,
+    "model": [
+     "Metals have low ionisation energy because they have few valence electrons in a large outer shell; non‑metals have high ionisation energy due to more tightly held valence electrons.",
+     "Metals are good conductors because of delocalised electrons; non‑metals are poor conductors as electrons are localised."
+    ],
+    "tip": "Use concise bullet‑style language."
+   },
+   {
+    "q": "Write the electron configuration for calcium and indicate the subshell that contains its valence electrons.",
+    "marks": 2,
+    "model": [
+     "Configuration: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² (or [Ar] 4s²).",
+     "Valence electrons are in the 4s subshell."
+    ],
+    "tip": "Remember 4s fills before 3d."
+   },
+   {
+    "q": "Using the periodic table, predict whether aluminium will form a cation or anion in an ionic compound and justify.",
+    "marks": 2,
+    "model": [
+     "Aluminium is in Group 13 with three valence electrons; it tends to lose them to achieve a noble‑gas configuration, forming Al³⁺ cation."
+    ],
+    "tip": "Link group number to likely charge."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Determine the electron configuration of sulphur (Z = 16) using noble‑gas notation.",
+    "steps": [
+     "Total electrons = 16.",
+     "Fill shells: 1s² 2s² 2p⁶ 3s² 3p⁴.",
+     "Identify preceding noble gas: neon (Z=10) → [Ne].",
+     "Write as [Ne] 3s² 3p⁴."
+    ],
+    "ans": "[Ne] 3s² 3p⁴"
+   },
+   {
+    "q": "Predict the type of bonding between magnesium (Group 2 metal) and chlorine (Group 17 non‑metal) and explain using electronic structure.",
+    "steps": [
+     "Mg has configuration [Ne] 3s² → loses two electrons to become Mg²⁺.",
+     "Cl has configuration [Ne] 3s² 3p⁵ → gains one electron to become Cl⁻; needs two electrons to complete octet.",
+     "Transfer of two electrons from Mg to two Cl atoms gives Mg²⁺ and 2Cl⁻ → ionic lattice.",
+     "Explain that the large difference in electronegativity and the desire of Mg to lose and Cl to gain electrons leads to ionic bonding."
+    ],
+    "ans": "Ionic bonding – Mg²⁺ cations attracted to Cl⁻ anions in a crystal lattice."
+   },
+   {
+    "q": "Explain why the atomic radius of potassium (K) is larger than that of argon (Ar) even though they are in the same period block (both in period 4).",
+    "steps": [
+     "K has electron configuration [Ar] 4s¹; an extra electron shell (n=4) compared with Ar ([Ar] no outer electrons).",
+     "The added 4s electron experiences shielding from inner shells and is further from the nucleus.",
+     "Thus the radius increases moving from a noble gas (full shell) to the alkali metal at the start of the period."
+    ],
+    "ans": "Potassium’s outer 4s electron is in a higher energy level and is less tightly held, giving a larger atomic radius than argon."
+   }
+  ],
+  "svg": [],
+  "pid": "chem_ocra.3.0",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-02T06:00:25.667Z"
  }
 }
