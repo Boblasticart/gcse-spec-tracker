@@ -2223,5 +2223,587 @@
   "src": "pre",
   "by": "gemini/gemini-3.5-flash-lite",
   "ts": "2026-11-29T17:40:10.866Z"
+ },
+ "chem_ocra.5.5": {
+  "summary": "A balanced symbol equation tells you the **ratio of moles** of every reactant and product, so if you know the mass of one substance you can calculate the mass of any other. The method is always the same: convert the known mass to moles (n = m ÷ Mr), use the balancing numbers to find the moles of the substance you want, then convert back to mass (m = n × Mr). This is how chemists and industry work out how much raw material to use and how much product to expect, and it relies on mass being conserved in every reaction.",
+  "core": [
+   {
+    "h": "What the calculation is for",
+    "p": "Chemists rarely mix chemicals at random. Before a reaction they need to know **how much of each reactant to use** and **how much product to expect**. A balanced equation gives this information, but in moles, not grams, so we need a way to switch between the two.",
+    "bullets": [
+     "The equation tells you the ratio of particles that react, for example 2Mg + O2 → 2MgO means 2 atoms of Mg react with 1 molecule of O2.",
+     "Because 1 mole of anything contains the same number of particles (the **Avogadro constant**, 6.02 × 10^23), the same ratio applies to moles.",
+     "Masses are not in the same ratio as the balancing numbers, because different particles have different masses.",
+     "So we must go through moles: mass → moles → mole ratio → moles → mass.",
+     "Industry uses these calculations to avoid wasting expensive reactants and to predict output (the **theoretical yield**)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The big idea",
+      "p": "Balancing numbers give the **mole ratio**, never the mass ratio."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Relative formula mass (Mr)",
+    "p": "The **relative formula mass** is the sum of the relative atomic masses (Ar) of all the atoms shown in the formula. It is the link between grams and moles, so it must be correct before anything else.",
+    "bullets": [
+     "Look up Ar values on the Periodic Table, e.g. H = 1, C = 12, O = 16, Mg = 24, Ca = 40, Fe = 56.",
+     "Multiply each Ar by the number of that atom in the formula, then add.",
+     "Brackets multiply everything inside: Ca(OH)2 = 40 + 2 × (16 + 1) = 74.",
+     "Mr has **no units** because it is a relative value; the mass of 1 mole in grams has the same number value.",
+     "Do NOT include the balancing number in Mr. The Mr of MgO is 40 even when the equation says 2MgO."
+    ],
+    "table": {
+     "head": [
+      "Substance",
+      "Working",
+      "Mr"
+     ],
+     "rows": [
+      [
+       "CO2",
+       "12 + (2 × 16)",
+       "44"
+      ],
+      [
+       "MgO",
+       "24 + 16",
+       "40"
+      ],
+      [
+       "CaCO3",
+       "40 + 12 + (3 × 16)",
+       "100"
+      ],
+      [
+       "Fe2O3",
+       "(2 × 56) + (3 × 16)",
+       "160"
+      ],
+      [
+       "Al2O3",
+       "(2 × 27) + (3 × 16)",
+       "102"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Relative formula mass",
+      "p": "The sum of the relative atomic masses of all the atoms in the formula of a substance."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Moles, mass and Mr",
+    "p": "The amount of substance in moles is found by dividing the mass in grams by the relative formula mass. Rearranging gives the mass from moles. Learn this one equation and its two rearrangements.",
+    "bullets": [
+     "**n = m ÷ Mr** (moles = mass in g ÷ relative formula mass).",
+     "**m = n × Mr** (mass in g = moles × relative formula mass).",
+     "**Mr = m ÷ n**, useful for identifying an unknown substance.",
+     "Mass must be in grams. Convert kg (× 1000) or tonnes (× 1 000 000) first, or keep the same unit all the way through when using the ratio method.",
+     "The mass of 1 mole of a substance (in g) is numerically equal to its Mr."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Mole",
+      "p": "The amount of substance that contains 6.02 × 10^23 particles (the Avogadro constant)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Formula triangle linking mass (m), amount in moles (n) and relative formula mass (Mr). Cover the quantity you want: what is left shows how to calculate it.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"200,30 330,200 70,200\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"131\" y1=\"120\" x2=\"269\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"200\" y1=\"120\" x2=\"200\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">m</text><text x=\"155\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">n</text><text x=\"245\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Mr</text><text x=\"10\" y=\"30\" font-size=\"12\" fill=\"#1e3a8a\">m = mass in g</text><text x=\"10\" y=\"48\" font-size=\"12\" fill=\"#1e3a8a\">n = moles</text><text x=\"10\" y=\"66\" font-size=\"12\" fill=\"#1e3a8a\">Mr = formula mass</text><text x=\"80\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7c2d12\">m = n × Mr</text><text x=\"200\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7c2d12\">n = m ÷ Mr</text><text x=\"320\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7c2d12\">Mr = m ÷ n</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Balancing numbers are a mole ratio",
+    "p": "The large numbers in front of formulae in a balanced equation tell you how many moles of each substance react or form. This is the bridge between the substance you know about and the one you want.",
+    "bullets": [
+     "2Mg + O2 → 2MgO: 2 mol Mg reacts with 1 mol O2 to make 2 mol MgO.",
+     "Ratio Mg : MgO is 2 : 2, which simplifies to 1 : 1.",
+     "CH4 + 2O2 → CO2 + 2H2O: 1 mol CH4 needs 2 mol O2.",
+     "If there is no number written, the number is 1.",
+     "The equation MUST be balanced first; an unbalanced equation gives the wrong ratio and loses every later mark."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Trap",
+      "p": "Never use the small subscript numbers (like the 2 in O2) as the mole ratio. Only the large balancing numbers in front count."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "For 2Mg + O2 → 2MgO the moles are in the ratio 2 : 1 : 2, but the masses are 48 g, 32 g and 80 g because each particle has a different mass. Mass is conserved: 48 + 32 = 80.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2Mg + O2 → 2MgO</text><line x1=\"30\" y1=\"200\" x2=\"380\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"50\" y=\"114\" width=\"60\" height=\"86\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><rect x=\"150\" y=\"142\" width=\"60\" height=\"58\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><rect x=\"280\" y=\"56\" width=\"70\" height=\"144\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"80\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">48 g</text><text x=\"180\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">32 g</text><text x=\"315\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">80 g</text><text x=\"80\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2 mol</text><text x=\"180\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1 mol</text><text x=\"315\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2 mol</text><text x=\"130\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">+</text><text x=\"245\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">→</text><text x=\"80\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2Mg</text><text x=\"180\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">O2</text><text x=\"315\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2MgO</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The three-step mole method",
+    "p": "Every reacting mass question can be done with the same three steps. Setting out each step on its own line earns method marks even if you slip later.",
+    "bullets": [
+     "**Step 1**: moles of the known substance = mass ÷ Mr.",
+     "**Step 2**: use the balancing numbers to find moles of the wanted substance (multiply by wanted ÷ known).",
+     "**Step 3**: mass of the wanted substance = moles × Mr.",
+     "Write the Mr values clearly before you start.",
+     "Give units (g) and sensible significant figures in the final answer."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Write the mole ratio as a fraction, e.g. moles of MgO = moles of Mg × 2/2. It shows the examiner you used the equation."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The route for every reacting mass calculation: divide by the Mr of the known substance, multiply by the mole ratio from the balanced equation, then multiply by the Mr of the wanted substance.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"200\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Reacting mass route</text><rect x=\"8\" y=\"80\" width=\"84\" height=\"60\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><rect x=\"108\" y=\"80\" width=\"84\" height=\"60\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"208\" y=\"80\" width=\"84\" height=\"60\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"308\" y=\"80\" width=\"84\" height=\"60\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"50\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Mass of A</text><text x=\"50\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">in grams</text><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Moles of A</text><text x=\"150\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">in mol</text><text x=\"250\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Moles of B</text><text x=\"250\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">in mol</text><text x=\"350\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Mass of B</text><text x=\"350\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">in grams</text><line x1=\"92\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><line x1=\"192\" y1=\"110\" x2=\"206\" y2=\"110\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><line x1=\"292\" y1=\"110\" x2=\"306\" y2=\"110\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"100\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">÷ Mr of A</text><text x=\"200\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">× mole ratio</text><text x=\"300\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">× Mr of B</text><text x=\"200\" y=\"210\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">Ratio from balanced equation</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Finding the mass of a product",
+    "p": "The most common question gives the mass of a reactant and asks for the mass of product that can form. Work from the known reactant to the product.",
+    "bullets": [
+     "Example: what mass of MgO forms from 6.0 g of Mg? 2Mg + O2 → 2MgO.",
+     "Moles Mg = 6.0 ÷ 24 = 0.25 mol.",
+     "Ratio Mg : MgO = 2 : 2 = 1 : 1, so moles MgO = 0.25 mol.",
+     "Mass MgO = 0.25 × 40 = 10 g.",
+     "Sense check: the product is heavier than the magnesium because oxygen atoms have been added."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Finding the mass of a reactant needed",
+    "p": "You can also work backwards from a desired mass of product to find how much reactant is needed. The method is identical; only the direction changes.",
+    "bullets": [
+     "Example: what mass of CaCO3 must be heated to make 5.6 g of CaO? CaCO3 → CaO + CO2.",
+     "Moles CaO = 5.6 ÷ 56 = 0.10 mol.",
+     "Ratio CaCO3 : CaO = 1 : 1, so moles CaCO3 = 0.10 mol.",
+     "Mass CaCO3 = 0.10 × 100 = 10 g.",
+     "Check: mass of CO2 given off = 0.10 × 44 = 4.4 g, and 5.6 + 4.4 = 10 g, so mass is conserved."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Questions on 'how much reactant is needed' are often about reducing waste or cost in industry. Link your answer to that context if asked."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "When the mole ratio is not 1 : 1",
+    "p": "Many marks are lost by students who assume a 1 : 1 ratio. Always read the balancing numbers for the two substances in the question.",
+    "bullets": [
+     "Fe2O3 + 3CO → 2Fe + 3CO2: 1 mol Fe2O3 gives 2 mol Fe, so moles of Fe = moles of Fe2O3 × 2.",
+     "CH4 + 2O2 → CO2 + 2H2O: moles of O2 needed = moles of CH4 × 2.",
+     "2H2 + O2 → 2H2O: moles of O2 = moles of H2 ÷ 2.",
+     "Multiply by (number in front of wanted) ÷ (number in front of known).",
+     "Ignore substances in the equation that the question does not mention."
+    ],
+    "table": {
+     "head": [
+      "Equation",
+      "Known",
+      "Wanted",
+      "Multiply moles by"
+     ],
+     "rows": [
+      [
+       "Fe2O3 + 3CO → 2Fe + 3CO2",
+       "Fe2O3",
+       "Fe",
+       "2/1 = 2"
+      ],
+      [
+       "CH4 + 2O2 → CO2 + 2H2O",
+       "CH4",
+       "O2",
+       "2/1 = 2"
+      ],
+      [
+       "2H2 + O2 → 2H2O",
+       "H2",
+       "O2",
+       "1/2"
+      ],
+      [
+       "2Al2O3 → 4Al + 3O2",
+       "Al2O3",
+       "Al",
+       "4/2 = 2"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "The ratio (scaling) method and large units",
+    "p": "An alternative, often quicker for tonnes or kilograms, is to work out the mass ratio from the equation and scale it. This works because the mole ratio and Mr values fix the mass ratio for that reaction.",
+    "bullets": [
+     "Write the reacting masses from the equation: balancing number × Mr for each substance you need.",
+     "CaCO3 → CaO + CO2 gives 100 g CaCO3 → 56 g CaO.",
+     "The same ratio holds in any unit: 100 tonnes → 56 tonnes.",
+     "To make 1.12 tonnes of CaO: 1.12 ÷ 56 × 100 = 2.0 tonnes of CaCO3.",
+     "Keep the same unit on both sides; there is no need to convert to grams with this method."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must know",
+      "p": "Reacting masses from an equation = balancing number × Mr. Use these to scale up or down."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Conservation of mass as a check",
+    "p": "In a balanced equation the total mass of reactants equals the total mass of products, because atoms are only rearranged, never created or destroyed. You can use this to check answers or to find one missing mass.",
+    "bullets": [
+     "Fe2O3 + 2Al → 2Fe + Al2O3 with 32 g of Fe2O3 (0.20 mol).",
+     "Al needed = 0.40 mol × 27 = 10.8 g; Fe made = 0.40 mol × 56 = 22.4 g; Al2O3 made = 0.20 × 102 = 20.4 g.",
+     "Reactants 32 + 10.8 = 42.8 g; products 22.4 + 20.4 = 42.8 g.",
+     "If only one product mass is unknown you can find it by subtraction.",
+     "In an open container a gas may escape or be gained, so measured masses on a balance may change even though mass is conserved."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Thermite reaction Fe2O3 + 2Al → 2Fe + Al2O3 starting with 32 g of iron(III) oxide. The total mass of reactants equals the total mass of products (42.8 g).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"90\" y=\"72\" width=\"80\" height=\"128\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><rect x=\"90\" y=\"29\" width=\"80\" height=\"43\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"230\" y=\"110\" width=\"80\" height=\"90\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><rect x=\"230\" y=\"29\" width=\"80\" height=\"81\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"130\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Fe2O3 32 g</text><text x=\"130\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Al 10.8 g</text><text x=\"270\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Fe 22.4 g</text><text x=\"270\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Al2O3 20.4 g</text><text x=\"130\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">42.8 g</text><text x=\"270\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">42.8 g</text><text x=\"200\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">=</text><text x=\"130\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Reactants</text><text x=\"270\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Products</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why real masses differ from calculated ones",
+    "p": "The calculated mass is the **theoretical** (maximum) mass. In practice the mass collected is usually less. Knowing why shows real understanding.",
+    "bullets": [
+     "The reaction may not go to completion (some reactant left unreacted).",
+     "Some product is lost when transferring, filtering or heating.",
+     "Side reactions may make other, unwanted products.",
+     "Reactants may be impure, so less of the useful substance is present than the mass suggests.",
+     "If one reactant is in excess, the mass of product is set by the reactant that is used up (the limiting reactant), so always calculate from that one."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Trap",
+      "p": "If both reactant masses are given, check which is limiting before calculating the product mass. Using the excess reactant gives an answer that is too big."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Common Mr pitfalls with elements",
+    "p": "Some elements exist as molecules, and the formula in the equation tells you which particle to use. Getting this wrong doubles or halves your answer.",
+    "bullets": [
+     "Diatomic elements: H2, N2, O2, Cl2, Br2, I2, F2. Mr of O2 = 32, of Cl2 = 71, of H2 = 2.",
+     "Metals and carbon are written as single atoms: Mg = 24, C = 12, Fe = 56.",
+     "Use the formula as written in the equation for both the Mr and the mole ratio.",
+     "Ionic compounds use the formula unit, e.g. NaCl = 23 + 35.5 = 58.5.",
+     "Water of crystallisation or brackets must be included fully if shown in the formula."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Presenting your answer",
+    "p": "Calculation questions are marked step by step, so clear working is worth marks even if the final number is wrong (error carried forward).",
+    "bullets": [
+     "Show each Mr calculation.",
+     "Write the moles of the known substance to at least 3 significant figures; do not round too early.",
+     "State the mole ratio you used.",
+     "Give the final answer with a unit and to the same number of significant figures as the data (usually 2 or 3).",
+     "If an answer looks unreasonable (e.g. 1000 g of product from 1 g of reactant), recheck the ratio and Mr."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Carry full calculator values through and round only at the end. Early rounding is a common reason for losing the final accuracy mark."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Baking with a recipe",
+   "p": "A balanced equation is like a recipe card: '2 eggs + 1 cup of flour makes 2 cakes'. The recipe counts items (like moles), not grams. To find how many grams of flour you need for a given mass of eggs, you first count the eggs by dividing their total mass by the mass of one egg (like dividing by Mr), use the recipe ratio, then multiply by the mass of one cup of flour. Where it breaks down: real eggs vary in mass, but every particle of a given substance has the same relative mass, and in a chemical reaction no mass can be lost or gained overall, whereas a cake loses water as it bakes."
+  },
+  "terms": [
+   {
+    "t": "Relative atomic mass (Ar)",
+    "d": "The average mass of an atom of an element compared with one twelfth of the mass of a carbon-12 atom."
+   },
+   {
+    "t": "Relative formula mass (Mr)",
+    "d": "The sum of the relative atomic masses of all the atoms shown in a formula."
+   },
+   {
+    "t": "Mole",
+    "d": "The amount of substance containing 6.02 × 10^23 particles; its mass in grams equals the Mr."
+   },
+   {
+    "t": "Avogadro constant",
+    "d": "The number of particles in one mole of a substance: 6.02 × 10^23 per mole."
+   },
+   {
+    "t": "Amount of substance",
+    "d": "The quantity of a substance measured in moles (mol)."
+   },
+   {
+    "t": "Balanced equation",
+    "d": "A symbol equation with the same number of each type of atom on both sides."
+   },
+   {
+    "t": "Balancing number",
+    "d": "The large number written in front of a formula; it shows the number of moles of that substance."
+   },
+   {
+    "t": "Mole ratio",
+    "d": "The ratio of the numbers of moles of substances in a reaction, given by the balancing numbers."
+   },
+   {
+    "t": "Stoichiometry",
+    "d": "The ratio in which substances react and are produced, as shown in a balanced equation."
+   },
+   {
+    "t": "Reacting mass",
+    "d": "The mass of a substance that reacts or is formed in a reaction."
+   },
+   {
+    "t": "Conservation of mass",
+    "d": "No atoms are created or destroyed in a reaction, so total mass of reactants equals total mass of products."
+   },
+   {
+    "t": "Limiting reactant",
+    "d": "The reactant that is completely used up and so limits the amount of product formed."
+   },
+   {
+    "t": "Excess",
+    "d": "A reactant is in excess when more is present than is needed to react with the limiting reactant."
+   },
+   {
+    "t": "Theoretical yield",
+    "d": "The maximum mass of product that could be made, calculated from the balanced equation."
+   },
+   {
+    "t": "Diatomic",
+    "d": "Made of molecules containing two atoms, e.g. O2, H2, Cl2."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Using the mass ratio as if it were the balancing number ratio, e.g. 6 g Mg gives 6 g MgO.",
+    "r": "Convert to moles first; 6.0 g Mg = 0.25 mol, giving 0.25 mol MgO = 10 g."
+   },
+   {
+    "w": "Including the balancing number in the Mr, e.g. Mr of 2MgO = 80.",
+    "r": "Mr of MgO is 40; the 2 is used only in the mole ratio."
+   },
+   {
+    "w": "Using O = 16 for oxygen gas in moles of O2.",
+    "r": "Oxygen gas is O2, so Mr = 32."
+   },
+   {
+    "w": "Assuming every ratio is 1 : 1.",
+    "r": "Use the balancing numbers of the two substances named, e.g. 1 mol Fe2O3 gives 2 mol Fe."
+   },
+   {
+    "w": "Calculating with an unbalanced equation.",
+    "r": "Balance the equation first; the mole ratio comes only from a balanced equation."
+   },
+   {
+    "w": "Mixing units, e.g. dividing a mass in kg by Mr and calling the answer moles.",
+    "r": "Convert to grams for n = m ÷ Mr, or use the ratio method with the same unit throughout."
+   },
+   {
+    "w": "Rounding the moles to 1 significant figure halfway through.",
+    "r": "Keep full values until the final answer, then round to sensible significant figures."
+   },
+   {
+    "w": "Calculating product mass from the reactant in excess.",
+    "r": "Identify the limiting reactant and calculate the product mass from it."
+   },
+   {
+    "w": "Giving the final answer without units.",
+    "r": "State the unit, e.g. 10 g or 2.0 tonnes."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Calculate the relative formula mass of calcium hydroxide, Ca(OH)2. (Ar: Ca = 40, O = 16, H = 1)",
+    "marks": 1,
+    "model": [
+     "40 + 2 × (16 + 1) = 74"
+    ],
+    "tip": "Multiply everything inside the bracket by the 2 outside it."
+   },
+   {
+    "q": "State what the balancing numbers in a balanced symbol equation tell you about the substances in a reaction.",
+    "marks": 2,
+    "model": [
+     "The number of moles (or particles) of each substance",
+     "that react or are produced, i.e. the ratio in which they react"
+    ],
+    "tip": "Use the word 'moles' or 'ratio'; 'number of atoms' alone is not enough for compounds."
+   },
+   {
+    "q": "Hydrogen burns in oxygen: 2H2 + O2 → 2H2O. Calculate the mass of water formed when 4.0 g of hydrogen burns completely. (Ar: H = 1, O = 16)",
+    "marks": 3,
+    "model": [
+     "Moles of H2 = 4.0 ÷ 2 = 2.0 mol",
+     "Ratio H2 : H2O = 2 : 2, so 2.0 mol H2O",
+     "Mass of H2O = 2.0 × 18 = 36 g"
+    ],
+    "tip": "Remember hydrogen gas is H2 with Mr 2, not 1."
+   },
+   {
+    "q": "Methane burns: CH4 + 2O2 → CO2 + 2H2O. Calculate the mass of oxygen needed to burn 8.0 g of methane completely. (Ar: C = 12, H = 1, O = 16)",
+    "marks": 3,
+    "model": [
+     "Moles CH4 = 8.0 ÷ 16 = 0.50 mol",
+     "Moles O2 = 0.50 × 2 = 1.0 mol",
+     "Mass O2 = 1.0 × 32 = 32 g"
+    ],
+    "tip": "The ratio CH4 : O2 is 1 : 2, so double the moles."
+   },
+   {
+    "q": "Sodium reacts with chlorine: 2Na + Cl2 → 2NaCl. Calculate the mass of sodium chloride made from 4.6 g of sodium. (Ar: Na = 23, Cl = 35.5)",
+    "marks": 3,
+    "model": [
+     "Moles Na = 4.6 ÷ 23 = 0.20 mol",
+     "Moles NaCl = 0.20 mol (1 : 1 ratio)",
+     "Mass NaCl = 0.20 × 58.5 = 11.7 g"
+    ],
+    "tip": "Chlorine's Ar is 35.5; do not round it to 35 or 36."
+   },
+   {
+    "q": "Magnesium reacts with hydrochloric acid: Mg + 2HCl → MgCl2 + H2. Calculate the mass of hydrogen produced from 1.2 g of magnesium. (Ar: Mg = 24, H = 1)",
+    "marks": 3,
+    "model": [
+     "Moles Mg = 1.2 ÷ 24 = 0.050 mol",
+     "Moles H2 = 0.050 mol (1 : 1)",
+     "Mass H2 = 0.050 × 2 = 0.10 g"
+    ],
+    "tip": "Read across the equation for the two substances asked about only; HCl is not needed here."
+   },
+   {
+    "q": "Calcium oxide is made by heating calcium carbonate: CaCO3 → CaO + CO2. Calculate the mass of calcium carbonate needed to make 5.6 g of calcium oxide. (Ar: Ca = 40, C = 12, O = 16)",
+    "marks": 4,
+    "model": [
+     "Mr CaO = 56 and Mr CaCO3 = 100",
+     "Moles CaO = 5.6 ÷ 56 = 0.10 mol",
+     "Moles CaCO3 = 0.10 mol (1 : 1 ratio)",
+     "Mass CaCO3 = 0.10 × 100 = 10 g"
+    ],
+    "tip": "Working backwards from product to reactant uses exactly the same three steps."
+   },
+   {
+    "q": "Aluminium is extracted by electrolysis: 2Al2O3 → 4Al + 3O2. Calculate the maximum mass of aluminium that can be made from 51 tonnes of aluminium oxide. (Ar: Al = 27, O = 16)",
+    "marks": 4,
+    "model": [
+     "Mr Al2O3 = 102",
+     "Reacting masses: 2 × 102 = 204 t Al2O3 gives 4 × 27 = 108 t Al",
+     "Scale: 51 ÷ 204 × 108",
+     "= 27 tonnes"
+    ],
+    "tip": "With tonnes, the ratio method avoids converting to grams. Keep the unit the same throughout."
+   },
+   {
+    "q": "A student calculated that 10 g of magnesium oxide should form but collected only 8.5 g. Suggest two reasons why the mass collected was lower.",
+    "marks": 2,
+    "model": [
+     "Some magnesium did not react / the reaction was incomplete",
+     "Some product (MgO smoke) escaped or was lost when transferring"
+    ],
+    "tip": "Give specific practical reasons linked to the experiment, not just 'human error'."
+   },
+   {
+    "q": "In the thermite reaction, Fe2O3 + 2Al → 2Fe + Al2O3. A technician uses 32 g of iron(III) oxide. Calculate the minimum mass of aluminium needed and the mass of iron produced, and show that mass is conserved. (Ar: Fe = 56, O = 16, Al = 27)",
+    "marks": 6,
+    "model": [
+     "Mr Fe2O3 = 160; moles Fe2O3 = 32 ÷ 160 = 0.20 mol",
+     "Moles Al = 0.20 × 2 = 0.40 mol",
+     "Mass Al = 0.40 × 27 = 10.8 g",
+     "Moles Fe = 0.40 mol; mass Fe = 0.40 × 56 = 22.4 g",
+     "Mass Al2O3 = 0.20 × 102 = 20.4 g",
+     "Reactants 32 + 10.8 = 42.8 g equals products 22.4 + 20.4 = 42.8 g, so mass is conserved"
+    ],
+    "tip": "Lay out each substance on its own line; the examiner awards each step separately."
+   },
+   {
+    "q": "Explain why you cannot simply use the balancing numbers in an equation to find the mass of product formed from a given mass of reactant.",
+    "marks": 2,
+    "model": [
+     "Balancing numbers give the ratio of moles (particles), not masses",
+     "Different substances have different Mr, so equal moles have different masses; mass must be converted to moles first"
+    ],
+    "tip": "Mention both 'moles' and 'different Mr' for full marks."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the mass of iron produced when 80 g of iron(III) oxide is reduced: Fe2O3 + 3CO → 2Fe + 3CO2. (Ar: Fe = 56, O = 16)",
+    "steps": [
+     "Mr Fe2O3 = (2 × 56) + (3 × 16) = 160",
+     "Moles Fe2O3 = 80 ÷ 160 = 0.50 mol",
+     "Ratio Fe2O3 : Fe = 1 : 2, so moles Fe = 0.50 × 2 = 1.0 mol",
+     "Mass Fe = 1.0 × 56 = 56 g"
+    ],
+    "ans": "56 g of iron"
+   },
+   {
+    "q": "What mass of calcium carbonate is needed to make 1.12 tonnes of calcium oxide? CaCO3 → CaO + CO2. (Ar: Ca = 40, C = 12, O = 16)",
+    "steps": [
+     "Reacting masses from the equation: 1 × 100 = 100 of CaCO3 gives 1 × 56 = 56 of CaO",
+     "So 100 tonnes CaCO3 gives 56 tonnes CaO",
+     "Mass CaCO3 needed = 1.12 ÷ 56 × 100",
+     "= 2.0 tonnes"
+    ],
+    "ans": "2.0 tonnes of calcium carbonate"
+   },
+   {
+    "q": "Calculate the mass of magnesium oxide formed when 6.0 g of magnesium burns: 2Mg + O2 → 2MgO. Also find the mass of oxygen used. (Ar: Mg = 24, O = 16)",
+    "steps": [
+     "Moles Mg = 6.0 ÷ 24 = 0.25 mol",
+     "Ratio Mg : MgO = 2 : 2, so moles MgO = 0.25 mol; mass = 0.25 × 40 = 10 g",
+     "Ratio Mg : O2 = 2 : 1, so moles O2 = 0.125 mol; mass = 0.125 × 32 = 4.0 g",
+     "Check: 6.0 + 4.0 = 10 g, so mass is conserved"
+    ],
+    "ans": "10 g of magnesium oxide; 4.0 g of oxygen used"
+   }
+  ],
+  "svg": [],
+  "pid": "chem_ocra.5.5",
+  "sid": "chem_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-03T01:23:44.999Z"
  }
 }
