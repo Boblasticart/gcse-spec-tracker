@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
+RUN LOCK:       running since 2026-12-04 01:10 UTC, session session_01Sm3c8iBW2rUicfpUvy6pEH
 CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-03 ~02:15 UTC (nightly, stopped by the 5-hour usage limit). Pipeline healthy (last run 2 Dec 08:17, 126 saved). Claude wrote 99 notes, all passed the gate: the 9 stuck points (bio_ocrb x4, chem_ocra x3, maths_eduqas x2), so all sciences and maths are finished; bus_ocr (finished); bus_eduqas (finished); bus_aqa 0.0-0.6. 2381 of 5168 done. Next run: bus_aqa 0.7 onwards, then PE (pe_ocr, pe_eduqas, pe_edx, pe_aqa). Subagents: 4 points each, ~22k tokens per note; brief in scratchpad brief.md style (prompt, write, check until OK).
