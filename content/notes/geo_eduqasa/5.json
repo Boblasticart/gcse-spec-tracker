@@ -569,5 +569,919 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-12-05T18:15:09.596Z"
+ },
+ "geo_eduqasa.5.0": {
+  "summary": "Measuring development using GNI and GDP provides a snapshot of a country's economic activity, but both have important limitations that can misrepresent true wellbeing. Understanding these measures, their shortcomings, and the concept of the development gap is essential for evaluating global inequality and informing policy decisions.",
+  "core": [
+   {
+    "h": "What is GDP?",
+    "p": "Gross Domestic Product (GDP) is the total market value of all final goods and services produced within a country’s borders in a given year.",
+    "bullets": [
+     "Calculated using three approaches: production, income, expenditure",
+     "Formula (expenditure): **GDP = C + I + G + (X‑M)**",
+     "Measured in current (nominal) and constant (real) prices"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "GDP definition",
+      "p": "The total monetary value of all final goods and services produced within a country’s borders in a specific period."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Components of GDP (expenditure approach)",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"40\" text-anchor=\"middle\" fill=\"#1b2540\">GDP</text> <line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"100\" stroke=\"#1b2540\"/> <text x=\"120\" y=\"80\" text-anchor=\"middle\" fill=\"#1b2540\">C (Consumption)</text> <text x=\"280\" y=\"80\" text-anchor=\"middle\" fill=\"#1b2540\">I (Investment)</text> <text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"#1b2540\">G (Government)</text> <text x=\"280\" y=\"130\" text-anchor=\"middle\" fill=\"#1b2540\">X‑M (Net Export)</text> <line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"115\" stroke=\"#1b2540\"/> <line x1=\"280\" y1=\"100\" x2=\"280\" y2=\"115\" stroke=\"#1b2540\"/> <line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"165\" stroke=\"#1b2540\"/> <line x1=\"280\" y1=\"150\" x2=\"280\" y2=\"165\" stroke=\"#1b2540\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "What is GNI?",
+    "p": "Gross National Income (GNI) adds net income from abroad to GDP, reflecting the total income earned by a country’s residents, regardless of where it is generated.",
+    "bullets": [
+     "GNI = GDP + Net Primary Income from abroad",
+     "Captures remittances, profits of MNCs, and foreign investment returns",
+     "Used by the UN to classify economies (LIC, LMIC, UMIC, HIC)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "GNI definition",
+      "p": "The total domestic and foreign income earned by a country’s residents in a given period."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "GDP vs GNI",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#fde68a\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"#1b2540\">GDP</text> <line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"140\" text-anchor=\"middle\" fill=\"#1b2540\">+ Net Income from abroad</text> <text x=\"200\" y=\"160\" text-anchor=\"middle\" fill=\"#1b2540\">= GNI</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why use GNI instead of GDP?",
+    "p": "GNI provides a clearer picture of the income available to a country's residents, especially for economies with large overseas earnings or remittances.",
+    "bullets": [
+     "Small, open economies (e.g., Singapore) often have GNI > GDP",
+     "Countries with large foreign‑owned firms may have GDP > GNI"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "GNI is the preferred UN measure for classifying development status."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Limitations of GDP",
+    "p": "GDP does not capture many aspects of wellbeing and can give a misleading picture of development.",
+    "bullets": [
+     "Excludes non‑market activities (home work, volunteer work)",
+     "Ignores income distribution – high GDP can coexist with poverty",
+     "Does not account for environmental degradation or resource depletion",
+     "Values illegal activities (drugs, smuggling) equally",
+     "Inflation can distort nominal GDP – need real GDP"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "",
+      "p": "Never claim GDP measures ‘standard of living’ without qualification."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Limitations of GNI",
+    "p": "GNI improves on GDP but still has shortcomings when assessing development.",
+    "bullets": [
+     "Remittances can inflate GNI without improving local services",
+     "Does not reflect how income is used – may be saved abroad",
+     "Still ignores non‑market activities and environmental costs"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "When comparing countries, use GNI per capita (PPP) for a fairer picture."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Measuring Development – Composite Indices",
+    "p": "Because single monetary measures are limited, composite indices combine several indicators.",
+    "bullets": [
+     "**Human Development Index (HDI)** – life expectancy, education, GNI per capita",
+     "**Multidimensional Poverty Index (MPI)** – health, education, living standards",
+     "**Gender Development Index (GDI)** – gender gaps in HDI components"
+    ],
+    "table": {
+     "head": [
+      "Index",
+      "Components",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "HDI",
+       "Life expectancy, education, GNI per capita",
+       "Broad development picture"
+      ],
+      [
+       "MPI",
+       "Health, education, living standards",
+       "Identify multidimensional poverty"
+      ],
+      [
+       "GDI",
+       "Gender gaps in HDI",
+       "Assess gender equality"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "The Development Gap",
+    "p": "The development gap describes the disparity in development levels between the richest and poorest countries.",
+    "bullets": [
+     "Often expressed as the difference in **GNI per capita (PPP)** between HICs and LICs",
+     "Visualised with a **development ladder** or **world map of GNI**",
+     "Caused by historic colonisation, trade imbalances, technology gaps"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "",
+      "p": "The development gap is a core concept for Theme 6 – it underpins discussions of uneven development."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "World map showing GNI per capita (PPP) – illustrates the development gap",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#bbf7d0\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"#1b2540\">High‑Income Countries</text> <text x=\"200\" y=\"210\" text-anchor=\"middle\" fill=\"#1b2540\">Low‑Income Countries</text> <line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"190\" stroke=\"#1b2540\" stroke-dasharray=\"4 2\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why the Development Gap Matters",
+    "p": "Understanding the gap helps explain global issues such as migration, aid, and trade policies.",
+    "bullets": [
+     "Large gaps can drive **push‑factors** for migration",
+     "Influences international aid allocations",
+     "Shapes negotiations in WTO and climate agreements"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Higher‑Tier Extension – PPP and Real Terms",
+    "p": "Purchasing Power Parity (PPP) adjusts GNI/GDP for price level differences, giving a more accurate comparison of living standards.",
+    "bullets": [
+     "PPP = GNI (or GDP) ÷ price level index",
+     "Removes distortion caused by exchange‑rate fluctuations",
+     "Used in the UN’s **Human Development Report**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "",
+      "p": "Always state whether figures are nominal, real, or PPP when answering."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Triple‑Only Content – Sustainable Development Goals (SDGs) Link",
+    "p": "SDG 1 (No Poverty) and SDG 10 (Reduced Inequalities) directly reference the development gap.",
+    "bullets": [
+     "Goal 1 aims to halve the proportion of people living in poverty by 2030",
+     "Goal 10 seeks to empower and promote the social, economic and political inclusion of all"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Measuring development is like checking a student’s report card.",
+   "p": "GDP is like the total marks a student gets – it shows how much work has been done, but not how well the student understands the material. GNI adds the extra credit the student earns from tutoring others (income from abroad). Both miss the student’s wellbeing, such as stress levels or extracurricular activities, just as GDP/GNI miss health, education and environmental quality. The analogy breaks down because a report card can include grades for different subjects, whereas GDP is a single monetary figure."
+  },
+  "terms": [
+   {
+    "t": "GDP",
+    "d": "Gross Domestic Product – total market value of all final goods and services produced within a country’s borders in a given period."
+   },
+   {
+    "t": "GNI",
+    "d": "Gross National Income – total domestic and foreign income earned by a country’s residents in a given period."
+   },
+   {
+    "t": "Nominal GDP",
+    "d": "GDP measured at current market prices, not adjusted for inflation."
+   },
+   {
+    "t": "Real GDP",
+    "d": "GDP adjusted to constant prices to remove the effect of inflation."
+   },
+   {
+    "t": "PPP",
+    "d": "Purchasing Power Parity – a method of comparing economic indicators by adjusting for price level differences between countries."
+   },
+   {
+    "t": "HDI",
+    "d": "Human Development Index – composite measure of life expectancy, education and GNI per capita."
+   },
+   {
+    "t": "Development Gap",
+    "d": "The disparity in development levels, often expressed as the difference in GNI per capita (PPP) between the richest and poorest nations."
+   },
+   {
+    "t": "Income Distribution",
+    "d": "How a country’s total income is shared among its population, often measured by the Gini coefficient."
+   },
+   {
+    "t": "Non‑market Activities",
+    "d": "Economic activities that do not involve a market transaction, such as household work and volunteer work."
+   },
+   {
+    "t": "Environmental Degradation",
+    "d": "The deterioration of the environment through depletion of resources, destruction of ecosystems and pollution."
+   },
+   {
+    "t": "Remittances",
+    "d": "Money sent home by migrants, counted in GNI but not necessarily improving local services."
+   },
+   {
+    "t": "Composite Index",
+    "d": "An indicator that combines several individual measures to give a broader picture of development."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "GDP measures how happy people are",
+    "r": "GDP measures economic output only; it does not directly measure wellbeing."
+   },
+   {
+    "w": "GNI and GDP are the same",
+    "r": "GNI adds net income from abroad to GDP; they differ when a country has significant overseas earnings or payments."
+   },
+   {
+    "w": "Higher GDP always means higher standard of living",
+    "r": "GDP does not account for income distribution, non‑market work or environmental costs."
+   },
+   {
+    "w": "PPP adjusts for exchange rates only",
+    "r": "PPP adjusts for price level differences, not just exchange rates."
+   },
+   {
+    "w": "HDI is a monetary measure",
+    "r": "HDI combines life expectancy, education and GNI per capita – it is not purely monetary."
+   },
+   {
+    "w": "Development gap = difference in total GDP",
+    "r": "The gap is usually expressed as the difference in GNI per capita (PPP) or HDI, not total GDP."
+   },
+   {
+    "w": "GDP includes illegal activities and counts them as positive",
+    "r": "While illegal activity contributes to GDP, it is not a desirable component and skews the picture."
+   },
+   {
+    "w": "Real GDP is the same as nominal GDP",
+    "r": "Real GDP is adjusted for inflation; nominal is not."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Explain why GNI is a more appropriate measure than GDP for comparing the development of two countries, one of which has a large diaspora sending remittances.",
+    "marks": 4,
+    "model": [
+     "Define GNI (1)",
+     "State that GNI includes net income from abroad (1)",
+     "Explain that remittances are part of net income from abroad (1)",
+     "Conclude that GNI therefore reflects the income actually available to residents, giving a more accurate picture of development (1)"
+    ],
+    "tip": "Mention remittances explicitly and link them to GNI."
+   },
+   {
+    "q": "Using the table, calculate the real GDP growth rate for Country A between 2019 and 2020. (Data: Nominal GDP 2019 £500bn, 2020 £550bn; CPI 2019 100, 2020 105.)",
+    "marks": 6,
+    "model": [
+     "Convert nominal GDP to real GDP for each year using CPI (2)",
+     "Real 2019 = £500bn (base year) (1)",
+     "Real 2020 = £550bn ÷ 1.05 = £523.8bn (1)",
+     "Growth rate = (Real2020‑Real2019)/Real2019 ×100 = (523.8‑500)/500×100 = 4.8% (2)"
+    ],
+    "tip": "Remember to divide by the CPI index (not percentage)."
+   },
+   {
+    "q": "Discuss two limitations of using GDP per capita as a sole indicator of development.",
+    "marks": 8,
+    "model": [
+     "Limitation 1 – ignores income distribution (2)",
+     "Explain Gini coefficient, inequality can hide poverty (2)",
+     "Limitation 2 – excludes non‑market activities (2)",
+     "Explain household work, volunteer work not counted (2)"
+    ],
+    "tip": "Structure answer with a clear heading for each limitation."
+   },
+   {
+    "q": "Define the development gap and explain one factor that contributes to it.",
+    "marks": 4,
+    "model": [
+     "Definition of development gap (2)",
+     "Explain factor (e.g., historic colonisation) and how it creates disparity (2)"
+    ],
+    "tip": "Use the term ‘development gap’ exactly as in the spec."
+   },
+   {
+    "q": "Why might a country with a high GDP have a low HDI? Give one example.",
+    "marks": 6,
+    "model": [
+     "State that HDI includes health and education (2)",
+     "Explain that high GDP can coexist with poor health/education (2)",
+     "Provide example (e.g., Qatar – high GDP from oil, but lower education outcomes) (2)"
+    ],
+    "tip": "Link each component of HDI to the example."
+   },
+   {
+    "q": "Explain how PPP improves the comparability of GNI between countries.",
+    "marks": 4,
+    "model": [
+     "Define PPP (2)",
+     "Explain that it adjusts for price level differences, allowing real purchasing power comparison (2)"
+    ],
+    "tip": "Mention that exchange‑rate fluctuations are removed."
+   },
+   {
+    "q": "A low‑income country has a GNI per capita (PPP) of $1,500 and a high‑income country $45,000. Calculate the development gap as a ratio and interpret it.",
+    "marks": 6,
+    "model": [
+     "Ratio = 45,000 ÷ 1,500 = 30 (2)",
+     "Interpretation – the high‑income country’s residents have 30 times the income of the low‑income country (4)"
+    ],
+    "tip": "State the units (PPP dollars) and keep the ratio simple."
+   },
+   {
+    "q": "Compare the usefulness of GDP and the HDI when assessing development in a country with high income inequality.",
+    "marks": 12,
+    "model": [
+     "Define GDP and HDI (2)",
+     "Explain why GDP may over‑state development when inequality is high (3)",
+     "Explain how HDI incorporates education and health, giving a broader picture (3)",
+     "Provide example or case study (e.g., Brazil) (2)",
+     "Conclude which is more useful and why (2)"
+    ],
+    "tip": "Use a balanced structure: definition, limitation, advantage, example, conclusion."
+   },
+   {
+    "q": "Identify and explain two reasons why the development gap has narrowed since 1990.",
+    "marks": 8,
+    "model": [
+     "Reason 1 – globalisation and trade liberalisation (2)",
+     "Explain increased export earnings for many LICs (2)",
+     "Reason 2 – improvements in health and education (2)",
+     "Explain UN MDGs and increased aid leading to higher HDI scores (2)"
+    ],
+    "tip": "Link each reason directly to a reduction in the gap."
+   },
+   {
+    "q": "Explain why GDP per capita can be misleading when used alone to assess development in a country with a large informal sector.",
+    "marks": 6,
+    "model": [
+     "Define informal sector (2)",
+     "Explain that its output is not captured in official GDP figures (2)",
+     "Conclude that GDP per capita under‑estimates true economic activity and wellbeing (2)"
+    ],
+    "tip": "Mention examples such as street markets or unregistered businesses."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the real GDP growth rate for Country B: Nominal GDP 2018 £800bn, 2019 £860bn; CPI 2018 100, 2019 108.",
+    "steps": [
+     "Real GDP 2018 = £800bn (base year).",
+     "Real GDP 2019 = £860bn ÷ 1.08 = £796.3bn.",
+     "Growth rate = (796.3‑800)/800 ×100 = -0.5%."
+    ],
+    "ans": "-0.5% (a slight contraction in real terms)."
+   },
+   {
+    "q": "A country’s GNI per capita (PPP) is $12,000 and its Gini coefficient is 0.45. Explain what this tells you about its development.",
+    "steps": [
+     "GNI per capita (PPP) $12,000 indicates moderate income level.",
+     "Gini 0.45 shows relatively high income inequality.",
+     "Thus, while average income is decent, wealth is unevenly distributed, suggesting that many may not benefit fully from the average income."
+    ],
+    "ans": "The country has moderate average income but significant inequality, meaning development benefits are not evenly shared."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "GDP components (expenditure approach)",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"40\" text-anchor=\"middle\" fill=\"#1b2540\">GDP</text> <line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"100\" stroke=\"#1b2540\"/> <text x=\"120\" y=\"80\" text-anchor=\"middle\" fill=\"#1b2540\">C (Consumption)</text> <text x=\"280\" y=\"80\" text-anchor=\"middle\" fill=\"#1b2540\">I (Investment)</text> <text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"#1b2540\">G (Government)</text> <text x=\"280\" y=\"130\" text-anchor=\"middle\" fill=\"#1b2540\">X‑M (Net Export)</text> <line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"115\" stroke=\"#1b2540\"/> <line x1=\"280\" y1=\"100\" x2=\"280\" y2=\"115\" stroke=\"#1b2540\"/> <line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"165\" stroke=\"#1b2540\"/> <line x1=\"280\" y1=\"150\" x2=\"280\" y2=\"165\" stroke=\"#1b2540\"/></svg>"
+   },
+   {
+    "cap": "GDP vs GNI",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#fde68a\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"#1b2540\">GDP</text> <line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"140\" text-anchor=\"middle\" fill=\"#1b2540\">+ Net Income from abroad</text> <text x=\"200\" y=\"160\" text-anchor=\"middle\" fill=\"#1b2540\">= GNI</text></svg>"
+   },
+   {
+    "cap": "World map showing GNI per capita (PPP) – illustrates the development gap",
+    "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#bbf7d0\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"none\" stroke=\"#1b2540\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"#1b2540\">High‑Income Countries</text> <text x=\"200\" y=\"210\" text-anchor=\"middle\" fill=\"#1b2540\">Low‑Income Countries</text> <line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"190\" stroke=\"#1b2540\" stroke-dasharray=\"4 2\"/></svg>"
+   }
+  ],
+  "pid": "geo_eduqasa.5.0",
+  "sid": "geo_eduqasa",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-06T17:43:38.708Z"
+ },
+ "geo_eduqasa.5.1": {
+  "summary": "Uneven development across the globe is significantly driven by economic and geo-political factors, specifically international trade systems, Multinational Corporations (MNCs), and global tourism. Geo-political trade structures often favor High-Income Countries (HICs) through tariffs and primary product dependency, restricting Lower-Income Countries (LICs) to low-value raw exports. While MNC investment and tourism offer vital opportunities for job creation and infrastructure development via the positive multiplier effect, they can also perpetuate economic leakage, worker exploitation, and economic instability.",
+  "core": [
+   {
+    "h": "1. Overview of Uneven Global Development Drivers",
+    "p": "Development refers to the progress of a country in terms of economic growth, use of technology, and human welfare. Global development is extremely uneven, creating a persistent **development gap** between High-Income Countries (HICs) and Low-Income Countries (LICs) or Newly Industrialised Countries (NICs). While physical geography (such as climate and landlocked status) plays a role, human economic mechanisms—specifically **geo-political trade rules**, **MNC operations**, and **international tourism**—are central causes of this disparity.",
+    "bullets": [
+     "**Geo-political trade**: International trade laws, trade blocs, and tariffs historically advantage wealthy nations while trapping poorer countries in primary export dependencies.",
+     "**Multinational Corporations (MNCs)**: Global businesses inject capital via Foreign Direct Investment (FDI), driving economic growth, but may exploit loose labor/environmental laws and export profits.",
+     "**Tourism**: Serves as an economic growth strategy for many LICs and NEEs, providing foreign currency, but carries risks of economic leakage and vulnerability to external shocks."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Core Concept",
+      "p": "Uneven development is not purely accidental; historical colonial patterns and modern geo-political frameworks shape which countries control high-value manufacturing and service sectors."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Geo-Political Trade and Terms of Trade",
+    "p": "Trade is the exchange of goods and services between countries. The **terms of trade** describe the price ratio between a country's exports and imports. LICs predominantly export **primary products** (unprocessed agricultural goods and raw minerals like cocoa, copper, and coffee), which have low value and fluctuating market prices. In contrast, HICs export **manufactured goods** and high-end services, which command high, stable prices.",
+    "bullets": [
+     "**Primary Product Dependency**: LICs relying on raw materials are vulnerable to crop failure, weather extremes, and global price volatility.",
+     "**Declining Terms of Trade**: Over time, raw material prices tend to fall relative to the cost of manufactured imports, meaning LICs must export progressively more raw materials to purchase the same amount of imported equipment.",
+     "**Trade Deficit**: When the value of a country's imports exceeds its exports, leading to national debt and reduced government spending on healthcare and education."
+    ],
+    "table": {
+     "head": [
+      "Export Type",
+      "Typical Exporters",
+      "Value & Price Stability",
+      "Impact on Development"
+     ],
+     "rows": [
+      [
+       "Primary Goods (raw materials, crops)",
+       "LICs (e.g., Malawi, Zambia)",
+       "Low value; highly volatile prices",
+       "Traps countries in low income; hinders tax revenue collection"
+      ],
+      [
+       "Manufactured Goods (tech, vehicles)",
+       "HICs / NICs (e.g., Germany, South Korea)",
+       "High value; stable/rising prices",
+       "Generates high revenue, skilled jobs, and reliable trade surpluses"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Terms of Trade",
+      "p": "The financial relationship between the price a country gets for its exports and the price it pays for its imports."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Trade Barriers, Tariffs, and Trade Blocs",
+    "p": "Geo-political alliances directly affect trade fairness. Wealthier nations often form **trade blocs** (such as the European Union) to encourage free trade among member states while erecting artificial barriers against non-members. These policies restrict LICs from selling processed, high-value items to wealthy markets.",
+    "bullets": [
+     "**Tariffs**: Taxes imposed on imported goods. HICs place high tariffs on processed goods from LICs while keeping raw material imports tax-free. For example, raw cocoa beans enter the EU tariff-free, but roasted/packaged chocolate faces heavy tariffs.",
+     "**Quotas**: Strict limits on the quantity of a specific product that can be imported.",
+     "**Subsidies**: Financial support given by HIC governments to domestic farmers (e.g., the EU Common Agricultural Policy), making HIC produce unnaturally cheap and undercutting LIC farmers on the global market.",
+     "**Tariff Escalation**: A system where tariffs rise as a product becomes more processed, preventing LICs from industrialising and adding value to their raw materials."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Exam Misconception",
+      "p": "Do not state that LICs do not trade. LICs engage heavily in trade, but trade rules and tariff escalation prevent them from earning high returns."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Historical Trade Exploitation & Colonial Legacies",
+    "p": "Modern geo-political trade inequality is rooted in historical colonialism. During the 18th to 20th centuries, colonial powers established trade routes designed to extract natural resources from colonies in Africa, Asia, and the Americas to fuel industrial revolutions in Europe.",
+    "bullets": [
+     "**Resource Extraction**: Colonial powers structured infrastructure (railways, ports) purely to ship raw materials out of the country, rather than encouraging internal regional trade.",
+     "**Lack of Industrial Base**: Post-independence LICs inherited economies with zero manufacturing infrastructure, forcing them to remain dependent on primary exports.",
+     "**Border Division**: Arbitrary borders drawn by colonial powers created geopolitical instability and landlocked states, adding ongoing logistical costs to international trade."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "5. Multinational Corporations (MNCs) in Development",
+    "p": "A **Multinational Corporation (MNC)** (or Transnational Corporation - TNC) is a business that operates in more than one country. Major MNCs (e.g., Nike, Shell, Apple) base their headquarters in HICs to access skilled management and capital, while placing production facilities in LICs or NICs to exploit lower labor costs, cheaper land, and lenient environmental regulations.",
+    "bullets": [
+     "**Foreign Direct Investment (FDI)**: Capital injected directly into an LIC's economy by an MNC to build factories, pipelines, or offices.",
+     "**Offshoring & Outsourcing**: Shifting manufacturing or back-office operations to countries with low labor costs.",
+     "**Footloose Nature**: MNCs can easily relocate operations to another country if operating costs rise or local regulations tighten, leaving behind sudden unemployment."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Foreign Direct Investment (FDI)",
+      "p": "Investment made by a company or individual in one country into business interests located in another country."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Positive Impacts of MNCs: The Multiplier Effect",
+    "p": "When MNCs invest in an LIC, they can stimulate economic growth through the **positive economic multiplier effect**. Initial investment leads to job creation, infrastructure upgrades, and local supply chain expansion, generating cumulative wealth.",
+    "bullets": [
+     "**Direct and Indirect Employment**: Local residents earn steady wages in factories and indirect employment is created in supplying raw materials, catering, and transport.",
+     "**Tax Revenue**: Host governments collect corporate and income taxes, funding public services such as schools, hospitals, and infrastructure.",
+     "**Infrastructure Growth**: MNCs build roads, ports, and power grids to support operations, which also benefits local communities and broader trade.",
+     "**Technology and Skills Transfer**: Local workers receive training in modern machinery, software, and management practices."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Application",
+      "p": "Always explain the steps of the multiplier effect in sequence: FDI -> Job creation -> Higher disposable income -> Increased local tax base -> Public sector investment."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Negative Impacts of MNCs: Exploitation & Leakage",
+    "p": "MNCs do not always reduce uneven development; in many instances, they exacerbate regional inequalities or extract wealth from LICs without providing proportional local benefits.",
+    "bullets": [
+     "**Economic Leakage**: A large proportion of profits made by MNCs in LICs is repatriated (sent back) to company headquarters in HICs rather than reinvested locally.",
+     "**Labor Exploitation**: Poor working conditions, low wages, long hours, and lack of trade union representation (often in sweatshops).",
+     "**Environmental Degradation**: Sub-standard waste management leads to toxic pollution of rivers, air, and soils (e.g., oil spills in the Niger Delta by oil MNCs).",
+     "**Tax Avoidance**: MNCs use complex international accounting tricks to minimize taxes paid to the host government."
+    ],
+    "table": {
+     "head": [
+      "Category",
+      "Positive Impact of MNCs",
+      "Negative Impact of MNCs"
+     ],
+     "rows": [
+      [
+       "Employment",
+       "Creates jobs in regions with high unemployment",
+       "Low wages; hazardous safety standards"
+      ],
+      [
+       "Economy",
+       "Injects Foreign Direct Investment (FDI)",
+       "Profit repatriation (economic leakage)"
+      ],
+      [
+       "Infrastructure",
+       "Upgrades roads, energy networks, and ports",
+       "Infrastructure designed solely for MNC export needs"
+      ],
+      [
+       "Environment",
+       "Can introduce green standards/technologies",
+       "Pollution, resource depletion, weak environmental oversight"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "8. Tourism as a Development Strategy",
+    "p": "International tourism has expanded rapidly due to cheaper air travel, disposable incomes in HICs, and global marketing. Many LICs and NICs (e.g., Kenya, Jamaica, Thailand) actively promote tourism as a economic growth strategy to diversify away from primary agriculture.",
+    "bullets": [
+     "**Foreign Currency Earnings**: Tourists pay in strong currencies (USD, Euros, GBP), improving the national balance of payments.",
+     "**Diversification**: Reduces dependency on volatile agricultural crops or mineral exports.",
+     "**Preservation Incentive**: Wildlife and natural landscapes gain economic value through ecotourism, encouraging conservation over deforestation."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "9. The Positive Tourist Multiplier Effect",
+    "p": "Tourist expenditure ripples through an LIC's economy. Spending at hotels and attractions filters down to local farmers, drivers, craft markers, and construction firms, driving economic growth.",
+    "bullets": [
+     "**Direct Employment**: Hotel staff, tour guides, airport workers, and park rangers.",
+     "**Indirect Employment**: Construction workers building resorts, local farmers supplying food to hotels, drivers offering taxis.",
+     "**Infrastructure Enhancements**: Telecommunications, airports, clean water supplies, and roads built for tourists also improve quality of life for local residents."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "10. Drawbacks of Tourism: Leakage & Economic Vulnerability",
+    "p": "Despite its potential, tourism often fails to close the development gap due to significant structural drawbacks and external vulnerabilities.",
+    "bullets": [
+     "**High Economic Leakage**: Up to 70–80% of tourist spend in some LICs leaks back to HICs via foreign-owned hotel chains, international airlines, and imported luxury foods.",
+     "**Seasonal and Low-Skilled Jobs**: Tourism jobs are often seasonal, low-paid, and vulnerable to downturns, leaving workers without income during off-peak months.",
+     "**Vulnerability to External Shocks**: Tourism collapses quickly during natural disasters, political instability, terrorism, or global pandemics (e.g., COVID-19).",
+     "**Enclave Tourism**: All-inclusive resorts keep tourists inside self-contained complexes, ensuring zero spend in local neighborhood businesses."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Economic Leakage",
+      "p": "The movement of money out of a local economy, such as profits from tourism or MNC operations returning to HIC-based parent companies."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Comparing Causes: Trade vs MNCs vs Tourism",
+    "p": "Understanding how geo-political trade, MNCs, and tourism compare helps evaluate why uneven development persists and which strategies best reduce the gap.",
+    "bullets": [
+     "**Geo-political Trade**: Defines the overall structural fairness of global markets; without fair trade rules, LICs struggle regardless of FDI or tourism.",
+     "**MNCs**: Provide essential industrial scale and investment, but require strong local government regulation to prevent tax avoidance and environmental damage.",
+     "**Tourism**: Provides rapid cash injections and foreign currency, but is too fragile and prone to economic leakage to act as a sole strategy for long-term development."
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "Primary Advantage for LICs",
+      "Primary Risk / Mechanism of Inequality"
+     ],
+     "rows": [
+      [
+       "Geo-Political Trade",
+       "Reliable, long-term trade links",
+       "Tariff escalation and primary product dependency"
+      ],
+      [
+       "MNCs / FDI",
+       "Mass job creation and technological transfers",
+       "Profit repatriation (leakage) and footloose nature"
+      ],
+      [
+       "Tourism",
+       "Direct injection of foreign currencies",
+       "High seasonality and vulnerability to global shocks"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Grade 9 Evaluative Tip",
+      "p": "In 6-mark or 8-mark extended questions, weigh these drivers against each other. Explain that trade policy dictates baseline potential, while MNCs and tourism act as accelerators that carry structural economic leakage risks."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Leaky Bucket Economy",
+   "p": "Imagine an LIC's economy as a bucket attempting to store financial capital to build wealth. Injections like Foreign Direct Investment (MNCs), tourist spending, and trade income represent water poured into the bucket. However, geo-political trade rules act as a narrow spout restricting inflow (low raw material prices), while profit repatriation by MNCs, foreign hotel ownership, and imported goods act as large holes in the bottom (economic leakage). Water flows out almost as fast as it enters, keeping the overall water level (development status) chronically low. The analogy breaks down because, unlike a simple bucket, some capital remaining in the bucket gradually upgrades local skills and physical infrastructure, slightly altering the bucket's capacity over time."
+  },
+  "terms": [
+   {
+    "t": "Terms of Trade",
+    "d": "The ratio between the prices a country receives for its exports and the prices it pays for its imports."
+   },
+   {
+    "t": "Primary Product Dependency",
+    "d": "Over-reliance on the export of raw, unprocessed materials (e.g., minerals, agricultural crops) which have low economic value and volatile global market prices."
+   },
+   {
+    "t": "Foreign Direct Investment (FDI)",
+    "d": "Inflows of capital from foreign companies or governments into business operations or infrastructure in another country."
+   },
+   {
+    "t": "Multinational Corporation (MNC)",
+    "d": "A large corporation registered and operating in more than one country, typically with headquarters in an HIC and operations in LICs/NEEs."
+   },
+   {
+    "t": "Economic Leakage",
+    "d": "The process where money earned from trade, foreign investment, or tourism leaves the host country's economy to return to HICs."
+   },
+   {
+    "t": "Positive Multiplier Effect",
+    "d": "The process by which an initial injection of capital (e.g., FDI or tourist spending) creates jobs, increases spending, and generates tax revenues, triggering further economic growth."
+   },
+   {
+    "t": "Tariff",
+    "d": "A tax levied on imported goods designed to protect domestic industries by making foreign products more expensive."
+   },
+   {
+    "t": "Tariff Escalation",
+    "d": "A trade policy where higher tariffs are placed on processed, high-value goods than on raw materials, hindering LIC industrialisation."
+   },
+   {
+    "t": "Trade Bloc",
+    "d": "A group of countries allied to promote trade among members by removing tariffs and quotas, while establishing economic barriers to non-member nations (e.g., EU)."
+   },
+   {
+    "t": "Enclave Tourism",
+    "d": "A type of tourism where visitors stay within self-contained resorts that provide all services, preventing local businesses from earning revenue."
+   },
+   {
+    "t": "Footloose Industry",
+    "d": "A business that is not bound to a specific location by raw material supplies and can easily relocate to another region or country if costs change."
+   },
+   {
+    "t": "Profit Repatriation",
+    "d": "The returning of profits earned by foreign subsidiaries of an MNC back to the firm's home country."
+   },
+   {
+    "t": "Quota",
+    "d": "A government-imposed physical limit on the quantity of a specific good that can be imported into a country."
+   },
+   {
+    "t": "Subsidy",
+    "d": "Financial assistance paid by a government to domestic producers to lower their production costs and keep prices artificially competitive."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "LICs are poor because they do not trade with other countries.",
+    "r": "LICs engage heavily in international trade, but they are trapped by low-value primary export dependency and unfair HIC tariff systems."
+   },
+   {
+    "w": "MNC investment is purely beneficial because it creates jobs in LICs.",
+    "r": "While MNCs create employment, economic leakage (profit repatriation), low wages, poor safety standards, and tax avoidance mean gains are heavily diminished."
+   },
+   {
+    "w": "All money spent by tourists directly develops the local LIC community.",
+    "r": "Up to 80% of tourist money can leak out of the LIC due to foreign hotel ownership, imported goods, and HIC travel agencies."
+   },
+   {
+    "w": "Free trade means trade is completely equal and fair for all nations.",
+    "r": "Free trade removes barriers, but without safeguards, powerful HICs dominate markets and exploit weaker LIC industries that lack economies of scale."
+   },
+   {
+    "w": "Tariffs are placed on goods exported out of an LIC.",
+    "r": "Tariffs are taxes applied by the importing country (often HICs) on incoming foreign products to make them more expensive than local goods."
+   },
+   {
+    "w": "Tourism is a completely sustainable solution to fix uneven development.",
+    "r": "Tourism is highly volatile, seasonal, prone to rapid collapse from natural disasters or pandemics, and creates environmental pressures."
+   },
+   {
+    "w": "Primary products are high-value goods like smartphones and cars.",
+    "r": "Primary products are raw materials and crops (e.g., cotton, copper, timber). Manufactured products (tech, vehicles) are secondary high-value goods."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term 'Primary Product Dependency'.",
+    "marks": 1,
+    "model": [
+     "Over-reliance on exporting raw, unprocessed materials (e.g. minerals or crops) for national income."
+    ],
+    "tip": "Keep definitions concise and state 'raw/unprocessed materials'."
+   },
+   {
+    "q": "State two ways trade barriers can limit the economic development of an LIC.",
+    "marks": 2,
+    "model": [
+     "1. High tariffs on processed goods make LIC exports too expensive for consumers in HICs.",
+     "2. Subsidies given to HIC domestic farmers undercut the price of LIC agricultural products."
+    ],
+    "tip": "Name the specific barrier (tariff/subsidy) and explain its direct impact."
+   },
+   {
+    "q": "Explain how the positive multiplier effect works when an MNC invests in a country.",
+    "marks": 4,
+    "model": [
+     "Initial Foreign Direct Investment (FDI) creates direct job opportunities in constructing and running new factories.",
+     "Local workers earn regular wages, increasing their disposable income and spending in local shops.",
+     "Increased commercial activity allows host governments to collect higher income tax and corporate taxes.",
+     "The government can invest this tax revenue into improving infrastructure and public services, attracting further business investment."
+    ],
+    "tip": "Ensure your explanation follows a clear, step-by-step sequence of cause and effect."
+   },
+   {
+    "q": "Outline two reasons why economic leakage reduces the benefits of tourism in LICs.",
+    "marks": 4,
+    "model": [
+     "1. Profit Repatriation: Many large resort chains are foreign-owned, meaning profits earned return to parent company headquarters in HICs rather than staying in the LIC.",
+     "2. Imported Supplies: Hotels often import high-end food, beverages, and equipment from HICs to satisfy international tourists, spending money abroad instead of locally."
+    ],
+    "tip": "Clearly define what leakage is in both points to secure full marks."
+   },
+   {
+    "q": "Assess the role of MNCs in causing or reducing uneven global development.",
+    "marks": 6,
+    "model": [
+     "MNCs can reduce uneven development by bringing vital Foreign Direct Investment (FDI) into LICs and NEEs.",
+     "They create direct employment, improve local workforce skills, and trigger the positive multiplier effect by funding infrastructure like roads and power networks.",
+     "However, MNCs can also cause uneven development due to economic leakage, as profits are repatriated to HIC headquarters rather than reinvested in host communities.",
+     "Furthermore, MNCs may pay low wages, enforce long working hours in sweatshops, and move operations to cheaper nations (footloose nature) if local conditions become less profitable.",
+     "Overall, while MNCs generate economic growth, without strong host government regulation, much of the wealth is drained back to HICs."
+    ],
+    "tip": "Provide a balanced argument covering both positive benefits and negative drawbacks, ending with a clear evaluative conclusion."
+   },
+   {
+    "q": "Explain why primary product prices lead to fluctuating incomes for LIC governments.",
+    "marks": 2,
+    "model": [
+     "Primary goods like crops and minerals are subject to climate impacts and global demand shifts, leading to volatile market prices.",
+     "When prices drop dramatically, government revenues from export taxes fall unexpectedly, making national planning difficult."
+    ],
+    "tip": "Focus on global price volatility and its impact on government income."
+   },
+   {
+    "q": "Describe how 'tariff escalation' disadvantages LIC exporters.",
+    "marks": 2,
+    "model": [
+     "Import tariffs increase as a raw material undergoes processing into a finished product.",
+     "This discourages LICs from developing processing industries, trapping them in low-value raw material exports."
+    ],
+    "tip": "Contrast raw material tariffs with processed product tariffs."
+   },
+   {
+    "q": "Outline two negative socio-environmental impacts of MNC operations in LICs.",
+    "marks": 4,
+    "model": [
+     "1. Exploitative working conditions: Local workers may face long hours, unsafe factory conditions, and low wages without union protection.",
+     "2. Environmental pollution: Weak local regulations can lead to toxic industrial waste dumped in rivers or gas flaring, damaging ecosystems and local public health."
+    ],
+    "tip": "Use clear geographical examples (e.g. river pollution, sweatshops) to ground your answer."
+   },
+   {
+    "q": "Explain why international tourism can be an unreliable long-term strategy for development.",
+    "marks": 4,
+    "model": [
+     "Tourism is highly vulnerable to external shocks such as disease outbreaks, natural disasters, or political instability, which cause sudden collapses in visitor numbers.",
+     "Additionally, tourism jobs are frequently low-skilled and seasonal, leaving workers with little to no income during the off-peak tourist season."
+    ],
+    "tip": "Focus on vulnerability to external factors and job seasonality."
+   }
+  ],
+  "worked": [
+   {
+    "q": "An LIC hotel charges a foreign tourist $2,000 for an all-inclusive holiday package. The distribution of funds is as follows: 45% goes to an HIC-based travel agency, 25% goes to an international airline, 15% is spent importing food/drinks from HICs, and 15% stays in the host LIC economy. Calculate the total economic leakage in US dollars and evaluate the impact.",
+    "steps": [
+     "Step 1: Identify the leakage percentage. Leakage includes travel agency (45%), airline (25%), and imported goods (15%). Total leakage % = 45% + 25% + 15% = 85%.",
+     "Step 2: Calculate 85% of the $2,000 package. Leakage amount = 0.85 * 2000 = $1,700.",
+     "Step 3: Calculate local retention. Retention = $2,000 - $1,700 = $300 (or 15% of $2,000).",
+     "Step 4: Formulate evaluation: Out of $2,000 spent, $1,700 leaks back to HICs. This leaves only $300 for the host nation, dramatically limiting the multiplier effect and failing to narrow the development gap effectively."
+    ],
+    "ans": "Total economic leakage is $1,700 (85%). This extreme leakage demonstrates how all-inclusive foreign holiday models drain capital away from host LIC economies."
+   },
+   {
+    "q": "A copper-exporting LIC sells 100 tonnes of raw copper at $5,000 per tonne. If an HIC imports this copper and processes it into wiring worth $15,000 per tonne, calculate the total value added by processing and explain how trade barriers preserve this imbalance.",
+    "steps": [
+     "Step 1: Total value of raw copper exported by LIC = 100 * $5,000 = $500,000.",
+     "Step 2: Total value of processed wiring manufactured by HIC = 100 * $15,000 = $1,500,000.",
+     "Step 3: Calculate value added by processing = $1,500,000 - $500,000 = $1,000,000.",
+     "Step 4: Geographical explanation: The HIC captures $1,000,000 of additional economic value. If the LIC tries to process copper domestically and sell wiring, HICs impose high tariffs on manufactured goods (tariff escalation), preventing the LIC from entering the market."
+    ],
+    "ans": "The value added by processing is $1,000,000. Tariff escalation by HICs prevents LICs from building processing plants, keeping them dependent on low-value primary exports."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 1: The Positive Multiplier Effect of Foreign Direct Investment (FDI) by MNCs in LIC economies.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"110\" height=\"55\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><text x=\"65\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"bold\">MNC Foreign Direct</text><text x=\"65\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"bold\">Investment (FDI)</text><line x1=\"120\" y1=\"37\" x2=\"150\" y2=\"37\" stroke=\"#1e3a8a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"155\" y=\"10\" width=\"110\" height=\"55\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"210\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Jobs Created &amp;</text><text x=\"210\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Wages Paid</text><line x1=\"265\" y1=\"37\" x2=\"295\" y2=\"37\" stroke=\"#14532d\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"300\" y=\"10\" width=\"90\" height=\"55\" rx=\"6\" fill=\"#fde68a\" stroke=\"#78350f\" stroke-width=\"2\"/><text x=\"345\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Increased</text><text x=\"345\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Local Spend</text><path d=\"M 345 65 L 345 140 L 265 140\" fill=\"none\" stroke=\"#78350f\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"155\" y=\"115\" width=\"110\" height=\"55\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#581c87\" stroke-width=\"2\"/><text x=\"210\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">Higher Tax Base</text><text x=\"210\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">for Government</text><line x1=\"155\" y1=\"142\" x2=\"125\" y2=\"142\" stroke=\"#581c87\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><rect x=\"10\" y=\"115\" width=\"110\" height=\"55\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"65\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Infrastructure &amp;</text><text x=\"65\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Services Upgraded</text><path d=\"M 65 115 L 65 75\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"6\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1b2540\"/></marker></defs><text x=\"200\" y=\"210\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Cumulative growth strengthens local economic development</text></svg>"
+   },
+   {
+    "cap": "Figure 2: Economic Leakage Model showing capital flow escaping from an LIC tourism industry back to HICs.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"200\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"140\" height=\"70\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"110\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#b45309\" font-weight=\"bold\">Tourist Spending</text><text x=\"110\" y=\"83\" font-size=\"11\" text-anchor=\"middle\" fill=\"#b45309\">($2,000 Holiday Package)</text><line x1=\"180\" y1=\"75\" x2=\"230\" y2=\"75\" stroke=\"#b45309\" stroke-width=\"2\"/><polygon points=\"230,70 240,75 230,80\" fill=\"#b45309\"/><rect x=\"245\" y=\"40\" width=\"115\" height=\"150\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"302\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Economic Leakage</text><text x=\"302\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">(Leaves LIC)</text><text x=\"302\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">• Foreign Travel Agents</text><text x=\"302\" y=\"125\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">• International Airlines</text><text x=\"302\" y=\"145\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">• Repatriated Profits</text><text x=\"302\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">• Imported Food/Drinks</text><rect x=\"40\" y=\"140\" width=\"140\" height=\"50\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"110\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"bold\">Local Retained Money</text><text x=\"110\" y=\"178\" font-size=\"10\" text-anchor=\"middle\" fill=\"#15803d\">Only 15-20% stays in LIC</text><line x1=\"110\" y1=\"110\" x2=\"110\" y2=\"130\" stroke=\"#15803d\" stroke-width=\"2\"/><polygon points=\"105,130 110,138 115,130\" fill=\"#15803d\"/></svg>"
+   },
+   {
+    "cap": "Figure 3: Tariff Escalation and Geo-Political Trade Barriers restricting LIC processing industries.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"30\" width=\"150\" height=\"170\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"95\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"bold\">LIC Exporter</text><rect x=\"35\" y=\"75\" width=\"120\" height=\"40\" rx=\"4\" fill=\"#ffffff\" stroke=\"#1d4ed8\"/><text x=\"95\" y=\"93\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\">Raw Cocoa Beans</text><text x=\"95\" y=\"107\" font-size=\"10\" text-anchor=\"middle\" fill=\"#15803d\">(Low Value)</text><rect x=\"35\" y=\"135\" width=\"120\" height=\"40\" rx=\"4\" fill=\"#ffffff\" stroke=\"#1d4ed8\"/><text x=\"95\" y=\"153\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\">Processed Chocolate</text><text x=\"95\" y=\"167\" font-size=\"10\" text-anchor=\"middle\" fill=\"#b91c1c\">(High Value)</text><rect x=\"230\" y=\"30\" width=\"150\" height=\"170\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"305\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\" font-weight=\"bold\">HIC Trade Bloc Market</text><line x1=\"155\" y1=\"95\" x2=\"220\" y2=\"95\" stroke=\"#15803d\" stroke-width=\"2\" stroke-dasharray=\"4\"/><polygon points=\"220,91 228,95 220,99\" fill=\"#15803d\"/><text x=\"190\" y=\"88\" font-size=\"9\" text-anchor=\"middle\" fill=\"#15803d\">0% Tariff</text><line x1=\"155\" y1=\"155\" x2=\"215\" y2=\"155\" stroke=\"#b91c1c\" stroke-width=\"2\"/><line x1=\"215\" y1=\"145\" x2=\"215\" y2=\"165\" stroke=\"#b91c1c\" stroke-width=\"3\"/><text x=\"190\" y=\"148\" font-size=\"9\" text-anchor=\"middle\" fill=\"#b91c1c\">30% Tariff Wall</text><text x=\"305\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#4c1d95\">Imports Raw Goods</text><text x=\"305\" y=\"125\" font-size=\"10\" text-anchor=\"middle\" fill=\"#4c1d95\">Without Tax</text><text x=\"305\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Blocks Processed</text><text x=\"305\" y=\"180\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Goods via Tax</text></svg>"
+   }
+  ],
+  "pid": "geo_eduqasa.5.1",
+  "sid": "geo_eduqasa",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-12-06T17:44:16.158Z"
  }
 }
