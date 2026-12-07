@@ -1,0 +1,463 @@
+{
+ "geo_edxb.8.4": {
+  "summary": "This section covers the rigorous processing, statistical analysis, and evaluation of river fieldwork data. Students must present primary and secondary data using appropriate graphical techniques, analyse quantitative and qualitative patterns to test hypotheses regarding drainage basin and channel characteristics, draw valid geographical conclusions, and critically evaluate methodologies, anomalous results, and reliability.",
+  "core": [
+   {
+    "h": "1. Data Presentation Techniques",
+    "p": "Once primary and secondary river data have been collected, they must be presented graphically to reveal patterns, trends, and relationships related to flood risk and channel characteristics.",
+    "bullets": [
+     "Use **scatter graphs** to plot relationships between two variables, such as distance downstream against channel width or depth, enabling the calculation of lines of best fit.",
+     "Employ **proportional circles** on base maps to show spatial variations in pebble size or discharge at different sampling sites along the river profile.",
+     "Construct **compound or stacked bar charts** to display changes in bedload characteristics or land use percentages across different zones of the drainage basin.",
+     "Apply **flow line maps** or desire lines to illustrate secondary data such as catchment precipitation or movement of water within the drainage basin system."
+    ],
+    "table": {
+     "head": [
+      "Graph Type",
+      "Best Used For",
+      "Advantage",
+      "Disadvantage"
+     ],
+     "rows": [
+      [
+       "Scatter Graph",
+       "Bivariate data (e.g., width vs depth)",
+       "Shows correlation clearly",
+       "Requires paired numerical data"
+      ],
+      [
+       "Proportional Circles",
+       "Spatial data on maps",
+       "Visual impact of magnitude",
+       "Can overlap on crowded maps"
+      ],
+      [
+       "Logarithmic Graph",
+       "Wide range of values (e.g., discharge)",
+       "Compresses scale for readability",
+       "Harder for students to interpret"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Graphical Choice",
+      "p": "Always match the graphical technique to the data type: continuous bivariate data requires scatter graphs, while categorical data uses bar charts."
+     },
+     {
+      "k": "tip",
+      "t": "Exam Success",
+      "p": "When asked to complete a graph in the exam, always use a sharp pencil, label axes fully with units, and plot points accurately with crosses."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 1: Example of a scatter graph showing the relationship between distance downstream and channel depth, complete with a line of best fit.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><line x1=\"50\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\" /><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\" /><text x=\"180\" y=\"230\" font-size=\"12\" fill=\"#1b2540\">Distance Downstream (km)</text><text x=\"15\" y=\"110\" font-size=\"12\" fill=\"#1b2540\" transform=\"rotate(-90,15,110)\">Depth (m)</text><circle cx=\"80\" cy=\"170\" r=\"4\" fill=\"#3b82f6\" /><circle cx=\"130\" cy=\"140\" r=\"4\" fill=\"#3b82f6\" /><circle cx=\"190\" cy=\"110\" r=\"4\" fill=\"#3b82f6\" /><circle cx=\"250\" cy=\"80\" r=\"4\" fill=\"#3b82f6\" /><circle cx=\"320\" cy=\"50\" r=\"4\" fill=\"#3b82f6\" /><line x1=\"70\" y1=\"180\" x2=\"340\" y2=\"45\" stroke=\"#ef4444\" stroke-dasharray=\"4\" stroke-width=\"2\" /></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Quantitative Data Analysis",
+    "p": "Quantitative analysis involves mathematical and statistical processing of river measurements to test hypotheses about changes in channel characteristics downstream.",
+    "bullets": [
+     "Calculate **measures of central tendency** (mean, median, mode) for channel width, depth, velocity, and pebble roundness to summarize data sets.",
+     "Determine **measures of dispersion** (range, interquartile range, standard deviation) to understand the spread or variability of pebble size at different sites.",
+     "Apply **Spearman's Rank Correlation Coefficient** ($r_s$) to test the strength and direction of relationships between two sets of river data.",
+     "Calculate percentage change and rates of downstream hydraulic geometry changes to quantify channel widening and deepening."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Spearman's Rank",
+      "p": "A statistical test used to determine the strength and direction of a correlation between two continuous or ordinal variables."
+     },
+     {
+      "k": "warn",
+      "t": "Formula Error",
+      "p": "Do not confuse Spearman's Rank with Pearson's Product Moment correlation. Always state the formula clearly if requested: Rs = 1 - (6 * sum(d^2)) / (n^3 - n)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Calculating Spearman's Rank Correlation Coefficient",
+    "p": "Geography fieldwork often requires calculating Spearman's Rank to test hypotheses such as 'pebble roundness increases downstream due to attrition'.",
+    "bullets": [
+     "Rank the data for variable X from highest to lowest (or lowest to highest consistently).",
+     "Rank the data for variable Y in the same directional manner.",
+     "Calculate the difference in ranks ($d$) for each data pair, then square that difference ($d^2$).",
+     "Sum all the $d^2$ values ($\\sum d^2$), substitute into the formula, and compare the resulting $r_s$ value with critical values at the 95% confidence level."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Critical Values",
+      "p": "Remember that for your calculated $r_s$ to show a significant correlation, it must equal or exceed the critical value for your sample size ($n$) at $p = 0.05$."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 2: Flowchart showing the sequential steps required to calculate Spearman's Rank Correlation Coefficient.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><rect x=\"40\" y=\"20\" width=\"320\" height=\"35\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1b2540\" /><text x=\"70\" y=\"42\" font-size=\"12\" fill=\"#1b2540\">1. Rank Variable X and Variable Y</text><rect x=\"40\" y=\"70\" width=\"320\" height=\"35\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1b2540\" /><text x=\"75\" y=\"92\" font-size=\"12\" fill=\"#1b2540\">2. Find difference (d) and square it (d^2)</text><rect x=\"40\" y=\"120\" width=\"320\" height=\"35\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1b2540\" /><text x=\"60\" y=\"142\" font-size=\"12\" fill=\"#1b2540\">3. Sum d^2 values and apply formula</text><rect x=\"40\" y=\"170\" width=\"320\" height=\"35\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1b2540\" /><text x=\"80\" y=\"192\" font-size=\"12\" fill=\"#1b2540\">4. Compare with critical value table</text><line x1=\"200\" y1=\"55\" x2=\"200\" y2=\"70\" stroke=\"#1b2540\" stroke-width=\"2\" /><line x1=\"200\" y1=\"105\" x2=\"200\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\" /><line x1=\"200\" y1=\"155\" x2=\"200\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\" /></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Qualitative Data Analysis",
+    "p": "In addition to numbers, river enquiries gather qualitative data, such as field sketches, photographs, and observations of river management and human pressures.",
+    "bullets": [
+     "Analyze field sketches and photographs to identify evidence of channel modification, such as concrete embankments, straightening, and rip-rap installation.",
+     "Categorize land use types observed upstream versus downstream to evaluate human impact on peak discharge and flood risk.",
+     "Synthesize qualitative observations with quantitative velocity or cross-section data to explain anomalies (e.g., restricted channel width due to bridge piers).",
+     "Evaluate the subjective nature of qualitative data and how bias can be minimized through standardized coding."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Mixed Methods",
+      "p": "Top-grade answers always integrate qualitative observations (e.g., urban land use) with quantitative data (e.g., high discharge rates) to build a robust explanation."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Drawing Geographical Conclusions",
+    "p": "Conclusions must directly address the initial enquiry questions and hypotheses, using specific data evidence collected during the river fieldwork.",
+    "bullets": [
+     "State clearly whether each hypothesis was **accepted**, **rejected**, or **partially accepted**, citing exact statistical or numerical evidence.",
+     "Link findings back to fluvial geomorphology theory, such as Bradshaw's Model of river channel characteristics (width, depth, velocity increasing downstream; bedload size decreasing and rounding increasing).",
+     "Explain geographical reasons for the observed patterns, referencing fluvial processes like erosion, transportation, deposition, and human intervention.",
+     "Acknowledge spatial scale limitations—recognizing that findings apply specifically to the studied river stretch rather than all UK rivers universally."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Bradshaw's Model",
+      "p": "A theoretical framework showing how river characteristics change from the source to the mouth of a drainage basin."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Identifying and Explaining Anomalies",
+    "p": "Anomalies are data points or trends that do not fit the general pattern or geographical theory. Analyzing them is a key marker of higher-level geographical thinking.",
+    "bullets": [
+     "Identify anomalies on scatter graphs (e.g., a pebble that is unexpectedly large and angular far downstream, or a sudden decrease in channel depth).",
+     "Investigate human causes of anomalies, such as bank reinforcement, weir construction, dredging, or bridge building altering local flow dynamics.",
+     "Investigate physical causes of anomalies, such as tributary confluences introducing large sediment loads, or localized bedrock geology resisting lateral erosion.",
+     "Discuss whether anomalies represent measurement errors or genuine micro-scale variations in the river environment."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Ignoring Outliers",
+      "p": "Never ignore outliers or anomalies in exams. Examiners award high marks for explaining why an anomaly occurred geographically."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Evaluating Primary Data Collection Methods",
+    "p": "Critical evaluation of methodology requires assessing the accuracy, reliability, and limitations of primary techniques used on the river.",
+    "bullets": [
+     "Evaluate **velocity measurement using flow meters or floats**: floats can be caught in bank eddies or wind; flow meters may be affected by turbulence or snagged weed.",
+     "Evaluate **cross-section measurement using ranging poles and tape**: tape sag across wide channels can overestimate width; leveling errors can distort depth profiles.",
+     "Evaluate **pebble roundness and size sampling (e.g., Powers Scale)**: subjective judgment in visual roundness estimation; bias in picking larger, more visible stones (clastic bias).",
+     "Assess sample size limitations: whether taking 10 pebbles per site or 3 velocity readings was truly representative of the entire river channel."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Constructive Evaluation",
+      "p": "When evaluating, do not just list flaws; state the consequence of the flaw (e.g., 'tape sag led to an overestimation of channel cross-sectional area') and suggest an improvement."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Evaluating Secondary Data Sources",
+    "p": "Secondary data used in the enquiry (such as Environment Agency gauge data, OS maps, or geological maps) must also be evaluated for reliability and validity.",
+    "bullets": [
+     "Assess the **temporal resolution** and reliability of Environment Agency hydrograph data—were gauge stations calibrated correctly during extreme flood events?",
+     "Examine OS maps for **currency**—do map editions reflect recent urban sprawl and impermeable surfaces that increase local flood risk?",
+     "Consider the purpose for which secondary data was originally collected and whether it fully aligns with the specific geographical enquiry questions.",
+     "Evaluate the credibility of data publishers (e.g., government bodies vs unverified internet sources)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Triangulation",
+      "p": "Explain how combining primary fieldwork data with secondary data (triangulation) increased the overall reliability of the enquiry conclusions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Reliability, Validity, and Human Error",
+    "p": "Distinguishing between reliability, validity, and human error is vital for achieving a grade 9 evaluation.",
+    "bullets": [
+     "Define **reliability**: whether repeating the data collection method would yield the same results under identical conditions.",
+     "Define **validity**: whether the data actually measured what it set out to measure (e.g., did measuring surface velocity accurately reflect total channel discharge?).",
+     "Identify **human errors**: misreading measuring tapes, recording incorrect numbers on data sheets, or inconsistent categorization of pebble roundness.",
+     "Discuss how standardization, pilot studies, and rigorous calibration can minimize errors in future geographical investigations."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "def": "Reliability",
+      "t": "Definition",
+      "p": "The degree to which an experiment, test, or measuring procedure yields the same results on repeated trials."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Suggestions for Further Enquiries and Improvements",
+    "p": "A complete evaluation proposes realistic, actionable extensions and improvements to deepen geographical understanding of river systems.",
+    "bullets": [
+     "Propose extending the fieldwork longitudinal study further upstream towards the source or further downstream to the estuary to test Bradshaw's model over a longer profile.",
+     "Suggest increasing spatial frequency—taking measurements every 50 meters instead of every kilometer to capture micro-scale variations.",
+     "Recommend repeating data collection across different seasons (e.g., comparing summer baseflow with winter storm discharge) to analyze temporal variations in flood risk.",
+     "Propose using advanced technology, such as digital flow probes, drone photogrammetry for valley cross-sections, or automated data loggers."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Extension Quality",
+      "p": "Avoid generic improvements like 'work faster' or 'use better weather'. Instead, suggest specific geographical enhancements like 'installing automated data loggers to record continuous discharge over 24 hours'."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 3: Diagram illustrating how increasing sampling frequency along a river profile captures micro-scale geomorphological variations.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><path d=\"M 30 180 Q 150 160 220 120 T 370 60\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"4\" /><circle cx=\"70\" cy=\"172\" r=\"6\" fill=\"#ef4444\" /><circle cx=\"140\" cy=\"145\" r=\"6\" fill=\"#ef4444\" /><circle cx=\"210\" cy=\"124\" r=\"6\" fill=\"#ef4444\" /><circle cx=\"280\" cy=\"90\" r=\"6\" fill=\"#ef4444\" /><circle cx=\"350\" cy=\"65\" r=\"6\" fill=\"#ef4444\" /><text x=\"100\" y=\"210\" font-size=\"12\" fill=\"#1b2540\">Sample Sites Along River Course</text></svg>"
+     }
+    ]
+   }
+  ],
+  "analogy": {
+   "t": "Analyzing River Fieldwork Data is Like Investigating a Crime Scene",
+   "p": "Presenting data is like laying out the physical clues on an investigation board; analyzing statistical correlations is like matching fingerprints to test who was present; drawing conclusions is solving the case based on evidence; and evaluating methodology is checking if any vital forensic tools were faulty or contaminated during the investigation. Where the analogy breaks down is that a river system is dynamic and constantly changing naturally, whereas a crime scene is static."
+  },
+  "terms": [
+   {
+    "t": "Anomalies",
+    "d": "Data points or observations that deviate significantly from the general trend, pattern, or geographical model."
+   },
+   {
+    "t": "Bradshaw's Model",
+    "d": "A geographical model showing how characteristics of a river (such as width, depth, velocity, and discharge) change from source to mouth."
+   },
+   {
+    "t": "Clastic Bias",
+    "d": "The tendency of researchers to unconsciously select larger or more visible pebbles when sampling bedload."
+   },
+   {
+    "t": "Correlation",
+    "d": "The relationship or association between two or more variables in a data set."
+   },
+   {
+    "t": "Critical Value",
+    "d": "The threshold value required from a statistical test (such as Spearman's Rank) to prove that a correlation is statistically significant."
+   },
+   {
+    "t": "Dispersion",
+    "d": "The spread or variability of data values around a central tendency, measured by range or standard deviation."
+   },
+   {
+    "t": "Line of Best Fit",
+    "d": "A straight line drawn on a scatter graph to best represent the general direction and relationship of the plotted points."
+   },
+   {
+    "t": "Primary Data",
+    "d": "Data collected firsthand by the researcher in the field, such as channel width, depth, and pebble size measurements."
+   },
+   {
+    "t": "Qualitative Data",
+    "d": "Non-numerical information such as field sketches, photographs, and descriptive observations of human pressures."
+   },
+   {
+    "t": "Quantitative Data",
+    "d": "Numerical measurements and statistical data gathered during the fieldwork enquiry."
+   },
+   {
+    "t": "Reliability",
+    "d": "The extent to which data collection methods produce consistent results if repeated by different people or at different times."
+   },
+   {
+    "t": "Secondary Data",
+    "d": "Data collected by outside organizations, such as Environment Agency discharge records or OS maps."
+   },
+   {
+    "t": "Spearman's Rank",
+    "d": "A statistical test used to calculate the correlation coefficient between two ranked variables."
+   },
+   {
+    "t": "Triangulation",
+    "d": "Using multiple data sources or methods to cross-check and verify findings, increasing validity."
+   },
+   {
+    "t": "Validity",
+    "d": "The extent to which data accurately measures what it was intended to measure."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Saying 'my hypothesis was completely right' without citing numerical data.",
+    "r": "Hypotheses are accepted, rejected, or partially accepted based on specific statistical and numerical evidence."
+   },
+   {
+    "w": "Ignoring anomalies and outliers on scatter graphs.",
+    "r": "Anomalies must be identified and explained using geographical reasoning (human or physical factors)."
+   },
+   {
+    "w": "Stating that human error means the entire fieldwork is useless.",
+    "r": "Evaluate the specific impact of human error and suggest realistic methodological improvements."
+   },
+   {
+    "w": "Confusing reliability with validity in evaluation questions.",
+    "r": "Reliability is repeatability; validity is whether the method actually measured the variable intended."
+   },
+   {
+    "w": "Drawing a line of best fit on a scatter graph by connecting the dots.",
+    "r": "A line of best fit must be a single straight trend line balancing points equally on both sides."
+   },
+   {
+    "w": "Forgetting units on graph axes or calculation answers.",
+    "r": "Always include correct metric units (e.g., m, m/s, cm) in tables, graphs, and final answers."
+   },
+   {
+    "w": "Listing improvements like 'be more careful next time'.",
+    "r": "Improvements must be specific and geographical, such as increasing sample size or using digital meters."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State one advantage of using a scatter graph to present river fieldwork data.",
+    "marks": 1,
+    "model": [
+     "It clearly shows the relationship or correlation between two variables (e.g., distance downstream and channel depth)."
+    ],
+    "tip": "Keep 1-mark answers concise and directly focused on the advantage."
+   },
+   {
+    "q": "Outline one limitation of using a float to measure river velocity.",
+    "marks": 2,
+    "model": [
+     "The float can get snagged on submerged vegetation or rocks (1), which underestimates the true surface velocity (1)."
+    ],
+    "tip": "Always link the limitation to its consequence on the data collected."
+   },
+   {
+    "q": "Explain why anomalies may occur when measuring pebble size along a river profile.",
+    "marks": 4,
+    "model": [
+     "Anomalies such as large, angular pebbles found far downstream can occur due to tributary confluences introducing fresh, unweathered bedload (2).",
+     "Alternatively, human interference such as bank reinforcement or bridge construction can dump local quarry stones into the channel, disrupting the normal downstream sorting process (2)."
+    ],
+    "tip": "Provide both a physical and a human explanation for top marks in anomaly questions."
+   },
+   {
+    "q": "Assess the reliability of primary data collected during river fieldwork.",
+    "marks": 6,
+    "model": [
+     "Primary data reliability can be affected by human error during measurement, such as tape sag when measuring channel width, leading to overestimates (2).",
+     "Environmental factors like turbulent flow can make current meter readings fluctuate, reducing reliability (2).",
+     "However, taking multiple repeat measurements at each site and calculating an average helps to reduce the impact of these errors and increases overall reliability (2)."
+    ],
+    "tip": "Structure 6-mark evaluation questions with balanced points (flaws vs mitigation)."
+   },
+   {
+    "q": "Explain how Spearman's Rank Correlation Coefficient is used to test river hypotheses.",
+    "marks": 4,
+    "model": [
+     "Data sets (such as distance downstream and pebble roundness) are ranked from highest to lowest (1).",
+     "The differences in ranks are calculated and squared to find d-squared values (1).",
+     "The values are substituted into the formula to calculate the correlation coefficient rs (1).",
+     "The result is compared against critical value tables at the 0.05 significance level to accept or reject the hypothesis (1)."
+    ],
+    "tip": "Mention the critical value step; many students forget that calculating rs is only half the process."
+   },
+   {
+    "q": "Suggest one way primary river fieldwork methods could be improved.",
+    "marks": 2,
+    "model": [
+     "Increase the frequency of sampling sites along the river course (1) to capture micro-scale variations and anomalies more accurately (1)."
+    ],
+    "tip": "Ensure the suggestion is practical and tied to geographical precision."
+   },
+   {
+    "q": "Analyze how qualitative data supports quantitative measurements in a river enquiry.",
+    "marks": 4,
+    "model": [
+     "Qualitative data such as field sketches and photographs provide visual context for numerical measurements (2).",
+     "For instance, an unexpected spike in water velocity can be explained by qualitative observations of artificial channel straightening and concrete embankments (2)."
+    ],
+    "tip": "Explicitly link qualitative and quantitative data types in your answer."
+   },
+   {
+    "q": "Evaluate the use of secondary data in investigating river flood risk.",
+    "marks": 4,
+    "model": [
+     "Secondary data like Environment Agency hydrographs provide long-term discharge records that primary fieldwork cannot replicate over a single day (2).",
+     "However, secondary data may be outdated if land use changes in the catchment have occurred since the data was published, reducing its validity for current flood risk assessment (2)."
+    ],
+    "tip": "Weigh up the benefits of scale against the limitations of currency and resolution."
+   },
+   {
+    "q": "Define the term 'validity' in the context of geographical enquiry.",
+    "marks": 1,
+    "model": [
+     "Validity is the extent to which data accurately measures what it was intended to measure."
+    ],
+    "tip": "Memorize precise definitions for key methodological terms."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the sum of squared rank differences (sum of d^2) if n = 5 and the calculated Spearman's Rank is 0.8. Show if this is significant at the 95% confidence level (critical value for n=5 is 1.00).",
+    "steps": [
+     "State formula: Rs = 1 - (6 * sum(d^2)) / (n^3 - n)",
+     "Substitute known values: 0.8 = 1 - (6 * sum(d^2)) / (125 - 5)",
+     "Simplify denominator: 125 - 5 = 120",
+     "Rearrange equation: 0.2 = (6 * sum(d^2)) / 120",
+     "Solve for sum(d^2): 24 = 6 * sum(d^2), so sum(d^2) = 4",
+     "Compare with critical value: Calculated Rs (0.8) is less than the critical value (1.00) at p = 0.05, therefore the correlation is NOT statistically significant."
+    ],
+    "ans": "sum(d^2) = 4. The correlation is not statistically significant at the 95% confidence level."
+   },
+   {
+    "q": "A student measures channel width at three sites: Site 1 = 2.4m, Site 2 = 3.6m, Site 3 = 4.5m. Calculate the percentage increase in width from Site 1 to Site 3.",
+    "steps": [
+     "Identify starting value (Site 1) = 2.4m and final value (Site 3) = 4.5m.",
+     "Calculate the absolute increase: 4.5 - 2.4 = 2.1m.",
+     "Divide increase by original value: 2.1 / 2.4 = 0.875.",
+     "Multiply by 100 to find percentage: 0.875 * 100 = 87.5%."
+    ],
+    "ans": "87.5% increase in channel width."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 4: Conceptual diagram showing how primary and secondary data are processed, analysed, and evaluated to form geographical conclusions.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><rect x=\"20\" y=\"40\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1b2540\" /><text x=\"35\" y=\"65\" font-size=\"12\" fill=\"#1b2540\">1. Present Data</text><rect x=\"150\" y=\"40\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#fde68a\" stroke=\"#1b2540\" /><text x=\"160\" y=\"65\" font-size=\"12\" fill=\"#1b2540\">2. Analyse Stats</text><rect x=\"280\" y=\"40\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#1b2540\" /><text x=\"295\" y=\"65\" font-size=\"12\" fill=\"#1b2540\">3. Conclude</text><rect x=\"150\" y=\"150\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#fecaca\" stroke=\"#1b2540\" /><text x=\"165\" y=\"175\" font-size=\"12\" fill=\"#1b2540\">4. Evaluate</text><line x1=\"120\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\" /><line x1=\"250\" y1=\"65\" x2=\"280\" y2=\"65\" stroke=\"#1b2540\" stroke-width=\"2\" /><path d=\"M 330 90 Q 330 175 250 175\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" stroke-dasharray=\"4\" /></svg>"
+   }
+  ],
+  "pid": "geo_edxb.8.4",
+  "sid": "geo_edxb",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-flash-lite-latest",
+  "ts": "2026-12-07T23:06:48.476Z"
+ }
+}
