@@ -887,5 +887,830 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-12-07T23:17:44.566Z"
+ },
+ "geo_ocra.6.1": {
+  "summary": "Mastering Ordnance Survey maps and Geographical Information Systems (GIS) is essential for OCR GCSE Geography Paper 3. This guide covers calculating gradients using contour lines, interpreting spot heights, understanding relief features, and analysing digital spatial data layers to achieve a grade 9.",
+  "core": [
+   {
+    "h": "Understanding Contour Lines and Relief",
+    "p": "Contour lines are imaginary lines drawn on a map joining places of equal height above sea level. They are the primary method used by Ordnance Survey (OS) to represent relief, which is the shape and height of the land surface.",
+    "bullets": [
+     "Contour lines are typically drawn in orange or brown ink on OS Landranger (1:50,000) and Explorer (1:25,000) maps.",
+     "On 1:25,000 Explorer maps, the standard contour interval (vertical distance between adjacent lines) is usually 5 metres.",
+     "On 1:50,000 Landranger maps, the standard contour interval is usually 10 metres.",
+     "Closely spaced contour lines indicate a steep slope because the land rises rapidly over a short horizontal distance.",
+     "Widely spaced contour lines indicate a gentle slope because the land rises gradually over a long horizontal distance."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Contour Line",
+      "p": "An imaginary line joining places of equal height above sea level, used on maps to represent relief."
+     },
+     {
+      "k": "tip",
+      "t": "Check the Key",
+      "p": "Always check the map legend or key to confirm the contour interval before calculating gradients or examining relief."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Calculating Gradient from Contour Lines",
+    "p": "Gradient is the steepness of a slope expressed as a ratio or fraction. To calculate gradient accurately in an exam, you must use the standard formula relating vertical interval to horizontal equivalent.",
+    "bullets": [
+     "The formula for gradient is: Gradient = Vertical Interval (VI) / Horizontal Equivalent (HE).",
+     "Both the vertical interval and horizontal equivalent must be converted into the exact same unit of measurement (usually metres) before dividing.",
+     "Vertical Interval (VI) is the difference in height between two specific points found using their contour values or spot heights.",
+     "Horizontal Equivalent (HE) is the actual ground distance between the two points, measured using the map scale.",
+     "Always leave the gradient as a simplified fraction or ratio unless specifically instructed to write it as a decimal or percentage."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Gradient Formula",
+      "p": "Gradient = Difference in height (VI) / Distance on the ground (HE), using identical units."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Diagram showing how vertical interval and horizontal equivalent are measured on a slope.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><path d=\"M 50 180 L 320 180 L 320 80 Z\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" /><path d=\"M 50 180 L 320 80\" stroke=\"#2563eb\" stroke-width=\"3\" /><text x=\"160\" y=\"120\" fill=\"#1e293b\" font-size=\"12\">Slope Surface</text><text x=\"170\" y=\"200\" fill=\"#1e293b\" font-size=\"12\">Horizontal Equivalent (HE)</text><text x=\"330\" y=\"135\" fill=\"#1e293b\" font-size=\"12\">Vertical</text><text x=\"330\" y=\"150\" fill=\"#1e293b\" font-size=\"12\">Interval (VI)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Spot Heights and Triangulation Pillars",
+    "p": "Spot heights and triangulation pillars are precise reference points marked on OS maps that provide exact elevations above sea level, helping map readers quickly identify specific land heights without counting contours.",
+    "bullets": [
+     "Spot heights are marked by a black dot alongside a precise number indicating height in metres (e.g., • 142).",
+     "Triangulation pillars ( trig points ) are concrete pillars built on high ground by the Ordnance Survey for mapping and surveying.",
+     "Trig points are represented on OS maps by a small blue or black triangle with a dot inside and a number showing height.",
+     "Unlike contour lines which show general relief trends, spot heights pinpoint exact summits, road junctions, or spot elevations.",
+     "They are especially useful on flat or gently undulating terrain where contour lines are sparse."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Spot Height",
+      "p": "A precise surveyed point on a map showing exact height above sea level, marked with a dot and number."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Identifying Landforms from Contours",
+    "p": "Specific landforms have distinct contour patterns that allow geographers to interpret the three-dimensional landscape directly from a two-dimensional OS map.",
+    "bullets": [
+     "A conical hill is shown by concentric, closed loops of contour lines with the highest value in the centre.",
+     "A ridge is represented by elongated, V-shaped or U-shaped lines extending from high ground.",
+     "A valley is identified by contour lines pointing in a V-shape towards higher ground (indicating a river flowing downstream out of the V).",
+     "A spur is shown by contour lines pointing in a V-shape towards lower ground.",
+     "A col or saddle is the low point between two areas of higher ground, represented by an hourglass shape between contours."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "River Valleys",
+      "p": "Remember that river valley contours point upstream (towards higher ground), unlike spurs which point downstream."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Contour patterns for a river valley showing V-shapes pointing towards higher ground.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><path d=\"M 80 60 Q 200 120 80 180\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" /><path d=\"M 140 40 Q 240 120 140 200\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" /><path d=\"M 200 20 Q 280 120 200 220\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" /><path d=\"M 50 120 L 350 120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" /><text x=\"160\" y=\"110\" fill=\"#2563eb\" font-size=\"12\">River Flow</text><text x=\"210\" y=\"60\" fill=\"#b91c1c\" font-size=\"12\">Contours</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Introduction to GIS (Geographical Information Systems)",
+    "p": "Geographical Information Systems (GIS) are computer-based systems that capture, store, manipulate, analyse, manage, and present all types of geographical data linked to specific spatial locations.",
+    "bullets": [
+     "GIS allows users to create digital maps by overlaying multiple layers of spatial data.",
+     "Spatial data refers to information that has a direct geographical location reference, such as a postcode or grid reference.",
+     "Attribute data provides descriptive information about the spatial feature (e.g., population size, rock type, or shop owner).",
+     "GIS hardware includes computers, servers, GPS units, and high-resolution scanners.",
+     "GIS software includes desktop applications and web-based mapping platforms used by geographers and planners."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "GIS",
+      "p": "Computer system for capturing, storing, analysing and displaying spatial and attribute data."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "GIS Data Layers and Overlay Analysis",
+    "p": "The core power of GIS lies in its ability to separate different types of geographical information into distinct digital layers and overlay them to discover spatial relationships and patterns.",
+    "bullets": [
+     "Raster data represents the world using a grid of pixels or cells, each containing a specific attribute value (e.g., satellite imagery).",
+     "Vector data represents the world using points, lines, and polygons (areas) to define exact boundaries and features.",
+     "Layer overlay analysis allows planners to combine environmental, social, and economic data layers to make decisions.",
+     "For example, finding a suitable site for a wind farm requires overlaying wind speed layers, protected wildlife areas, and road networks.",
+     "Vector layers can be switched on or off independently to simplify complex geographical queries."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Raster vs Vector",
+      "p": "Raster = grid of pixels (satellite photos). Vector = points, lines, polygons (roads, boundaries)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Vector data layers stacked in a GIS environment for spatial analysis.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><rect x=\"50\" y=\"120\" width=\"120\" height=\"80\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" /><text x=\"60\" y=\"140\" fill=\"#1e293b\" font-size=\"12\">Layer 1: Geology</text><rect x=\"130\" y=\"80\" width=\"120\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\" /><text x=\"140\" y=\"100\" fill=\"#1e293b\" font-size=\"12\">Layer 2: Rivers</text><rect x=\"210\" y=\"40\" width=\"120\" height=\"80\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" /><text x=\"220\" y=\"60\" fill=\"#1e293b\" font-size=\"12\">Layer 3: Roads</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Applications of GIS in Human and Physical Geography",
+    "p": "GIS is used extensively across both physical and human geography for hazard management, urban planning, environmental monitoring, and retail analysis.",
+    "bullets": [
+     "In physical geography, GIS models flood risk by combining elevation models, rainfall data, and river networks.",
+     "In urban planning, GIS helps design transport routes by analysing population density and traffic flow data.",
+     "In hazard management, GIS tracks real-time hurricane paths or earthquake epicentres alongside emergency service locations.",
+     "Retailers use GIS to choose new store locations by analysing customer catchment areas and competitor proximity.",
+     "Conservationists use GIS habitat mapping to track deforestation and protect endangered species migration corridors."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Application",
+      "p": "Be ready to explain how GIS can help solve real-world geographical problems in exam scenarios."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interpreting Steepness and Relief Profiles",
+    "p": "Interpreting relief on OS maps allows geographers to understand how physical terrain influences human activity such as settlement location, farming type, and transport connectivity.",
+    "bullets": [
+     "Steep slopes restrict building construction, mechanised farming, and major road placement, often resulting in sparse settlement.",
+     "Gentle slopes and flat valley floors encourage dense urban settlement, intensive arable farming, and railway networks.",
+     "Aspect (the compass direction that a slope faces) affects microclimate, with south-facing slopes receiving more solar radiation in the Northern Hemisphere.",
+     "Coastal cliffs are shown by very closely spaced or merged contour lines indicating vertical drops.",
+     "Depressions or hollows are shown by tick marks (hachures) on the inside of contour rings."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Aspect",
+      "p": "The compass direction that a slope faces, influencing sunlight, temperature, and agricultural potential."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The GIS Layer Cake and Mountain Blueprint Analogy",
+   "p": "Think of an OS map as a flat blueprint of a 3D sculpture, where contour lines act like elevation steps on a tiered wedding cake. GIS is like a digital glass transparent stack: each sheet of glass has one specific drawing on it—sheet one has roads, sheet two has rivers, and sheet three has woodlands. When you look straight down through all the glass sheets at once, you can see how everything connects. This breaks down because real GIS allows complex relational databases behind each feature, whereas stacked glass sheets only show visual overlays without dynamic attribute querying."
+  },
+  "terms": [
+   {
+    "t": "Contour Line",
+    "d": "An imaginary line on a map joining places of equal height above sea level."
+   },
+   {
+    "t": "Vertical Interval",
+    "d": "The vertical height difference between two contour lines or points on a map."
+   },
+   {
+    "t": "Horizontal Equivalent",
+    "d": "The actual horizontal ground distance between two points measured on a map."
+   },
+   {
+    "t": "Gradient",
+    "d": "The steepness of a slope calculated as vertical interval divided by horizontal equivalent."
+   },
+   {
+    "t": "Spot Height",
+    "d": "A surveyed point on a map showing exact elevation above sea level."
+   },
+   {
+    "t": "Triangulation Pillar",
+    "d": "A concrete pillar placed on high ground by surveyors, used as an exact reference point."
+   },
+   {
+    "t": "GIS",
+    "d": "Geographical Information System; computer hardware and software for storing and analysing spatial data."
+   },
+   {
+    "t": "Spatial Data",
+    "d": "Information that has a direct geographical location reference on the Earth's surface."
+   },
+   {
+    "t": "Attribute Data",
+    "d": "Descriptive information attached to a spatial feature in a database."
+   },
+   {
+    "t": "Raster Data",
+    "d": "Digital spatial data stored as a grid of individual pixels or cells."
+   },
+   {
+    "t": "Vector Data",
+    "d": "Digital spatial data stored using points, lines, and polygons."
+   },
+   {
+    "t": "Aspect",
+    "d": "The compass direction that a slope faces relative to the sun."
+   },
+   {
+    "t": "Relief",
+    "d": "The physical shape, height, and slope characteristics of the land surface."
+   },
+   {
+    "t": "Col",
+    "d": "A pass or saddle-shaped depression between two peaks along a mountain ridge."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Forgetting to convert units when calculating gradient so that VI and HE are in different units.",
+    "r": "Always convert both vertical interval and horizontal equivalent into metres before dividing."
+   },
+   {
+    "w": "Stating that contour lines represent rivers or paths.",
+    "r": "Contour lines represent height above sea level, not physical features like paths or streams."
+   },
+   {
+    "w": "Confusing raster data with vector data in GIS questions.",
+    "r": "Raster is a grid of pixels (like a photo); vector uses points, lines, and polygons (like drawn vectors)."
+   },
+   {
+    "w": "Reading spot height numbers as contour intervals.",
+    "r": "Spot heights are specific point elevations, whereas contour lines show continuous bands of equal height."
+   },
+   {
+    "w": "Saying GIS is just a computer map.",
+    "r": "GIS is an analytical system that links spatial geometry with underlying attribute databases for querying."
+   },
+   {
+    "w": "Measuring horizontal equivalent using straight ruler distance without adjusting for map scale.",
+    "r": "Always multiply the measured ruler distance by the map scale factor to find the true ground distance."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define what is meant by a contour line on an OS map.",
+    "marks": 1,
+    "model": [
+     "An imaginary line joining places of equal height above sea level."
+    ],
+    "tip": "Learn standard geographical definitions word-for-word."
+   },
+   {
+    "q": "Explain how closely spaced contour lines indicate the steepness of a slope.",
+    "marks": 2,
+    "model": [
+     "Contours that are close together indicate a steep slope (1).",
+     "This is because the land rises rapidly over a short horizontal distance (1)."
+    ],
+    "tip": "Always link map appearance to physical ground reality."
+   },
+   {
+    "q": "Calculate the gradient of a slope where the vertical interval is 100m and the horizontal distance is 500m. Show your working.",
+    "marks": 2,
+    "model": [
+     "100 / 500 (1)",
+     "1/5 or 0.2 (1)"
+    ],
+    "tip": "Show every step of your calculation clearly to gain method marks."
+   },
+   {
+    "q": "Explain one advantage of using vector data rather than raster data in a GIS.",
+    "marks": 2,
+    "model": [
+     "Vector data uses points, lines, and polygons which maintain high precision at any scale (1).",
+     "Raster data loses resolution and becomes pixelated when zoomed in closely (1)."
+    ],
+    "tip": "Contrast the two data types to secure full marks."
+   },
+   {
+    "q": "Describe how a GIS layer overlay analysis can be used to plan a new housing development.",
+    "marks": 4,
+    "model": [
+     "Planners can overlay a flood risk layer to avoid building on low-lying floodplains (1).",
+     "A transport network layer can be added to ensure good access to existing roads (1).",
+     "Environmental designation layers can identify protected wildlife habitats that must not be disturbed (1).",
+     "This allows multiple variables to be analysed simultaneously to find the most suitable site (1)."
+    ],
+    "tip": "Give specific real-world thematic layers like flood risk, transport, and ecology."
+   },
+   {
+    "q": "Study an OS map extract. Identify the height of the spot height at grid reference 452891.",
+    "marks": 1,
+    "model": [
+     "145m (accept correct figure from extract)"
+    ],
+    "tip": "Read numbers directly adjacent to the black dot."
+   },
+   {
+    "q": "Explain how map readers can distinguish between a river valley and a mountain ridge using contour lines.",
+    "marks": 4,
+    "model": [
+     "River valleys are shown by contour lines forming V-shapes pointing towards higher ground upstream (2).",
+     "Mountain ridges are shown by elongated V-shaped or U-shaped lines pointing outwards from high ground (2)."
+    ],
+    "tip": "Focus on the direction of the V-shape relative to high and low ground."
+   },
+   {
+    "q": "Outline two components of a Geographical Information System (GIS).",
+    "marks": 2,
+    "model": [
+     "Hardware such as computers or GPS receivers (1).",
+     "Software used to process and display spatial data (1)."
+    ],
+    "tip": "Keep answers concise for 1 mark per valid point."
+   },
+   {
+    "q": "Evaluate the usefulness of contour lines compared to spot heights for interpreting relief.",
+    "marks": 6,
+    "model": [
+     "Contour lines provide continuous coverage showing the general shape and relief of the entire landscape (2).",
+     "They allow gradients and landforms like valleys and spurs to be easily identified (2).",
+     "However, spot heights give exact elevations for specific summits or points which contours may miss between intervals (2).",
+     "Therefore, both are needed together for a complete understanding of landscape relief (Level 3 evaluation)."
+    ],
+    "tip": "Weigh up the pros and cons of both features for full credit."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the gradient of a slope where point A is at 150m and point B is at 350m, with a horizontal map distance of 4cm on a 1:25,000 OS map.",
+    "steps": [
+     "Step 1: Calculate the Vertical Interval (VI). VI = 350m - 150m = 200m.",
+     "Step 2: Convert the map distance to ground distance using the scale 1:25,000. 4cm * 25,000 = 100,000cm.",
+     "Step 3: Convert centimetres to metres for the Horizontal Equivalent (HE). 100,000cm / 100 = 1,000m.",
+     "Step 4: Apply the gradient formula: Gradient = VI / HE. Gradient = 200 / 1,000 = 1/5 or 0.2."
+    ],
+    "ans": "Gradient = 1/5 (or 0.2)"
+   },
+   {
+    "q": "A GIS analyst wants to find a suitable location for a new solar farm. Explain how vector data layers would be used in this analysis.",
+    "steps": [
+     "Step 1: Identify required vector data layers (e.g., south-facing slopes, existing power transmission lines, and agricultural land classifications).",
+     "Step 2: Use polygon vector layers to map out protected nature reserves and exclude them from development.",
+     "Step 3: Use line vector layers representing electrical grid cables to filter areas within 5km of connection points.",
+     "Step 4: Perform a spatial intersection query to isolate polygons that meet all positive criteria simultaneously."
+    ],
+    "ans": "The GIS performs a multi-criteria overlay analysis using vector polygons and lines to isolate optimal development zones."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Diagram illustrating contour intervals, spot heights, and gradient calculation variables.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" /><circle cx=\"200\" cy=\"120\" r=\"80\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"120\" r=\"50\" fill=\"#fef08a\" stroke=\"#1b2540\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"120\" r=\"20\" fill=\"#fef9c3\" stroke=\"#1b2540\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"120\" r=\"4\" fill=\"#000000\" /><text x=\"210\" y=\"115\" fill=\"#1e293b\" font-size=\"12\">• 250m Spot Height</text><text x=\"90\" y=\"125\" fill=\"#1e293b\" font-size=\"12\">100m</text><text x=\"130\" y=\"125\" fill=\"#1e293b\" font-size=\"12\">150m</text><text x=\"165\" y=\"125\" fill=\"#1e293b\" font-size=\"12\">200m</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.1",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-flash-lite-latest",
+  "ts": "2026-12-08T22:21:14.525Z"
+ },
+ "geo_ocra.6.3": {
+  "summary": "Mastering numerical skills is essential for analyzing geographical data accurately in OCR GCSE Geography Paper 3. This section covers fundamental arithmetic operations, calculating real-world areas on maps, working with precise linear and representative scales, converting units, determining proportions and ratios, and calculating percentages. Applying these skills precisely ensures you secure full marks on quantitative questions.",
+  "core": [
+   {
+    "h": "1. Working with Numbers and Standard Form in Geography",
+    "p": "Geographers frequently handle extremely large numbers (such as global population sizes or river discharge volumes) and very small numbers (such as sediment grain sizes). Being able to read, order, and manipulate these numbers without arithmetic errors is a foundational requirement for Paper 3 quantitative assessments.",
+    "bullets": [
+     "Read and write large numerical data sets relating to demographics, economics, and environmental monitoring.",
+     "Perform multi-step calculations accurately without relying solely on calculators.",
+     "Round figures appropriately to a specified number of decimal places or significant figures."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Significant Figures",
+      "p": "Always check whether an exam question asks for decimal places or significant figures. Rounding errors lose accuracy marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Calculating Area on Maps (Regular and Irregular Shapes)",
+    "p": "Geographers need to calculate the surface area of features shown on Ordnance Survey maps, satellite images, and aerial photographs. Regular shapes use standard geometric formulas, while irregular shapes require estimation techniques using grid squares.",
+    "bullets": [
+     "For regular shapes (rectangles/squares): Measure length and width using map scale, then multiply them together (Length x Width).",
+     "For irregular shapes (woods, lakes, urban areas): Count the total number of full squares first.",
+     "Add squares that are more than half-filled as full units, and ignore squares that are less than half-filled.",
+     "Convert the final map square count into real-world units (e.g., square kilometres) using the map's scale."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Area Calculation",
+      "p": "The process of quantifying two-dimensional surface space occupied by a geographical feature."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Understanding and Applying Scale",
+    "p": "Scale relates map distance to real-world ground distance. Ordnance Survey maps at 1:25,000 and 1:50,000 scales are standard in OCR assessments, and you must convert between map distances and real distances effortlessly.",
+    "bullets": [
+     "1:25,000 scale means 1 cm on the map represents 25,000 cm on the ground (which equals 250 metres or 0.25 km).",
+     "1:50,000 scale means 1 cm on the map represents 50,000 cm on the ground (which equals 500 metres or 0.5 km).",
+     "Use a straight edge of paper or a piece of string along winding features like rivers to measure true distance before converting via scale."
+    ],
+    "table": {
+     "head": [
+      "Scale Ratio",
+      "1 cm on Map",
+      "4 cm on Map"
+     ],
+     "rows": [
+      [
+       "1:25,000",
+       "250 metres",
+       "1,000 metres (1 km)"
+      ],
+      [
+       "1:50,000",
+       "500 metres",
+       "2,000 metres (2 km)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Scale Conversion",
+      "p": "Remember to divide centimeters by 100 to get meters, and by 1,000 more (total 100,000) to get kilometers."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Unit Conversions in Geographical Data",
+    "p": "Geographical data is collected and presented in various units. Examiners expect you to convert smoothly between metric units of length, area, volume, and mass without losing your place in multi-step calculations.",
+    "bullets": [
+     "Length: Millimetres (mm) to Centimetres (cm) divide by 10; Centimetres to Metres (m) divide by 100; Metres to Kilometres (km) divide by 1,000.",
+     "Area: Converting cm squared to m squared requires dividing by 10,000 (100 x 100).",
+     "Volume and discharge: Cubic metres per second (cumecs) and millimeters of rainfall."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Area Unit Trap",
+      "p": "Do not just divide by 100 when converting area scale units; because area is squared, you must divide by the square of the conversion factor."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Calculating Proportion",
+    "p": "Proportion compares a part to the whole, usually expressed as a fraction, decimal, or percentage. In geography, this is crucial for analyzing land use, census data, employment structures, and demographic breakdowns.",
+    "bullets": [
+     "Formula: Proportion = (Part / Whole).",
+     "Expressed as a decimal by completing the division, or as a percentage by multiplying the decimal by 100.",
+     "Example: If 15 out of 60 sampling sites show river pollution, the proportion is 15 / 60 = 0.25 (or 25%)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Proportion",
+      "p": "A part, share, or number considered in comparative relation to a whole."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Working with Ratios",
+    "p": "Ratios show the relative size of two or more values. They are commonly used in geography to compare urban versus rural populations, permeable versus impermeable surfaces, or drainage basin characteristics.",
+    "bullets": [
+     "Expressed with a colon, such as 3:1 (read as 'three to one').",
+     "To simplify a ratio, find the highest common factor and divide all parts by it.",
+     "Example: Simplifying 20:10 gives 2:1.",
+     "Total parts calculation: If a ratio is 4:1, there are 5 total parts (4 + 1 = 5)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Ratio Order",
+      "p": "Always keep ratios in the exact order requested by the question (e.g., if asked for urban to rural, put urban first)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Calculating Percentages and Percentage Change",
+    "p": "Percentages express a number as a fraction of 100. Percentage change is a vital geographical skill used to analyze changes over time, such as population growth, tourism decline, or coastal erosion rates.",
+    "bullets": [
+     "Percentage calculation: (Value / Total) x 100.",
+     "Percentage increase or decrease formula: ((New Value - Original Value) / Original Value) x 100.",
+     "Always state whether the final calculated percentage is an increase or a decrease."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Original Value Error",
+      "p": "When calculating percentage change, always divide by the original (starting) value, never the new value."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Numerical Skills in Fieldwork Data Analysis",
+    "p": "Fieldwork investigations require raw data processing. Numerical skills allow students to transform messy clipboard tallies into clear, comparable figures ready for graphical representation and conclusion drawing.",
+    "bullets": [
+     "Calculating mean, median, and mode from raw field tallies.",
+     "Determining interquartile ranges to measure data spread.",
+     "Calculating percentage frequencies of sediment sizes or pedestrian questionnaires."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Fieldwork Maths",
+      "p": "Show all your working out in calculations; examiners award method marks even if your final arithmetic has a minor error."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Interpreting Numerical Data in Tables and Matrices",
+    "p": "Geographical data is frequently presented in complex tables, data matrices, and census summaries. Extracting the correct figures and performing comparative calculations is a core Paper 3 task.",
+    "bullets": [
+     "Scan table row and column headings carefully before reading numbers.",
+     "Cross-reference specific locations with numerical attributes (e.g., footfall counts across different CBD zones).",
+     "Calculate differences, sums, and averages across multiple data rows."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Table Navigation",
+      "p": "Use a ruler to keep your eyes aligned across rows and columns in large exam data tables."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Common Numerical Exam Pitfalls and How to Avoid Them",
+    "p": "Examiner reports consistently highlight recurring numerical mistakes made by candidates. Being aware of these traps ensures you apply rigorous checks before submitting your exam paper.",
+    "bullets": [
+     "Forgetting to include correct units (e.g., writing '12' instead of '12 km').",
+     "Rounding too early in multi-step calculations, which skews the final answer.",
+     "Failing to read map scales correctly (confusing 1:25,000 with 1:50,000 equivalents)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Final Answer Units",
+      "p": "Always check if the answer line already has units printed. If not, you must write them yourself."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Synoptic Application of Numerical Skills",
+    "p": "Paper 3 requires synoptic thinking, combining physical and human geography themes using quantitative evidence. Numerical skills link map interpretation, data tables, and written analysis together seamlessly.",
+    "bullets": [
+     "Use percentage change figures to support arguments about urban regeneration success.",
+     "Compare population density ratios across different global biomes or tectonic regions.",
+     "Integrate statistical evidence smoothly into extended writing responses."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Synoptic Evidence",
+      "p": "Top grade answers embed specific numbers, percentages, and ratios directly into their geographical arguments."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Numerical skills are like the gear system of a bicycle.",
+   "p": "Just as gears convert your leg power efficiently into wheel rotation across different terrains, numerical skills convert raw, messy geographical data (like field tallies and map measurements) into clear, meaningful evidence. Where the analogy breaks down is that gears are mechanical and automatic, whereas geographical numerical skills require you to choose the correct formula, perform manual conversions, and interpret what the numbers actually mean in the real world."
+  },
+  "terms": [
+   {
+    "t": "Scale",
+    "d": "The ratio between a distance on a map and the corresponding distance on the ground."
+   },
+   {
+    "t": "Proportion",
+    "d": "A part, share, or number considered in comparative relation to a whole."
+   },
+   {
+    "t": "Ratio",
+    "d": "The quantitative relation between two amounts showing the number of times one value contains or is contained within the other."
+   },
+   {
+    "t": "Percentage",
+    "d": "A rate, number, or amount in each hundred, used to express fractions of a whole."
+   },
+   {
+    "t": "Percentage Change",
+    "d": "The extent to which a variable gains or loses value over time, expressed as a percentage of the original value."
+   },
+   {
+    "t": "Significant Figures",
+    "d": "Digits in a number that carry reliable information contributing to its precision."
+   },
+   {
+    "t": "Decimal Places",
+    "d": "The number of digits kept after the decimal point in a numerical value."
+   },
+   {
+    "t": "Ordnance Survey",
+    "d": "The national mapping agency for Great Britain, providing detailed topographic maps."
+   },
+   {
+    "t": "Area",
+    "d": "The extent of a two-dimensional surface enclosed within a boundary."
+   },
+   {
+    "t": "Unit Conversion",
+    "d": "The process of changing the unit of measurement of a quantity without altering its actual physical value."
+   },
+   {
+    "t": "Data Matrix",
+    "d": "A structured table of rows and columns used to display numerical data sets."
+   },
+   {
+    "t": "Synoptic",
+    "d": "Drawing together knowledge, understanding, and skills from different parts of the GCSE course."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Dividing cm by 10 to convert map scale to meters.",
+    "r": "Divide cm by 100 to get meters on a 1:1 scale, then factor in the map ratio (e.g., multiply by 250 for 1:25,000)."
+   },
+   {
+    "w": "Calculating percentage change by dividing by the new value.",
+    "r": "Always divide by the original (starting) value when calculating percentage increase or decrease."
+   },
+   {
+    "w": "Leaving out units or writing incorrect units on final answers.",
+    "r": "Always state exact units (e.g., km, %, metres squared) unless pre-printed on the answer line."
+   },
+   {
+    "w": "Rounding numbers midway through a multi-step calculation.",
+    "r": "Keep full calculator values until the very final step before rounding."
+   },
+   {
+    "w": "Counting partial grid squares as whole squares when calculating area.",
+    "r": "Only count squares more than half full as 1, and ignore squares less than half full."
+   },
+   {
+    "w": "Reversing the order of numbers in a ratio.",
+    "r": "Carefully read the question prompt to ensure the ratio order matches what is requested (e.g., urban to rural)."
+   },
+   {
+    "w": "Confusing 1:25,000 and 1:50,000 scale ground distances.",
+    "r": "1 cm on 1:25,000 is 250m; 1 cm on 1:50,000 is 500m."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Calculate the real-world distance in kilometres between two points that are 4.5 cm apart on a 1:50,000 Ordnance Survey map.",
+    "marks": 2,
+    "model": [
+     "4.5 cm x 50,000 = 225,000 cm",
+     "225,000 cm converted to km = 2.25 km"
+    ],
+    "tip": "Show your multiplication step before doing your unit conversion to secure method marks."
+   },
+   {
+    "q": "A town's population increased from 15,000 to 18,000 over ten years. Calculate the percentage increase.",
+    "marks": 2,
+    "model": [
+     "Difference: 18,000 - 15,000 = 3,000",
+     "(3,000 / 15,000) x 100 = 20%"
+    ],
+    "tip": "Remember to divide the increase by the original population (15,000), not the new population."
+   },
+   {
+    "q": "Explain how to calculate the area of an irregular woodland shown on a 1:25,000 OS map.",
+    "marks": 4,
+    "model": [
+     "Count the total number of full 1 km grid squares covered by the woodland",
+     "Count partial squares that are more than half covered and treat each as one",
+     "Ignore squares that are less than half covered",
+     "Convert total grid squares into real area (each 1:25,000 grid square is 1 km squared)"
+    ],
+    "tip": "State the rule for half-squares clearly to gain full marks."
+   },
+   {
+    "q": "Out of 80 surveyed tourists, 32 visited the local museum. Express this as a simplified ratio of museum visitors to non-visitors.",
+    "marks": 2,
+    "model": [
+     "Museum visitors = 32, Non-visitors = 80 - 32 = 48",
+     "Ratio 32:48 simplified to 2:3"
+    ],
+    "tip": "Calculate the non-visitors first, and make sure to simplify the ratio fully."
+   },
+   {
+    "q": "A river's cross-sectional area is measured as 12 m squared. If the mean velocity is 0.5 m/s, calculate the discharge.",
+    "marks": 2,
+    "model": [
+     "Discharge = Area x Velocity",
+     "12 x 0.5 = 6 cumecs (m cubed per second)"
+    ],
+    "tip": "River discharge formula is Area multiplied by Velocity. Include 'cumecs' as the unit."
+   },
+   {
+    "q": "Convert a map distance of 8.2 cm at a scale of 1:25,000 into metres.",
+    "marks": 2,
+    "model": [
+     "8.2 cm x 25,000 = 205,000 cm",
+     "205,000 cm / 100 = 2,050 metres"
+    ],
+    "tip": "Divide centimeters by 100 to convert accurately into meters."
+   },
+   {
+    "q": "Calculate the proportion of impermeable surfaces in a drainage basin if 45 km squared out of a total 150 km squared is built up.",
+    "marks": 2,
+    "model": [
+     "45 / 150 = 0.3",
+     "Expressed as proportion (0.3) or percentage (30%)"
+    ],
+    "tip": "Proportion can be left as a decimal or fraction unless percentage is specifically requested."
+   },
+   {
+    "q": "A coastal spit eroded, reducing its length from 1,200 metres to 960 metres. Calculate the percentage decrease.",
+    "marks": 2,
+    "model": [
+     "Loss: 1,200 - 960 = 240 metres",
+     "(240 / 1,200) x 100 = 20% decrease"
+    ],
+    "tip": "State 'decrease' or use a negative sign if required, though formula magnitude is standard."
+   },
+   {
+    "q": "Explain why rounding numbers too early in a multi-step geographical calculation can lead to lost marks.",
+    "marks": 2,
+    "model": [
+     "Early rounding introduces cumulative approximation errors",
+     "This results in an inaccurate final decimal or significant figure answer"
+    ],
+    "tip": "Keep all digits on your calculator display until your final calculation step."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A student measures the straight-line distance between two field sites on a 1:25,000 map as 6.4 cm. Calculate the real-world distance in metres, and then convert it to kilometres.",
+    "steps": [
+     "Step 1: Multiply map distance by the scale factor (6.4 x 25,000 = 160,000 cm).",
+     "Step 2: Convert centimeters to meters by dividing by 100 (160,000 / 100 = 1,600 metres).",
+     "Step 3: Convert meters to kilometers by dividing by 1,000 (1,600 / 1,000 = 1.6 km)."
+    ],
+    "ans": "1,600 metres (or 1.6 km)"
+   },
+   {
+    "q": "In a retail survey, 140 people were interviewed in the CBD and 60 in the out-of-town retail park. Calculate the ratio of CBD shoppers to out-of-town shoppers in its simplest form, and find the percentage of CBD shoppers.",
+    "steps": [
+     "Step 1: Write initial ratio (140 : 60).",
+     "Step 2: Divide both sides by their highest common factor (20), giving 7 : 3.",
+     "Step 3: Calculate total respondents (140 + 60 = 200).",
+     "Step 4: Calculate percentage of CBD shoppers ((140 / 200) x 100 = 70%)."
+    ],
+    "ans": "Ratio = 7 : 3; Percentage = 70%"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 1: Visualizing map scale conversion between 1:25,000 and 1:50,000 Ordnance Survey map ratios.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"100\" x2=\"350\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"100\" r=\"6\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"100\" r=\"6\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"50\" y=\"80\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Map Point A</text><text x=\"350\" y=\"80\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Map Point B</text><text x=\"200\" y=\"130\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Distance = 4 cm</text><rect x=\"50\" y=\"160\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"200\" y=\"185\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">1:25k = 1km | 1:50k = 2km</text></svg>"
+   },
+   {
+    "cap": "Figure 2: Method for counting irregular shape grid squares to calculate map area.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"10\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M 120 60 L 220 50 L 280 120 L 240 180 L 140 170 L 100 110 Z\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"200\" stroke=\"#1b2540\" stroke-dasharray=\"4\"/><line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"200\" stroke=\"#1b2540\" stroke-dasharray=\"4\"/><line x1=\"80\" y1=\"100\" x2=\"320\" y2=\"100\" stroke=\"#1b2540\" stroke-dasharray=\"4\"/><line x1=\"80\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"#1b2540\" stroke-dasharray=\"4\"/><text x=\"200\" y=\"30\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Grid Square Area Counting</text><text x=\"200\" y=\"215\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Count full squares &gt; 50% filled</text></svg>"
+   },
+   {
+    "cap": "Figure 3: Formula relationship for calculating percentage increase and percentage decrease.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"10\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"50\" y=\"40\" width=\"300\" height=\"60\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"200\" y=\"65\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Difference = New Value - Original Value</text><rect x=\"50\" y=\"130\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"200\" y=\"155\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">% Change = (Difference / Original) x 100</text><text x=\"200\" y=\"180\" font-size=\"11\" fill=\"#555555\" text-anchor=\"middle\">Always divide by the starting original value!</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.3",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-flash-lite-latest",
+  "ts": "2026-12-08T22:24:41.775Z"
  }
 }

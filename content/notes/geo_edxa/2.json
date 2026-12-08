@@ -858,5 +858,933 @@
   "src": "pre",
   "by": "groq/openai/gpt-oss-20b",
   "ts": "2026-12-07T22:45:52.491Z"
+ },
+ "geo_edxa.2.2": {
+  "summary": "Human activities such as urbanisation, agriculture, and deforestation significantly alter river hydrological processes by changing surface permeability, infiltration rates, and lag times. To mitigate the resulting flood risks, humans implement hard engineering (dams, channelisation, embankments) and soft engineering (floodplain zoning, afforestation, river restoration) strategies. While hard engineering offers immediate, high-level structural control, it often causes severe downstream ecological disruption, whereas soft engineering works with natural processes to deliver sustainable, eco-friendly river management.",
+  "core": [
+   {
+    "h": "Human Alteration of the Hydrological Cycle",
+    "p": "Human land-use changes fundamentally disrupt the natural hydrologic balance within a drainage basin. By altering surface permeability, vegetation cover, and channel network efficiency, human activities modify how water reaches the river channel.",
+    "bullets": [
+     "**Infiltration rate**: The speed at which water soaks into the soil. Reduced by land compaction and impermeable surfaces.",
+     "**Surface runoff (overland flow)**: Fast water movement over the ground surface when precipitation rate exceeds infiltration rate.",
+     "**Lag time**: The time delay between peak rainfall and peak river discharge. Shorter lag times dramatically increase flood risk.",
+     "**Peak discharge**: The maximum volume of water flowing past a given point in a river per second (measured in cumecs - $m^3/s$).",
+     "**Baseflow**: Normal, day-to-day discharge sustained by groundwater seepage, which decreases when infiltration is blocked."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Hydrograph",
+      "p": "A hydrograph is a graph showing river discharge over time in response to a specific rainfall event."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Urbanisation and Its Impact on River Landscapes",
+    "p": "Urban growth replaces natural vegetation and topsoil with artificial, **impermeable surfaces** such as tarmac, concrete, and roof tiles. This prevents rainwater from infiltrating into the subsoil and groundwater stores.",
+    "bullets": [
+     "**Storm drains and culverts**: Underground drainage pipes route rainwater directly into channels, eliminating natural friction and storage.",
+     "**Hydrograph changes**: Produces a **flashy hydrograph** characterized by a very short lag time, a steep rising limb, and a high peak discharge.",
+     "**Channel erosion**: High-velocity runoff increases bank and bed erosion through **hydraulic action** and **abrasion**, widening the channel.",
+     "**Water quality degradation**: Urban runoff carries heavy metals, oils, and microplastics directly into river ecosystems without natural soil filtration."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Impermeable Land Cover",
+      "p": "Urbanisation converts permeable soils into impermeable surfaces, forcing up to 90% of rainfall to become immediate surface runoff."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Comparison of flood hydrographs between an urbanised catchment (flashy response) and a forested natural catchment (delayed response).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><line x1=\"50\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"225\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">Time (Hours)</text><text x=\"20\" y=\"115\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\" transform=\"rotate(-90 20 115)\">Discharge (cumecs)</text><rect x=\"60\" y=\"130\" width=\"25\" height=\"70\" fill=\"#93c5fd\" opacity=\"0.7\"/><rect x=\"85\" y=\"90\" width=\"25\" height=\"110\" fill=\"#93c5fd\" opacity=\"0.7\"/><text x=\"72\" y=\"80\" font-size=\"10\" fill=\"#1d4ed8\" text-anchor=\"middle\">Rainfall</text><path d=\"M 60 195 Q 90 40 140 60 T 240 190 T 350 195\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60 195 Q 120 170 200 130 T 310 170 T 350 195\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-dasharray=\"5,5\"/><text x=\"140\" y=\"45\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"bold\">Urban Catchment</text><text x=\"210\" y=\"115\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Natural Catchment</text><line x1=\"97\" y1=\"35\" x2=\"140\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1\"/><line x1=\"97\" y1=\"32\" x2=\"97\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"1\"/><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"118\" y=\"28\" font-size=\"9\" fill=\"#64748b\" text-anchor=\"middle\">Short Lag Time</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Agricultural Practices and Land Clearance",
+    "p": "Agricultural operations alter both the surface physical properties of drainage basins and the chemical composition of river flows.",
+    "bullets": [
+     "**Arable farming vs. Pasture**: Arable ploughing leaves bare soil exposed seasonally, increasing soil erosion and surface wash.",
+     "**Soil compaction**: Heavy agricultural machinery and dense livestock stocking compact topsoil, destroying soil pore spaces and reducing infiltration.",
+     "**Land drainage**: Sub-surface tile drains and open farm ditches expedite water movement into channels, shortening basin lag time.",
+     "**Silting and eutrophication**: Excess eroded sediment fills river beds (**aggradation**), reducing channel cross-sectional area, while fertilizer runoff promotes algal blooms."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Deforestation and Vegetation Removal",
+    "p": "Removing forest cover eliminates a vital natural barrier within the hydrological system, changing water pathways and sediment yields significantly.",
+    "bullets": [
+     "**Reduced interception**: Tree canopy removal means rainfall falls directly onto bare ground rather than being stored on leaves and stems.",
+     "**Decreased evapotranspiration**: Fewer trees mean less water is drawn up from soil stores and returned to the atmosphere as vapor.",
+     "**Increased soil erosion**: Without root networks to bind topsoil, heavy rain washes fine particles into river networks through sheetwash.",
+     "**Channel aggradation**: Silt deposits on the river bed raise bed height, decreasing channel capacity and raising flood frequency."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common Misconception",
+      "p": "Deforestation does not increase the amount of rainfall; it increases the speed and percentage of rainfall reaching the river channel as surface runoff."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Hard Engineering: Dams and Reservoirs",
+    "p": "Hard engineering uses heavy structural concrete and stone installations to alter natural river processes. **Dams** are major barriers built across river valleys to retain flow and store water in artificial lakes (reservoirs).",
+    "bullets": [
+     "**Mechanism**: Regulates downstream discharge by storing floodwater in reservoirs and releasing it at controlled rates.",
+     "**Economic benefits**: Hydroelectric power (HEP) generation, reliable domestic/industrial water storage, and recreational income.",
+     "**Environmental costs**: Traps sediment upstream, depriving downstream reaches of natural nutrient-rich silt. Clear, energy-rich water released from dams causes severe downstream bed scour (**hungry water erosion**).",
+     "**Social impacts**: Displacement of upstream communities, flooding of farmland, high capital setup and maintenance costs."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Cross-section of a dam reservoir system illustrating sediment trapping upstream and downstream bed scour.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><path d=\"M 10 70 L 170 70 L 170 180 L 10 180 Z\" fill=\"#bfdbfe\"/><path d=\"M 10 160 Q 90 160 170 175 L 170 210 L 10 210 Z\" fill=\"#d97706\" opacity=\"0.6\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"160\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 210 160 Q 280 165 390 190 L 390 210 L 210 210 Z\" fill=\"#cbd5e1\"/><path d=\"M 210 150 Q 280 155 390 175 L 390 190 L 210 160 Z\" fill=\"#93c5fd\"/><text x=\"90\" y=\"110\" font-size=\"12\" fill=\"#1e3a8a\" text-anchor=\"middle\">Reservoir Water</text><text x=\"90\" y=\"190\" font-size=\"10\" fill=\"#78350f\" text-anchor=\"middle\">Trapped Sediment</text><text x=\"190\" y=\"130\" font-size=\"11\" fill=\"#ffffff\" text-anchor=\"middle\" transform=\"rotate(-90 190 130)\">Concrete Dam</text><text x=\"300\" y=\"145\" font-size=\"10\" fill=\"#1e3a8a\" text-anchor=\"middle\">Controlled Discharge</text><text x=\"300\" y=\"200\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Downstream Bed Scour</text><path d=\"M 240 160 Q 260 185 290 170\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Hard Engineering: Channelisation (Straightening and Deepening)",
+    "p": "Channelisation involves reshaping the river channel through **straightening** (cutting off meanders) or **deepening/widening** (dredging and embanking) to increase hydraulic efficiency.",
+    "bullets": [
+     "**Mechanism**: Removes natural bend friction, increasing **wetted perimeter efficiency** and water velocity, moving floodwaters rapidly away from urban zones.",
+     "**Pros**: Protects localized high-value assets, towns, and industrial land immediately adjacent to the managed section.",
+     "**Cons**: Higher velocity increases flood risk downstream where the natural channel resumes. Destroys aquatic habitats (pools and riffles).",
+     "**Maintenance**: Continuous dredging is needed to prevent re-deposition of silt in deepened sections."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Hard Engineering: Embankments and Flood Relief Channels",
+    "p": "Artificial embankments (levees) and flood relief channels alter river morphology to retain or redirect extreme discharge volumes.",
+    "bullets": [
+     "**Artificial Embankments**: Raised earth or concrete banks built along river margins to increase cross-sectional channel capacity.",
+     "**Pros of Embankments**: Relatively low-cost per meter compared to dams; allows floodplains to be developed safely.",
+     "**Cons of Embankments**: If breached, water becomes trapped behind levees, causing severe prolonged flooding. High visual impact.",
+     "**Flood Relief Channels**: Man-made bypass channels built around high-risk towns. Sluice gates open during high flow to divert discharge away from vulnerable areas."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Strategy",
+      "p": "Always evaluate BOTH human protection benefits AND environmental costs when discussing hard engineering in 4 and 6 mark questions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Soft Engineering: Floodplain Zoning",
+    "p": "Soft engineering works alongside natural processes, avoiding heavy artificial structures. **Floodplain zoning** is a regulatory land-use planning strategy that restricts construction based on flood risk zones.",
+    "bullets": [
+     "**Zone 1 (High Risk / River Bank)**: Reserved for low-value uses like pasture, parks, nature reserves, or sports fields.",
+     "**Zone 2 (Medium Risk)**: Used for industrial sites, car parks, or transport infrastructure.",
+     "**Zone 3 (Low Risk / Edge of Floodplain)**: Designated for high-value assets such as housing, hospitals, and emergency services.",
+     "**Pros**: Zero construction/maintenance costs for barriers; preserves natural floodplain storage capabilities.",
+     "**Cons**: Restricts urban growth in land-scarce regions; ineffective in already heavily developed urban centers."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Soft Engineering: Afforestation and Flood Storage Restoration",
+    "p": "Biological and hydrological restoration strategies restore natural basin storage capacity to attenuate flood peaks.",
+    "bullets": [
+     "**Afforestation**: Planting broadleaf and coniferous trees in upper catchment slopes.",
+     "**Mechanisms**: Increases canopy interception, root water uptake, evapotranspiration, and soil infiltration rates.",
+     "**Wetland & Flood Storage Restoration**: Re-wetting historic wetlands and establishing retention basins to store excess floodwaters.",
+     "**Environmental Co-benefits**: Carbon sequestration, biodiversity enhancement, habitat restoration, microclimate moderation."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Soft Engineering: River Restoration and Re-meandering",
+    "p": "River restoration involves removing artificial hard engineering structures (such as concrete linings) and re-introducing natural features like meanders, riffles, and pools.",
+    "bullets": [
+     "**Re-meandering**: Restores natural river curvature, increasing channel length and total water travel time.",
+     "**Velocity reduction**: Flow resistance from bends and natural gravel beds slows water movement down the catchment.",
+     "**Habitat restoration**: Recreates alternating **riffles** (shallow, fast, oxygenated water) and **pools** (deep, slow water), restoring aquatic ecosystems.",
+     "**Flood attenuation**: Allows rivers to overflow safely into undeveloped floodplains during high-rainfall events."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Comparison of a channelised, straightened concrete river vs a restored, re-meandered natural river channel.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"20\" y=\"20\" width=\"170\" height=\"200\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" rx=\"6\"/><rect x=\"210\" y=\"20\" width=\"170\" height=\"200\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" rx=\"6\"/><text x=\"105\" y=\"40\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\" text-anchor=\"middle\">Channelised River</text><line x1=\"105\" y1=\"55\" x2=\"105\" y2=\"200\" stroke=\"#38bdf8\" stroke-width=\"24\"/><line x1=\"93\" y1=\"55\" x2=\"93\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"3\"/><line x1=\"117\" y1=\"55\" x2=\"117\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"3\"/><text x=\"105\" y=\"130\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">Fast Flow / Uniform Depth</text><text x=\"295\" y=\"40\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\" text-anchor=\"middle\">Restored / Re-meandered</text><path d=\"M 295 55 Q 240 90 295 125 T 295 200\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"16\"/><circle cx=\"260\" cy=\"90\" r=\"8\" fill=\"#22c55e\" opacity=\"0.5\"/><circle cx=\"325\" cy=\"145\" r=\"10\" fill=\"#22c55e\" opacity=\"0.5\"/><text x=\"295\" y=\"130\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">Slower Flow / Pools &amp; Riffles</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Comparative Analysis: Hard vs. Soft Engineering",
+    "p": "Managing river landscapes requires balancing engineering effectiveness, financial costs, ecological impacts, and long-term sustainability.",
+    "bullets": [],
+    "table": {
+     "head": [
+      "Feature",
+      "Hard Engineering",
+      "Soft Engineering"
+     ],
+     "rows": [
+      [
+       "Primary Strategy",
+       "Direct physical control of natural hydrological processes.",
+       "Working alongside natural processes to manage risk."
+      ],
+      [
+       "Capital Cost",
+       "Very High (millions per km for concrete barriers/dams).",
+       "Low to Moderate (land planning, planting trees)."
+      ],
+      [
+       "Environmental Impact",
+       "High disruption, loss of habitats, disrupted sediment transport.",
+       "Positive eco-impacts, habitat creation, carbon capture."
+      ],
+      [
+       "Longevity & Maintenance",
+       "High recurring maintenance cost; structural lifespan limits.",
+       "Sustainable long-term; improves over time as trees mature."
+      ],
+      [
+       "Public Acceptance",
+       "Provides high confidence to urban communities, but visually intrusive.",
+       "High aesthetic value; can meet opposition if land is taken from farming."
+      ]
+     ]
+    },
+    "callouts": []
+   },
+   {
+    "h": "Interaction of Physical and Human Processes in Shaping Landscapes",
+    "p": "River landscapes are dynamic outcomes of constant interactions between **geological/physical drivers** (rock resistance, gradient, heavy rainfall) and **human interventions** (urban growth, channel modification).",
+    "bullets": [
+     "**Synergistic flooding**: A heavy physical meteorological event (e.g., intense rainstorm) combined with high human urbanisation causes catastrophic flashy floods.",
+     "**Geomorphic responses**: Straightened channels increase hydraulic energy, accelerating bank erosion downstream of managed sections.",
+     "**Integrated Catchment Management (ICM)**: Modern policy combines hard engineering to protect high-density economic centers with soft engineering upstream to delay water transport."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Grade 9 Synthesis",
+      "p": "Top answers link land-use changes in the upper catchment directly to morphological changes and engineering responses in the middle and lower courses."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Plumbing System vs. Sponge Analogy",
+   "p": "Think of a natural river catchment as a giant, soft sponge. When rainfall occurs, the sponge absorbs the water slowly, releasing it in small, manageable drips over days. Urbanisation and deforestation cover that sponge in plastic wrap and replace dikes with copper pipes—rainwater instantly slides off the plastic into the pipes, delivering a massive surge of water all at once. Hard engineering acts like larger steel buckets placed at the end of those pipes: effective until full, but rigid and prone to sudden overflow. Soft engineering restores the original sponge.\n\n*Where the analogy breaks down*: Steel buckets (dams/levees) can generate secondary benefits like hydroelectricity, whereas natural sponges cannot produce energy; furthermore, natural catchments can become saturated, turning them temporarily into 'plastic wrap' even without human intervention."
+  },
+  "terms": [
+   {
+    "t": "Impermeable surface",
+    "d": "A surface (e.g., concrete, tarmac) that prevents water from soaking into the ground, leading to rapid surface runoff."
+   },
+   {
+    "t": "Surface runoff (overland flow)",
+    "d": "Water flowing over the land surface rather than soaking into the soil, occurring when precipitation exceeds the soil's infiltration capacity."
+   },
+   {
+    "t": "Lag time",
+    "d": "The time delay between peak rainfall and peak discharge on a storm hydrograph."
+   },
+   {
+    "t": "Peak discharge",
+    "d": "The maximum volume of water passing through a river channel per second during a flood event, measured in cumecs ($m^3/s$)."
+   },
+   {
+    "t": "Flashy hydrograph",
+    "d": "A hydrograph with a steep rising limb, a high peak discharge, and a very short lag time, indicating rapid river response."
+   },
+   {
+    "t": "Hard engineering",
+    "d": "Artificial, heavy structural interventions (e.g., dams, levees) designed to control natural physical river processes."
+   },
+   {
+    "t": "Soft engineering",
+    "d": "Sustainable river management techniques (e.g., afforestation, floodplain zoning) that work with natural hydrological processes."
+   },
+   {
+    "t": "Channelisation",
+    "d": "Engineering modifications to a river channel, including deepening, widening, or straightening, to accelerate flow velocity."
+   },
+   {
+    "t": "Floodplain zoning",
+    "d": "A spatial planning approach that regulates land development across a floodplain based on the calculated risk of flooding."
+   },
+   {
+    "t": "Afforestation",
+    "d": "Planting trees in a catchment to increase interception, evapotranspiration, and soil infiltration rates."
+   },
+   {
+    "t": "River restoration",
+    "d": "The process of removing hard engineering barriers to return a river channel to its natural meanders, pools, and riffles."
+   },
+   {
+    "t": "Aggradation",
+    "d": "The buildup of sediment in a river channel bed due to excessive soil erosion upstream or deposition during low flow."
+   },
+   {
+    "t": "Infiltration capacity",
+    "d": "The maximum rate at which water can be absorbed into a given soil type under specific conditions."
+   },
+   {
+    "t": "Flood relief channel",
+    "d": "A constructed bypass channel engineered to divert floodwaters away from sensitive high-value urban areas."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Urbanisation causes higher rainfall in the drainage basin.",
+    "r": "Urbanisation changes land permeability and surface runoff rates; it does not directly increase total rainfall levels."
+   },
+   {
+    "w": "Hard engineering is always better because it completely eliminates flood risk.",
+    "r": "Hard engineering reduces risk up to its design threshold but often increases flood velocity and flood risk further downstream."
+   },
+   {
+    "w": "Soft engineering is completely free to construct.",
+    "r": "Soft engineering strategies like afforestation and river restoration require capital investment for land purchase, saplings, earthworks, and planning permissions."
+   },
+   {
+    "w": "Dams only store water; they do not alter river landforms.",
+    "r": "Dams alter sediment transport by trapping silt upstream, leading to increased downstream erosion (hungry water) and river bed scouring."
+   },
+   {
+    "w": "Confusing infiltration with interception.",
+    "r": "Interception is water caught by leaves and branches of vegetation; infiltration is water soaking vertically into topsoil."
+   },
+   {
+    "w": "Afforestation reduces flood risk by stopping all rain from touching the ground.",
+    "r": "Trees delay water movement through interception and evapotranspiration and improve soil infiltration rates, but rain still reaches the ground."
+   },
+   {
+    "w": "Stating that floodplain zoning stops all flooding from happening.",
+    "r": "Floodplain zoning does not alter flood volume; it reduces economic and human damage by controlling where buildings are constructed."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term 'impermeable surface' in the context of river catchments.",
+    "marks": 1,
+    "model": [
+     "A surface (such as tarmac or concrete) that does not allow water to infiltrate or soak into the ground."
+    ],
+    "tip": "Keep definitions concise and use exact terms like 'infiltrate'."
+   },
+   {
+    "q": "State two human activities that can increase river flood risk.",
+    "marks": 2,
+    "model": [
+     "1. Urbanisation (building tarmac roads and concrete buildings).",
+     "2. Deforestation (clearing tree cover in the drainage basin)."
+    ],
+    "tip": "Name clear, distinct human activities named in the spec."
+   },
+   {
+    "q": "Explain how urbanisation alters the shape of a storm hydrograph.",
+    "marks": 4,
+    "model": [
+     "Urbanisation replaces permeable soil with artificial, impermeable surfaces such as tarmac and concrete.",
+     "This reduces infiltration into groundwater stores and dramatically increases rapid surface runoff.",
+     "Water travels fast through artificial storm drains straight into the river channel.",
+     "As a result, the hydrograph becomes flashy, exhibiting a shorter lag time and a higher peak discharge."
+    ],
+    "tip": "Structure using clear cause-and-effect chains linked to hydrograph components (lag time, peak discharge)."
+   },
+   {
+    "q": "Explain one environmental impact of building a dam across a river.",
+    "marks": 2,
+    "model": [
+     "Dams trap sediment upstream in the reservoir, which deprives downstream reaches of natural silt.",
+     "This leads to downstream channel bed scouring because the released water carries less load ('hungry water') and erodes more aggressively."
+    ],
+    "tip": "Ensure you clearly link the structural cause (trapping sediment) to the environmental outcome (downstream erosion)."
+   },
+   {
+    "q": "Assess the effectiveness of hard engineering strategies used to manage river flooding.",
+    "marks": 6,
+    "model": [
+     "Hard engineering strategies like dams and flood relief channels offer immediate, highly effective structural control to protect high-value urban assets.",
+     "For example, dams regulate downstream discharge by storing excess floodwater in reservoirs, significantly reducing local flood frequency.",
+     "However, hard engineering carries high economic costs and causes major environmental disruption, such as trapping sediment upstream and scouring downstream beds.",
+     "Furthermore, channel straightening increases water velocity, which simply transfers flood risk to unmanaged areas downstream.",
+     "In conclusion, while hard engineering effectively protects localized high-density urban areas, it is often unsustainable long-term compared to integrated soft engineering approaches."
+    ],
+    "tip": "In 6-mark assessment questions, present both positive benefits and negative drawbacks, and provide a clear concluding judgment."
+   },
+   {
+    "q": "Explain how afforestation can reduce the risk of flooding in a drainage basin.",
+    "marks": 4,
+    "model": [
+     "Planting trees increases vegetation canopy cover, which intercepts a high percentage of incoming rainfall.",
+     "Tree roots absorb moisture from the ground and increase soil porosity, boosting infiltration rates and reducing surface wash.",
+     "Evapotranspiration increases, returning water directly back to the atmosphere before it reaches the ground.",
+     "This lengthens the basin lag time and lowers the overall peak discharge, reducing the likelihood of channel overflow."
+    ],
+    "tip": "Make sure to mention hydrological pathways such as interception, infiltration, and lag time."
+   },
+   {
+    "q": "Explain one advantage and one disadvantage of floodplain zoning.",
+    "marks": 4,
+    "model": [
+     "Advantage: It is a low-cost strategy that preserves natural floodplain storage and eliminates flood damage to high-value properties by locating them outside high-risk zones.",
+     "Disadvantage: It restricts urban expansion and economic development in areas with land shortages, and cannot protect existing buildings already built on floodplains."
+    ],
+    "tip": "Clearly separate the positive socio-economic point from the negative practical point."
+   },
+   {
+    "q": "Compare hard engineering and soft engineering approaches to river management.",
+    "marks": 4,
+    "model": [
+     "Hard engineering involves constructing heavy concrete/stone artificial structures (e.g., dams, levees) to directly control river processes, whereas soft engineering uses natural strategies (e.g., afforestation, zoning).",
+     "Hard engineering requires high capital expenditure and causes major ecological disruption, while soft engineering is generally cheaper, sustainable, and creates natural habitats."
+    ],
+    "tip": "Use explicit comparative linking words such as 'whereas', 'in contrast', or 'while'."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A drainage basin receives 80mm of rainfall over 4 hours. Prior to urbanisation, infiltration absorbed 60mm of water into the soil. Post-urbanisation, due to paved surfaces, infiltration drops to 15mm. Calculate the change in surface runoff depth and explain its impact on river landscape morphology.",
+    "steps": [
+     "Step 1: Calculate pre-urbanisation surface runoff depth. Pre-runoff = Total rainfall (80mm) - Infiltration (60mm) = 20mm.",
+     "Step 2: Calculate post-urbanisation surface runoff depth. Post-runoff = Total rainfall (80mm) - Infiltration (15mm) = 65mm.",
+     "Step 3: Calculate the change in surface runoff. Change = 65mm - 20mm = 45mm increase (a 225% increase).",
+     "Step 4: Explain hydrological impact. The additional 45mm of surface wash reaches the main channel rapidly, creating a flashy hydrograph peak.",
+     "Step 5: Explain landscape morphological impact. High peak velocity generates high shear stress, causing rapid vertical scouring and lateral bank erosion."
+    ],
+    "ans": "Surface runoff increases by 45mm (from 20mm to 65mm). This massive influx of surface flow increases river discharge rapidly, triggering bed scour and severe channel widening."
+   },
+   {
+    "q": "An engineer evaluates two flood management options for a 5 km stretch of river running past a town: Option A (Channel Straightening at £1.2m/km with £50,000 yearly maintenance) vs Option B (Afforestation & Wetland Creation at total cost £1.8m flat rate with £10,000 yearly maintenance). Calculate total costs over 20 years and assess environmental trade-offs.",
+    "steps": [
+     "Step 1: Calculate Option A cost over 20 years. Capital cost = 5 km × £1.2m = £6.0m. Maintenance cost = 20 years × £50,000 = £1.0m. Total Option A = £7.0 million.",
+     "Step 2: Calculate Option B cost over 20 years. Capital cost = £1.8m flat. Maintenance cost = 20 years × £10,000 = £0.2m. Total Option B = £2.0 million.",
+     "Step 3: Compare costs. Option B saves £5.0 million over 20 years (£7.0m - £2.0m).",
+     "Step 4: Evaluate environmental trade-offs. Option A increases stream velocity, destroys aquatic habitats, and transfers flood risks downstream. Option B slows water flow, creates new wetland ecosystems, sequesters carbon, and enhances biodiversity."
+    ],
+    "ans": "Option B costs £2.0m over 20 years compared to £7.0m for Option A, saving £5.0m while offering major environmental benefits including habitat creation and downstream flood risk reduction."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Flood hydrographs showing the effect of urbanisation on lag time and peak discharge.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><line x1=\"50\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"225\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">Time (Hours)</text><text x=\"20\" y=\"115\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\" transform=\"rotate(-90 20 115)\">Discharge (cumecs)</text><rect x=\"60\" y=\"130\" width=\"25\" height=\"70\" fill=\"#93c5fd\" opacity=\"0.7\"/><rect x=\"85\" y=\"90\" width=\"25\" height=\"110\" fill=\"#93c5fd\" opacity=\"0.7\"/><text x=\"72\" y=\"80\" font-size=\"10\" fill=\"#1d4ed8\" text-anchor=\"middle\">Rainfall</text><path d=\"M 60 195 Q 90 40 140 60 T 240 190 T 350 195\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60 195 Q 120 170 200 130 T 310 170 T 350 195\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-dasharray=\"5,5\"/><text x=\"140\" y=\"45\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"bold\">Urban Catchment</text><text x=\"210\" y=\"115\" font-size=\"11\" fill=\"#16a34a\" font-weight=\"bold\">Natural Catchment</text><line x1=\"97\" y1=\"35\" x2=\"140\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1\"/><line x1=\"97\" y1=\"32\" x2=\"97\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"1\"/><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"118\" y=\"28\" font-size=\"9\" fill=\"#64748b\" text-anchor=\"middle\">Short Lag Time</text></svg>"
+   },
+   {
+    "cap": "Impact of a hard engineering dam structure on upstream sediment capture and downstream channel erosion.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><path d=\"M 10 70 L 170 70 L 170 180 L 10 180 Z\" fill=\"#bfdbfe\"/><path d=\"M 10 160 Q 90 160 170 175 L 170 210 L 10 210 Z\" fill=\"#d97706\" opacity=\"0.6\"/><rect x=\"170\" y=\"50\" width=\"40\" height=\"160\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 210 160 Q 280 165 390 190 L 390 210 L 210 210 Z\" fill=\"#cbd5e1\"/><path d=\"M 210 150 Q 280 155 390 175 L 390 190 L 210 160 Z\" fill=\"#93c5fd\"/><text x=\"90\" y=\"110\" font-size=\"12\" fill=\"#1e3a8a\" text-anchor=\"middle\">Reservoir Water</text><text x=\"90\" y=\"190\" font-size=\"10\" fill=\"#78350f\" text-anchor=\"middle\">Trapped Sediment</text><text x=\"190\" y=\"130\" font-size=\"11\" fill=\"#ffffff\" text-anchor=\"middle\" transform=\"rotate(-90 190 130)\">Concrete Dam</text><text x=\"300\" y=\"145\" font-size=\"10\" fill=\"#1e3a8a\" text-anchor=\"middle\">Controlled Discharge</text><text x=\"300\" y=\"200\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Downstream Bed Scour</text></svg>"
+   },
+   {
+    "cap": "Floodplain zoning land-use categories mapped by flood frequency and environmental impact.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><path d=\"M 0 120 Q 200 80 400 120 L 400 240 L 0 240 Z\" fill=\"#e2e8f0\"/><path d=\"M 0 140 Q 200 100 400 140 L 400 240 L 0 240 Z\" fill=\"#bbf7d0\"/><path d=\"M 0 165 Q 200 125 400 165 L 400 240 L 0 240 Z\" fill=\"#fef08a\"/><path d=\"M 0 190 Q 200 150 400 190 L 400 240 L 0 240 Z\" fill=\"#fecaca\"/><path d=\"M 180 205 Q 200 200 220 205 L 220 240 L 180 240 Z\" fill=\"#60a5fa\"/><text x=\"200\" y=\"225\" font-size=\"10\" fill=\"#ffffff\" font-weight=\"bold\" text-anchor=\"middle\">River Channel</text><text x=\"200\" y=\"182\" font-size=\"10\" fill=\"#991b1b\" font-weight=\"bold\" text-anchor=\"middle\">Zone A: Water Meadows / Grazing Only</text><text x=\"200\" y=\"157\" font-size=\"10\" fill=\"#854d0e\" font-weight=\"bold\" text-anchor=\"middle\">Zone B: Open Spaces / Recreation / Car Parks</text><text x=\"200\" y=\"132\" font-size=\"10\" fill=\"#166534\" font-weight=\"bold\" text-anchor=\"middle\">Zone C: Residential Housing &amp; Infrastructure</text><text x=\"200\" y=\"105\" font-size=\"10\" fill=\"#334155\" font-weight=\"bold\" text-anchor=\"middle\">Zone D: Critical Infrastructure (Hospitals, Emergency)</text></svg>"
+   },
+   {
+    "cap": "Structural comparison of hard engineering channelisation vs soft engineering river re-meandering.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"20\" y=\"20\" width=\"170\" height=\"200\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" rx=\"6\"/><rect x=\"210\" y=\"20\" width=\"170\" height=\"200\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" rx=\"6\"/><text x=\"105\" y=\"40\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\" text-anchor=\"middle\">Channelised River</text><line x1=\"105\" y1=\"55\" x2=\"105\" y2=\"200\" stroke=\"#38bdf8\" stroke-width=\"24\"/><line x1=\"93\" y1=\"55\" x2=\"93\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"3\"/><line x1=\"117\" y1=\"55\" x2=\"117\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"3\"/><text x=\"105\" y=\"130\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">Fast Flow / Uniform Depth</text><text x=\"295\" y=\"40\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"bold\" text-anchor=\"middle\">Restored / Re-meandered</text><path d=\"M 295 55 Q 240 90 295 125 T 295 200\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"16\"/><circle cx=\"260\" cy=\"90\" r=\"8\" fill=\"#22c55e\" opacity=\"0.5\"/><circle cx=\"325\" cy=\"145\" r=\"10\" fill=\"#22c55e\" opacity=\"0.5\"/><text x=\"295\" y=\"130\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">Slower Flow / Pools &amp; Riffles</text></svg>"
+   }
+  ],
+  "pid": "geo_edxa.2.2",
+  "sid": "geo_edxa",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-12-08T20:58:11.806Z"
+ },
+ "geo_edxa.2.0": {
+  "summary": "Physical processes such as erosion, transportation, deposition, weathering and mass movement constantly interact to shape river landscapes. The balance between these processes, controlled by factors like gradient, discharge, sediment load and geology, creates the distinctive landforms seen along a river’s course. Understanding how each process works and why it dominates in particular settings explains the dynamic nature of river environments.",
+  "core": [
+   {
+    "h": "Key physical processes in rivers",
+    "p": "Rivers modify the landscape through four main physical processes: erosion, transportation, deposition and weathering. Each process is driven by the river’s energy and the characteristics of the catchment.",
+    "bullets": [
+     "**Erosion** – removal of material from the river bed and banks.",
+     "**Transportation** – movement of eroded material downstream as load.",
+     "**Deposition** – settling of load when the river’s energy falls.",
+     "**Weathering** – breakdown of rock into smaller particles before they are eroded."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Erosion",
+      "p": "The wearing away of the river channel and banks by hydraulic action, abrasion, solution and attrition."
+     },
+     {
+      "k": "def",
+      "t": "Transportation",
+      "p": "The conveyance of sediment downstream as bed load, suspended load or dissolved load."
+     },
+     {
+      "k": "def",
+      "t": "Deposition",
+      "p": "The laying down of sediment when the river’s competence or capacity decreases."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Hydraulic action and solution – how water erodes",
+    "p": "The force of moving water can break rock apart (hydraulic action) and dissolve soluble minerals (solution). These processes are strongest where the river gradient is steep and discharge is high.",
+    "bullets": [
+     "Hydraulic action – water pressure builds in cracks, causing them to widen.",
+     "Solution – especially important in limestone catchments; CO₂‑rich water dissolves calcium carbonate.",
+     "Most effective in the upper course where gradient > 0.04 and flow is turbulent."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Upper course erosion",
+      "p": "Dominated by hydraulic action and solution, creating V‑shaped valleys."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Abrasion (corrasion) and attrition – sediment‑driven erosion",
+    "p": "Sediment carried by the river acts like sandpaper, grinding the bed and banks (abrasion). When particles collide they break into smaller, smoother grains (attrition).",
+    "bullets": [
+     "Abrasion intensity ∝ sediment load × water velocity.",
+     "Produces rounded pebbles and smooth bedrock surfaces.",
+     "Most active in the middle course where load is greatest."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Remember: abrasion needs both water energy and a supply of sediment."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Transport mechanisms – bed load, suspended load, dissolved load",
+    "p": "The river’s competence (largest particle it can move) and capacity (total load it can carry) determine how material is transported.",
+    "bullets": [
+     "Bed load – particles roll, slide or hop (saltation) along the bed; size > 2 mm.",
+     "Suspended load – fine silt and clay kept in suspension by turbulence; size < 0.062 mm.",
+     "Dissolved load – ions in solution, e.g., calcium, sodium."
+    ],
+    "table": {
+     "head": [
+      "Load type",
+      "Typical particle size",
+      "Transport method"
+     ],
+     "rows": [
+      [
+       "Bed load",
+       ">2 mm",
+       "Rolling, sliding, saltation"
+      ],
+      [
+       "Suspended load",
+       "<0.062 mm",
+       "Turbulent lift"
+      ],
+      [
+       "Dissolved load",
+       "Molecular",
+       "Solution"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Capacity vs competence",
+      "p": "Capacity = total amount of load; competence = largest particle size that can be moved."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Deposition – where and why it occurs",
+    "p": "When a river loses energy, its competence and capacity fall, causing sediment to settle. This usually happens where the gradient lessens or the channel widens.",
+    "bullets": [
+     "Inside bends (point bars) – slower water on the inner curve deposits load.",
+     "River mouth – reduced gradient and increased water spread cause extensive deposition (deltas).",
+     "Floodplain – overbank flow spreads water, dropping suspended load and forming natural levees."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not confuse deposition with erosion; deposition requires a fall in energy, not just a change in direction."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Weathering – preparing material for erosion",
+    "p": "Physical and chemical weathering break down rock into particles that can be eroded. The type of weathering depends on rock type and climate.",
+    "bullets": [
+     "Physical weathering – freeze‑thaw, thermal expansion, root wedging; produces angular fragments.",
+     "Chemical weathering – solution, oxidation; important in limestone and sandstone.",
+     "More intense in humid, temperate climates."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Physical weathering",
+      "p": "Mechanical breakdown of rock without chemical change."
+     },
+     {
+      "k": "def",
+      "t": "Chemical weathering",
+      "p": "Chemical alteration or dissolution of minerals."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interaction of processes – the river cycle",
+    "p": "Erosion, transport and deposition form a continuous cycle. Material eroded upstream is transported downstream and deposited where conditions change, later becoming a source for renewed erosion.",
+    "bullets": [
+     "Upper course: dominant erosion → supplies load.",
+     "Middle course: dominant transport → shapes meanders.",
+     "Lower course: dominant deposition → forms floodplains and deltas."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "River cycle",
+      "p": "Erosion → transport → deposition → renewed erosion."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Gradient and discharge – controlling energy",
+    "p": "River energy (E) is proportional to the product of discharge (Q) and gradient (S). High energy promotes erosion; low energy promotes deposition.",
+    "bullets": [
+     "E ∝ Q × S (simplified).",
+     "Steep, high‑flow rivers (mountain streams) have strong erosive power.",
+     "Gentle, low‑flow rivers (lowland) favour deposition."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "When answering, always link gradient and discharge to the dominant process."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Mass movement – secondary shaping of river valleys",
+    "p": "When river banks become over‑steepened, material may fail and move downslope as landslides or slumps, further altering the channel.",
+    "bullets": [
+     "Triggered by under‑cutting of banks (erosion).",
+     "Adds coarse material to the river load.",
+     "Can create terraces and widen valleys."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not treat mass movement as a primary river process; it is a response to erosion."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Feedback loops – why river landscapes change over time",
+    "p": "Processes interact in feedback loops. For example, erosion deepens a valley, increasing gradient locally, which can increase flow velocity and further erosion – a positive feedback.",
+    "bullets": [
+     "Positive feedback – erosion → steeper gradient → more erosion.",
+     "Negative feedback – deposition → reduced gradient → less erosion.",
+     "These loops explain the evolution from V‑shaped valleys to wide floodplains."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Feedback",
+      "p": "A process that amplifies (positive) or dampens (negative) the original change."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Summary of interacting processes",
+    "p": "All physical processes act together, their relative importance shifting along the river’s length and over time, producing the characteristic landforms of each river stage.",
+    "bullets": [
+     "Upper course – erosion dominates (hydraulic action, solution).",
+     "Middle course – transport dominates (abrasion, attrition).",
+     "Lower course – deposition dominates (point bars, floodplains, deltas).",
+     "Feedback loops continually modify gradient, discharge and sediment supply."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "River as a conveyor belt in a factory",
+   "p": "Imagine a conveyor belt carrying raw material (sediment) through a factory. The belt’s speed (discharge) and slope (gradient) determine how much material is scraped off (erosion) or dropped off (deposition). In the fast, steep section (upper course) the belt scrapes heavily, removing material. In the middle, it carries the bulk of the load without much loss. At the end (lower course) the belt slows, and the material is dumped onto a pallet (floodplain). The analogy breaks down because a real river also chemically dissolves rock, experiences seasonal flow changes, and can change its path, which a simple belt cannot mimic."
+  },
+  "terms": [
+   {
+    "t": "Hydraulic action",
+    "d": "The force of moving water breaking rock fragments away from the channel."
+   },
+   {
+    "t": "Solution",
+    "d": "The chemical dissolution of soluble rock (e.g., limestone) by water."
+   },
+   {
+    "t": "Abrasion (corrasion)",
+    "d": "Erosion caused by sediment particles grinding against the bed and banks."
+   },
+   {
+    "t": "Attrition",
+    "d": "The breaking down of sediment particles into smaller, smoother pieces as they collide."
+   },
+   {
+    "t": "Bed load",
+    "d": "Coarse material that moves along the river bed by rolling, sliding or hopping."
+   },
+   {
+    "t": "Suspended load",
+    "d": "Fine particles kept in suspension by turbulent flow."
+   },
+   {
+    "t": "Dissolved load",
+    "d": "Ions and molecules carried in solution."
+   },
+   {
+    "t": "Competence",
+    "d": "The maximum particle size a river can transport."
+   },
+   {
+    "t": "Capacity",
+    "d": "The total amount of sediment a river can carry."
+   },
+   {
+    "t": "Gradient",
+    "d": "The slope of the river channel, expressed as a ratio or percentage."
+   },
+   {
+    "t": "Discharge",
+    "d": "The volume of water flowing past a point per unit time (m³ s⁻¹)."
+   },
+   {
+    "t": "Mass movement",
+    "d": "Down‑slope movement of material under gravity, often triggered by bank under‑cutting."
+   },
+   {
+    "t": "Feedback loop",
+    "d": "A process where the result influences the original cause, either amplifying (positive) or reducing (negative) it."
+   },
+   {
+    "t": "Point bar",
+    "d": "A depositional feature on the inner side of a river bend where slower water drops load."
+   },
+   {
+    "t": "Natural levee",
+    "d": "Elevated banks formed by deposition of coarse sediment during overbank flooding."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Erosion only happens in the upper course",
+    "r": "Erosion occurs throughout a river but the dominant type changes; abrasion is important in the middle course."
+   },
+   {
+    "w": "Deposition only occurs at the river mouth",
+    "r": "Deposition also occurs on inner bends, floodplains and as natural levees."
+   },
+   {
+    "w": "Capacity and competence are the same",
+    "r": "Capacity is the total load a river can carry; competence is the largest particle size it can move."
+   },
+   {
+    "w": "Abrasion does not need water flow",
+    "r": "Abrasion requires both a supply of sediment and sufficient water velocity to move the particles."
+   },
+   {
+    "w": "Mass movement is a primary river process",
+    "r": "Mass movement is a secondary response to bank erosion, not a primary fluvial process."
+   },
+   {
+    "w": "Solution only affects sandstone",
+    "r": "Solution is most important in soluble rocks like limestone and chalk."
+   },
+   {
+    "w": "Gradient is the same as slope angle",
+    "r": "Gradient is the ratio of vertical drop to horizontal distance; slope angle is the trigonometric equivalent."
+   },
+   {
+    "w": "All rivers have the same pattern of erosion‑transport‑deposition",
+    "r": "The pattern varies with geology, climate, discharge and human influence; not every river follows the textbook sequence exactly."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Explain why hydraulic action is most effective in the upper course of a river.",
+    "marks": 2,
+    "model": [
+     "Identify steep gradient and high discharge as causes of high water pressure (1 mark).",
+     "State that hydraulic action removes material from the bed and banks (1 mark)."
+    ],
+    "tip": "Link gradient and discharge directly to hydraulic action."
+   },
+   {
+    "q": "Describe two ways in which a river transports sediment and give an example of each.",
+    "marks": 4,
+    "model": [
+     "Bed load – particles roll or hop along the bed (1 mark).",
+     "Example: cobbles moving as bed load in a mountain stream (1 mark).",
+     "Suspended load – fine silt kept in suspension by turbulence (1 mark).",
+     "Example: silty water in a lowland river (1 mark)."
+    ],
+    "tip": "Use the terms ‘bed load’ and ‘suspended load’ exactly."
+   },
+   {
+    "q": "Using a labelled diagram, illustrate how a point bar forms on the inside of a river bend.",
+    "marks": 6,
+    "model": [
+     "Diagram shows a meander with faster flow on outer bank and slower flow on inner bank (1).",
+     "Label outer bank erosion (1).",
+     "Label inner bank deposition (1).",
+     "Explain that reduced velocity on inner bank causes sediment to settle (1).",
+     "State that the deposited material builds up a point bar (1).",
+     "Use correct terminology throughout (1)."
+    ],
+    "tip": "Keep the diagram simple but include flow arrows and labels."
+   },
+   {
+    "q": "Explain how a decrease in river gradient downstream influences the dominant physical process.",
+    "marks": 2,
+    "model": [
+     "State that a lower gradient reduces water velocity and energy (1).",
+     "Explain that this shift favours deposition over erosion (1)."
+    ],
+    "tip": "Mention both competence and capacity falling."
+   },
+   {
+    "q": "Discuss how mass movement can modify a river valley, giving one example of a type of mass movement.",
+    "marks": 4,
+    "model": [
+     "Explain that under‑cutting of banks can make them unstable (1).",
+     "State that the material may fail as a landslide or slump (1).",
+     "Give an example, e.g., a slump on a steep valley side (1).",
+     "Explain how the added material becomes part of the river load (1)."
+    ],
+    "tip": "Link mass movement directly to prior erosion."
+   },
+   {
+    "q": "Explain why a river delta forms at the mouth of a river.",
+    "marks": 4,
+    "model": [
+     "State that discharge spreads out and gradient falls sharply (1).",
+     "Explain that competence and capacity drop, causing sediment to settle (1).",
+     "Identify that fine sediment builds outwards forming a delta (1).",
+     "Mention that sea level and tidal action can influence shape (1)."
+    ],
+    "tip": "Focus on the fall in energy and resulting deposition."
+   },
+   {
+    "q": "Using the terms competence and capacity, explain why a river can erode its bed in the upper course but deposit sediment in the lower course.",
+    "marks": 6,
+    "model": [
+     "Define competence and capacity (1 each).",
+     "State that in the upper course high gradient gives high competence and capacity, allowing erosion of large particles (1).",
+     "State that in the lower course low gradient reduces competence and capacity, so the river cannot transport its load and deposits it (2)."
+    ],
+    "tip": "Make clear the contrast between the two reaches."
+   },
+   {
+    "q": "Explain how feedback loops can lead to the development of a V‑shaped valley.",
+    "marks": 4,
+    "model": [
+     "Erosion deepens the valley, increasing local gradient (1).",
+     "Increased gradient raises flow velocity, enhancing hydraulic action (1).",
+     "This positive feedback continues, steepening the valley (2)."
+    ],
+    "tip": "Use ‘positive feedback’ terminology."
+   },
+   {
+    "q": "Describe two physical weathering processes that prepare material for river erosion and state the type of rock each is most effective on.",
+    "marks": 4,
+    "model": [
+     "Freeze‑thaw – effective on porous rocks such as sandstone (1).",
+     "Root wedging – effective on fractured rocks, e.g., granite (1).",
+     "Solution – effective on soluble rocks like limestone (1).",
+     "Thermal expansion – effective on rocks with contrasting mineral expansion, e.g., basalt (1)."
+    ],
+    "tip": "Match process to rock type correctly."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A river has a discharge of 120 m³ s⁻¹ and a gradient of 0.001. Using the simplified relationship E ∝ Q × S, compare its energy with a mountain stream that has Q = 30 m³ s⁻¹ and S = 0.01.",
+    "steps": [
+     "Calculate energy proxy for river: E₁ = 120 × 0.001 = 0.12.",
+     "Calculate energy proxy for mountain stream: E₂ = 30 × 0.01 = 0.30.",
+     "Compare: E₂ > E₁, so the mountain stream has three times more energy and will be more erosive."
+    ],
+    "ans": "Mountain stream energy proxy 0.30, river energy proxy 0.12 – mountain stream is roughly 2.5‑3 times more energetic."
+   },
+   {
+    "q": "A river transports 500 kg s⁻¹ of sediment. If its competence falls from 10 mm to 2 mm when it reaches the lower course, what proportion of the original load is likely to be deposited?",
+    "steps": [
+     "Assume particles larger than competence are deposited.",
+     "If original load consisted mainly of 10 mm particles, only particles ≤2 mm can continue.",
+     "Thus roughly 80 % (the 10 mm fraction) will be deposited."
+    ],
+    "ans": "Approximately 80 % of the original load will be deposited in the lower course."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Diagram of a river cross‑section showing hydraulic action, solution and abrasion on the bed and banks in the upper course.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"grad1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" style=\"stop-color:#dbeafe;stop-opacity:1\"/><stop offset=\"100%\" style=\"stop-color:#bbf7d0;stop-opacity:1\"/></linearGradient></defs><rect x=\"20\" y=\"150\" width=\"360\" height=\"70\" fill=\"url(#grad1)\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"30\" y=\"165\" font-size=\"12\" fill=\"#1b2540\">River water</text><path d=\"M40 150 Q200 80 360 150\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"100\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Steep gradient</text><line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"150\" stroke=\"#1b2540\" stroke-width=\"1\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" markerWidth=\"6\" markerHeight=\"6\" refX=\"3\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 z\" fill=\"#1b2540\"/></marker></defs><text x=\"70\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">Hydraulic action</text><text x=\"250\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">Abrasion</text><text x=\"150\" y=\"170\" font-size=\"11\" fill=\"#1b2540\">Solution (limestone)</text></svg>"
+   },
+   {
+    "cap": "Plan view of a river delta showing distributary channels and sediment deposition building outwards.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"180\" width=\"400\" height=\"60\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"200,180 150,120 250,120\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"150,120 130,80 170,80\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"250,120 270,80 230,80\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"100\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Delta plain</text><text x=\"200\" y=\"190\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">Sea</text></svg>"
+   },
+   {
+    "cap": "Diagram of a floodplain showing overbank flow, natural levee formation and point bar on a bend.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"150\" width=\"360\" height=\"70\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M40 150 Q200 80 360 150\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"40,150 80,130 120,150\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1\"/><polygon points=\"280,150 320,130 360,150\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"80\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">Natural levee</text><text x=\"320\" y=\"140\" font-size=\"11\" fill=\"#1b2540\">Natural levee</text><text x=\"200\" y=\"120\" font-size=\"11\" fill=\"#1b2540\">Overbank flow</text></svg>"
+   },
+   {
+    "cap": "Illustration of mass movement (slump) on a river valley side after bank under‑cutting.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 200 L150 100 L250 100 L300 200 Z\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"150\" y1=\"100\" x2=\"150\" y2=\"200\" stroke=\"#1b2540\" stroke-dasharray=\"4\"/><text x=\"150\" y=\"150\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">Slump</text><text x=\"200\" y=\"220\" font-size=\"12\" fill=\"#1b2540\" text-anchor=\"middle\">River valley side</text></svg>"
+   }
+  ],
+  "pid": "geo_edxa.2.0",
+  "sid": "geo_edxa",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-08T20:59:41.522Z"
  }
 }
