@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-07 23:28 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-08 23:14 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**3207 of 5168 done** (62%). This run: 76 saved, 224 failed the checks.
+**3292 of 5168 done** (63%). This run: 85 saved, 215 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -34,12 +34,13 @@ Last run finished: 2026-12-07 23:28 UTC. This file is written by the pipeline af
 | hist_edx (finished) | 233 | 233 |
 | hist_ocra (finished) | 136 | 136 |
 | hist_ocrb (finished) | 158 | 158 |
-| geo_eduqasa | 59 | 67 |
-| geo_eduqasb | 41 | 59 |
-| geo_edxa | 27 | 81 |
-| geo_edxb | 22 | 73 |
-| geo_ocra | 21 | 56 |
-| geo_ocrb | 12 | 78 |
+| geo_eduqasa | 60 | 67 |
+| geo_eduqasb | 48 | 59 |
+| geo_edxa | 45 | 81 |
+| geo_edxb | 28 | 73 |
+| geo_ocra | 27 | 56 |
+| geo_ocrb | 24 | 78 |
+| rs_aqaa | 35 | 162 |
 | pe_aqa | 26 | 48 |
 | pe_eduqas (finished) | 37 | 37 |
 | pe_edx (finished) | 57 | 57 |
@@ -48,30 +49,31 @@ Last run finished: 2026-12-07 23:28 UTC. This file is written by the pipeline af
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 13 specs. Waiting for another try: 224 items.
+Not started yet: 12 specs. Waiting for another try: 215 items.
 
 ## AI providers
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 326 |
-| groq | 73 |
-| openrouter | 45 |
+| gemini | 331 |
+| groq | 67 |
+| openrouter | 46 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 261 | 1097 |  |
-| groq/openai/gpt-oss-120b | 169 | 51 |  |
-| groq/openai/gpt-oss-20b | 154 | 129 |  |
-| gemini/gemini-3.6-flash | 41 | 25 |  |
-| gemini/gemini-3-flash-preview | 38 | 68 |  |
-| openrouter/particle-ai/particle-1:free | 31 | 65 |  |
-| gemini/gemini-3.8-flash | 23 | 10 |  |
+| gemini/gemini-flash-lite-latest | 321 | 1272 |  |
+| groq/openai/gpt-oss-120b | 178 | 69 |  |
+| groq/openai/gpt-oss-20b | 160 | 158 |  |
+| gemini/gemini-3.6-flash | 45 | 45 |  |
+| gemini/gemini-3-flash-preview | 43 | 85 |  |
+| openrouter/particle-ai/particle-1:free | 31 | 76 |  |
+| gemini/gemini-3.8-flash | 24 | 12 |  |
 | openrouter/baidu/ernie-5.5-flash-preview:free | 12 | 7 |  |
 | gemini/gemini-flash-latest | 11 | 4 |  |
 | gemini/gemini-3.5-flash | 4 | 4 |  |
 | gemini/gemini-3.5-flash-lite | 3 | 18 | skipped for now |
-| groq/qwen/qwen3.8-27b | 2 | 8 |  |
+| groq/qwen/qwen3.8-27b | 2 | 9 |  |
 | gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
 | gemini/gemini-3.1-flash-lite-preview | 0 | 13 | skipped for now |
 | gemini/gemini-3.7-flash | 0 | 1 |  |
+| openrouter/meta/muse-ember-1.1:free | 0 | 9 |  |
