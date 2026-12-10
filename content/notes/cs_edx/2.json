@@ -1,0 +1,1057 @@
+{
+ "cs_edx.2.0": {
+  "summary": "In the **stored program (von Neumann) model**, program instructions and the data they use are both held as binary in the same main memory (**RAM**), and the **CPU** fetches and carries out the instructions one at a time. The CPU's **control unit**, **arithmetic logic unit**, **registers** and **clock** work with RAM through three **buses** (address, data and control). The repeating **fetch-decode-execute cycle** is how every program actually runs, and Edexcel expects you to describe the role of each component within it.",
+  "core": [
+   {
+    "h": "The stored program concept",
+    "p": "The **stored program concept** says that **program instructions and data are stored together in main memory (RAM)**, in binary. The CPU fetches each instruction from memory, decodes it and executes it, one after another. Because programs are stored in memory rather than wired into the hardware, the same computer can run any program just by loading it.",
+    "bullets": [
+     "Instructions and data share the **same memory** and the same buses.",
+     "Instructions are stored as **binary codes**.",
+     "Instructions are fetched and executed **sequentially** (one at a time) unless an instruction changes the order.",
+     "Changing the program only needs a new program loaded into memory, not new hardware.",
+     "This design is named after John von Neumann."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Stored program concept",
+      "p": "Program instructions and data are stored in main memory and instructions are fetched and executed one at a time by the CPU."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The CPU",
+    "p": "The **central processing unit (CPU)** processes data and instructions. It carries out the fetch-decode-execute cycle to run programs. Its main parts are the control unit, arithmetic logic unit, registers and clock.",
+    "bullets": [
+     "Fetches instructions from RAM.",
+     "Decodes and executes them.",
+     "Performs calculations and logical decisions.",
+     "Controls the flow of data around the computer."
+    ],
+    "table": {
+     "head": [
+      "Component",
+      "Role"
+     ],
+     "rows": [
+      [
+       "Control unit (CU)",
+       "Decodes instructions and sends control signals to coordinate the computer"
+      ],
+      [
+       "Arithmetic logic unit (ALU)",
+       "Carries out arithmetic and logical operations"
+      ],
+      [
+       "Registers",
+       "Very fast, small storage locations inside the CPU"
+      ],
+      [
+       "Clock",
+       "Sends regular pulses to synchronise the CPU's operations"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The von Neumann model: the CPU (control unit, ALU, registers and clock) is linked to RAM, which holds both instructions and data, by the address, data and control buses.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='20' width='160' height='200' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><text x='70' y='40' font-size='13' fill='#1b2540'>CPU</text><rect x='22' y='52' width='136' height='32' fill='#fde68a' stroke='#1b2540'/><text x='34' y='73' font-size='12' fill='#1b2540'>Control unit</text><rect x='22' y='94' width='136' height='32' fill='#bbf7d0' stroke='#1b2540'/><text x='34' y='115' font-size='12' fill='#1b2540'>ALU</text><rect x='22' y='136' width='136' height='32' fill='#e9d5ff' stroke='#1b2540'/><text x='34' y='157' font-size='12' fill='#1b2540'>Registers</text><rect x='22' y='178' width='136' height='32' fill='#fecaca' stroke='#1b2540'/><text x='34' y='199' font-size='12' fill='#1b2540'>Clock</text><rect x='290' y='40' width='100' height='160' fill='#bbf7d0' stroke='#1b2540' stroke-width='2'/><text x='318' y='64' font-size='13' fill='#1b2540'>RAM</text><text x='300' y='100' font-size='11' fill='#1b2540'>Instructions</text><text x='300' y='120' font-size='11' fill='#1b2540'>and data</text><line x1='170' y1='80' x2='290' y2='80' stroke='#2563eb' stroke-width='3'/><text x='190' y='72' font-size='11' fill='#2563eb'>Address bus</text><line x1='170' y1='130' x2='290' y2='130' stroke='#15803d' stroke-width='3'/><text x='190' y='122' font-size='11' fill='#15803d'>Data bus</text><line x1='170' y1='180' x2='290' y2='180' stroke='#b91c1c' stroke-width='3'/><text x='190' y='172' font-size='11' fill='#b91c1c'>Control bus</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Control unit (CU)",
+    "p": "The **control unit** is in charge of the fetch-decode-execute cycle. It **decodes** each instruction to work out what needs to be done, then sends **control signals** to the other components so that the instruction is carried out.",
+    "bullets": [
+     "Decodes instructions fetched from memory.",
+     "Sends control signals along the **control bus** (for example memory read or write).",
+     "Coordinates and controls the flow of data between the CPU, memory and other devices.",
+     "Tells the ALU which operation to carry out."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "The CU decodes instructions and coordinates all the other parts using control signals."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Arithmetic logic unit (ALU)",
+    "p": "The **ALU** carries out the actual processing of data. It does **arithmetic** (such as addition and subtraction) and **logic** operations (such as AND, OR, NOT and comparisons).",
+    "bullets": [
+     "Arithmetic: add, subtract, and shifts.",
+     "Logic: AND, OR, NOT.",
+     "Comparisons such as equal to or greater than, used for decisions in programs.",
+     "Results are stored temporarily in a register before being used or sent to memory."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "ALU",
+      "p": "The part of the CPU that carries out arithmetic and logical operations."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Registers",
+    "p": "**Registers** are very small, extremely fast storage locations **inside the CPU**. They hold the instruction, address or data that the CPU is working on right now, which is much quicker than going back to RAM each time.",
+    "bullets": [
+     "Much faster than RAM because they are inside the CPU.",
+     "Very small: each holds only one value.",
+     "Used to hold, for example, the **address of the next instruction**, the **current instruction** and **results** from the ALU.",
+     "One register (the program counter) holds the address of the next instruction to fetch."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Register",
+      "p": "A small, very fast storage location inside the CPU."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The clock",
+    "p": "The **clock** generates a steady stream of **electronic pulses** that synchronise the CPU's operations. Each step in the cycle happens in time with the clock.",
+    "bullets": [
+     "Clock speed is the number of pulses (cycles) per second, measured in **hertz (Hz)**.",
+     "3.5 GHz means 3.5 billion cycles per second.",
+     "A faster clock means more instructions can be carried out per second.",
+     "Clock signals are sent to components so they work in step."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Say the clock synchronises or coordinates the CPU; do not say it tells the time."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Main memory (RAM)",
+    "p": "**RAM (random access memory)** is the main memory. It holds the **program instructions and data currently in use**. Every location in RAM has a unique **address** so the CPU can find what it needs.",
+    "bullets": [
+     "Stores both instructions and data (the stored program concept).",
+     "Each memory location has a unique **address**.",
+     "**Volatile**: contents are lost when the power is turned off.",
+     "Can be read from and written to.",
+     "Faster than secondary storage, so programs are loaded into RAM to run."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "RAM",
+      "p": "Volatile main memory that stores the instructions and data currently in use."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Buses",
+    "p": "A **bus** is a set of parallel wires that carries signals between components. The von Neumann model uses three buses that together form the system bus.",
+    "bullets": [
+     "**Address bus**: carries the **memory address** of the location to be read or written, **from the CPU to memory** (one direction).",
+     "**Data bus**: carries **data and instructions** between the CPU and memory, in **both directions**.",
+     "**Control bus**: carries **control signals** such as memory read, memory write and clock signals, in **both directions**.",
+     "A wider data bus can carry more bits at once; a wider address bus can address more memory locations."
+    ],
+    "table": {
+     "head": [
+      "Bus",
+      "Carries",
+      "Direction"
+     ],
+     "rows": [
+      [
+       "Address bus",
+       "Memory addresses",
+       "One way: CPU to memory"
+      ],
+      [
+       "Data bus",
+       "Data and instructions",
+       "Both ways"
+      ],
+      [
+       "Control bus",
+       "Control signals (read, write, clock)",
+       "Both ways"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "The address bus is one-way; data is not sent on it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The fetch-decode-execute cycle",
+    "p": "The CPU runs a program by repeating the **fetch-decode-execute cycle** billions of times a second. Each cycle handles one instruction.",
+    "bullets": [
+     "**Fetch**: the next instruction is copied from RAM into the CPU.",
+     "**Decode**: the control unit works out what the instruction means.",
+     "**Execute**: the instruction is carried out.",
+     "The cycle then **repeats** for the next instruction."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The fetch-decode-execute cycle repeats for every instruction in the program.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='m' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><circle cx='200' cy='55' r='38' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><text x='182' y='60' font-size='13' fill='#1b2540'>Fetch</text><circle cx='310' cy='175' r='38' fill='#fde68a' stroke='#1b2540' stroke-width='2'/><text x='287' y='180' font-size='13' fill='#1b2540'>Decode</text><circle cx='90' cy='175' r='38' fill='#bbf7d0' stroke='#1b2540' stroke-width='2'/><text x='64' y='180' font-size='13' fill='#1b2540'>Execute</text><path d='M236 70 Q 290 90 300 136' fill='none' stroke='#1b2540' stroke-width='2' marker-end='url(#m)'/><path d='M272 180 L 132 180' fill='none' stroke='#1b2540' stroke-width='2' marker-end='url(#m)'/><path d='M100 136 Q 110 90 164 70' fill='none' stroke='#1b2540' stroke-width='2' marker-end='url(#m)'/><text x='290' y='40' font-size='11' fill='#1b2540'>From RAM</text><text x='330' y='112' font-size='11' fill='#1b2540'>by CU</text><text x='20' y='112' font-size='11' fill='#1b2540'>Repeat</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Fetch in detail",
+    "p": "During **fetch**, the CPU gets the next instruction from memory using the buses.",
+    "bullets": [
+     "The **address** of the next instruction (held in a register, the program counter) is sent along the **address bus** to RAM.",
+     "The control unit sends a **memory read** signal along the **control bus**.",
+     "The instruction stored at that address is sent back to the CPU along the **data bus**.",
+     "The instruction is held in a register in the CPU.",
+     "The program counter is **incremented** so it points to the next instruction."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Name the correct bus at each step: address bus for the address, control bus for the read signal, data bus for the instruction."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "During fetch, the address travels one way on the address bus, a read signal goes on the control bus, and the instruction returns on the data bus.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='f' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='10' y='40' width='90' height='160' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><text x='38' y='124' font-size='13' fill='#1b2540'>CPU</text><rect x='300' y='40' width='90' height='160' fill='#bbf7d0' stroke='#1b2540' stroke-width='2'/><text x='328' y='124' font-size='13' fill='#1b2540'>RAM</text><line x1='102' y1='75' x2='296' y2='75' stroke='#2563eb' stroke-width='2' marker-end='url(#f)'/><text x='118' y='66' font-size='11' fill='#2563eb'>1 Address (address bus)</text><line x1='102' y1='125' x2='296' y2='125' stroke='#b91c1c' stroke-width='2' marker-end='url(#f)'/><text x='118' y='116' font-size='11' fill='#b91c1c'>2 Read (control bus)</text><line x1='298' y1='175' x2='104' y2='175' stroke='#15803d' stroke-width='2' marker-end='url(#f)'/><text x='118' y='166' font-size='11' fill='#15803d'>3 Instruction (data bus)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Decode and execute in detail",
+    "p": "Once fetched, the instruction is **decoded** by the control unit and then **executed**. What happens at execute depends on the instruction.",
+    "bullets": [
+     "**Decode**: the control unit interprets the instruction to find the operation and any data or address it needs.",
+     "**Execute** examples: the ALU performs a calculation or comparison.",
+     "Data is **read from** or **written to** memory using the buses.",
+     "A **jump** instruction changes the address in the program counter, so a different instruction is fetched next.",
+     "Results may be stored in a register or in RAM."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "Decoding is done by the control unit; calculations at execute are done by the ALU."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why the model matters",
+    "p": "The von Neumann model is the basis of almost every general-purpose computer. Understanding it explains why some things limit performance.",
+    "bullets": [
+     "Because instructions and data share one bus, only one can be fetched at a time, which can slow the CPU down (the CPU may wait for memory).",
+     "Faster clocks and registers help the CPU process instructions more quickly.",
+     "More RAM lets more programs and data be held ready for the CPU."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A chef following a recipe book",
+   "p": "The recipe book on the shelf is RAM: it holds both the steps (instructions) and the list of ingredients (data). The chef (CPU) reads the shelf number of the next step (address bus), asks for it (control bus), and the step is brought over (data bus). The head chef's brain (control unit) works out what the step means, the hands and scales (ALU) do the mixing and weighing, the chopping board (registers) holds what is being worked on right now, and a metronome (clock) keeps everything in time. It breaks down because a real chef can do several things at once and use common sense, whereas a simple von Neumann CPU follows one exact instruction at a time."
+  },
+  "terms": [
+   {
+    "t": "Stored program concept",
+    "d": "Instructions and data are stored together in main memory; the CPU fetches and executes instructions one at a time."
+   },
+   {
+    "t": "CPU",
+    "d": "The central processing unit, which fetches, decodes and executes instructions."
+   },
+   {
+    "t": "Control unit (CU)",
+    "d": "Decodes instructions and sends control signals to coordinate the computer."
+   },
+   {
+    "t": "Arithmetic logic unit (ALU)",
+    "d": "Carries out arithmetic and logical operations."
+   },
+   {
+    "t": "Register",
+    "d": "A small, very fast storage location inside the CPU."
+   },
+   {
+    "t": "Program counter",
+    "d": "A register holding the address of the next instruction to be fetched."
+   },
+   {
+    "t": "Clock",
+    "d": "Generates regular pulses that synchronise the CPU's operations."
+   },
+   {
+    "t": "Clock speed",
+    "d": "The number of clock cycles per second, measured in hertz."
+   },
+   {
+    "t": "RAM",
+    "d": "Volatile main memory storing the instructions and data in use."
+   },
+   {
+    "t": "Memory address",
+    "d": "A unique number identifying a location in memory."
+   },
+   {
+    "t": "Bus",
+    "d": "A set of parallel wires carrying signals between components."
+   },
+   {
+    "t": "Address bus",
+    "d": "Carries memory addresses one way, from the CPU to memory."
+   },
+   {
+    "t": "Data bus",
+    "d": "Carries data and instructions in both directions between CPU and memory."
+   },
+   {
+    "t": "Control bus",
+    "d": "Carries control signals such as read, write and clock signals."
+   },
+   {
+    "t": "Fetch-decode-execute cycle",
+    "d": "The repeated process by which the CPU runs each instruction."
+   },
+   {
+    "t": "Volatile",
+    "d": "Loses its contents when the power is turned off."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "The ALU decodes instructions.",
+    "r": "The control unit decodes instructions; the ALU does calculations and logic."
+   },
+   {
+    "w": "The address bus carries data both ways.",
+    "r": "The address bus carries addresses one way, from CPU to memory; the data bus is two-way."
+   },
+   {
+    "w": "Programs are stored in the CPU.",
+    "r": "Programs and data are stored in RAM; the CPU fetches them."
+   },
+   {
+    "w": "The clock tells the computer the time.",
+    "r": "The clock sends pulses that synchronise the CPU's operations."
+   },
+   {
+    "w": "Registers are part of RAM.",
+    "r": "Registers are inside the CPU and are much faster than RAM."
+   },
+   {
+    "w": "In the fetch stage the instruction is carried out.",
+    "r": "Fetch copies the instruction from memory; it is carried out in the execute stage."
+   },
+   {
+    "w": "The stored program concept means programs are saved on the hard drive.",
+    "r": "It means instructions and data are held together in main memory (RAM) while running."
+   },
+   {
+    "w": "RAM keeps data when the power is off.",
+    "r": "RAM is volatile; contents are lost when power is off."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of the ALU.",
+    "marks": 1,
+    "model": [
+     "Carries out arithmetic and logical operations"
+    ],
+    "tip": "Arithmetic and logic both needed."
+   },
+   {
+    "q": "State the role of the clock in the CPU.",
+    "marks": 1,
+    "model": [
+     "Sends regular pulses to synchronise / coordinate the CPU's operations"
+    ],
+    "tip": "Use the word synchronise."
+   },
+   {
+    "q": "Describe the stored program concept.",
+    "marks": 2,
+    "model": [
+     "Instructions and data are stored together in main memory / RAM",
+     "Instructions are fetched and executed one at a time (by the CPU)"
+    ],
+    "tip": "Mention both storage and how instructions are run."
+   },
+   {
+    "q": "State the purpose of the address bus and the data bus.",
+    "marks": 2,
+    "model": [
+     "Address bus carries the memory address (from CPU to memory)",
+     "Data bus carries data / instructions between CPU and memory"
+    ],
+    "tip": "One mark for each bus."
+   },
+   {
+    "q": "Explain why the address bus is one-directional.",
+    "marks": 2,
+    "model": [
+     "Only the CPU sends addresses to memory",
+     "Memory never needs to send an address back to the CPU"
+    ],
+    "tip": "Explain who sends addresses."
+   },
+   {
+    "q": "Describe the role of the control unit.",
+    "marks": 2,
+    "model": [
+     "Decodes instructions",
+     "Sends control signals to coordinate / control other components"
+    ],
+    "tip": "Two separate actions."
+   },
+   {
+    "q": "State two things stored in RAM while a program runs.",
+    "marks": 2,
+    "model": [
+     "Program instructions",
+     "Data being used by the program"
+    ],
+    "tip": "Instructions and data."
+   },
+   {
+    "q": "Explain why registers are used in the CPU.",
+    "marks": 2,
+    "model": [
+     "They are inside the CPU so very fast to access",
+     "Hold the instruction / address / data currently being processed, avoiding slower RAM accesses"
+    ],
+    "tip": "Speed plus what they hold."
+   },
+   {
+    "q": "Describe what happens during the fetch stage of the fetch-decode-execute cycle.",
+    "marks": 4,
+    "model": [
+     "Address of next instruction (from program counter) is sent along the address bus",
+     "Control unit sends a memory read signal on the control bus",
+     "Instruction is sent from RAM to the CPU on the data bus",
+     "Program counter is incremented to point to the next instruction"
+    ],
+    "tip": "Name the right bus at each step."
+   },
+   {
+    "q": "Explain how the components of the CPU, RAM and the buses work together to run a program using the fetch-decode-execute cycle.",
+    "marks": 6,
+    "model": [
+     "Program instructions and data are held in RAM, each at an address",
+     "Fetch: address of next instruction sent on address bus; read signal on control bus",
+     "Instruction returned to the CPU on the data bus and held in a register; program counter incremented",
+     "Decode: control unit interprets the instruction",
+     "Execute: ALU performs arithmetic / logic, or data read from / written to RAM",
+     "Clock pulses synchronise each step",
+     "Cycle repeats for the next instruction"
+    ],
+    "tip": "Work through fetch, decode and execute in order, naming the component or bus used each time."
+   }
+  ],
+  "worked": [
+   {
+    "q": "An instruction at memory address 12 says ADD the value at address 20 to the accumulator. Describe how the CPU runs it.",
+    "steps": [
+     "Fetch: the program counter holds 12; 12 is sent on the address bus",
+     "A memory read signal is sent on the control bus",
+     "The instruction at 12 is returned on the data bus and stored in a register; the program counter becomes 13",
+     "Decode: the control unit works out it is an ADD that needs the value at address 20",
+     "Execute: address 20 is sent on the address bus, a read signal on the control bus, and the value comes back on the data bus",
+     "The ALU adds it to the value in the accumulator register and the result stays in the register"
+    ],
+    "ans": "Fetched from address 12, decoded by the CU, executed by fetching the value at 20 and adding it in the ALU."
+   },
+   {
+    "q": "A CPU has a clock speed of 2.5 GHz. If it completes one instruction every clock cycle, how many instructions can it carry out per second?",
+    "steps": [
+     "2.5 GHz = 2.5 x 1 000 000 000 Hz",
+     "= 2 500 000 000 cycles per second",
+     "One instruction per cycle"
+    ],
+    "ans": "2.5 billion instructions per second"
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.0",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:28:01.895Z"
+ },
+ "cs_edx.2.1": {
+  "summary": "**Secondary storage** is non-volatile storage that keeps programs and files when the power is off, because RAM is volatile and too small to hold everything. The three types work in very different ways: **magnetic** storage magnetises regions on spinning platters or tape, **optical** storage uses a laser to read pits and lands on a disc, and **solid state** storage traps electrical charge in flash memory cells with no moving parts. Edexcel expects you to explain how each works and choose the most suitable one for a given use by weighing capacity, speed, portability, durability, reliability and cost.",
+  "core": [
+   {
+    "h": "Why secondary storage is needed",
+    "p": "**RAM is volatile**: it loses its contents when the power is turned off, and it is relatively small and expensive. Secondary storage is **non-volatile**, so it is used to keep the operating system, programs and files permanently.",
+    "bullets": [
+     "Keeps data when the computer is turned off (**non-volatile**).",
+     "Much larger capacity than RAM, at a lower cost per byte.",
+     "Stores the operating system, applications and user files.",
+     "Programs are loaded from secondary storage into RAM to run.",
+     "Used for backup and for moving files between computers."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Secondary storage",
+      "p": "Non-volatile storage used to keep data and programs permanently, outside the CPU and main memory."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing storage: the key factors",
+    "p": "No storage type is best for everything. Choose by matching these characteristics to the needs of the situation.",
+    "bullets": [
+     "**Capacity**: how much data it holds.",
+     "**Speed**: how quickly data can be read and written (access speed).",
+     "**Portability**: size, weight and how easy it is to carry.",
+     "**Durability**: how well it survives being dropped, knocked, heat or magnetic fields.",
+     "**Reliability**: how consistently it works over time without failing.",
+     "**Cost**: usually compared as cost per gigabyte."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "In choose-and-justify questions, link each factor to the scenario; do not just list features."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Magnetic storage: how a hard disk drive works",
+    "p": "A **hard disk drive (HDD)** stores data on **platters** coated with a magnetic material. The platters spin at high speed while a **read/write head** on a moving **actuator arm** passes just above the surface.",
+    "bullets": [
+     "Each platter surface is divided into circular **tracks**, split into **sectors**.",
+     "To write, the head **magnetises** tiny regions of the surface in one of two directions (polarities).",
+     "The two magnetic directions represent **0 and 1**.",
+     "To read, the head detects the direction of magnetisation of each region.",
+     "The arm moves the head to the right track while the platter spins the right sector under it.",
+     "There are **moving parts**, so access is slower than solid state."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "Magnetic storage represents binary by the direction (polarity) of magnetised regions."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A hard disk drive: a spinning platter with tracks, and a read/write head on an actuator arm that moves across the tracks.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='120' r='100' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><circle cx='140' cy='120' r='75' fill='none' stroke='#2563eb'/><circle cx='140' cy='120' r='50' fill='none' stroke='#2563eb'/><circle cx='140' cy='120' r='12' fill='#9ca3af' stroke='#1b2540'/><circle cx='340' cy='200' r='12' fill='#9ca3af' stroke='#1b2540'/><line x1='340' y1='200' x2='200' y2='95' stroke='#1b2540' stroke-width='6'/><rect x='190' y='86' width='16' height='14' fill='#b91c1c' stroke='#1b2540'/><text x='220' y='30' font-size='12' fill='#1b2540'>Platter (spins)</text><line x1='218' y1='34' x2='195' y2='50' stroke='#1b2540'/><text x='228' y='86' font-size='12' fill='#b91c1c'>Read/write head</text><text x='280' y='160' font-size='12' fill='#1b2540'>Actuator arm</text><text x='20' y='234' font-size='12' fill='#2563eb'>Tracks (circles)</text><text x='96' y='124' font-size='11' fill='#1b2540'>Spindle</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Magnetic storage: strengths and weaknesses",
+    "p": "Hard disk drives give **high capacity at low cost**, which makes them good for storing large amounts of data, but their moving parts make them less durable and slower than solid state.",
+    "bullets": [
+     "**High capacity** (several terabytes) at a **low cost per GB**.",
+     "Reliable over many read/write operations.",
+     "**Slower** than solid state because the head must move and the platter must spin to the data.",
+     "**Not very durable**: a knock can make the head hit the platter (head crash).",
+     "Heavier, noisier and uses more power than solid state.",
+     "Can be damaged by strong magnetic fields."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Magnetic tape",
+    "p": "**Magnetic tape** stores data on a long strip of magnetic tape on a reel. It uses **serial (sequential) access**: to reach data, the tape must be wound to that point.",
+    "bullets": [
+     "Very **high capacity** at very **low cost per GB**.",
+     "Slow to access specific data because of sequential access.",
+     "Used for **archiving and large backups**, where data is written in bulk and rarely read."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Optical storage: how it works",
+    "p": "**Optical discs** (CD, DVD, Blu-ray) store data on a **spiral track** of tiny **pits** and flat areas called **lands**. A **laser** shines on the spinning disc and a sensor detects the reflected light.",
+    "bullets": [
+     "Lands reflect the laser light back to the sensor; pits scatter it, so less light returns.",
+     "The changes in reflected light are interpreted as **binary 0s and 1s**.",
+     "Writing: a laser **burns** or changes marks on a recordable layer to create pit-like areas.",
+     "Read-only discs (ROM) have pits pressed in at manufacture.",
+     "Recordable (R) discs can be written once; rewritable (RW) discs can be erased and rewritten.",
+     "Blu-ray uses a shorter wavelength (blue-violet) laser, so pits can be smaller and more data fits."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "Optical storage uses a laser and the reflection from pits and lands to read binary data."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Optical disc: the laser reflects strongly from lands but is scattered by pits; the sensor reads the changes in reflection as binary.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='150' width='360' height='40' fill='#e9d5ff' stroke='#1b2540'/><rect x='80' y='150' width='50' height='14' fill='#ffffff' stroke='#1b2540'/><rect x='200' y='150' width='70' height='14' fill='#ffffff' stroke='#1b2540'/><text x='30' y='212' font-size='12' fill='#1b2540'>Land</text><text x='88' y='212' font-size='12' fill='#1b2540'>Pit</text><text x='150' y='212' font-size='12' fill='#1b2540'>Land</text><text x='220' y='212' font-size='12' fill='#1b2540'>Pit</text><text x='300' y='212' font-size='12' fill='#1b2540'>Land</text><rect x='150' y='30' width='60' height='28' fill='#fecaca' stroke='#1b2540'/><text x='160' y='49' font-size='12' fill='#1b2540'>Laser</text><line x1='170' y1='58' x2='170' y2='148' stroke='#b91c1c' stroke-width='2'/><line x1='180' y1='148' x2='240' y2='60' stroke='#b91c1c' stroke-width='2'/><rect x='230' y='30' width='60' height='28' fill='#bbf7d0' stroke='#1b2540'/><text x='238' y='49' font-size='12' fill='#1b2540'>Sensor</text><text x='300' y='100' font-size='12' fill='#1b2540'>Reflected</text><text x='300' y='116' font-size='12' fill='#1b2540'>light</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Optical storage: strengths and weaknesses",
+    "p": "Optical discs are cheap and portable, so they suit distributing software, films and music, but their capacity is low and they are slow compared with other storage.",
+    "bullets": [
+     "**Cheap** to produce and buy per disc.",
+     "**Portable**: light and thin.",
+     "**Low capacity**: about 700 MB (CD), 4.7 GB (single-layer DVD), 25 GB (single-layer Blu-ray).",
+     "**Slow** read and write speeds.",
+     "Easily **scratched**, which can make data unreadable.",
+     "Need an optical drive, which many modern devices no longer have."
+    ],
+    "table": {
+     "head": [
+      "Disc",
+      "Typical capacity",
+      "Typical use"
+     ],
+     "rows": [
+      [
+       "CD",
+       "About 700 MB",
+       "Music albums"
+      ],
+      [
+       "DVD",
+       "4.7 GB (single layer)",
+       "Standard-definition films"
+      ],
+      [
+       "Blu-ray",
+       "25 GB (single layer)",
+       "High-definition films, games"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Solid state storage: how it works",
+    "p": "**Solid state** storage uses **flash memory**, which is made of millions of tiny electronic cells built from transistors. It has **no moving parts**. Each cell can **trap electrical charge** (electrons), and whether a cell holds charge or not represents a 0 or 1.",
+    "bullets": [
+     "Data is stored by **trapping electrons** in cells (in a floating gate) so the charge stays even without power: it is **non-volatile**.",
+     "Reading checks whether each cell is charged or not.",
+     "Writing changes the charge in the cells; data is erased in **blocks**.",
+     "**No moving parts**, so data can be accessed almost instantly from any location.",
+     "Used in **SSDs**, USB flash drives, SD cards and phones."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Flash memory",
+      "p": "Non-volatile solid state memory that stores data by trapping electrical charge in cells."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Flash memory: each cell either traps charge or does not, and this represents the binary value stored. There are no moving parts.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='20' y='30' font-size='13' fill='#1b2540'>Flash memory cells</text><g stroke='#1b2540'><rect x='20' y='50' width='80' height='60' fill='#fde68a'/><rect x='110' y='50' width='80' height='60' fill='#dbeafe'/><rect x='200' y='50' width='80' height='60' fill='#fde68a'/><rect x='290' y='50' width='80' height='60' fill='#fde68a'/></g><g fill='#2563eb' stroke='#1b2540'><circle cx='45' cy='80' r='6'/><circle cx='60' cy='80' r='6'/><circle cx='75' cy='80' r='6'/><circle cx='225' cy='80' r='6'/><circle cx='240' cy='80' r='6'/><circle cx='255' cy='80' r='6'/><circle cx='315' cy='80' r='6'/><circle cx='330' cy='80' r='6'/><circle cx='345' cy='80' r='6'/></g><text x='30' y='132' font-size='12' fill='#1b2540'>Charged</text><text x='118' y='132' font-size='12' fill='#1b2540'>No charge</text><text x='210' y='132' font-size='12' fill='#1b2540'>Charged</text><text x='300' y='132' font-size='12' fill='#1b2540'>Charged</text><circle cx='40' cy='180' r='6' fill='#2563eb' stroke='#1b2540'/><text x='54' y='184' font-size='12' fill='#1b2540'>Trapped electrons</text><text x='20' y='220' font-size='12' fill='#15803d'>No moving parts: fast access</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Solid state storage: strengths and weaknesses",
+    "p": "Solid state drives are **fast, durable and quiet**, which is why they are used in laptops, phones and tablets, but they cost more per gigabyte and have a limited number of write cycles.",
+    "bullets": [
+     "**Very fast** read and write, so the computer boots and loads programs quickly.",
+     "**Durable**: no moving parts, so not damaged by knocks or drops as easily.",
+     "**Silent**, light, compact and uses **little power**, so batteries last longer.",
+     "**More expensive per GB** than a hard disk drive.",
+     "**Limited number of write cycles**: cells wear out after many writes.",
+     "Capacities are usually lower than the largest hard disks for the same price."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Solid state is non-volatile; do not confuse flash memory with RAM."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing the three types",
+    "p": "Use this comparison to justify a choice. Remember that each answer must be tied to the needs of the situation.",
+    "bullets": [
+     "Fastest: solid state.",
+     "Cheapest per GB: magnetic.",
+     "Most portable and robust: solid state (USB, SD card).",
+     "Cheapest per item for distribution: optical."
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "Magnetic (HDD)",
+      "Optical",
+      "Solid state"
+     ],
+     "rows": [
+      [
+       "Capacity",
+       "High",
+       "Low",
+       "Medium to high"
+      ],
+      [
+       "Speed",
+       "Medium",
+       "Slow",
+       "Fast"
+      ],
+      [
+       "Portability",
+       "Low (internal)",
+       "High",
+       "High"
+      ],
+      [
+       "Durability",
+       "Low (moving parts)",
+       "Low (scratches)",
+       "High (no moving parts)"
+      ],
+      [
+       "Cost per GB",
+       "Low",
+       "Low per disc, poor per GB",
+       "High"
+      ],
+      [
+       "Moving parts",
+       "Yes",
+       "Yes (drive)",
+       "No"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Choosing the most suitable storage",
+    "p": "Edexcel often gives a scenario and asks you to select and justify a storage type. Pick the key needs first, then match them to the factors.",
+    "bullets": [
+     "**Laptop / phone / tablet**: solid state, as it is durable when carried, fast and uses little power.",
+     "**Home media server or CCTV recorder**: magnetic HDD, as it needs huge capacity cheaply and stays still.",
+     "**Large company backup archive**: magnetic tape or HDD, for very high capacity at low cost.",
+     "**Distributing a film to customers**: optical (Blu-ray), cheap to mass-produce and portable.",
+     "**Photographer's camera**: solid state SD card, small, robust, fast enough to save photos quickly.",
+     "**Gaming PC**: SSD for the operating system and games (fast loading), with an HDD for bulk files."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Use the pattern: choice + feature + why that feature matters here."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Cloud storage links",
+    "p": "Cloud storage still uses magnetic and solid state drives, but they are in remote data centres accessed over the internet. The physical storage in those data centres is chosen using the same factors.",
+    "bullets": [
+     "Data centres often use HDDs for cheap bulk storage and SSDs for fast access.",
+     "Cloud storage needs an internet connection to access files.",
+     "It relies on the provider for security and reliability."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Three ways to keep a diary",
+   "p": "Magnetic storage is like writing in a huge notebook on a spinning record player: you wait for the right page to come round and move your pen to it, but the notebook holds a lot cheaply. Optical storage is like reading a page of Braille with a torch, feeling bumps (pits) and flat parts (lands): cheap to copy and hand out, but it holds little and is easily scratched. Solid state is like a wall of tiny boxes that either hold a marble or are empty: you can look in any box instantly and nothing moves. It breaks down because real storage holds billions of bits and solid state cells slowly wear out after many writes."
+  },
+  "terms": [
+   {
+    "t": "Secondary storage",
+    "d": "Non-volatile storage used to keep data and programs permanently."
+   },
+   {
+    "t": "Non-volatile",
+    "d": "Keeps its data when the power is turned off."
+   },
+   {
+    "t": "Volatile",
+    "d": "Loses its data when the power is turned off."
+   },
+   {
+    "t": "Magnetic storage",
+    "d": "Stores data by magnetising regions of a surface in one of two directions."
+   },
+   {
+    "t": "Platter",
+    "d": "A spinning disc in a hard disk drive coated with magnetic material."
+   },
+   {
+    "t": "Read/write head",
+    "d": "The part of a hard disk drive that magnetises or detects regions on the platter."
+   },
+   {
+    "t": "Track",
+    "d": "A circular ring on a disc surface where data is stored."
+   },
+   {
+    "t": "Sector",
+    "d": "A section of a track; the smallest area read or written on a disc."
+   },
+   {
+    "t": "Optical storage",
+    "d": "Stores data as pits and lands read by a laser."
+   },
+   {
+    "t": "Pit",
+    "d": "A tiny indentation on an optical disc that scatters the laser light."
+   },
+   {
+    "t": "Land",
+    "d": "A flat area on an optical disc that reflects the laser light."
+   },
+   {
+    "t": "Solid state storage",
+    "d": "Storage with no moving parts that uses flash memory."
+   },
+   {
+    "t": "Flash memory",
+    "d": "Non-volatile memory that stores data by trapping charge in cells."
+   },
+   {
+    "t": "Capacity",
+    "d": "The amount of data a storage device can hold."
+   },
+   {
+    "t": "Durability",
+    "d": "How well a device withstands physical damage such as knocks."
+   },
+   {
+    "t": "Portability",
+    "d": "How easy a device is to carry around."
+   },
+   {
+    "t": "Sequential access",
+    "d": "Reading data in order from the start, as on magnetic tape."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Solid state drives are fast because they spin faster.",
+    "r": "Solid state has no moving parts, so there is no waiting for a disc or head to move."
+   },
+   {
+    "w": "Optical discs store data magnetically.",
+    "r": "Optical discs store data as pits and lands read by a laser."
+   },
+   {
+    "w": "HDDs are more durable because they are made of metal.",
+    "r": "HDDs have moving parts that can be damaged by knocks; solid state is more durable."
+   },
+   {
+    "w": "Secondary storage is needed because it is faster than RAM.",
+    "r": "It is needed because it is non-volatile and has larger capacity; it is slower than RAM."
+   },
+   {
+    "w": "A laptop should use an HDD because it has more storage.",
+    "r": "A laptop is carried around, so solid state is better: durable, low power, fast."
+   },
+   {
+    "w": "Flash memory is volatile.",
+    "r": "Flash memory is non-volatile; it keeps data without power."
+   },
+   {
+    "w": "Solid state is cheap.",
+    "r": "Solid state has a higher cost per GB than magnetic storage."
+   },
+   {
+    "w": "Choosing storage by listing features without linking to the scenario.",
+    "r": "Each feature must be explained in terms of why it suits that use."
+   },
+   {
+    "w": "Pits represent 1 and lands represent 0 (stated as fact without explanation).",
+    "r": "Explain that the laser's reflection differs between pits and lands, and the changes are read as binary."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State why a computer needs secondary storage.",
+    "marks": 1,
+    "model": [
+     "To store data / programs permanently because RAM is volatile / secondary storage is non-volatile"
+    ],
+    "tip": "Mention non-volatile or permanence."
+   },
+   {
+    "q": "Give one example of magnetic, optical and solid state storage.",
+    "marks": 3,
+    "model": [
+     "Magnetic: hard disk drive / magnetic tape",
+     "Optical: CD / DVD / Blu-ray",
+     "Solid state: SSD / USB flash drive / SD card"
+    ],
+    "tip": "One correct example each."
+   },
+   {
+    "q": "Describe how data is stored on a magnetic hard disk.",
+    "marks": 3,
+    "model": [
+     "Platters coated with magnetic material spin",
+     "Read/write head magnetises regions in one of two directions",
+     "The two directions represent 0 and 1 / the head detects the direction to read"
+    ],
+    "tip": "Cover platter, head and how binary is represented."
+   },
+   {
+    "q": "Describe how data is read from an optical disc.",
+    "marks": 3,
+    "model": [
+     "A laser shines on the spinning disc",
+     "Pits scatter light and lands reflect light to a sensor",
+     "Changes in the reflected light are interpreted as binary"
+    ],
+    "tip": "Laser, pits and lands, and reflection."
+   },
+   {
+    "q": "Describe how solid state storage stores data.",
+    "marks": 2,
+    "model": [
+     "Uses flash memory cells / transistors with no moving parts",
+     "Electrons / charge are trapped in a cell to represent 0 or 1, kept without power"
+    ],
+    "tip": "Mention trapping charge."
+   },
+   {
+    "q": "Give two reasons why solid state storage is used in smartphones.",
+    "marks": 2,
+    "model": [
+     "Durable / no moving parts so not damaged when dropped",
+     "Small and light",
+     "Low power use so battery lasts longer",
+     "Fast access"
+    ],
+    "tip": "Link features to a phone being carried."
+   },
+   {
+    "q": "Give one disadvantage of solid state storage compared with magnetic storage.",
+    "marks": 1,
+    "model": [
+     "Higher cost per GB / limited number of write cycles"
+    ],
+    "tip": "Comparison needed."
+   },
+   {
+    "q": "Explain why optical discs are still used to sell films.",
+    "marks": 2,
+    "model": [
+     "Cheap to mass-produce",
+     "Portable / can be sold and posted easily",
+     "Blu-ray capacity is enough for a high-definition film"
+    ],
+    "tip": "Two linked reasons."
+   },
+   {
+    "q": "A security company records CCTV footage 24 hours a day. Recommend a type of storage and justify your choice.",
+    "marks": 3,
+    "model": [
+     "Magnetic hard disk drive",
+     "Very high capacity needed for continuous video",
+     "Low cost per GB keeps costs down; device stays in one place so durability matters less"
+    ],
+    "tip": "Choice, then two justifications linked to the scenario."
+   },
+   {
+    "q": "A school is buying laptops for students to carry between lessons. Discuss which type of secondary storage should be fitted.",
+    "marks": 6,
+    "model": [
+     "Solid state is recommended",
+     "No moving parts, so it survives being carried, knocked or dropped",
+     "Fast access, so laptops start and load programs quickly in lessons",
+     "Low power use, so batteries last through the day",
+     "Light and compact, so laptops are lighter",
+     "Higher cost per GB than HDD, but capacity needed for schoolwork is modest",
+     "HDD would be cheaper with more capacity but is fragile and slower",
+     "Optical is unsuitable: low capacity, slow and many laptops have no drive",
+     "Conclusion: solid state best suits portable use"
+    ],
+    "tip": "Compare all three types, link to the scenario, then give a justified conclusion."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Recommend storage for a photographer who takes photos on location and keeps a 10 TB archive at home.",
+    "steps": [
+     "On location: needs small, robust, fast storage that works in the camera",
+     "Choose a solid state SD card: no moving parts and fast enough to save photos quickly",
+     "At home: needs very high capacity at low cost; the device stays still",
+     "Choose magnetic hard disk drives: high capacity, low cost per GB",
+     "Keep a backup copy on a second drive or tape in case one fails"
+    ],
+    "ans": "Solid state SD card in the camera; magnetic HDDs (with a backup) for the home archive."
+   },
+   {
+    "q": "How many single-layer DVDs (4.7 GB) are needed to back up 30 GB of files?",
+    "steps": [
+     "30 / 4.7 = 6.38",
+     "Part of a disc is still a whole disc, so round up",
+     "Compare: one 32 GB USB flash drive would hold it all"
+    ],
+    "ans": "7 DVDs"
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.1",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:28:01.901Z"
+ }
+}
