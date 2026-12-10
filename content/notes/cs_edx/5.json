@@ -1,0 +1,1554 @@
+{
+ "cs_edx.5.0": {
+  "summary": "**Decomposition** and **abstraction** are the two thinking tools you use before writing any code. Decomposition breaks a large problem into smaller, more manageable sub-problems that can each be solved (and coded as a subprogram) separately. Abstraction removes unnecessary detail so you can focus on what really matters, such as the inputs, outputs and processing the program needs. In Paper 2 you apply both to analyse a scenario, plan a solution and build it in Python.",
+  "core": [
+   {
+    "h": "What computational thinking is",
+    "p": "Computational thinking is the way computer scientists approach problems: understanding a problem well enough to design a solution a computer can carry out. Edexcel focuses on **decomposition**, **abstraction** and **algorithmic thinking**. This point is about using the first two to **analyse, understand and solve** problems.",
+    "bullets": [
+     "Real problems are usually too big and too messy to code in one go.",
+     "Decomposition makes a problem **smaller**; abstraction makes it **simpler**.",
+     "Both happen during **analysis**, before you design the algorithm or write code.",
+     "Used well, they lead to code that is easier to write, test, debug and maintain."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Two different ideas",
+      "p": "Decomposition = breaking down. Abstraction = leaving out detail. Do not mix them up in definitions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Decomposition",
+    "p": "**Decomposition** is breaking a problem down into smaller, more manageable sub-problems. Each sub-problem is easier to understand and solve than the whole. Sub-problems can be broken down again until each part is simple enough to code directly.",
+    "bullets": [
+     "Start with the whole problem, then ask: what separate jobs does the program have to do?",
+     "Each job becomes a sub-problem, often coded as its own **subprogram** (function or procedure).",
+     "Keep breaking down until each piece does **one clear task**.",
+     "Sub-problems can be solved in any order and by different programmers.",
+     "The solutions are then **combined** to solve the original problem."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Decomposition",
+      "p": "Breaking a problem down into smaller, more manageable sub-problems that are easier to understand and solve."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Benefits of decomposition",
+    "p": "Examiners often ask WHY decomposition helps. Each benefit links to the fact that the pieces are smaller and independent.",
+    "bullets": [
+     "Each sub-problem is **simpler**, so it is easier to understand and solve.",
+     "Different people can work on different parts **at the same time**, so the solution is finished faster.",
+     "Each part can be **tested separately**, so errors are easier to find and fix.",
+     "Subprograms can be **reused** in the same program or other programs.",
+     "The finished program is easier to **maintain**: you change one subprogram without rewriting everything.",
+     "It helps you see what you do not yet know how to do."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Explain, do not list",
+      "p": "Write 'Each sub-problem can be tested separately, so errors are easier to locate' rather than just 'easier to test'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Showing decomposition: structure diagrams",
+    "p": "A **structure diagram** (hierarchy chart) shows decomposition visually. The whole problem is at the top and each level below breaks a box into smaller sub-problems.",
+    "bullets": [
+     "Read top to bottom: each lower level is more detailed.",
+     "The lowest boxes are small enough to code as single subprograms or a few lines.",
+     "Boxes on the same level are separate tasks that together make up the box above.",
+     "It does not show the order of steps in detail; that is the job of a flowchart or pseudo-code."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "A structure diagram decomposes a quiz game into three sub-problems, and each of those into a smaller task that is simple enough to code as one subprogram.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"140\" y=\"15\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"200\" y=\"37\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Quiz game</text><line x1=\"200\" y1=\"49\" x2=\"200\" y2=\"72\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"65\" y1=\"72\" x2=\"335\" y2=\"72\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"65\" y1=\"72\" x2=\"65\" y2=\"95\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"200\" y1=\"72\" x2=\"200\" y2=\"95\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"335\" y1=\"72\" x2=\"335\" y2=\"95\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"10\" y=\"95\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"65\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Ask question</text><rect x=\"145\" y=\"95\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"200\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Check answer</text><rect x=\"280\" y=\"95\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"335\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Keep score</text><line x1=\"65\" y1=\"129\" x2=\"65\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"200\" y1=\"129\" x2=\"200\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"335\" y1=\"129\" x2=\"335\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"10\" y=\"170\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"65\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Read file</text><rect x=\"145\" y=\"170\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"200\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Compare input</text><rect x=\"280\" y=\"170\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"335\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Add 1 point</text><text x=\"200\" y=\"228\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">Lower level = more detail</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Abstraction",
+    "p": "**Abstraction** is removing or hiding unnecessary detail so you can focus on the parts of a problem that are important for solving it. A program is always a **model** of something real, and abstraction decides what goes into that model.",
+    "bullets": [
+     "Ask: what does the program actually need to know or do? Ignore everything else.",
+     "Example: a dice game only needs a random whole number from 1 to 6, not the colour, weight or bounce of a real dice.",
+     "Example: a train map shows stations and connections but not exact distances or streets.",
+     "Leaving out detail makes the problem simpler, the code shorter and the program faster to build.",
+     "What counts as 'unnecessary' depends on the **purpose**: a sat nav needs road distances, a tube map does not."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Abstraction",
+      "p": "Removing unnecessary detail from a problem so that you can focus on the important parts needed to solve it."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Abstraction in a transport map: only the details needed to plan a journey (stations, connections, order of stops) are kept; distances, streets and weather are removed because they do not matter for that purpose.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"b1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"95\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Real world</text><text x=\"305\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Abstract model</text><rect x=\"10\" y=\"38\" width=\"170\" height=\"150\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><rect x=\"220\" y=\"38\" width=\"170\" height=\"150\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"22\" y=\"64\" font-size=\"12\" fill=\"#166534\">Station names</text><text x=\"22\" y=\"88\" font-size=\"12\" fill=\"#166534\">Line connections</text><text x=\"22\" y=\"112\" font-size=\"12\" fill=\"#991b1b\">Exact distances</text><text x=\"22\" y=\"136\" font-size=\"12\" fill=\"#991b1b\">Street layout</text><text x=\"22\" y=\"160\" font-size=\"12\" fill=\"#991b1b\">Weather</text><line x1=\"20\" y1=\"108\" x2=\"118\" y2=\"108\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"132\" x2=\"104\" y2=\"132\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"156\" x2=\"76\" y2=\"156\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><text x=\"232\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">Station names</text><text x=\"232\" y=\"88\" font-size=\"12\" fill=\"#1b2540\">Line connections</text><text x=\"232\" y=\"112\" font-size=\"12\" fill=\"#1b2540\">Order of stops</text><line x1=\"182\" y1=\"113\" x2=\"217\" y2=\"113\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#b1)\"/><text x=\"200\" y=\"214\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e40af\">Remove unneeded detail</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Benefits of abstraction",
+    "p": "Abstraction is what makes a real-world problem possible to program at all, because the real world has endless detail.",
+    "bullets": [
+     "The problem becomes **simpler to understand** and solve.",
+     "Less detail means **less code**, so the program is quicker to write and has fewer places for errors.",
+     "The program uses **less memory and processing** because it only stores and processes what it needs.",
+     "It produces a **general** solution: a function written for 'any number of scores' works for every class, not just one.",
+     "Programmers can use a subprogram (like print() or len()) without knowing how it works inside; the detail is hidden."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Trap",
+      "p": "Abstraction does not mean making the program vague or missing out required features. It means leaving out detail that is NOT needed for the purpose."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Analysing a problem: inputs, processes, outputs",
+    "p": "When you analyse a Paper 2 scenario, abstraction helps you pull out the information the program needs. A useful method is to identify the **inputs**, **processes** and **outputs**, plus any data that must be stored.",
+    "bullets": [
+     "**Inputs**: what data comes in (from the keyboard, a file, or a sensor)?",
+     "**Processes**: what calculations, decisions or searches are needed?",
+     "**Outputs**: what must be displayed or written to a file, and in what format?",
+     "**Stored data**: which variables, constants, lists or files are needed?",
+     "**Constraints**: validation rules, limits, required messages stated in the question.",
+     "Anything in the scenario that does not affect inputs, processes or outputs is detail you can abstract away."
+    ],
+    "table": {
+     "head": [
+      "Part",
+      "Example: cinema ticket program"
+     ],
+     "rows": [
+      [
+       "Input",
+       "Age of customer, number of tickets"
+      ],
+      [
+       "Process",
+       "Choose price by age, multiply by tickets"
+      ],
+      [
+       "Output",
+       "Total cost to pay"
+      ],
+      [
+       "Ignored detail",
+       "Film title, seat colour, customer name"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Using both together",
+    "p": "Decomposition and abstraction are used together. You decompose the problem into parts, then apply abstraction to each part to decide exactly what it needs. This shapes the structure of your Python program.",
+    "bullets": [
+     "Each sub-problem from decomposition often becomes a **function or procedure** in Python.",
+     "Abstraction decides each subprogram's **parameters** (inputs) and **return value** (output).",
+     "The main program calls the subprograms in the right order.",
+     "Inside the main program you do not need to know HOW a subprogram works, only what it does: that is abstraction again.",
+     "This links to good program structure (single entry and exit points, readable code)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Link to Python",
+      "p": "Decomposed sub-problem = subprogram. Abstracted data = only the variables and parameters the subprogram really needs."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "How decomposition and abstraction fit into solving a programming problem: understand it, break it down, strip out unneeded detail, then design, code and test each part before combining them.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"65\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Read problem</text><rect x=\"145\" y=\"40\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"200\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Decompose</text><rect x=\"280\" y=\"40\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"335\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Abstract</text><rect x=\"280\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"335\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Design</text><rect x=\"145\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"200\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Code functions</text><rect x=\"10\" y=\"150\" width=\"110\" height=\"40\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"65\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Test, combine</text><line x1=\"120\" y1=\"60\" x2=\"143\" y2=\"60\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c1)\"/><line x1=\"255\" y1=\"60\" x2=\"278\" y2=\"60\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c1)\"/><line x1=\"335\" y1=\"80\" x2=\"335\" y2=\"148\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c1)\"/><line x1=\"280\" y1=\"170\" x2=\"257\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c1)\"/><line x1=\"145\" y1=\"170\" x2=\"122\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c1)\"/><text x=\"200\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">Analyse</text><text x=\"200\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">Solve</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Worked decomposition in Python",
+    "p": "Here is how a decomposed design turns into Python. Problem: read a list of test marks, work out the average and say how many students passed (pass mark 40).",
+    "bullets": [
+     "Sub-problem 1: get the marks. Code as def get_marks(): which returns a list.",
+     "Sub-problem 2: calculate the average. def average(marks): return sum(marks) / len(marks)",
+     "Sub-problem 3: count passes. def count_passes(marks, pass_mark): loop through the list and add 1 to a counter when mark is at least pass_mark.",
+     "Sub-problem 4: display results. def show(avg, passes): print the values with clear messages.",
+     "Main program: marks = get_marks(), then call average, count_passes and show in order.",
+     "Abstraction: names of students, dates and subjects are not needed for this output, so they are not stored."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Paper 2",
+      "p": "When you add to a partly written program, look for the existing subprograms: the decomposition has often been done for you, and you fill in one part."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Abstraction in data and variables",
+    "p": "Abstraction also affects how you store data. You choose a simple representation that holds exactly what the program needs.",
+    "bullets": [
+     "A playing card can be stored as two values, a suit and a rank, not as a picture.",
+     "A game board can be modelled as a **2D list** (for example a 3 by 3 list for noughts and crosses).",
+     "A person in a booking system might need only an ID and a name; their hair colour is irrelevant.",
+     "Using a **constant** such as PASS_MARK = 40 hides the number behind a meaningful name.",
+     "Choosing suitable **data types** (integer, real, string, Boolean) is part of modelling the problem."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Analysing and refining a solution",
+    "p": "Decomposition and abstraction are not one-off steps. As you test, you may find a sub-problem is still too big, or that you abstracted away something that was actually needed.",
+    "bullets": [
+     "If a subprogram is long and does several jobs, **decompose it further**.",
+     "If the output is wrong because data was missing, **revisit your abstraction**.",
+     "Check every requirement in the scenario is covered by at least one sub-problem.",
+     "Remove repeated code by turning it into a single reusable subprogram.",
+     "This is an iterative process: analyse, design, code, test, refine."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Check the requirements",
+      "p": "Over-abstraction loses marks: if the question says 'display the name with the score', the name is NOT unnecessary detail."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Exam technique for this point",
+    "p": "Paper 1 can ask you to define or explain decomposition and abstraction; Paper 2 expects you to use them when building a Python solution.",
+    "bullets": [
+     "Definitions: use 'smaller, more manageable sub-problems' and 'removing unnecessary detail'.",
+     "Benefits: always add the consequence (so, which means, because).",
+     "Applied questions: name the sub-problems for THE scenario given, not a generic list.",
+     "For abstraction questions, state what detail is removed AND what is kept, and why.",
+     "In Paper 2, use subprograms with meaningful names so your decomposition is visible."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Planning a school prom",
+   "p": "Organising a prom is too much for one person, so it is **decomposed** into teams: tickets, music, food and decorations, and each team splits its job further (the food team handles menu, budget and ordering). Each team uses **abstraction**: the music team only needs the date, the venue's power supply and the guest numbers, not the menu or ticket prices. Teams work in parallel and the event comes together at the end, just like subprograms combined in a main program. Where it breaks down: people can talk to each other and adapt informally, but subprograms only share data through the parameters, return values and variables the programmer explicitly gives them."
+  },
+  "terms": [
+   {
+    "t": "Computational thinking",
+    "d": "An approach to solving problems using techniques such as decomposition, abstraction and algorithmic thinking, so that a solution can be carried out by a computer."
+   },
+   {
+    "t": "Decomposition",
+    "d": "Breaking a problem down into smaller, more manageable sub-problems."
+   },
+   {
+    "t": "Sub-problem",
+    "d": "A smaller part of a larger problem that can be solved separately."
+   },
+   {
+    "t": "Abstraction",
+    "d": "Removing unnecessary detail so you can focus on the important parts of a problem."
+   },
+   {
+    "t": "Model",
+    "d": "A simplified representation of a real-world situation, created using abstraction."
+   },
+   {
+    "t": "Structure diagram",
+    "d": "A diagram showing how a problem is decomposed into sub-problems at different levels."
+   },
+   {
+    "t": "Subprogram",
+    "d": "A named, self-contained block of code that performs a specific task; a function or procedure."
+   },
+   {
+    "t": "Function",
+    "d": "A subprogram that returns a value."
+   },
+   {
+    "t": "Procedure",
+    "d": "A subprogram that carries out a task but does not return a value."
+   },
+   {
+    "t": "Parameter",
+    "d": "A variable that receives a value passed into a subprogram."
+   },
+   {
+    "t": "Input",
+    "d": "Data that is given to a program, for example from the user or a file."
+   },
+   {
+    "t": "Process",
+    "d": "An action the program carries out on data, such as a calculation or decision."
+   },
+   {
+    "t": "Output",
+    "d": "Information that a program produces, for example displayed on screen or written to a file."
+   },
+   {
+    "t": "Algorithm",
+    "d": "A precise sequence of steps to solve a problem."
+   },
+   {
+    "t": "Reuse",
+    "d": "Using an existing subprogram again rather than writing new code."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Decomposition is removing unnecessary detail.",
+    "r": "That is abstraction. Decomposition is breaking a problem into smaller, more manageable sub-problems."
+   },
+   {
+    "w": "Abstraction is breaking the problem into parts.",
+    "r": "Abstraction is removing/hiding unnecessary detail to focus on what is important."
+   },
+   {
+    "w": "Decomposition makes the program run faster.",
+    "r": "It makes the problem easier to solve, test, maintain and share between programmers; it is not about speed of execution."
+   },
+   {
+    "w": "Benefit: 'it is easier'.",
+    "r": "State what is easier and why, e.g. each sub-problem can be tested separately so errors are easier to locate."
+   },
+   {
+    "w": "Giving generic sub-problems like 'input, process, output' for a specific scenario.",
+    "r": "Name sub-problems from the scenario, e.g. 'calculate ticket price', 'validate age', 'display total'."
+   },
+   {
+    "w": "Abstraction means leaving out features of the program.",
+    "r": "Only detail that is not needed for the purpose is removed; all requirements must still be met."
+   },
+   {
+    "w": "An abstraction example with no reason.",
+    "r": "Say what detail is removed and why it is not needed for this program's purpose."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term decomposition.",
+    "marks": 1,
+    "model": [
+     "Breaking a problem down into smaller, more manageable sub-problems."
+    ],
+    "tip": "Include 'smaller' and 'sub-problems'."
+   },
+   {
+    "q": "Define the term abstraction.",
+    "marks": 1,
+    "model": [
+     "Removing unnecessary detail to focus on the important parts of a problem."
+    ],
+    "tip": "Include 'unnecessary detail'."
+   },
+   {
+    "q": "Give two benefits of decomposing a problem.",
+    "marks": 2,
+    "model": [
+     "Smaller problems are easier to understand/solve.",
+     "Different programmers can work on parts at the same time.",
+     "Each part can be tested separately so errors are easier to find.",
+     "Parts/subprograms can be reused."
+    ],
+    "tip": "Two different benefits."
+   },
+   {
+    "q": "Explain one benefit of using abstraction when designing a program.",
+    "marks": 2,
+    "model": [
+     "Unnecessary detail is removed / only relevant data is stored.",
+     "So the problem is simpler / less code is needed / less memory is used."
+    ],
+    "tip": "Point plus consequence."
+   },
+   {
+    "q": "A program simulates rolling a dice. State one detail that has been removed by abstraction and one detail that has been kept.",
+    "marks": 2,
+    "model": [
+     "Removed: e.g. colour/size/material of the dice, how it bounces.",
+     "Kept: e.g. it produces a random whole number from 1 to 6."
+    ],
+    "tip": "Kept detail must be needed for the program's purpose."
+   },
+   {
+    "q": "A gym wants a program to book fitness classes. Decompose the problem into four sub-problems.",
+    "marks": 4,
+    "model": [
+     "Log in / check member ID.",
+     "Display available classes.",
+     "Book a place / check class is not full.",
+     "Confirm booking / save booking to file.",
+     "(Other sensible scenario-based sub-problems.)"
+    ],
+    "tip": "Each sub-problem must relate to the scenario."
+   },
+   {
+    "q": "Explain how decomposition makes a program easier to maintain.",
+    "marks": 2,
+    "model": [
+     "The program is made of separate subprograms.",
+     "A change/fix can be made to one subprogram without affecting / rewriting the rest."
+    ],
+    "tip": "Link to changing one part."
+   },
+   {
+    "q": "Identify the inputs, process and output for a program that converts a temperature from Celsius to Fahrenheit.",
+    "marks": 3,
+    "model": [
+     "Input: temperature in Celsius.",
+     "Process: F = C * 9 / 5 + 32.",
+     "Output: temperature in Fahrenheit."
+    ],
+    "tip": "One mark each; be precise."
+   },
+   {
+    "q": "A satellite navigation app shows a map. Explain how abstraction is used in the map.",
+    "marks": 2,
+    "model": [
+     "Unnecessary details such as buildings/trees/colours of houses are removed.",
+     "Only roads, junctions and distances needed for navigation are shown, making it clearer."
+    ],
+    "tip": "Say what is removed and what is kept, linked to purpose."
+   },
+   {
+    "q": "A teacher wants a program to record homework scores and produce a report for each class. Discuss how decomposition and abstraction could be used to design the program.",
+    "marks": 6,
+    "model": [
+     "Decompose into sub-problems: input scores, validate scores, store to file, calculate averages, produce report.",
+     "Each sub-problem coded as a subprogram/function.",
+     "Sub-problems tested separately so errors easier to find.",
+     "Different programmers could build parts at the same time / subprograms reused for each class.",
+     "Abstraction: only store needed data e.g. student ID, score, class; ignore detail such as address.",
+     "Abstraction makes the program simpler / less storage / more general (works for any class)."
+    ],
+    "tip": "Cover both techniques, apply to the scenario, and explain benefits."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A cinema needs a program that calculates the cost of tickets. Children under 12 pay 5 pounds, everyone else pays 8 pounds. Use decomposition and abstraction to plan the solution.",
+    "steps": [
+     "Abstraction: the program needs each customer's age and the number of tickets. Film title, seat colour and customer name are not needed for the cost, so ignore them.",
+     "Inputs: age of each customer. Process: choose price by age, add to total. Output: total cost.",
+     "Decompose: (1) get_age() inputs and validates an age, (2) ticket_price(age) returns 5 or 8, (3) main loop adds each price to a running total, (4) show_total(total) displays the result.",
+     "Store the prices as constants CHILD_PRICE = 5 and ADULT_PRICE = 8 so they are easy to change.",
+     "Test each subprogram separately, e.g. ticket_price(11) gives 5 and ticket_price(12) gives 8."
+    ],
+    "ans": "Four subprograms (input age, price by age, running total, display) using only age and ticket count as data; everything else in the scenario is abstracted away."
+   },
+   {
+    "q": "Explain how a weather forecast app uses abstraction, and give two sub-problems the developers might decompose the app into.",
+    "steps": [
+     "Abstraction: real weather involves every air particle. The app models it with a few values per area: temperature, rainfall chance, wind speed and an icon.",
+     "Detail removed: exact cloud shapes, humidity at every height; not needed by a user deciding whether to take a coat.",
+     "Sub-problem 1: fetch the latest forecast data for the user's location.",
+     "Sub-problem 2: display the forecast for each hour with the right icon."
+    ],
+    "ans": "It keeps only key values like temperature, rain chance and wind as simple numbers and icons; sub-problems could be 'get forecast data' and 'display hourly forecast'."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.5.0",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:24.136Z"
+ },
+ "cs_edx.5.1": {
+  "summary": "In Paper 2 you work onscreen in **Python 3**, so you must be able to **read** unfamiliar code and say what it does, **write** new code from a description, **analyse** code by tracing it and predicting its output, and **refine** code by fixing, extending or improving it. Edexcel gives you a **Programming Language Subset (PLS)** listing the Python you may need, so the skill being tested is applying that Python accurately to solve problems. Grade 9 answers work methodically: understand the code first, trace it with real values, then make precise, tested changes.",
+  "core": [
+   {
+    "h": "High-level languages and Python",
+    "p": "A **high-level language** such as Python uses English-like keywords and mathematical notation so humans can read and write it easily. It must be translated into machine code before the processor can run it. Edexcel Paper 2 uses **Python 3**, and the exam is taken onscreen with an editor so you can run and test your code.",
+    "bullets": [
+     "High-level code is **portable**: the same program can run on different types of processor once translated.",
+     "One high-level statement often becomes many machine code instructions.",
+     "Python is run by an **interpreter**, which translates and runs one line at a time and stops at the first error.",
+     "Edexcel provides the **Programming Language Subset (PLS)** in the exam, listing the Python syntax and functions you may need.",
+     "You are given partly written program files; you edit and save them, and the saved code is what is marked."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the PLS",
+      "p": "If you forget the exact syntax of a function (for example string methods or file handling), check the PLS in the exam rather than guessing."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Reading a program",
+    "p": "Reading code means working out **what it does and how**. Start with the big picture, then read line by line. Examiners ask you to describe the purpose of a program or state what a particular line does.",
+    "bullets": [
+     "Read any **comments** first: they often explain the purpose.",
+     "Identify the **inputs**, **outputs** and **variables** and what each variable stores.",
+     "Spot the structures: **sequence**, **selection** (if, elif, else), **iteration** (for, while) and **subprograms** (def).",
+     "Look at **indentation**: in Python it shows which lines belong inside a loop, if-statement or function.",
+     "Read function **parameters** and **return** values to see what goes in and comes out.",
+     "Describe purpose in plain words: 'counts how many marks are 40 or more', not 'loops through a list'."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Reading code: identify each structure. The comment states the purpose, def starts a subprogram, n is a counter variable, the for loop is iteration, the if is selection, and return sends the result back.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"18\" width=\"200\" height=\"190\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"20\" y=\"40\" font-size=\"12\" fill=\"#166534\"># Count passes</text><text x=\"20\" y=\"66\" font-size=\"12\" fill=\"#1b2540\">def count(marks):</text><text x=\"20\" y=\"92\" font-size=\"12\" fill=\"#1b2540\">  n = 0</text><text x=\"20\" y=\"118\" font-size=\"12\" fill=\"#1b2540\">  for m in marks:</text><text x=\"20\" y=\"144\" font-size=\"12\" fill=\"#1b2540\">    if m >= 40:</text><text x=\"20\" y=\"170\" font-size=\"12\" fill=\"#1b2540\">      n = n + 1</text><text x=\"20\" y=\"196\" font-size=\"12\" fill=\"#1b2540\">  return n</text><line x1=\"212\" y1=\"36\" x2=\"255\" y2=\"36\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"62\" x2=\"255\" y2=\"62\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"88\" x2=\"255\" y2=\"88\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"114\" x2=\"255\" y2=\"114\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"140\" x2=\"255\" y2=\"140\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><line x1=\"212\" y1=\"192\" x2=\"255\" y2=\"192\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><rect x=\"258\" y=\"24\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"266\" y=\"38\" font-size=\"12\" fill=\"#1b2540\">Comment</text><rect x=\"258\" y=\"50\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"266\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">Subprogram</text><rect x=\"258\" y=\"76\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"266\" y=\"90\" font-size=\"12\" fill=\"#1b2540\">Counter variable</text><rect x=\"258\" y=\"102\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"266\" y=\"116\" font-size=\"12\" fill=\"#1b2540\">Iteration</text><rect x=\"258\" y=\"128\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"266\" y=\"142\" font-size=\"12\" fill=\"#1b2540\">Selection</text><rect x=\"258\" y=\"180\" width=\"130\" height=\"20\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"266\" y=\"194\" font-size=\"12\" fill=\"#1b2540\">Return value</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Writing a program",
+    "p": "Writing code means turning a description of a problem into working Python. Plan before you type: work out the inputs, processing and outputs, then choose the right structures and data types.",
+    "bullets": [
+     "Use **sequence** for steps that always happen in order.",
+     "Use **selection** (if, elif, else) when the program must choose between options.",
+     "Use a **for loop** (count-controlled) when you know how many times to repeat; a **while loop** (condition-controlled) when you repeat until something happens.",
+     "Use **lists** (1D and 2D) to store many related values, and **subprograms** to organise code.",
+     "Convert input to the right type: input() always gives a **string**, so use int() or float() for numbers.",
+     "Use meaningful variable names, comments and consistent indentation so the code is readable.",
+     "Run and test often; do not write everything before testing anything."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common error",
+      "p": "age = input('Age: ') stores text. Comparing it with a number or doing arithmetic fails or behaves wrongly; use age = int(input('Age: '))."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Analysing a program by tracing",
+    "p": "Analysing code means working out exactly **what happens** when it runs, including its output. The main technique is a **dry run** recorded in a **trace table**: you follow the code line by line, by hand, writing down each variable's value as it changes.",
+    "bullets": [
+     "Make one column for each variable and one for output.",
+     "Write a new value in a column only when that variable **changes**.",
+     "For loops: record the loop variable each time round.",
+     "Check conditions carefully: is it 'more than' or 'at least'? This decides edge cases.",
+     "Tracing finds **logic errors**, where the code runs but gives the wrong result.",
+     "In Paper 2 you can also run the code and add temporary print() statements to show values."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Trace table",
+      "p": "A table used during a dry run to record the value of each variable, and any output, as each line of an algorithm or program is executed."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A trace table for a for loop. range(1, 4) gives 1, 2 and 3 (not 4), so total becomes 1, then 3, then 6, and 6 is printed after the loop ends.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"36\" font-size=\"13\" fill=\"#1e40af\">Code</text><text x=\"10\" y=\"62\" font-size=\"11\" fill=\"#1b2540\">total = 0</text><text x=\"10\" y=\"82\" font-size=\"11\" fill=\"#1b2540\">for i in range(1, 4):</text><text x=\"10\" y=\"102\" font-size=\"11\" fill=\"#1b2540\">  total = total + i</text><text x=\"10\" y=\"122\" font-size=\"11\" fill=\"#1b2540\">print(total)</text><text x=\"285\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e40af\">Trace table</text><rect x=\"180\" y=\"40\" width=\"210\" height=\"24\" fill=\"#e9d5ff\" stroke=\"#1b2540\"/><rect x=\"180\" y=\"64\" width=\"210\" height=\"120\" fill=\"#ffffff\" stroke=\"#1b2540\"/><line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"184\" stroke=\"#1b2540\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"184\" stroke=\"#1b2540\"/><line x1=\"180\" y1=\"88\" x2=\"390\" y2=\"88\" stroke=\"#1b2540\"/><line x1=\"180\" y1=\"112\" x2=\"390\" y2=\"112\" stroke=\"#1b2540\"/><line x1=\"180\" y1=\"136\" x2=\"390\" y2=\"136\" stroke=\"#1b2540\"/><line x1=\"180\" y1=\"160\" x2=\"390\" y2=\"160\" stroke=\"#1b2540\"/><text x=\"210\" y=\"57\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">i</text><text x=\"275\" y=\"57\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">total</text><text x=\"350\" y=\"57\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">output</text><text x=\"275\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">0</text><text x=\"210\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"275\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"210\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"275\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"210\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"275\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><text x=\"350\" y=\"177\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">6</text><text x=\"285\" y=\"214\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">range(1, 4) stops before 4</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Python details that trip people up when tracing",
+    "p": "Many marks are lost on small details of how Python behaves. Knowing these lets you predict output exactly.",
+    "bullets": [
+     "range(a, b) starts at a and stops **before** b; range(5) gives 0, 1, 2, 3, 4.",
+     "List and string **indexes start at 0**, so the first item of names is names[0].",
+     "/ always gives a real (float) result: 7 / 2 = 3.5. // is integer division: 7 // 2 = 3. % gives the remainder: 7 % 2 = 1.",
+     "** is exponent (power): 2 ** 3 = 8.",
+     "= assigns a value; == compares two values.",
+     "print() with commas separates items with a space by default.",
+     "Strings joined with + must all be strings: use str(number) first."
+    ],
+    "table": {
+     "head": [
+      "Expression",
+      "Result",
+      "Why"
+     ],
+     "rows": [
+      [
+       "7 / 2",
+       "3.5",
+       "Real division"
+      ],
+      [
+       "7 // 2",
+       "3",
+       "Integer division"
+      ],
+      [
+       "7 % 2",
+       "1",
+       "Remainder (modulus)"
+      ],
+      [
+       "2 ** 3",
+       "8",
+       "Exponent"
+      ],
+      [
+       "len('Hello')",
+       "5",
+       "Number of characters"
+      ],
+      [
+       "'Hello'[1]",
+       "e",
+       "Index starts at 0"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Refining a program",
+    "p": "**Refining** means improving a program that already exists. In Paper 2 you are often given code that works partly, contains errors or lacks a feature, and you must change it to meet the requirements.",
+    "bullets": [
+     "**Correct errors**: fix syntax errors (break the rules of the language), logic errors (wrong output) and runtime errors (crash while running).",
+     "**Add functionality**: e.g. add validation, extra menu options, writing results to a file.",
+     "**Improve efficiency**: remove repeated code with a loop or subprogram, stop a search early when the item is found.",
+     "**Improve readability**: meaningful names, comments, constants, white space, consistent indentation.",
+     "**Improve robustness**: handle unexpected input so the program does not crash.",
+     "Make one change at a time and **re-test** after each so you know what fixed (or broke) it."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Keep what works",
+      "p": "When refining, do not rewrite working code from scratch. Change only what the task asks for, and keep the program's existing variable names and structure."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The read-write-test-refine cycle",
+    "p": "Programming is **iterative**: you rarely get it right first time. Skilled programmers loop through reading, writing, testing and refining until the program meets every requirement.",
+    "bullets": [
+     "Read the requirements and any existing code.",
+     "Write a small section of code.",
+     "Test it with normal, boundary and erroneous data.",
+     "Refine: fix errors or improve, then test again.",
+     "Repeat until all requirements are met and all tests pass."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Programs are developed iteratively: read the requirements and code, write a small part, test it, and refine it, repeating the loop until the program is correct and meets every requirement.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"d1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"75\" y=\"57\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Read</text><rect x=\"270\" y=\"30\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"325\" y=\"57\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Write</text><rect x=\"270\" y=\"166\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"325\" y=\"193\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Test</text><rect x=\"20\" y=\"166\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"75\" y=\"193\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Refine</text><line x1=\"130\" y1=\"52\" x2=\"268\" y2=\"52\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d1)\"/><line x1=\"325\" y1=\"74\" x2=\"325\" y2=\"164\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d1)\"/><line x1=\"270\" y1=\"188\" x2=\"132\" y2=\"188\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d1)\"/><line x1=\"75\" y1=\"166\" x2=\"75\" y2=\"76\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d1)\"/><text x=\"200\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">Repeat until correct</text><text x=\"200\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b21a8\">and requirements met</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Testing your refinements",
+    "p": "A refinement only counts if it works. Use a range of **test data** and compare the actual result with the expected result.",
+    "bullets": [
+     "**Normal data**: typical values the program should accept, e.g. a mark of 55.",
+     "**Boundary data**: values at the edge of what is allowed, e.g. 0 and 100, and just outside, e.g. 101.",
+     "**Erroneous data**: values of the wrong type or meaning that should be rejected, e.g. 'ten'.",
+     "Write down the **expected outcome** before running each test.",
+     "If actual and expected differ, trace the code to find where it goes wrong."
+    ],
+    "table": {
+     "head": [
+      "Test data",
+      "Type",
+      "Expected result (valid range 0 to 100)"
+     ],
+     "rows": [
+      [
+       "55",
+       "Normal",
+       "Accepted"
+      ],
+      [
+       "100",
+       "Boundary",
+       "Accepted"
+      ],
+      [
+       "101",
+       "Boundary (invalid)",
+       "Rejected, ask again"
+      ],
+      [
+       "abc",
+       "Erroneous",
+       "Rejected, ask again"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Analysing purpose and suggesting improvements",
+    "p": "Some questions give you code and ask what it does, why a line is needed, or how it could be improved. Strong answers refer to specific lines and explain the effect.",
+    "bullets": [
+     "State the **purpose** in terms of the problem: 'It finds the highest score in the list'.",
+     "Explain why a line is needed: 'highest = scores[0] gives a starting value to compare with'.",
+     "Spot weaknesses: no validation, repeated code, magic numbers, unclear names, missing comments, unnecessary loops.",
+     "Suggest a precise fix: 'Replace the five repeated print lines with a for loop over the list'.",
+     "Consider what happens with unusual input: an empty list, a negative number, text instead of a number."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Quote the code",
+      "p": "Refer to variable names and line numbers from the question. 'Line 4 should use == not =' scores; 'there is an error' does not."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Example: refining a program",
+    "p": "Original code asks for five scores and prints the total, but has problems. Refined version shown as steps.",
+    "bullets": [
+     "Original: score1 = input('Score: '), repeated five times, then print(score1 + score2 + score3 + score4 + score5).",
+     "Problem 1 (logic error): input() returns strings, so + joins them as text: '5' + '7' gives '57'.",
+     "Fix 1: convert with int(input('Score: ')).",
+     "Problem 2 (inefficient, hard to maintain): five near-identical lines.",
+     "Fix 2: total = 0, then for count in range(5): total = total + int(input('Score: ')), then print(total).",
+     "Problem 3 (not robust): no range check. Fix 3: a while loop that repeats the input until the score is between 0 and 100.",
+     "Result: shorter, correct, easier to change (change 5 to a constant NUM_SCORES)."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Working in the onscreen exam",
+    "p": "Paper 2 is practical. Good habits in the editor turn knowledge into marks.",
+    "bullets": [
+     "Read the whole question and the existing code before changing anything.",
+     "Do not change code you are told not to change, such as provided subprogram headers or file names.",
+     "Save often, and save in the required file name and location.",
+     "Run the code after each small change; read error messages for the **line number** and type of error.",
+     "If you cannot finish a part, leave working code: a program that runs and does part of the task scores more than one that crashes.",
+     "Remove or comment out temporary debugging print() statements at the end."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Indentation",
+      "p": "Python uses indentation to show blocks. Mixing tabs and spaces or mis-indenting a line changes the logic or causes an IndentationError."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What makes a top-grade program",
+    "p": "Mark schemes reward code that works, but also code that is well structured and meets every requirement.",
+    "bullets": [
+     "**Functionality**: every requirement in the question is met and output is in the requested format.",
+     "**Correct logic**: works for normal, boundary and erroneous data.",
+     "**Efficiency**: uses loops, lists and subprograms instead of repeated code.",
+     "**Readability**: meaningful identifiers, comments, constants, white space.",
+     "**Robustness**: validation so bad input does not crash the program."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Editing a recipe",
+   "p": "Reading a program is like reading a recipe to understand what dish it makes. **Tracing** is following it step by step in your head, noting what is in each bowl after each step (your trace table). **Writing** is creating a new recipe from a description of the dish, and **refining** is improving an existing recipe: fixing a wrong quantity (logic error), adding a missing step, or replacing 'stir, stir, stir, stir' with 'stir 4 times' (a loop). Where it breaks down: a cook can guess what a vague recipe means, but Python follows every instruction exactly, so one wrong symbol or indent changes the result or stops the program."
+  },
+  "terms": [
+   {
+    "t": "High-level language",
+    "d": "A programming language that uses English-like keywords and is independent of processor architecture; it must be translated into machine code to run."
+   },
+   {
+    "t": "Python 3",
+    "d": "The high-level language used in Edexcel GCSE Computer Science Paper 2."
+   },
+   {
+    "t": "Programming Language Subset (PLS)",
+    "d": "The Edexcel document, available in the exam, listing the Python syntax, functions and libraries students are expected to use."
+   },
+   {
+    "t": "Interpreter",
+    "d": "A translator that converts and runs high-level code one line at a time, stopping when it finds an error."
+   },
+   {
+    "t": "Dry run",
+    "d": "Working through code by hand, line by line, to see what it does without running it on a computer."
+   },
+   {
+    "t": "Trace table",
+    "d": "A table used to record the values of variables and outputs at each step of a dry run."
+   },
+   {
+    "t": "Refine",
+    "d": "To improve an existing program by correcting errors, adding functionality or improving efficiency, readability or robustness."
+   },
+   {
+    "t": "Syntax error",
+    "d": "An error that breaks the grammar rules of the language so the code cannot be translated or run."
+   },
+   {
+    "t": "Logic error",
+    "d": "An error that lets the program run but produces an incorrect result."
+   },
+   {
+    "t": "Runtime error",
+    "d": "An error that occurs while the program is running and causes it to crash, e.g. dividing by zero."
+   },
+   {
+    "t": "Indentation",
+    "d": "Spaces at the start of a line; in Python they show which statements belong to a block."
+   },
+   {
+    "t": "Test data",
+    "d": "Values chosen to check a program works: normal, boundary and erroneous."
+   },
+   {
+    "t": "Boundary data",
+    "d": "Data at the very edge of the valid range, and just outside it."
+   },
+   {
+    "t": "Iteration",
+    "d": "Repeating a block of code, using a for (count-controlled) or while (condition-controlled) loop."
+   },
+   {
+    "t": "Robust",
+    "d": "Able to cope with unexpected or invalid input without crashing."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "range(1, 5) gives 1, 2, 3, 4, 5.",
+    "r": "range stops before the end value: range(1, 5) gives 1, 2, 3, 4."
+   },
+   {
+    "w": "The first item of a list is names[1].",
+    "r": "Indexes start at 0, so the first item is names[0]."
+   },
+   {
+    "w": "input() stores the number the user types.",
+    "r": "input() always returns a string; convert with int() or float() for arithmetic."
+   },
+   {
+    "w": "Using = in a condition: if score = 10:",
+    "r": "Use == to compare; = is assignment."
+   },
+   {
+    "w": "Describing purpose as 'it uses a for loop and an if'.",
+    "r": "Describe what the program achieves for the user, e.g. 'it counts how many scores are 40 or more'."
+   },
+   {
+    "w": "Refining by rewriting the whole program differently.",
+    "r": "Make targeted changes that meet the task while keeping the existing working structure and names."
+   },
+   {
+    "w": "Filling in every cell of a trace table on every row.",
+    "r": "Only record a value when it changes; this makes the trace clear and matches mark schemes."
+   },
+   {
+    "w": "7 / 2 gives 3 in Python.",
+    "r": "/ is real division (3.5); // gives integer division (3)."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of a trace table.",
+    "marks": 1,
+    "model": [
+     "To record the values of variables (and output) as an algorithm/program is executed / to find logic errors."
+    ],
+    "tip": "Mention variables changing."
+   },
+   {
+    "q": "Give one reason why Python programs are written in a high-level language rather than machine code.",
+    "marks": 1,
+    "model": [
+     "Easier for humans to read/write/debug / uses English-like keywords / portable between processors."
+    ],
+    "tip": "Any one valid reason."
+   },
+   {
+    "q": "Look at the code: for i in range(2, 10, 3): print(i). State the output.",
+    "marks": 2,
+    "model": [
+     "2",
+     "5",
+     "8"
+    ],
+    "tip": "Third argument is the step; stop before 10."
+   },
+   {
+    "q": "Explain why the code age = input('Enter age') followed by print(age + 1) produces an error.",
+    "marks": 2,
+    "model": [
+     "input() returns a string.",
+     "A string and an integer cannot be added / need int() to convert age."
+    ],
+    "tip": "Identify cause and fix."
+   },
+   {
+    "q": "Complete a trace table for: x = 1, then while x is less than 20: x = x * 3, then print(x).",
+    "marks": 3,
+    "model": [
+     "x values 1, 3, 9, 27 in order.",
+     "Loop stops when x is 27.",
+     "Output 27."
+    ],
+    "tip": "Check the condition before each pass of a while loop."
+   },
+   {
+    "q": "A program uses five separate input statements to read five temperatures. Describe how it could be refined.",
+    "marks": 2,
+    "model": [
+     "Use a loop (for loop with range(5)) to repeat a single input statement.",
+     "Store values in a list / add to a running total, so code is shorter/easier to maintain."
+    ],
+    "tip": "Say what to use and the benefit."
+   },
+   {
+    "q": "State the difference between a syntax error and a logic error.",
+    "marks": 2,
+    "model": [
+     "Syntax error breaks the rules of the language so the code will not run.",
+     "Logic error: code runs but gives an unexpected/incorrect result."
+    ],
+    "tip": "Describe both."
+   },
+   {
+    "q": "Describe the purpose of this code: biggest = nums[0], then for n in nums: if n is greater than biggest: biggest = n, then print(biggest).",
+    "marks": 2,
+    "model": [
+     "Finds the largest value in the list nums.",
+     "Outputs/displays the largest value."
+    ],
+    "tip": "Describe the outcome, not each keyword."
+   },
+   {
+    "q": "Write a Python program that asks the user for 10 numbers and outputs how many of them are even.",
+    "marks": 4,
+    "model": [
+     "Initialise a counter to 0.",
+     "Loop 10 times (for i in range(10)).",
+     "Take input and convert to int.",
+     "Use n % 2 == 0 to test for even and add 1 to counter; print counter after the loop."
+    ],
+    "tip": "Print after the loop, not inside it."
+   },
+   {
+    "q": "A student's program for a quiz works but contains repeated code, no validation and unclear variable names such as a, b and c. Explain how the program could be refined to improve it.",
+    "marks": 6,
+    "model": [
+     "Replace repeated code with loops/subprograms.",
+     "So the code is shorter / easier to maintain / reused.",
+     "Add validation e.g. range or presence check on answers.",
+     "So invalid input does not crash the program / is rejected.",
+     "Rename variables meaningfully e.g. score, question, answer.",
+     "Add comments/white space so other programmers understand it; retest after each change."
+    ],
+    "tip": "For each improvement give a specific change and its benefit."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Trace this code and state its output: word = 'LEVEL', result = '', for ch in word: result = ch + result, then print(result == word).",
+    "steps": [
+     "Start: word = 'LEVEL', result = '' (empty string).",
+     "ch = 'L': result = 'L' + '' = 'L'.",
+     "ch = 'E': result = 'E' + 'L' = 'EL'.",
+     "ch = 'V': result = 'VEL'. ch = 'E': result = 'EVEL'. ch = 'L': result = 'LEVEL'.",
+     "The loop has reversed the string. result == word compares 'LEVEL' with 'LEVEL', which is True."
+    ],
+    "ans": "Output: True. The program reverses the word and checks whether it is a palindrome."
+   },
+   {
+    "q": "Refine this program so it rejects marks outside 0 to 100: mark = int(input('Mark: ')), then print('Saved').",
+    "steps": [
+     "Identify the requirement: a range check that repeats until valid.",
+     "Keep the existing input line, then add a while loop that runs while mark is less than 0 or mark is more than 100.",
+     "Inside the loop: print('Mark must be 0 to 100') and ask again with mark = int(input('Mark: ')).",
+     "After the loop, print('Saved') as before.",
+     "Test: 50 (normal, accepted), 0 and 100 (boundary, accepted), 101 and -1 (rejected, asks again)."
+    ],
+    "ans": "Add a while loop after the input that repeats the prompt with an error message while the mark is below 0 or above 100, then test with normal, boundary and invalid marks."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.5.1",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:24.142Z"
+ },
+ "cs_edx.5.2": {
+  "summary": "An **algorithm** is a precise sequence of steps to solve a problem, and it is often designed first as a **flowchart** or in **pseudo-code** before any real code is written. In Paper 2 you must turn these designs into working **Python 3** programs that do exactly what the algorithm describes. The skill is translating each symbol or statement into the matching Python construct (input, output, process, selection, iteration, subprogram), getting the details like loop ranges and indentation right, and then testing that the program behaves the same way as the algorithm.",
+  "core": [
+   {
+    "h": "Algorithms, flowcharts and pseudo-code",
+    "p": "An **algorithm** describes HOW to solve a problem, independent of any programming language. Two common ways to write one are **flowcharts** (diagrams with standard symbols) and **pseudo-code** (structured English that looks like code but does not follow the strict rules of a real language). Converting means expressing the same logic as a program the computer can run.",
+    "bullets": [
+     "Flowcharts show the **flow of control** visually; they make loops and decisions easy to see.",
+     "Pseudo-code is closer to real code, so it is usually quicker to convert line by line.",
+     "Neither can be run directly by a computer; a program in a language like Python can.",
+     "Your program must follow the algorithm **exactly**: same inputs, same order, same decisions, same outputs.",
+     "Converting is a core Paper 2 skill and links to reading and writing programs and to sequence, selection and iteration."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Algorithm",
+      "p": "A precise sequence of steps that can be followed to solve a problem."
+     },
+     {
+      "k": "def",
+      "t": "Pseudo-code",
+      "p": "A structured, language-independent way of writing an algorithm using English-like statements; it is not a real programming language."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Flowchart symbols",
+    "p": "Each flowchart symbol has a specific meaning, and each one maps to a particular kind of Python statement. Learn the shapes so you can convert accurately.",
+    "bullets": [
+     "**Terminator** (rounded rectangle): Start or Stop; marks where the program begins and ends.",
+     "**Input/output** (parallelogram): becomes input() or print().",
+     "**Process** (rectangle): a calculation or assignment, e.g. total = total + price.",
+     "**Decision** (diamond): a yes/no question; becomes an if statement or a loop condition.",
+     "**Subprogram** (rectangle with double side lines): a call to a function or procedure.",
+     "**Flow lines** (arrows): show the order; an arrow going back to an earlier point shows a **loop**."
+    ],
+    "table": {
+     "head": [
+      "Symbol",
+      "Meaning",
+      "Python"
+     ],
+     "rows": [
+      [
+       "Terminator",
+       "Start / Stop",
+       "Start and end of program"
+      ],
+      [
+       "Parallelogram",
+       "Input or output",
+       "input() / print()"
+      ],
+      [
+       "Rectangle",
+       "Process",
+       "Assignment or calculation"
+      ],
+      [
+       "Diamond",
+       "Decision",
+       "if / elif / while condition"
+      ],
+      [
+       "Double-sided rectangle",
+       "Subprogram",
+       "Function or procedure call"
+      ],
+      [
+       "Arrow",
+       "Flow of control",
+       "Order of statements / loop back"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Standard flowchart symbols: terminator for start and stop, parallelogram for input and output, rectangle for a process, diamond for a decision, double-sided rectangle for a subprogram call, and arrows for the flow of control.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"e1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"100\" height=\"40\" rx=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"70\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Start</text><text x=\"70\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">Terminator</text><polygon points=\"160,70 175,30 255,30 240,70\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"207\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">INPUT age</text><text x=\"207\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e40af\">Input / output</text><rect x=\"285\" y=\"30\" width=\"100\" height=\"40\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"335\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">total = 0</text><text x=\"335\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#92400e\">Process</text><polygon points=\"70,125 120,155 70,185 20,155\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"70\" y=\"159\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">x = 5?</text><text x=\"70\" y=\"210\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">Decision</text><rect x=\"155\" y=\"135\" width=\"105\" height=\"40\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><line x1=\"165\" y1=\"135\" x2=\"165\" y2=\"175\" stroke=\"#6b21a8\" stroke-width=\"2\"/><line x1=\"250\" y1=\"135\" x2=\"250\" y2=\"175\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"207\" y=\"159\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">check()</text><text x=\"207\" y=\"210\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">Subprogram</text><line x1=\"290\" y1=\"155\" x2=\"378\" y2=\"155\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#e1)\"/><text x=\"335\" y=\"210\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Flow line</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "A step-by-step method for converting",
+    "p": "Follow the same method every time so nothing is missed.",
+    "bullets": [
+     "1. **Read the whole algorithm** first and work out its purpose.",
+     "2. List the **variables** and decide each one's **data type** (integer, real, string, Boolean, list).",
+     "3. Identify **inputs** and **outputs** and their exact wording or format.",
+     "4. Find the **structures**: sequence, decisions (selection) and loops (iteration). In a flowchart, a loop is an arrow back up to an earlier symbol.",
+     "5. Convert one symbol or line at a time, keeping the **same order**.",
+     "6. Use **indentation** to place statements inside the correct if, else, loop or function.",
+     "7. **Test** with the same values you would use to dry run the algorithm and check the outputs match."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Same logic, not same words",
+      "p": "Pseudo-code keywords do not exist in Python. Convert the meaning: OUTPUT becomes print(), and an ENDIF becomes the end of the indented block."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Converting sequence, input and output",
+    "p": "Most lines convert directly. The main care points are **data types** and the **exact output** required.",
+    "bullets": [
+     "INPUT name becomes name = input('Enter name: ').",
+     "A numeric input must be converted: age = int(input('Enter age: ')), or float() for decimals.",
+     "OUTPUT 'Total: ', total becomes print('Total:', total).",
+     "Assignment such as SET total TO 0 or total = 0 becomes total = 0.",
+     "Arithmetic: DIV becomes // (integer division) and MOD becomes % (remainder); ^ for power becomes **.",
+     "String joining (concatenation) uses +, and numbers must first be converted with str()."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Data types",
+      "p": "Forgetting int() is the most common conversion error: comparisons and arithmetic on text inputs go wrong."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Typical pseudo-code statements and their Python 3 equivalents. Note that a pseudo-code FOR loop from 1 to 10 includes 10, so Python needs range(1, 11), and the comparison = in a condition becomes == in Python.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"14\" width=\"190\" height=\"30\" fill=\"#e9d5ff\" stroke=\"#1b2540\"/><rect x=\"200\" y=\"14\" width=\"190\" height=\"30\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/><text x=\"105\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Pseudo-code</text><text x=\"295\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Python 3</text><rect x=\"10\" y=\"44\" width=\"190\" height=\"170\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"200\" y=\"44\" width=\"190\" height=\"170\" fill=\"#ffffff\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"78\" x2=\"390\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"112\" x2=\"390\" y2=\"112\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"146\" x2=\"390\" y2=\"146\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"180\" x2=\"390\" y2=\"180\" stroke=\"#1b2540\"/><text x=\"20\" y=\"66\" font-size=\"12\" fill=\"#6b21a8\">INPUT name</text><text x=\"210\" y=\"66\" font-size=\"12\" fill=\"#166534\">name = input()</text><text x=\"20\" y=\"100\" font-size=\"12\" fill=\"#6b21a8\">OUTPUT total</text><text x=\"210\" y=\"100\" font-size=\"12\" fill=\"#166534\">print(total)</text><text x=\"20\" y=\"134\" font-size=\"12\" fill=\"#6b21a8\">IF x = 1 THEN</text><text x=\"210\" y=\"134\" font-size=\"12\" fill=\"#166534\">if x == 1:</text><text x=\"20\" y=\"168\" font-size=\"12\" fill=\"#6b21a8\">WHILE done = False</text><text x=\"210\" y=\"168\" font-size=\"12\" fill=\"#166534\">while done == False:</text><text x=\"20\" y=\"202\" font-size=\"12\" fill=\"#6b21a8\">FOR i = 1 TO 10</text><text x=\"210\" y=\"202\" font-size=\"12\" fill=\"#166534\">for i in range(1, 11):</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Converting selection (decisions)",
+    "p": "A **decision** diamond or an IF statement becomes a Python **if** statement. The Yes and No branches become the if block and the else block.",
+    "bullets": [
+     "IF ... THEN ... ELSE ... END IF becomes if condition: (indented block) else: (indented block).",
+     "Several linked decisions (a chain of diamonds, or ELSE IF) become **elif** so only one branch runs.",
+     "A decision inside another branch is a **nested if**: indent it one more level.",
+     "Comparison operators: = in a condition becomes ==; not equal becomes !=.",
+     "Combined conditions use **and**, **or**, **not**.",
+     "Check which branch the flowchart labels Yes and which No; swapping them is a logic error."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Boundaries",
+      "p": "Copy comparison operators exactly. 'greater than 50' and 'greater than or equal to 50' give different results for 50."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Converting iteration (loops)",
+    "p": "An arrow that goes **back up** a flowchart, or a FOR, WHILE or REPEAT statement in pseudo-code, is a loop. Choose the Python loop that matches.",
+    "bullets": [
+     "**Count-controlled** (FOR i = 1 TO 10): use for i in range(1, 11). range stops BEFORE its end value, so add 1 when the pseudo-code end value is included.",
+     "A FOR loop with a step (FOR i = 0 TO 20 STEP 5): use range(0, 21, 5).",
+     "Looping through every item of a list: for item in my_list:",
+     "**Condition-controlled, test at start** (WHILE): use while condition: with the same condition.",
+     "**Condition-controlled, test at end** (REPEAT ... UNTIL condition): Python has no repeat-until. Use a while loop with the **opposite** condition and make sure it runs at least once (e.g. set a starting value or Boolean flag first).",
+     "In a flowchart, if the loop decision is before the repeated steps it is like a while loop; if after, it is like repeat-until."
+    ],
+    "table": {
+     "head": [
+      "Algorithm",
+      "Python"
+     ],
+     "rows": [
+      [
+       "FOR i = 1 TO 5",
+       "for i in range(1, 6):"
+      ],
+      [
+       "FOR i = 10 TO 1 STEP -1",
+       "for i in range(10, 0, -1):"
+      ],
+      [
+       "WHILE count is less than 5",
+       "while count < 5:"
+      ],
+      [
+       "REPEAT ... UNTIL valid = True",
+       "valid = False, then while valid == False:"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Off-by-one errors",
+      "p": "range(1, 10) gives 1 to 9 only. Always check the first and last values your loop produces."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A flowchart that totals five numbers. The No arrow from the decision leads to input and processing, then loops back; when count reaches 5 the Yes branch outputs the total. In Python: while count != 5: n = int(input()), total = total + n, count = count + 1, then print(total).",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"f1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"60\" y=\"6\" width=\"80\" height=\"26\" rx=\"13\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"100\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Start</text><line x1=\"100\" y1=\"32\" x2=\"100\" y2=\"44\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><rect x=\"30\" y=\"46\" width=\"140\" height=\"26\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"100\" y=\"63\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">total = 0, count = 0</text><line x1=\"100\" y1=\"72\" x2=\"100\" y2=\"86\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><polygon points=\"100,88 160,112 100,136 40,112\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"100\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">count = 5?</text><line x1=\"100\" y1=\"136\" x2=\"100\" y2=\"150\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><text x=\"112\" y=\"148\" font-size=\"11\" fill=\"#991b1b\">No</text><polygon points=\"50,176 62,152 150,152 138,176\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"100\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">INPUT n</text><line x1=\"100\" y1=\"176\" x2=\"100\" y2=\"186\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><rect x=\"30\" y=\"188\" width=\"140\" height=\"44\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"100\" y=\"205\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">total = total + n</text><text x=\"100\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">count = count + 1</text><polyline points=\"30,210 14,210 14,112 38,112\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><line x1=\"160\" y1=\"112\" x2=\"236\" y2=\"112\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><text x=\"185\" y=\"104\" font-size=\"11\" fill=\"#166534\">Yes</text><polygon points=\"238,126 250,98 360,98 348,126\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"299\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT total</text><line x1=\"299\" y1=\"126\" x2=\"299\" y2=\"156\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#f1)\"/><rect x=\"259\" y=\"158\" width=\"80\" height=\"26\" rx=\"13\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"299\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Stop</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Converting subprograms",
+    "p": "Algorithms often use subprograms (procedures and functions). Convert each one into a Python **def** with the same name, parameters and return value.",
+    "bullets": [
+     "PROCEDURE greet(name) ... END PROCEDURE becomes def greet(name): with an indented body.",
+     "FUNCTION area(w, h) ... RETURN w * h becomes def area(w, h): return w * h.",
+     "A flowchart subprogram symbol becomes a **call**, e.g. greet(user) or a = area(3, 4).",
+     "Define subprograms **before** the main program calls them.",
+     "Keep parameters in the same **order** as in the algorithm.",
+     "A function's returned value must be stored or used, e.g. print(area(3, 4))."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Converting data structures",
+    "p": "Pseudo-code and flowcharts may use arrays. In Python these are **lists**.",
+    "bullets": [
+     "An array of names becomes a list: names = ['Ali', 'Bea', 'Cal'].",
+     "A 2D array (table) becomes a list of lists: grid[row][col].",
+     "Python list indexes start at **0**. If an algorithm counts positions from 1, adjust the index or the loop range carefully.",
+     "Array length in Python is len(names).",
+     "Looping over every element: for i in range(len(names)): or for name in names:"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Index check",
+      "p": "Read the question: if the algorithm says the first element is at index 0, keep it; if it numbers from 1, subtract 1 when indexing a Python list."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Single entry and exit, and keeping the structure",
+    "p": "A well-structured program converted from an algorithm should keep the algorithm's clear structure: each loop and subprogram has one way in and one way out.",
+    "bullets": [
+     "Convert REPEAT-UNTIL loops with a **Boolean flag** (e.g. found = False) rather than jumping out of the middle, so each loop has a single exit point.",
+     "Do not add extra features the algorithm does not ask for; they can change the output.",
+     "Do not skip steps that seem pointless; they may matter for some inputs.",
+     "Keep the variable names from the algorithm so the examiner can match your code to it."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Testing the converted program",
+    "p": "Your program is correct only if it behaves like the algorithm for **every** input. Compare them using the same test data.",
+    "bullets": [
+     "Dry run the algorithm with a test value and record results in a **trace table**.",
+     "Run the program with the same value and compare outputs.",
+     "Test **normal**, **boundary** and **erroneous** values, especially values at the edges of decisions and loop limits.",
+     "If results differ, compare the program line by line with the algorithm: look for wrong operators, wrong loop ranges and wrong indentation.",
+     "Check output wording and format match what the algorithm or question requires."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Edge values",
+      "p": "If a decision is 'mark is at least 40', test 39, 40 and 41."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Common conversion errors",
+    "p": "Most lost marks come from small translation slips rather than not understanding the algorithm.",
+    "bullets": [
+     "Missing int() or float() on numeric input.",
+     "Using = instead of == in a condition.",
+     "Wrong range: range(1, 10) when 1 to 10 inclusive was needed.",
+     "Wrong indentation: a statement meant to run after the loop placed inside it (or the reverse).",
+     "Output placed inside a loop so it prints many times instead of once.",
+     "Using if instead of elif, so more than one branch runs.",
+     "Missing colon at the end of if, elif, else, for, while and def lines (syntax error)."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Example: converting pseudo-code",
+    "p": "Pseudo-code: SET total TO 0. FOR i = 1 TO 3: INPUT price. IF price is greater than 10 THEN SET price TO price * 0.9. END IF. SET total TO total + price. END FOR. OUTPUT total.",
+    "bullets": [
+     "total = 0",
+     "for i in range(1, 4):   (1 to 3 inclusive)",
+     "    price = float(input('Price: '))   (prices can be decimals)",
+     "    if price > 10:",
+     "        price = price * 0.9",
+     "    total = total + price   (indented inside the loop but not inside the if)",
+     "print(total)   (not indented: runs once after the loop)",
+     "Test: prices 5, 20, 10 give 5 + 18 + 10 = 33.0; 10 is not discounted because the condition is 'greater than'."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Translating a recipe from a picture guide",
+   "p": "A flowchart is like a picture-based instruction guide and pseudo-code is like a recipe written in plain English. Converting to Python is like translating that recipe into a strict language a robot chef understands: every step must be kept in the same order, every 'if it is too thick, add water' must become a precise rule, and every 'stir until smooth' must become a loop with an exact stopping condition. Where it breaks down: a human cook can fill in gaps and guess what was meant, but Python cannot, so missing details such as converting input to a number or the exact loop range must be written explicitly."
+  },
+  "terms": [
+   {
+    "t": "Algorithm",
+    "d": "A precise sequence of steps that can be followed to solve a problem."
+   },
+   {
+    "t": "Flowchart",
+    "d": "A diagram that represents an algorithm using standard symbols connected by flow lines."
+   },
+   {
+    "t": "Pseudo-code",
+    "d": "A structured, language-independent way of writing an algorithm using English-like statements."
+   },
+   {
+    "t": "Terminator",
+    "d": "Flowchart symbol showing the start or end of an algorithm."
+   },
+   {
+    "t": "Decision symbol",
+    "d": "Diamond-shaped flowchart symbol for a yes/no question; converts to an if statement or loop condition."
+   },
+   {
+    "t": "Process symbol",
+    "d": "Rectangular flowchart symbol for a calculation or assignment."
+   },
+   {
+    "t": "Input/output symbol",
+    "d": "Parallelogram flowchart symbol for data entering or leaving the program."
+   },
+   {
+    "t": "Sequence",
+    "d": "Statements carried out one after another in order."
+   },
+   {
+    "t": "Selection",
+    "d": "Choosing which statements to run based on a condition (if, elif, else)."
+   },
+   {
+    "t": "Iteration",
+    "d": "Repeating statements, either a set number of times (for) or until a condition changes (while)."
+   },
+   {
+    "t": "Count-controlled loop",
+    "d": "A loop that repeats a fixed number of times; a for loop in Python."
+   },
+   {
+    "t": "Condition-controlled loop",
+    "d": "A loop that repeats while (or until) a condition is met; a while loop in Python."
+   },
+   {
+    "t": "Off-by-one error",
+    "d": "A logic error where a loop runs one time too many or too few, often from a wrong range end value."
+   },
+   {
+    "t": "Subprogram",
+    "d": "A named block of code (function or procedure) that performs a specific task and can be called."
+   },
+   {
+    "t": "Trace table",
+    "d": "A table recording variable values as an algorithm or program runs, used to compare behaviour."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "FOR i = 1 TO 10 converted to for i in range(1, 10):",
+    "r": "range stops before the end value, so 1 to 10 inclusive needs range(1, 11)."
+   },
+   {
+    "w": "if x = 5:",
+    "r": "Comparison in Python uses ==; = is assignment and causes a syntax error in a condition."
+   },
+   {
+    "w": "OUTPUT inside the loop when the flowchart shows it after the loop.",
+    "r": "Indent so the print runs at the correct point; output after the loop must not be indented in the loop body."
+   },
+   {
+    "w": "Converting REPEAT ... UNTIL x as while x:",
+    "r": "Repeat-until stops when the condition is true, so the while loop needs the opposite condition, and must run at least once."
+   },
+   {
+    "w": "Using separate if statements for linked decisions.",
+    "r": "Use if, elif, else so only one branch runs, matching the flowchart."
+   },
+   {
+    "w": "age = input() then comparing age with 18.",
+    "r": "Convert with int(input()) so the comparison is numeric."
+   },
+   {
+    "w": "Treating a diamond as a process.",
+    "r": "A diamond is a decision with Yes/No exits; it becomes a condition in an if or loop."
+   },
+   {
+    "w": "Adding extra features or messages not in the algorithm.",
+    "r": "The program must do exactly what the algorithm specifies, in the same order."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the name of the flowchart symbol used to show a decision.",
+    "marks": 1,
+    "model": [
+     "Diamond / decision symbol."
+    ],
+    "tip": "Name the shape."
+   },
+   {
+    "q": "State what a parallelogram represents in a flowchart.",
+    "marks": 1,
+    "model": [
+     "Input or output."
+    ],
+    "tip": "Both input and output use this symbol."
+   },
+   {
+    "q": "Give the Python code for the pseudo-code FOR count = 1 TO 20.",
+    "marks": 1,
+    "model": [
+     "for count in range(1, 21):"
+    ],
+    "tip": "Remember the colon and end value plus one."
+   },
+   {
+    "q": "Explain why pseudo-code cannot be run directly by a computer.",
+    "marks": 2,
+    "model": [
+     "It does not follow the strict syntax of any programming language.",
+     "So it cannot be translated (by a compiler/interpreter) into machine code."
+    ],
+    "tip": "Point plus consequence."
+   },
+   {
+    "q": "Convert to Python: INPUT score. IF score is at least 50 THEN OUTPUT 'Pass' ELSE OUTPUT 'Fail'.",
+    "marks": 3,
+    "model": [
+     "score = int(input()).",
+     "if score >= 50: print('Pass').",
+     "else: print('Fail')."
+    ],
+    "tip": "Include int() and correct indentation."
+   },
+   {
+    "q": "A flowchart has an arrow from the bottom back to a decision near the top. Explain what this shows and how it is written in Python.",
+    "marks": 2,
+    "model": [
+     "It shows iteration / a loop.",
+     "Written as a while loop using the decision's condition (or for loop if fixed count)."
+    ],
+    "tip": "Name the construct and the Python keyword."
+   },
+   {
+    "q": "Describe how a REPEAT ... UNTIL loop can be implemented in Python.",
+    "marks": 2,
+    "model": [
+     "Use a while loop with the opposite / negated condition.",
+     "Ensure it runs at least once, e.g. by setting a flag/initial value before the loop."
+    ],
+    "tip": "Python has no repeat-until."
+   },
+   {
+    "q": "A student converts FOR i = 1 TO 5: OUTPUT i into: for i in range(5): print(i). Identify the error and correct it.",
+    "marks": 2,
+    "model": [
+     "range(5) outputs 0 to 4 instead of 1 to 5.",
+     "Correct to for i in range(1, 6): print(i)."
+    ],
+    "tip": "Say what goes wrong and give corrected code."
+   },
+   {
+    "q": "Convert this pseudo-code into Python: SET total TO 0. FOR n = 1 TO 10. IF n MOD 2 = 0 THEN total = total + n. END FOR. OUTPUT total.",
+    "marks": 4,
+    "model": [
+     "total = 0.",
+     "for n in range(1, 11):",
+     "if n % 2 == 0: total = total + n (indented in loop).",
+     "print(total) after the loop (outputs 30)."
+    ],
+    "tip": "MOD becomes %; print once after the loop."
+   },
+   {
+    "q": "A flowchart asks for a password, compares it with a stored password and allows 3 attempts, outputting 'Access granted' or 'Locked'. Write a Python program that implements the flowchart.",
+    "marks": 6,
+    "model": [
+     "Stored password assigned to a variable/constant.",
+     "Attempts counter initialised to 0 and Boolean flag e.g. granted = False.",
+     "while loop runs while attempts is below 3 and not granted.",
+     "Input password and compare with == to stored password; set granted = True if match.",
+     "Increase attempts by 1 each time round.",
+     "After loop: if granted print('Access granted') else print('Locked')."
+    ],
+    "tip": "Match every symbol, keep a single exit from the loop, and put final output after the loop."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Convert this pseudo-code to Python and give the output for inputs 4 then 7: INPUT a. INPUT b. IF a is greater than b THEN OUTPUT a ELSE OUTPUT b. END IF.",
+    "steps": [
+     "Identify variables: a and b are integers, so use int(input()).",
+     "a = int(input('First number: '))",
+     "b = int(input('Second number: '))",
+     "if a > b: print(a)",
+     "else: print(b)  (else lines up with if; print is indented)",
+     "Trace: a = 4, b = 7. Is 4 greater than 7? No, so the else branch runs."
+    ],
+    "ans": "Output: 7. The program outputs the larger of the two numbers."
+   },
+   {
+    "q": "Convert to Python a flowchart that keeps asking for a number until the user enters a value between 1 and 10 inclusive, then outputs 'Thank you'.",
+    "steps": [
+     "The flowchart has: INPUT num, decision 'num between 1 and 10?', No arrow back to INPUT, Yes arrow to OUTPUT.",
+     "The input happens before the check and must happen at least once, so get one input first.",
+     "num = int(input('Enter 1 to 10: '))",
+     "while num < 1 or num > 10:  (the opposite of the 'valid' condition)",
+     "num = int(input('Enter 1 to 10: '))",
+     "print('Thank you')  (after the loop, not indented)",
+     "Test: 0 (rejected), 11 (rejected), 1 and 10 (accepted, boundaries), 5 (accepted)."
+    ],
+    "ans": "An input before the loop, a while loop that repeats the input while num is below 1 or above 10, then print('Thank you') after the loop."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.5.2",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:24.154Z"
+ }
+}

@@ -1053,5 +1053,3091 @@
   "src": "pre",
   "by": "claude/claude-opus-5-5",
   "ts": "2026-12-10T01:28:01.901Z"
+ },
+ "cs_edx.2.2": {
+  "summary": "An **embedded system** is a small computer built inside a larger device to carry out one **dedicated function**, such as controlling a washing machine, a car's brakes or a central heating boiler. It follows the same input-process-output model as any computer: **sensors** feed data to a **microcontroller** running fixed **firmware**, which drives **actuators** such as motors, heaters and valves. Because each one does a single job, embedded systems can be cheap, small, low-power, reliable and able to respond in real time, but they are hard or impossible to reprogram for anything else.",
+  "core": [
+   {
+    "h": "What an embedded system is",
+    "p": "An embedded system is a computer system that is **built into a larger device** and is designed to perform **one specific, dedicated task**. The user usually does not think of it as a computer at all: they think of it as a washing machine, a microwave or a car.",
+    "bullets": [
+     "It is **part of** a bigger mechanical or electrical system, not a stand-alone computer.",
+     "It has a **dedicated function**: it runs one program that controls one device.",
+     "It still contains the parts of a computer: a **processor**, **memory** and **input/output**.",
+     "The program is normally fixed when the device is made and stored as **firmware**.",
+     "There are far more embedded systems in the world than general-purpose computers: a modern car can contain dozens."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Embedded system",
+      "p": "A computer system with a dedicated function that is built into (embedded in) a larger mechanical or electrical system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "General-purpose computers compared",
+    "p": "A laptop or desktop PC is a **general-purpose computer**: it can run many different programs that the user chooses and installs. An embedded system is the opposite: it is **single-purpose**. Exam questions often ask you to explain the difference, so learn it as a comparison.",
+    "bullets": [
+     "General-purpose: runs **many applications**, user can install new software, has a full operating system and large storage.",
+     "Embedded: runs **one program**, the user cannot normally install new software, minimal or no operating system.",
+     "General-purpose computers have keyboards, screens and mice; embedded systems often have only buttons, a small display or no user interface at all.",
+     "Embedded systems are designed for a known task, so the hardware can be **exactly matched** to that task."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Embedded system",
+      "General-purpose computer"
+     ],
+     "rows": [
+      [
+       "Purpose",
+       "One dedicated task",
+       "Many different tasks"
+      ],
+      [
+       "Software",
+       "Fixed firmware in ROM/flash",
+       "User installs and changes apps"
+      ],
+      [
+       "Size and cost",
+       "Small and cheap",
+       "Larger and more expensive"
+      ],
+      [
+       "Power use",
+       "Very low",
+       "Higher"
+      ],
+      [
+       "User interface",
+       "Buttons, small display or none",
+       "Keyboard, mouse, large screen"
+      ],
+      [
+       "Upgrading",
+       "Difficult or impossible",
+       "Easy to upgrade software and hardware"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "A smartphone is NOT a good example of an embedded system: it is a general-purpose computer because the user can install many apps. Use examples like a washing machine or a car's anti-lock braking system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How an embedded system works: input, process, output",
+    "p": "Every embedded system follows the **input-process-output** model. Data comes in from **sensors** (and sometimes buttons), the processor runs the **control program** to decide what to do, and signals go out to **actuators** that make something physically happen.",
+    "bullets": [
+     "**Input**: sensors measure the real world, for example temperature, pressure, light, motion or water level. Buttons and keypads are also inputs.",
+     "**Process**: the microcontroller compares the input data with stored values (such as a target temperature) and makes decisions using the program.",
+     "**Output**: actuators carry out the decision, for example turning on a motor, heater, pump, valve, LED or buzzer.",
+     "Analogue sensor signals are converted to **digital** data so the processor can work with them.",
+     "The system repeats this cycle continuously, many times per second."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must know",
+      "p": "Sensors are inputs, the microcontroller processes, actuators are outputs. Name all three when you explain how an embedded system works."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "An embedded system takes readings from sensors, the microcontroller runs its firmware to decide what to do, and actuators make the physical change. The feedback loop means the effect of the output is measured again by the sensors.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='28' font-size='13' fill='#1b2540' text-anchor='middle'>Embedded system: input-process-output</text><rect x='8' y='70' width='118' height='90' rx='8' fill='#dbeafe' stroke='#1e40af'/><text x='67' y='105' font-size='12' fill='#1b2540' text-anchor='middle'>Sensors</text><text x='67' y='122' font-size='11' fill='#1b2540' text-anchor='middle'>INPUT</text><text x='67' y='139' font-size='11' fill='#1b2540' text-anchor='middle'>e.g. temperature</text><rect x='141' y='70' width='118' height='90' rx='8' fill='#fde68a' stroke='#92400e'/><text x='200' y='98' font-size='12' fill='#1b2540' text-anchor='middle'>Microcontroller</text><text x='200' y='115' font-size='11' fill='#1b2540' text-anchor='middle'>PROCESS</text><text x='200' y='132' font-size='11' fill='#1b2540' text-anchor='middle'>CPU, RAM, ROM</text><text x='200' y='149' font-size='11' fill='#1b2540' text-anchor='middle'>runs firmware</text><rect x='274' y='70' width='118' height='90' rx='8' fill='#bbf7d0' stroke='#166534'/><text x='333' y='105' font-size='12' fill='#1b2540' text-anchor='middle'>Actuators</text><text x='333' y='122' font-size='11' fill='#1b2540' text-anchor='middle'>OUTPUT</text><text x='333' y='139' font-size='11' fill='#1b2540' text-anchor='middle'>e.g. motor, heater</text><line x1='126' y1='115' x2='136' y2='115' stroke='#1b2540' stroke-width='2'/><polygon points='136,110 141,115 136,120' fill='#1b2540'/><line x1='259' y1='115' x2='269' y2='115' stroke='#1b2540' stroke-width='2'/><polygon points='269,110 274,115 269,120' fill='#1b2540'/><polyline points='333,160 333,190 67,190 67,165' fill='none' stroke='#b91c1c' stroke-width='2'/><polygon points='62,166 67,160 72,166' fill='#b91c1c'/><text x='200' y='212' font-size='12' fill='#b91c1c' text-anchor='middle'>Feedback loop</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Inside the embedded computer: the microcontroller",
+    "p": "Most embedded systems use a **microcontroller**: a single chip that contains a processor, memory and input/output connections together. Putting everything on one chip makes the system **small, cheap and low-power**.",
+    "bullets": [
+     "**Processor (CPU)**: often slow and simple compared with a PC, because the task is small.",
+     "**ROM or flash memory**: stores the **firmware** (the control program) permanently, so it is still there when the power is switched off.",
+     "**RAM**: a small amount, used to hold sensor readings and variables while the program runs.",
+     "**Input/output ports**: connect directly to sensors and actuators.",
+     "Some more complex embedded systems use a separate microprocessor with extra chips, but the principle is the same."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Microcontroller",
+      "p": "A single integrated circuit that contains a processor, memory (RAM and ROM/flash) and input/output ports, designed to control a device."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Firmware",
+    "p": "The program in an embedded system is called **firmware**. It is software that is stored permanently in **non-volatile** memory (ROM or flash) and controls the hardware directly. It starts running as soon as the device is switched on.",
+    "bullets": [
+     "Firmware is written once by the manufacturer and is rarely changed.",
+     "It is stored in **non-volatile** memory so it is not lost when power is removed.",
+     "Some devices allow **firmware updates** (for example by downloading to flash memory), but the user cannot install other programs.",
+     "Because the program is fixed, it can be thoroughly **tested** before the device is sold, which improves reliability."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Firmware",
+      "p": "Software that is permanently stored in non-volatile memory (ROM or flash) on a device and controls its hardware."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "If asked where the program of an embedded system is stored, say ROM or flash memory, and explain that it is non-volatile so the program is kept when the device is turned off."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Example: washing machine",
+    "p": "A washing machine is the classic exam example. The user chooses a programme with a dial or buttons; the embedded system then controls every stage of the wash automatically.",
+    "bullets": [
+     "**Inputs**: programme dial and buttons, water level sensor, temperature sensor, door lock sensor, drum speed sensor.",
+     "**Processing**: the firmware follows the chosen programme, for example fill to a level, heat to 40 C, rotate for a set time, drain, spin.",
+     "**Outputs**: water inlet valve, heating element, drum motor, drain pump, door lock, display and buzzer.",
+     "Safety: the program will not start until the door sensor shows the door is locked, and will not unlock it while there is water in the drum."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "A washing machine's embedded system. Sensors on the left feed the microcontroller, which switches the actuators on the right on and off as the chosen wash programme runs.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='22' font-size='13' fill='#1b2540' text-anchor='middle'>Washing machine control</text><rect x='10' y='40' width='120' height='26' rx='5' fill='#dbeafe' stroke='#1e40af'/><text x='70' y='57' font-size='11' fill='#1b2540' text-anchor='middle'>Programme dial</text><rect x='10' y='80' width='120' height='26' rx='5' fill='#dbeafe' stroke='#1e40af'/><text x='70' y='97' font-size='11' fill='#1b2540' text-anchor='middle'>Water level sensor</text><rect x='10' y='120' width='120' height='26' rx='5' fill='#dbeafe' stroke='#1e40af'/><text x='70' y='137' font-size='11' fill='#1b2540' text-anchor='middle'>Temperature sensor</text><rect x='10' y='160' width='120' height='26' rx='5' fill='#dbeafe' stroke='#1e40af'/><text x='70' y='177' font-size='11' fill='#1b2540' text-anchor='middle'>Door sensor</text><rect x='155' y='80' width='90' height='66' rx='8' fill='#fde68a' stroke='#92400e'/><text x='200' y='108' font-size='12' fill='#1b2540' text-anchor='middle'>Micro-</text><text x='200' y='124' font-size='12' fill='#1b2540' text-anchor='middle'>controller</text><rect x='270' y='40' width='120' height='26' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='330' y='57' font-size='11' fill='#1b2540' text-anchor='middle'>Water valve</text><rect x='270' y='80' width='120' height='26' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='330' y='97' font-size='11' fill='#1b2540' text-anchor='middle'>Heating element</text><rect x='270' y='120' width='120' height='26' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='330' y='137' font-size='11' fill='#1b2540' text-anchor='middle'>Drum motor</text><rect x='270' y='160' width='120' height='26' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='330' y='177' font-size='11' fill='#1b2540' text-anchor='middle'>Drain pump</text><line x1='130' y1='53' x2='155' y2='90' stroke='#1e40af'/><line x1='130' y1='93' x2='155' y2='103' stroke='#1e40af'/><line x1='130' y1='133' x2='155' y2='123' stroke='#1e40af'/><line x1='130' y1='173' x2='155' y2='136' stroke='#1e40af'/><line x1='245' y1='90' x2='270' y2='53' stroke='#166534'/><line x1='245' y1='103' x2='270' y2='93' stroke='#166534'/><line x1='245' y1='123' x2='270' y2='133' stroke='#166534'/><line x1='245' y1='136' x2='270' y2='173' stroke='#166534'/><text x='70' y='212' font-size='12' fill='#1e40af' text-anchor='middle'>INPUTS</text><text x='330' y='212' font-size='12' fill='#166534' text-anchor='middle'>OUTPUTS</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Example: central heating thermostat",
+    "p": "A central heating controller is a good example of **control with feedback**. The user sets a target temperature; the system keeps measuring the room and switches the boiler on or off to keep the temperature close to the target.",
+    "bullets": [
+     "**Input**: temperature sensor in the room, plus the user's target temperature and timer settings.",
+     "**Process**: if the measured temperature is below the target, turn the boiler on; if it is at or above the target, turn it off.",
+     "**Output**: a signal to the boiler (or a valve) to switch heating on or off.",
+     "The heat produced changes the temperature, which the sensor measures again: this is **feedback**.",
+     "Smart thermostats add Wi-Fi so they can be controlled from a phone, but their core job is still dedicated."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The thermostat's firmware repeats this loop for as long as the heating is switched on. The output (boiler on or off) changes the room temperature, which is read again at the start of the next loop.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='130' y='12' width='140' height='30' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='200' y='32' font-size='12' fill='#1b2540' text-anchor='middle'>Read room temp</text><polygon points='200,62 280,95 200,128 120,95' fill='#fde68a' stroke='#92400e'/><text x='200' y='92' font-size='11' fill='#1b2540' text-anchor='middle'>Temp below</text><text x='200' y='106' font-size='11' fill='#1b2540' text-anchor='middle'>target?</text><rect x='12' y='150' width='110' height='30' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='67' y='170' font-size='12' fill='#1b2540' text-anchor='middle'>Boiler ON</text><rect x='278' y='150' width='110' height='30' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='333' y='170' font-size='12' fill='#1b2540' text-anchor='middle'>Boiler OFF</text><line x1='200' y1='42' x2='200' y2='58' stroke='#1b2540' stroke-width='2'/><polygon points='195,56 200,62 205,56' fill='#1b2540'/><polyline points='120,95 67,95 67,146' fill='none' stroke='#1b2540' stroke-width='2'/><polygon points='62,144 67,150 72,144' fill='#1b2540'/><text x='90' y='86' font-size='11' fill='#166534' text-anchor='middle'>Yes</text><polyline points='280,95 333,95 333,146' fill='none' stroke='#1b2540' stroke-width='2'/><polygon points='328,144 333,150 338,144' fill='#1b2540'/><text x='310' y='86' font-size='11' fill='#991b1b' text-anchor='middle'>No</text><polyline points='67,180 67,215 390,215' fill='none' stroke='#6b21a8' stroke-width='2'/><polyline points='333,180 333,215' fill='none' stroke='#6b21a8' stroke-width='2'/><polyline points='390,215 395,215 395,27 274,27' fill='none' stroke='#6b21a8' stroke-width='2'/><polygon points='276,22 270,27 276,32' fill='#6b21a8'/><text x='200' y='232' font-size='11' fill='#6b21a8' text-anchor='middle'>Repeat forever</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Other common uses of embedded systems",
+    "p": "Embedded systems are everywhere in daily life. You should be able to name several and say what inputs and outputs each uses.",
+    "bullets": [
+     "**Domestic appliances**: washing machines, dishwashers, microwaves, fridges, ovens, burglar alarms.",
+     "**Cars**: engine management, anti-lock braking (ABS), airbag control, parking sensors, cruise control.",
+     "**Medical devices**: pacemakers, insulin pumps, heart monitors, which must be extremely reliable.",
+     "**Transport and infrastructure**: traffic lights, lifts, barrier controls, ticket machines.",
+     "**Consumer electronics**: digital cameras, smart TVs, games controllers, MP3 players, fitness trackers.",
+     "**Industry**: robots on production lines, factory process control, CNC machines."
+    ],
+    "table": {
+     "head": [
+      "Device",
+      "Example input",
+      "Example output"
+     ],
+     "rows": [
+      [
+       "Microwave",
+       "Keypad, door sensor",
+       "Magnetron, turntable motor, display"
+      ],
+      [
+       "Car ABS",
+       "Wheel speed sensors",
+       "Brake pressure valves"
+      ],
+      [
+       "Traffic lights",
+       "Pressure pad, timer, button",
+       "Red, amber and green lamps"
+      ],
+      [
+       "Burglar alarm",
+       "Motion (PIR) sensor, door contact",
+       "Siren, light"
+      ],
+      [
+       "Pacemaker",
+       "Heart rhythm sensor",
+       "Electrical pulse to the heart"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages of embedded systems",
+    "p": "Because an embedded system only has to do **one job**, designers can make it exactly as powerful as it needs to be and no more. This gives several benefits that exam questions often ask you to explain.",
+    "bullets": [
+     "**Low cost**: simple processor, small memory and no unnecessary parts, so they can be mass-produced cheaply.",
+     "**Small size**: a single microcontroller chip fits inside small devices.",
+     "**Low power consumption**: important for battery-powered devices like pacemakers and fitness trackers.",
+     "**Reliable**: one fixed program can be tested thoroughly, and there is no user-installed software to cause crashes.",
+     "**Real-time response**: the system can react to inputs almost immediately, which is vital for car brakes or airbags.",
+     "**Automatic control**: the device can run without a person watching it."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "For an explain question, always give the reason as well as the advantage, e.g. 'low power, because the processor only needs to be powerful enough for one task, so batteries last longer'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages and limitations",
+    "p": "The same features that make embedded systems efficient also limit them.",
+    "bullets": [
+     "**Cannot be reprogrammed** for a different task: a washing machine controller cannot be turned into a games console.",
+     "**Difficult to upgrade**: changing the firmware may need special equipment, or may not be possible at all.",
+     "**Limited processing power and memory**, so they cannot handle complex new features.",
+     "If an embedded system fails, it may be cheaper to **replace the whole board or device** than to repair it.",
+     "Connected (smart) embedded devices can have **security vulnerabilities** that are hard to patch."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Real-time and safety-critical systems",
+    "p": "Many embedded systems must respond within a **guaranteed, very short time**. These are called **real-time** systems. When a failure could injure or kill someone, the system is also **safety-critical**.",
+    "bullets": [
+     "An airbag controller must fire within milliseconds of a crash being detected.",
+     "Anti-lock brakes must react to a wheel locking before the car skids.",
+     "A pacemaker must deliver a pulse at exactly the right moment.",
+     "Embedded systems suit these jobs because they run **one program** with nothing else competing for the processor, so response times are predictable."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why embedded?",
+      "p": "A general-purpose computer could be busy with another program or an update when a crash happens; a dedicated embedded system is always ready to respond."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Answering embedded systems exam questions",
+    "p": "Most questions give a **scenario** (a device) and ask you to identify inputs and outputs, explain why an embedded system is used, or describe how it works. Always **apply your answer to the device named**.",
+    "bullets": [
+     "Name specific **sensors** and **actuators** for the device in the question, not general ones.",
+     "When describing how it works, follow the order: sensor reads value, processor compares with stored value, processor sends signal to actuator, loop repeats.",
+     "Link each advantage to the scenario: a fitness tracker needs low power because it runs on a small battery.",
+     "Do not confuse **ROM/flash** (stores firmware) with **RAM** (temporary data while running)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Writing 'it is small and cheap' with no reason gains little credit. Say WHY: it only has hardware needed for one dedicated task."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A specialist chef versus a home cook",
+   "p": "A general-purpose computer is like a home cook who can make any recipe you hand them. An embedded system is like a toast-making machine in a cafe: it knows only one recipe (the firmware), it watches its own sensors (how brown the bread is), and it switches its own heater on and off. Because it only makes toast it is cheap, fast and reliable. The analogy breaks down because a person can learn a new recipe tomorrow, whereas most embedded systems cannot be given a new job at all, and the machine follows its program exactly with no judgement of its own."
+  },
+  "terms": [
+   {
+    "t": "Embedded system",
+    "d": "A computer system with a dedicated function built into a larger mechanical or electrical device."
+   },
+   {
+    "t": "General-purpose computer",
+    "d": "A computer that can run many different programs chosen and installed by the user, such as a PC or laptop."
+   },
+   {
+    "t": "Dedicated function",
+    "d": "The single, specific task that an embedded system is designed to carry out."
+   },
+   {
+    "t": "Microcontroller",
+    "d": "A single chip containing a processor, memory and input/output ports, used to control a device."
+   },
+   {
+    "t": "Firmware",
+    "d": "Software stored permanently in non-volatile memory (ROM or flash) that controls a device's hardware."
+   },
+   {
+    "t": "ROM",
+    "d": "Read-only memory: non-volatile memory that keeps its contents without power; used to store firmware."
+   },
+   {
+    "t": "Flash memory",
+    "d": "Non-volatile memory that can be rewritten electronically, allowing firmware updates."
+   },
+   {
+    "t": "RAM",
+    "d": "Volatile memory used to hold data and variables while the program is running."
+   },
+   {
+    "t": "Sensor",
+    "d": "An input device that measures a physical quantity such as temperature, light, pressure or movement."
+   },
+   {
+    "t": "Actuator",
+    "d": "An output device that causes physical movement or change, such as a motor, valve, heater or pump."
+   },
+   {
+    "t": "Feedback",
+    "d": "When the output of a system affects the next input, e.g. a heater raising the temperature the sensor reads."
+   },
+   {
+    "t": "Real-time system",
+    "d": "A system that must respond to inputs within a guaranteed, very short time."
+   },
+   {
+    "t": "Safety-critical system",
+    "d": "A system whose failure could cause injury or death, such as a pacemaker or airbag controller."
+   },
+   {
+    "t": "Input-process-output",
+    "d": "The model where data is taken in, processed by the CPU, and results are sent out."
+   },
+   {
+    "t": "Non-volatile",
+    "d": "Memory that keeps its contents when the power is switched off."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A smartphone or laptop is an embedded system.",
+    "r": "These are general-purpose computers because the user can run and install many programs. Give single-task devices like a washing machine or ABS."
+   },
+   {
+    "w": "An embedded system is not a computer.",
+    "r": "It is a computer: it has a processor, memory and input/output, but it is dedicated to one task inside a larger device."
+   },
+   {
+    "w": "The program is stored in RAM.",
+    "r": "Firmware is stored in non-volatile ROM or flash memory so it is kept when the power is off; RAM only holds temporary data."
+   },
+   {
+    "w": "Sensors make things happen, e.g. a sensor turns on the heater.",
+    "r": "Sensors are inputs that measure; actuators are outputs that cause the change. The microcontroller decides."
+   },
+   {
+    "w": "Embedded systems are cheap. (no reason)",
+    "r": "They are cheap because they only need a simple processor and small memory for one dedicated task, and they are mass-produced."
+   },
+   {
+    "w": "Embedded systems can easily be updated with new apps.",
+    "r": "They usually cannot run other programs; at most the firmware can sometimes be updated."
+   },
+   {
+    "w": "The sensor compares the temperature with the target.",
+    "r": "The processor (microcontroller) compares the sensor reading with the stored target value."
+   },
+   {
+    "w": "Listing general inputs like 'keyboard' for a washing machine.",
+    "r": "Use inputs that fit the scenario: water level sensor, temperature sensor, door sensor, programme dial."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term embedded system.",
+    "marks": 2,
+    "model": [
+     "A computer system that performs a dedicated/specific function",
+     "built into a larger mechanical or electrical device/system"
+    ],
+    "tip": "Two ideas, two marks: dedicated function and part of a larger device."
+   },
+   {
+    "q": "Give two examples of devices that contain an embedded system.",
+    "marks": 2,
+    "model": [
+     "Any two, e.g. washing machine",
+     "microwave, car engine management, ABS, central heating thermostat, pacemaker, traffic lights"
+    ],
+    "tip": "Avoid phones and laptops."
+   },
+   {
+    "q": "State where the firmware of an embedded system is stored and why.",
+    "marks": 2,
+    "model": [
+     "ROM / flash memory",
+     "because it is non-volatile so the program is kept when power is switched off"
+    ],
+    "tip": "Always add the non-volatile reason."
+   },
+   {
+    "q": "A dishwasher contains an embedded system. Identify one input device and one output device it would use.",
+    "marks": 2,
+    "model": [
+     "Input: e.g. water temperature sensor, water level sensor, door sensor, buttons",
+     "Output: e.g. heating element, water pump, inlet valve, display"
+    ],
+    "tip": "Pick devices that really appear in a dishwasher."
+   },
+   {
+    "q": "Explain two reasons why an embedded system rather than a general-purpose computer is used to control a washing machine.",
+    "marks": 4,
+    "model": [
+     "Cheaper to make",
+     "because it only needs a simple processor and small memory for one task",
+     "Smaller / uses less power",
+     "so it fits inside the machine and is cheaper to run",
+     "(Alternative) More reliable because the fixed program can be fully tested"
+    ],
+    "tip": "Point then reason for each mark pair."
+   },
+   {
+    "q": "Describe the difference between an embedded system and a general-purpose computer.",
+    "marks": 2,
+    "model": [
+     "An embedded system performs one dedicated task / runs fixed firmware",
+     "A general-purpose computer can run many different programs installed by the user"
+    ],
+    "tip": "Make a comparison, mentioning both types."
+   },
+   {
+    "q": "State two disadvantages of embedded systems.",
+    "marks": 2,
+    "model": [
+     "Cannot be reprogrammed to do a different task",
+     "Difficult/impossible to upgrade; limited processing power and memory; often replaced rather than repaired"
+    ],
+    "tip": "Disadvantages come from being dedicated and simple."
+   },
+   {
+    "q": "A central heating system uses an embedded system to keep a room at a set temperature. Describe how it does this.",
+    "marks": 4,
+    "model": [
+     "A temperature sensor measures the room temperature",
+     "The processor compares the reading with the stored target temperature",
+     "If the temperature is below the target the processor sends a signal to switch the boiler/heater on; otherwise off",
+     "The process repeats continuously (feedback loop)"
+    ],
+    "tip": "Sensor, compare, actuator, repeat: four steps, four marks."
+   },
+   {
+    "q": "Explain why the airbag controller in a car is an embedded system that must work in real time.",
+    "marks": 2,
+    "model": [
+     "It must respond within a very short, guaranteed time after a crash is detected",
+     "otherwise the airbag would inflate too late to protect the passenger (safety-critical)"
+    ],
+    "tip": "Link real time to the consequence of delay."
+   },
+   {
+    "q": "A company is designing a fitness tracker worn on the wrist. Discuss the use of an embedded system in the tracker. Your answer should consider the hardware, the software and the benefits and drawbacks.",
+    "marks": 6,
+    "model": [
+     "Uses a microcontroller containing processor, RAM and ROM/flash on one chip",
+     "Inputs: motion/accelerometer sensor, heart rate sensor, button",
+     "Outputs: small display, vibration motor",
+     "Firmware stored in flash so it is kept when the battery runs out and can be updated",
+     "Benefit: low power so the small battery lasts for days",
+     "Benefit: small and cheap so it fits on the wrist and is affordable",
+     "Drawback: limited processing/memory so features are restricted; cannot install other software",
+     "Drawback: hard to repair, likely to be replaced if it fails"
+    ],
+    "tip": "Cover hardware, software, benefits and drawbacks, always linked to the tracker."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A microwave oven contains an embedded system. Describe how it controls cooking when a user enters 2 minutes and presses start.",
+    "steps": [
+     "Input: the keypad sends the time (2 minutes) and the start command to the microcontroller.",
+     "Input: the door sensor confirms the door is shut; if not, the firmware will not start.",
+     "Process: the firmware stores the time in RAM and starts counting down.",
+     "Output: it switches on the magnetron and the turntable motor and updates the display each second.",
+     "Process: each loop it checks the remaining time and the door sensor.",
+     "Output: when the time reaches zero (or the door is opened) it switches the magnetron off and sounds the buzzer."
+    ],
+    "ans": "Keypad and door sensor provide input; the microcontroller runs the firmware to count down and check safety; the magnetron, turntable motor, display and buzzer are the outputs, controlled in a continuous loop."
+   },
+   {
+    "q": "Explain why a car's anti-lock braking system (ABS) is controlled by an embedded system rather than a general-purpose computer.",
+    "steps": [
+     "Identify the task: ABS has one dedicated job, stopping the wheels locking when braking.",
+     "Real time: it must react within milliseconds to wheel speed sensor readings; a dedicated system has nothing else using the processor, so it responds predictably.",
+     "Reliability: the single fixed program can be tested thoroughly, which matters because ABS is safety-critical.",
+     "Size and power: a small microcontroller fits in the car and uses little power from the car battery.",
+     "Cost: a car has many such systems, so each must be cheap to mass-produce."
+    ],
+    "ans": "ABS uses an embedded system because it has one dedicated, safety-critical task that needs a fast, predictable, reliable response, and a small, low-power, cheap microcontroller does this better than a general-purpose computer."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.2",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.462Z"
+ },
+ "cs_edx.2.3": {
+  "summary": "An **operating system (OS)** is the system software that manages a computer's hardware and software resources and provides a platform on which application programs run. It sits between the user, the applications and the hardware, hiding the complexity of the hardware. For Edexcel you must know its four main functions: **file management**, **process management**, **peripheral management** and **user management**, and be able to explain what each one does and why it is needed.",
+  "core": [
+   {
+    "h": "What an operating system is and why it is needed",
+    "p": "Without an operating system, every program would have to contain its own code to control the processor, memory, disks, screen and keyboard. The OS does all of this once, for everyone, so that applications and users can use the hardware **without needing to know how it works**.",
+    "bullets": [
+     "It is **system software**: it runs the computer rather than doing a task for the user.",
+     "It is loaded when the computer starts (booting) and keeps running until it is shut down.",
+     "It acts as an **interface** between the user, application software and the hardware.",
+     "It **manages resources**: processor time, memory, storage and peripherals are shared fairly and safely.",
+     "Examples: Windows, macOS, Linux, Android, iOS."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Operating system",
+      "p": "System software that manages the computer's hardware and software resources and provides an interface between the user, application software and the hardware."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The OS sits between applications and the hardware. Applications ask the OS to do hardware jobs (save a file, print, show on screen) instead of controlling the hardware themselves.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='60' y='14' width='280' height='40' rx='8' fill='#e9d5ff' stroke='#6b21a8'/><text x='200' y='39' font-size='13' fill='#1b2540' text-anchor='middle'>User</text><rect x='60' y='70' width='280' height='40' rx='8' fill='#dbeafe' stroke='#1e40af'/><text x='200' y='95' font-size='13' fill='#1b2540' text-anchor='middle'>Application software</text><rect x='60' y='126' width='280' height='40' rx='8' fill='#fde68a' stroke='#92400e'/><text x='200' y='151' font-size='13' fill='#1b2540' text-anchor='middle'>Operating system</text><rect x='60' y='182' width='280' height='40' rx='8' fill='#bbf7d0' stroke='#166534'/><text x='200' y='207' font-size='13' fill='#1b2540' text-anchor='middle'>Hardware</text><line x1='30' y1='34' x2='30' y2='200' stroke='#1b2540' stroke-width='2'/><polygon points='25,196 30,204 35,196' fill='#1b2540'/><polygon points='25,38 30,30 35,38' fill='#1b2540'/><line x1='370' y1='54' x2='370' y2='182' stroke='#92400e' stroke-width='2'/><text x='372' y='150' font-size='11' fill='#92400e' text-anchor='end'>OS</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The four functions you must know",
+    "p": "Edexcel groups the work of an OS into four functions. Learn the names exactly, because questions often say 'state one function of an operating system' or 'explain how the OS carries out process management'.",
+    "bullets": [
+     "**File management**: organising, storing, naming and protecting files and folders on storage.",
+     "**Process management**: deciding which programs (processes) use the processor and memory, and when.",
+     "**Peripheral management**: controlling input, output and storage devices, using device drivers.",
+     "**User management**: user accounts, logins and access rights, plus the user interface."
+    ],
+    "table": {
+     "head": [
+      "Function",
+      "What it manages",
+      "Example job"
+     ],
+     "rows": [
+      [
+       "File management",
+       "Files and folders on storage",
+       "Saving a document into a folder"
+      ],
+      [
+       "Process management",
+       "CPU time and memory for programs",
+       "Running music and a browser at once"
+      ],
+      [
+       "Peripheral management",
+       "Printers, keyboards, screens, drives",
+       "Sending a document to a printer"
+      ],
+      [
+       "User management",
+       "Accounts, passwords, permissions",
+       "Stopping a pupil opening staff files"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must know",
+      "p": "File, process, peripheral and user management are the four Edexcel functions of an OS."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "File management",
+    "p": "Storage devices just hold blocks of binary. The OS turns this into **files** with names, organised into **folders (directories)** in a **hierarchical** structure, so users and programs can find data again.",
+    "bullets": [
+     "Lets users and programs **create, open, save, rename, copy, move and delete** files.",
+     "Organises files into a **hierarchy of folders** (directories and sub-directories), giving each file a unique path.",
+     "Keeps track of **where** each file is physically stored on the disk and which space is free.",
+     "Records file details (metadata): name, type/extension, size, date created and modified.",
+     "Controls **access rights** to files, e.g. read-only or read/write, and which users may open them.",
+     "Stops two programs changing the same file at the same time in a way that would corrupt it."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "A good answer names actions (save, delete, move) AND organisation (folders, hierarchy) AND protection (access permissions)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "File management organises files into a hierarchy of folders. Each file can be found by its path, for example C:/Users/Sam/School/essay.docx.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='160' y='12' width='80' height='28' rx='6' fill='#fde68a' stroke='#92400e'/><text x='200' y='31' font-size='12' fill='#1b2540' text-anchor='middle'>C: (root)</text><rect x='60' y='72' width='100' height='28' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='110' y='91' font-size='12' fill='#1b2540' text-anchor='middle'>Users</text><rect x='240' y='72' width='100' height='28' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='290' y='91' font-size='12' fill='#1b2540' text-anchor='middle'>Programs</text><rect x='60' y='132' width='100' height='28' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='110' y='151' font-size='12' fill='#1b2540' text-anchor='middle'>Sam</text><rect x='10' y='192' width='100' height='28' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='60' y='211' font-size='12' fill='#1b2540' text-anchor='middle'>School</text><rect x='130' y='192' width='110' height='28' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='185' y='211' font-size='12' fill='#1b2540' text-anchor='middle'>photo.jpg</text><rect x='270' y='192' width='120' height='28' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='330' y='211' font-size='12' fill='#1b2540' text-anchor='middle'>essay.docx</text><line x1='200' y1='40' x2='110' y2='72' stroke='#1b2540'/><line x1='200' y1='40' x2='290' y2='72' stroke='#1b2540'/><line x1='110' y1='100' x2='110' y2='132' stroke='#1b2540'/><line x1='110' y1='160' x2='60' y2='192' stroke='#1b2540'/><line x1='110' y1='160' x2='185' y2='192' stroke='#1b2540'/><polyline points='60,220 60,232 330,232 330,220' fill='none' stroke='#1b2540' stroke-dasharray='4 3'/><text x='300' y='142' font-size='11' fill='#1e40af' text-anchor='middle'>folder = blue</text><text x='300' y='160' font-size='11' fill='#166534' text-anchor='middle'>file = green</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Process management",
+    "p": "A **process** is a program that is currently running. Most computers have many processes running at once but only a few processor cores, so the OS must **share processor time** between them. This is what makes **multitasking** possible.",
+    "bullets": [
+     "The OS **schedules** processes: it decides which process runs on the CPU next and for how long.",
+     "Each process gets a short **time slice**, then the OS switches to another. Switching happens so fast that programs appear to run at the same time.",
+     "Processes can be given **priorities**, so important tasks (e.g. responding to the user) are run first.",
+     "The OS **allocates memory** to each process when it starts and frees it when it ends.",
+     "It keeps each process's memory **separate**, so one program cannot overwrite another program's data.",
+     "It handles **interrupts**, pausing a process when something urgent happens (e.g. a key press) and resuming it afterwards.",
+     "If a program stops responding, the OS lets the user end it without crashing the whole computer."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Multitasking",
+      "p": "Running more than one process apparently at the same time by rapidly switching the processor between them."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "On a single core, processes do NOT really run at exactly the same time; the OS switches between them so quickly that it looks simultaneous."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Scheduling with time slices on one processor core: the OS gives each process a short turn in rotation, so a browser, a music player and a word processor all appear to run at once.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='24' font-size='13' fill='#1b2540' text-anchor='middle'>CPU time slices (one core)</text><rect x='20' y='60' width='60' height='40' fill='#dbeafe' stroke='#1e40af'/><text x='50' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>A</text><rect x='80' y='60' width='60' height='40' fill='#fde68a' stroke='#92400e'/><text x='110' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>B</text><rect x='140' y='60' width='60' height='40' fill='#bbf7d0' stroke='#166534'/><text x='170' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>C</text><rect x='200' y='60' width='60' height='40' fill='#dbeafe' stroke='#1e40af'/><text x='230' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>A</text><rect x='260' y='60' width='60' height='40' fill='#fde68a' stroke='#92400e'/><text x='290' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>B</text><rect x='320' y='60' width='60' height='40' fill='#bbf7d0' stroke='#166534'/><text x='350' y='84' font-size='12' fill='#1b2540' text-anchor='middle'>C</text><line x1='20' y1='118' x2='374' y2='118' stroke='#1b2540' stroke-width='2'/><polygon points='372,113 380,118 372,123' fill='#1b2540'/><text x='200' y='138' font-size='11' fill='#1b2540' text-anchor='middle'>time</text><rect x='20' y='162' width='16' height='16' fill='#dbeafe' stroke='#1e40af'/><text x='42' y='175' font-size='11' fill='#1b2540'>A = browser</text><rect x='140' y='162' width='16' height='16' fill='#fde68a' stroke='#92400e'/><text x='162' y='175' font-size='11' fill='#1b2540'>B = music</text><rect x='260' y='162' width='16' height='16' fill='#bbf7d0' stroke='#166534'/><text x='282' y='175' font-size='11' fill='#1b2540'>C = editor</text><text x='200' y='212' font-size='12' fill='#b91c1c' text-anchor='middle'>OS switches process each slice</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Memory management within process management",
+    "p": "Every running process needs space in **RAM** for its instructions and data. The OS decides **where** each process is placed in memory and makes sure processes do not interfere with each other.",
+    "bullets": [
+     "Allocates a block of RAM to a program when it is loaded, and **frees** it when the program closes.",
+     "**Protects** memory so one process cannot read or change another process's memory, improving security and stability.",
+     "When RAM is full, the OS can use part of secondary storage as **virtual memory**, moving inactive data out of RAM to make room.",
+     "Virtual memory lets more programs run, but it is much slower than RAM because data must be swapped to and from storage."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Peripheral management",
+    "p": "A **peripheral** is any device connected to the computer, such as a keyboard, mouse, printer, monitor, speaker, webcam or external drive. Each model works differently, so the OS uses **device drivers** to communicate with them.",
+    "bullets": [
+     "A **device driver** is a small program that translates general OS instructions into the specific commands one device understands.",
+     "Drivers mean applications do not need to know which printer or graphics card is fitted: they just ask the OS to print or display.",
+     "The OS **detects** newly connected devices (plug and play) and loads the correct driver.",
+     "It manages **input** (e.g. reading key presses) and **output** (e.g. sending pixels to the screen).",
+     "It uses **buffers** (areas of memory) to hold data while slow devices like printers catch up, so the CPU is not kept waiting.",
+     "It uses a **queue (spool)** when several documents are sent to one printer at once.",
+     "It handles **interrupts** from devices that need attention, such as a printer that has run out of paper."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Device driver",
+      "p": "Software that allows the operating system to communicate with and control a particular hardware device."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Applications send general requests to the OS, which uses a separate driver for each device to translate them into the commands that specific hardware understands.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='120' y='12' width='160' height='32' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='200' y='33' font-size='12' fill='#1b2540' text-anchor='middle'>Application: Print</text><rect x='120' y='70' width='160' height='32' rx='6' fill='#fde68a' stroke='#92400e'/><text x='200' y='91' font-size='12' fill='#1b2540' text-anchor='middle'>Operating system</text><rect x='10' y='130' width='110' height='32' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='65' y='151' font-size='11' fill='#1b2540' text-anchor='middle'>Printer driver</text><rect x='145' y='130' width='110' height='32' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='200' y='151' font-size='11' fill='#1b2540' text-anchor='middle'>Display driver</text><rect x='280' y='130' width='110' height='32' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='335' y='151' font-size='11' fill='#1b2540' text-anchor='middle'>Keyboard driver</text><rect x='10' y='190' width='110' height='32' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='65' y='211' font-size='11' fill='#1b2540' text-anchor='middle'>Printer</text><rect x='145' y='190' width='110' height='32' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='200' y='211' font-size='11' fill='#1b2540' text-anchor='middle'>Monitor</text><rect x='280' y='190' width='110' height='32' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='335' y='211' font-size='11' fill='#1b2540' text-anchor='middle'>Keyboard</text><line x1='200' y1='44' x2='200' y2='70' stroke='#1b2540' stroke-width='2'/><line x1='200' y1='102' x2='65' y2='130' stroke='#1b2540'/><line x1='200' y1='102' x2='200' y2='130' stroke='#1b2540'/><line x1='200' y1='102' x2='335' y2='130' stroke='#1b2540'/><line x1='65' y1='162' x2='65' y2='190' stroke='#1b2540'/><line x1='200' y1='162' x2='200' y2='190' stroke='#1b2540'/><line x1='335' y1='162' x2='335' y2='190' stroke='#1b2540'/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "User management",
+    "p": "Many people may share one computer or network. User management lets the OS know **who** is using the computer and controls **what they are allowed to do**, keeping data private and the system secure.",
+    "bullets": [
+     "Creates and deletes **user accounts**, each with a username and password (or other authentication such as a PIN or fingerprint).",
+     "**Authenticates** users when they log in, checking their identity.",
+     "Sets **access rights (permissions)**: which files, folders, programs and settings each user can read, change or run.",
+     "Separates **administrator** accounts (can install software and change settings) from **standard** accounts (limited rights).",
+     "Keeps each user's files and settings (desktop, preferences) separate and private.",
+     "Can keep a **log** of logins and activity, and lock an account after repeated wrong passwords."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Link user management to security: access rights stop unauthorised users reading or deleting data they should not see."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Providing a user interface",
+    "p": "Part of managing users is giving them a way to **interact** with the computer. The OS provides the **user interface**, which hides the hardware's complexity.",
+    "bullets": [
+     "**Graphical user interface (GUI)**: windows, icons, menus and a pointer (WIMP); easy for beginners to learn.",
+     "**Command-line interface (CLI)**: typed commands; harder to learn but fast and powerful for experts, and uses fewer resources.",
+     "Touch interfaces on phones and tablets, and voice interfaces, are also provided by the OS.",
+     "The interface lets users start programs, manage files and change settings without knowing how the hardware works."
+    ],
+    "table": {
+     "head": [
+      "Interface",
+      "Advantage",
+      "Disadvantage"
+     ],
+     "rows": [
+      [
+       "GUI",
+       "Intuitive, easy to learn, little to remember",
+       "Uses more memory and processing"
+      ],
+      [
+       "Command line",
+       "Fast for experts, can automate tasks, low resources",
+       "Must learn and remember exact commands"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "How the functions work together: saving and printing",
+    "p": "Real tasks use several functions at once. Explaining this shows a grade 9 understanding of how the OS supports applications.",
+    "bullets": [
+     "You click Save in a word processor: **file management** finds free space and records the file in the chosen folder; **user management** checks you have permission to write to that folder.",
+     "You click Print: **peripheral management** sends the document through the printer driver, using a buffer and print queue.",
+     "While printing, **process management** keeps sharing CPU time so you can carry on typing.",
+     "Throughout, the OS protects each program's memory so a crash in one application does not corrupt another."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Why every computer system needs an OS",
+    "p": "Questions may ask what would happen without an operating system, or why even small devices like phones need one.",
+    "bullets": [
+     "Application programmers would have to write hardware control code for every device: slow, error-prone and repeated.",
+     "Programs could overwrite each other's memory or files, causing crashes and data loss.",
+     "There would be no fair sharing of the CPU, so multitasking would be impossible.",
+     "There would be no security: anyone could access anyone's files.",
+     "Simple embedded systems may have little or no OS because they only run one program, but general-purpose computers always need one."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Key idea",
+      "p": "The OS hides the complexity of the hardware and manages shared resources so that many programs and users can use one computer safely and efficiently."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The OS as a school's office and site team",
+   "p": "Imagine a busy school. The office keeps records filed in labelled cabinets (file management), the timetable decides which class uses the hall and when (process management), the site team knows how to work every projector and printer in the building (peripheral management, like drivers) and reception checks visitors' badges and decides where they may go (user management). Teachers and pupils (applications and users) just ask for what they need without knowing how the boiler works. The analogy breaks down because a computer OS switches between jobs thousands of times a second, far faster than any timetable, and it follows its rules exactly with no human judgement."
+  },
+  "terms": [
+   {
+    "t": "Operating system",
+    "d": "System software that manages hardware and software resources and provides an interface between the user, applications and hardware."
+   },
+   {
+    "t": "System software",
+    "d": "Software that runs and maintains the computer itself rather than performing a user task."
+   },
+   {
+    "t": "File management",
+    "d": "The OS function that organises files into folders, controls saving, naming, moving and deleting, and sets file permissions."
+   },
+   {
+    "t": "Directory (folder)",
+    "d": "A named container used to group files in a hierarchical file structure."
+   },
+   {
+    "t": "Process",
+    "d": "A program that is currently being executed."
+   },
+   {
+    "t": "Process management",
+    "d": "The OS function that schedules processes on the CPU and allocates memory to them."
+   },
+   {
+    "t": "Scheduling",
+    "d": "Deciding which process uses the processor next and for how long."
+   },
+   {
+    "t": "Multitasking",
+    "d": "Running several processes apparently at once by rapidly switching the CPU between them."
+   },
+   {
+    "t": "Time slice",
+    "d": "The short period of processor time given to a process before the OS switches to another."
+   },
+   {
+    "t": "Virtual memory",
+    "d": "Part of secondary storage used as an extension of RAM when RAM is full."
+   },
+   {
+    "t": "Peripheral",
+    "d": "A hardware device connected to the computer, such as a printer, keyboard or monitor."
+   },
+   {
+    "t": "Peripheral management",
+    "d": "The OS function that controls input, output and storage devices, using device drivers."
+   },
+   {
+    "t": "Device driver",
+    "d": "Software that lets the OS communicate with a specific hardware device."
+   },
+   {
+    "t": "Buffer",
+    "d": "An area of memory that temporarily holds data being transferred between devices that work at different speeds."
+   },
+   {
+    "t": "User management",
+    "d": "The OS function that creates user accounts, authenticates users and controls their access rights."
+   },
+   {
+    "t": "Access rights",
+    "d": "Permissions that set what a user may do with files, folders and programs, e.g. read only or read/write."
+   },
+   {
+    "t": "User interface",
+    "d": "The means by which a user interacts with the computer, e.g. GUI or command line."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "The operating system is an application like Word.",
+    "r": "The OS is system software that manages the hardware and provides a platform for applications to run on."
+   },
+   {
+    "w": "Process management means managing the user's work processes.",
+    "r": "It means scheduling running programs (processes) on the CPU and allocating memory to them."
+   },
+   {
+    "w": "Multitasking means the CPU runs several programs at exactly the same time.",
+    "r": "On one core the OS switches rapidly between processes using time slices, so they appear to run at once."
+   },
+   {
+    "w": "File management: it manages files. (no detail)",
+    "r": "Give actions and purpose: organises files in a folder hierarchy, allows save/rename/move/delete, tracks location on storage, controls access permissions."
+   },
+   {
+    "w": "A device driver is the hardware device itself.",
+    "r": "A device driver is software that lets the OS communicate with a specific hardware device."
+   },
+   {
+    "w": "User management is about the user interface only.",
+    "r": "User management is mainly accounts, authentication (login) and access rights for different users."
+   },
+   {
+    "w": "Virtual memory makes the computer faster.",
+    "r": "Virtual memory lets more programs run when RAM is full, but accessing it is slower than RAM."
+   },
+   {
+    "w": "Antivirus and defragmentation are functions of the OS.",
+    "r": "These are utility software; the four OS functions are file, process, peripheral and user management."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of an operating system.",
+    "marks": 1,
+    "model": [
+     "To manage the computer's hardware and software resources / to provide an interface between the user, applications and hardware"
+    ],
+    "tip": "Either idea gains the mark."
+   },
+   {
+    "q": "Give two functions of an operating system.",
+    "marks": 2,
+    "model": [
+     "Any two of: file management",
+     "process management, peripheral management, user management"
+    ],
+    "tip": "Use the exact names."
+   },
+   {
+    "q": "Describe what is meant by a device driver.",
+    "marks": 2,
+    "model": [
+     "Software / a program",
+     "that allows the operating system to communicate with / control a specific hardware device"
+    ],
+    "tip": "Say it is software, then what it does."
+   },
+   {
+    "q": "Explain how the operating system manages files.",
+    "marks": 4,
+    "model": [
+     "Organises files into a hierarchical structure of folders/directories",
+     "Allows files to be created, saved, opened, renamed, moved and deleted",
+     "Keeps track of where files are stored on secondary storage and of free space",
+     "Controls access to files using permissions, e.g. read-only"
+    ],
+    "tip": "Four separate ideas for four marks."
+   },
+   {
+    "q": "Explain how the operating system allows a user to listen to music while writing an essay.",
+    "marks": 4,
+    "model": [
+     "Process management schedules both processes",
+     "Each process is given a short time slice of the CPU",
+     "The OS switches between processes very quickly so both appear to run at once (multitasking)",
+     "Memory is allocated to each program and kept separate so they do not interfere"
+    ],
+    "tip": "Mention scheduling, time slices and memory."
+   },
+   {
+    "q": "Describe two ways the operating system manages users.",
+    "marks": 4,
+    "model": [
+     "Creates user accounts with usernames and passwords",
+     "so that users are authenticated when they log in",
+     "Sets access rights/permissions for each user",
+     "so users can only access files and programs they are allowed to, keeping data secure"
+    ],
+    "tip": "Point plus expansion, twice."
+   },
+   {
+    "q": "Explain why a buffer is used when sending a document to a printer.",
+    "marks": 2,
+    "model": [
+     "The printer works much more slowly than the CPU",
+     "so data is held in a buffer and the CPU can carry on with other tasks instead of waiting"
+    ],
+    "tip": "Speed difference is the key idea."
+   },
+   {
+    "q": "State what is meant by a process.",
+    "marks": 1,
+    "model": [
+     "A program that is currently running / being executed"
+    ],
+    "tip": "Not just 'a program'."
+   },
+   {
+    "q": "A school network has staff and student accounts. Explain why the operating system gives them different access rights.",
+    "marks": 2,
+    "model": [
+     "Students should not be able to view or change confidential data such as reports/marks",
+     "Different permissions protect data and stop unauthorised changes to settings/software"
+    ],
+    "tip": "Apply to the school scenario."
+   },
+   {
+    "q": "Discuss how an operating system manages the resources of a computer so that several users and programs can use it safely and efficiently.",
+    "marks": 6,
+    "model": [
+     "Process management: schedules processes with time slices/priorities so the CPU is shared and multitasking is possible",
+     "Allocates and protects memory so programs do not overwrite each other; may use virtual memory when RAM is full",
+     "File management: organises files in folders, tracks their location and controls permissions",
+     "Peripheral management: uses device drivers so programs can use any device; buffers and queues for slow devices",
+     "User management: accounts, authentication and access rights keep users' data private and secure",
+     "Provides a user interface that hides hardware complexity",
+     "Conclusion: together these make the computer efficient (resources shared) and safe (data and programs protected)"
+    ],
+    "tip": "Cover all four functions and link each to safety or efficiency."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Sam logs in, opens a spreadsheet saved in her School folder and prints it. Identify which OS function is used at each stage and what it does.",
+    "steps": [
+     "Logging in: user management checks Sam's username and password (authentication) and loads her settings.",
+     "Opening the spreadsheet program: process management loads it into RAM, allocates memory and schedules it on the CPU.",
+     "Opening the file: file management finds the file in the School folder using its path and checks Sam has permission to open it.",
+     "Printing: peripheral management sends the data through the printer driver, using a buffer and the print queue.",
+     "Throughout: process management shares CPU time with other running processes."
+    ],
+    "ans": "User management (login), process management (running the program), file management (finding and opening the file, permissions), peripheral management (printing via the driver)."
+   },
+   {
+    "q": "Explain why an application programmer does not need to know which printer a user owns.",
+    "steps": [
+     "The application simply asks the operating system to print the document.",
+     "The OS passes the request to the device driver for the installed printer.",
+     "The driver translates the general request into the exact commands that printer model understands.",
+     "So one version of the application works with any printer that has a driver."
+    ],
+    "ans": "Because the operating system's peripheral management and the printer's device driver handle communication with the specific printer, hiding the hardware details from the application."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.3",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.909Z"
+ },
+ "cs_edx.2.4": {
+  "summary": "**Utility software** is system software that helps to **maintain, protect and optimise** a computer so it keeps running reliably and efficiently. Unlike application software, it does not do a task for the user like writing an essay; it looks after the computer itself. For Edexcel you should be able to explain the purpose and function of key utilities: **file repair**, **backup**, **data compression**, **disk defragmentation** and **anti-malware**, together with others such as encryption, and say when and why each is used.",
+  "core": [
+   {
+    "h": "What utility software is",
+    "p": "Utility software is a type of **system software**. Each utility usually does **one specific housekeeping job** to keep the computer secure, organised and fast. Some utilities come with the operating system; others are bought or downloaded separately.",
+    "bullets": [
+     "Purpose: to **maintain**, **protect** and **optimise** the performance of the computer.",
+     "It works on the computer system, not on the user's own task.",
+     "Often runs automatically in the background or on a schedule (e.g. nightly backup, weekly defragmentation).",
+     "Different from the **operating system**: the OS manages resources (files, processes, peripherals, users); utilities carry out extra maintenance tasks."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Utility software",
+      "p": "System software designed to help maintain, analyse, protect and optimise a computer system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Utilities at a glance",
+    "p": "Learn each utility as a pair: **what it does** and **why it is needed**.",
+    "bullets": [
+     "Questions often say 'name a utility and describe its purpose'.",
+     "Always give the benefit, e.g. faster file access, less storage used, data recoverable after loss."
+    ],
+    "table": {
+     "head": [
+      "Utility",
+      "What it does",
+      "Why it is needed"
+     ],
+     "rows": [
+      [
+       "File repair",
+       "Finds and fixes errors in damaged files or the file system",
+       "Recovers data that would otherwise be unreadable"
+      ],
+      [
+       "Backup",
+       "Makes copies of files to another location",
+       "Data can be restored after loss, damage or attack"
+      ],
+      [
+       "Data compression",
+       "Reduces the size of files",
+       "Saves storage space and speeds up transmission"
+      ],
+      [
+       "Disk defragmentation",
+       "Rearranges file pieces on a hard disk so each file is together",
+       "Faster reading of files on magnetic disks"
+      ],
+      [
+       "Anti-malware",
+       "Detects, quarantines and removes malicious software",
+       "Protects data and the system from malware"
+      ],
+      [
+       "Encryption",
+       "Scrambles data so it is unreadable without the key",
+       "Keeps data confidential if stolen or intercepted"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "File repair",
+    "p": "Files and the file system can become **corrupted**, for example if the power fails while a file is being saved, a storage device is removed without ejecting it, or the disk develops faulty areas. A file repair utility tries to **fix the damage** so the data can be used again.",
+    "bullets": [
+     "Scans the storage device and the file system for errors, such as broken links between parts of a file.",
+     "Repairs the file structure where possible so the file can be opened again.",
+     "Can **recover** readable parts of a damaged file.",
+     "Can mark faulty (bad) areas of a disk so they are not used again.",
+     "Some utilities can recover files that have been deleted by mistake, if their space has not yet been overwritten."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "File repair cannot always recover everything. It is not a substitute for backups."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Backup",
+    "p": "A **backup** is a copy of data stored somewhere else, so that if the original is lost, deleted, damaged, stolen or encrypted by ransomware it can be **restored**. A backup utility automates this.",
+    "bullets": [
+     "Copies selected files, folders or a whole drive to another device: external drive, network server or cloud storage.",
+     "Can run automatically on a **schedule** so people do not forget.",
+     "Backups should be kept **in a different place** (off-site or cloud) so a fire or theft does not destroy both copies.",
+     "A **restore** function copies the backed-up data back when needed.",
+     "**Full backup**: copies all the selected data every time. Simple to restore, but slow and uses a lot of storage.",
+     "**Incremental backup**: copies only the data that has **changed since the last backup**. Quick and uses less storage, but restoring needs the last full backup plus every incremental one in order."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Advantage",
+      "Disadvantage"
+     ],
+     "rows": [
+      [
+       "Full",
+       "Fast, simple restore from one backup",
+       "Slow to make; needs lots of storage"
+      ],
+      [
+       "Incremental",
+       "Quick to make; uses little storage",
+       "Slower, more complex restore; needs every backup in the chain"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Backup",
+      "p": "A copy of data kept separately so that it can be restored if the original is lost or damaged."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A full backup is taken on Monday. Each incremental backup after that only copies files changed since the previous backup, so it is small and quick. To restore on Thursday you need Monday's full backup plus every incremental backup since.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='24' font-size='13' fill='#1b2540' text-anchor='middle'>Full then incremental backups</text><rect x='20' y='60' width='80' height='110' fill='#dbeafe' stroke='#1e40af'/><text x='60' y='118' font-size='12' fill='#1b2540' text-anchor='middle'>Full</text><rect x='120' y='130' width='70' height='40' fill='#fde68a' stroke='#92400e'/><text x='155' y='154' font-size='11' fill='#1b2540' text-anchor='middle'>Changes</text><rect x='210' y='140' width='70' height='30' fill='#fde68a' stroke='#92400e'/><text x='245' y='159' font-size='11' fill='#1b2540' text-anchor='middle'>Changes</text><rect x='300' y='120' width='70' height='50' fill='#fde68a' stroke='#92400e'/><text x='335' y='149' font-size='11' fill='#1b2540' text-anchor='middle'>Changes</text><line x1='10' y1='170' x2='390' y2='170' stroke='#1b2540' stroke-width='2'/><text x='60' y='190' font-size='11' fill='#1b2540' text-anchor='middle'>Mon</text><text x='155' y='190' font-size='11' fill='#1b2540' text-anchor='middle'>Tue</text><text x='245' y='190' font-size='11' fill='#1b2540' text-anchor='middle'>Wed</text><text x='335' y='190' font-size='11' fill='#1b2540' text-anchor='middle'>Thu</text><text x='200' y='222' font-size='12' fill='#b91c1c' text-anchor='middle'>Restore needs all four</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Data compression",
+    "p": "Compression software **reduces the size of files** by encoding the data using fewer bits. Smaller files take up **less storage space** and are **quicker to transmit** over a network or upload and download.",
+    "bullets": [
+     "Often used to put many files into one compressed archive (e.g. a ZIP file) to email or store.",
+     "**Lossless** compression: the original file can be recreated exactly; essential for text, program files and spreadsheets.",
+     "**Lossy** compression: permanently removes some data the user is unlikely to notice; used for images, audio and video, giving much smaller files.",
+     "Compressed files must be **decompressed** before they can be used normally, which takes some processing time."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why compress?",
+      "p": "Less storage space used, faster transfer across networks, and files may fit within email attachment limits."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Disk defragmentation: why files become fragmented",
+    "p": "On a **magnetic hard disk**, files are stored in blocks. When files are saved, deleted and grow over time, the free spaces become scattered. A new or enlarged file may have to be split into **fragments** stored in different places across the disk.",
+    "bullets": [
+     "Deleting files leaves **gaps** of free space between other files.",
+     "A new file is written into whatever gaps are available, so it gets split up.",
+     "To read a fragmented file the disk's **read/write head** must move to many different places.",
+     "This movement takes time, so fragmented files load **more slowly**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Disk defragmentation: what the utility does",
+    "p": "A **defragmentation utility** reorganises the hard disk so that the fragments of each file are moved next to each other (**contiguous**), and all the free space is gathered together.",
+    "bullets": [
+     "Moves file fragments so each file is stored in **consecutive blocks**.",
+     "Groups the **free space** together so new files are less likely to be fragmented.",
+     "The read/write head moves less, so files are read **faster** and the computer performs better.",
+     "Defragmentation is **not needed for solid state drives (SSDs)**: they have no moving parts, so access time is the same wherever data is stored, and extra writes would shorten their life."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Defragmentation does NOT create more storage space and does NOT delete files. It only rearranges them so they are read faster."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Before defragmentation, files A, B and C are split into fragments with gaps between them. After defragmentation each file's blocks are together and the free space is in one place.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='20' y='40' font-size='12' fill='#1b2540'>Before</text><rect x='80' y='26' width='36' height='24' fill='#dbeafe' stroke='#1e40af'/><text x='98' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>A</text><rect x='116' y='26' width='36' height='24' fill='#fde68a' stroke='#92400e'/><text x='134' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>B</text><rect x='152' y='26' width='36' height='24' fill='#ffffff' stroke='#94a3b8'/><rect x='188' y='26' width='36' height='24' fill='#bbf7d0' stroke='#166534'/><text x='206' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>C</text><rect x='224' y='26' width='36' height='24' fill='#dbeafe' stroke='#1e40af'/><text x='242' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>A</text><rect x='260' y='26' width='36' height='24' fill='#ffffff' stroke='#94a3b8'/><rect x='296' y='26' width='36' height='24' fill='#fde68a' stroke='#92400e'/><text x='314' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>B</text><rect x='332' y='26' width='36' height='24' fill='#bbf7d0' stroke='#166534'/><text x='350' y='43' font-size='11' fill='#1b2540' text-anchor='middle'>C</text><line x1='224' y1='70' x2='224' y2='110' stroke='#b91c1c' stroke-width='2'/><polygon points='219,106 224,114 229,106' fill='#b91c1c'/><text x='234' y='95' font-size='11' fill='#b91c1c'>Defragment</text><text x='20' y='144' font-size='12' fill='#1b2540'>After</text><rect x='80' y='130' width='36' height='24' fill='#dbeafe' stroke='#1e40af'/><text x='98' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>A</text><rect x='116' y='130' width='36' height='24' fill='#dbeafe' stroke='#1e40af'/><text x='134' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>A</text><rect x='152' y='130' width='36' height='24' fill='#fde68a' stroke='#92400e'/><text x='170' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>B</text><rect x='188' y='130' width='36' height='24' fill='#fde68a' stroke='#92400e'/><text x='206' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>B</text><rect x='224' y='130' width='36' height='24' fill='#bbf7d0' stroke='#166534'/><text x='242' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>C</text><rect x='260' y='130' width='36' height='24' fill='#bbf7d0' stroke='#166534'/><text x='278' y='147' font-size='11' fill='#1b2540' text-anchor='middle'>C</text><rect x='296' y='130' width='36' height='24' fill='#ffffff' stroke='#94a3b8'/><rect x='332' y='130' width='36' height='24' fill='#ffffff' stroke='#94a3b8'/><text x='332' y='176' font-size='11' fill='#475569' text-anchor='middle'>free space</text><text x='200' y='214' font-size='12' fill='#166534' text-anchor='middle'>Each file now in one place</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Anti-malware",
+    "p": "**Malware** (malicious software) includes viruses, worms, trojans, ransomware and spyware. **Anti-malware** software protects the computer by **preventing, detecting and removing** malware.",
+    "bullets": [
+     "**Scans** files, downloads, emails and memory for malware, either on demand or on a schedule.",
+     "**Signature-based detection**: compares files with a database of known malware **signatures** (patterns of code).",
+     "The signature database must be **updated regularly**, because new malware is created all the time.",
+     "**Heuristic / behavioural detection**: looks for suspicious behaviour, such as a program trying to change system files, so it can catch new malware with no signature yet.",
+     "**Real-time protection** checks files as they are opened or downloaded.",
+     "Infected files are **quarantined** (isolated so they cannot run) or deleted.",
+     "A **firewall** is a related security utility that monitors network traffic and blocks unauthorised connections."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Explain why updates matter: anti-malware can only recognise malware whose signature is in its database, so an out-of-date database misses new threats."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Signature-based scanning: each file is compared with the database of known malware signatures. A match means the file is quarantined; no match means the file is allowed. Regular updates add new signatures.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='130' y='10' width='140' height='30' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='200' y='30' font-size='12' fill='#1b2540' text-anchor='middle'>Scan next file</text><polygon points='200,60 285,95 200,130 115,95' fill='#fde68a' stroke='#92400e'/><text x='200' y='92' font-size='11' fill='#1b2540' text-anchor='middle'>Matches known</text><text x='200' y='106' font-size='11' fill='#1b2540' text-anchor='middle'>signature?</text><rect x='12' y='160' width='120' height='30' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='72' y='180' font-size='12' fill='#1b2540' text-anchor='middle'>Quarantine</text><rect x='268' y='160' width='120' height='30' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='328' y='180' font-size='12' fill='#1b2540' text-anchor='middle'>Allow file</text><line x1='200' y1='40' x2='200' y2='56' stroke='#1b2540' stroke-width='2'/><polygon points='195,54 200,60 205,54' fill='#1b2540'/><polyline points='115,95 72,95 72,156' fill='none' stroke='#1b2540' stroke-width='2'/><polygon points='67,154 72,160 77,154' fill='#1b2540'/><text x='92' y='86' font-size='11' fill='#991b1b' text-anchor='middle'>Yes</text><polyline points='285,95 328,95 328,156' fill='none' stroke='#1b2540' stroke-width='2'/><polygon points='323,154 328,160 333,154' fill='#1b2540'/><text x='308' y='86' font-size='11' fill='#166534' text-anchor='middle'>No</text><rect x='130' y='200' width='140' height='30' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='200' y='220' font-size='11' fill='#1b2540' text-anchor='middle'>Signature database</text><line x1='200' y1='200' x2='200' y2='134' stroke='#6b21a8' stroke-dasharray='4 3'/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Encryption and other utilities",
+    "p": "Several other utilities help keep a computer secure and efficient. You may meet these in scenario questions.",
+    "bullets": [
+     "**Encryption software** scrambles data using a key so it is unreadable to anyone without the key; useful for laptops and USB drives that could be lost or stolen.",
+     "**Disk clean-up** finds and removes temporary and unnecessary files to free up storage space.",
+     "**Disk formatting** prepares a storage device for use and can wipe its contents.",
+     "**System monitoring / diagnostics** tools show how the CPU, memory and storage are being used and help find problems.",
+     "**Firewall** software controls which network traffic is allowed in and out."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Choosing the right utility for a scenario",
+    "p": "Exam questions often describe a problem and ask which utility would solve it. Match the **symptom** to the **utility** and explain the link.",
+    "bullets": [
+     "'Files are taking a long time to open on an old hard disk' → **defragmentation**.",
+     "'The hard drive is nearly full' → **compression** (or disk clean-up).",
+     "'Large photos need to be emailed' → **compression**.",
+     "'A file will not open after a power cut' → **file repair**.",
+     "'Worried about losing coursework if the laptop is stolen' → **backup** (and encryption to protect the stolen copy).",
+     "'Pop-ups appear and the computer is behaving strangely' → **anti-malware**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not suggest defragmenting an SSD; it gives no speed benefit and causes unnecessary wear."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Utility software compared with the operating system and applications",
+    "p": "Grade 9 answers clearly place utilities in the right category of software.",
+    "bullets": [
+     "**Application software** performs tasks for the user: word processing, games, web browsing.",
+     "**Operating system** manages hardware and resources and provides a platform for applications.",
+     "**Utility software** carries out maintenance, security and optimisation tasks to keep the system healthy.",
+     "Both the OS and utilities are **system software**; many utilities are bundled with the OS but are still utilities."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Key idea",
+      "p": "Utility = looks after the computer. Application = does the user's job. OS = runs and manages the computer."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Utilities as a car's maintenance kit",
+   "p": "If the operating system is the car's driver and controls, utilities are the maintenance jobs: the spare tyre in the boot is a backup, the mechanic who fixes a damaged part is file repair, packing the boot tightly so more fits is compression, rearranging a messy toolbox so everything is in one place is defragmentation, and the car alarm and locks are anti-malware and encryption. None of them get you to your destination themselves, but they keep the car safe, tidy and running well. The analogy breaks down because many utilities run automatically and constantly in the background, whereas car maintenance only happens occasionally and needs a person."
+  },
+  "terms": [
+   {
+    "t": "Utility software",
+    "d": "System software that maintains, protects and optimises a computer system."
+   },
+   {
+    "t": "System software",
+    "d": "Software that runs and looks after the computer, including the operating system and utilities."
+   },
+   {
+    "t": "File repair",
+    "d": "A utility that detects and fixes errors in corrupted files or the file system so data can be recovered."
+   },
+   {
+    "t": "Corruption",
+    "d": "Damage to data or a file so it can no longer be read correctly."
+   },
+   {
+    "t": "Backup",
+    "d": "A copy of data stored separately so it can be restored if the original is lost or damaged."
+   },
+   {
+    "t": "Full backup",
+    "d": "A backup that copies all selected data every time it runs."
+   },
+   {
+    "t": "Incremental backup",
+    "d": "A backup that copies only the data changed since the previous backup."
+   },
+   {
+    "t": "Restore",
+    "d": "Copying backed-up data back to replace lost or damaged data."
+   },
+   {
+    "t": "Data compression",
+    "d": "Reducing the size of a file by encoding its data using fewer bits."
+   },
+   {
+    "t": "Lossless compression",
+    "d": "Compression that allows the original data to be recreated exactly."
+   },
+   {
+    "t": "Lossy compression",
+    "d": "Compression that permanently removes some data to give a much smaller file."
+   },
+   {
+    "t": "Fragmentation",
+    "d": "When a file is split into pieces stored in different, non-adjacent places on a disk."
+   },
+   {
+    "t": "Defragmentation",
+    "d": "Reorganising a hard disk so each file's fragments are stored together and free space is grouped."
+   },
+   {
+    "t": "Malware",
+    "d": "Malicious software designed to damage, disrupt or gain unauthorised access to a computer system."
+   },
+   {
+    "t": "Anti-malware",
+    "d": "Software that prevents, detects and removes malware."
+   },
+   {
+    "t": "Malware signature",
+    "d": "A unique pattern of code used to identify a known piece of malware."
+   },
+   {
+    "t": "Quarantine",
+    "d": "Isolating a suspected malicious file so it cannot run or spread."
+   },
+   {
+    "t": "Encryption",
+    "d": "Scrambling data with a key so that it cannot be understood without the key."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Defragmentation frees up space on the disk.",
+    "r": "Defragmentation rearranges fragments so each file is stored together; it speeds up access but does not create more space."
+   },
+   {
+    "w": "You should defragment an SSD to speed it up.",
+    "r": "SSDs have no moving read/write head so access time does not depend on location; defragmentation gives no benefit and adds wear."
+   },
+   {
+    "w": "Compression deletes files to save space.",
+    "r": "Compression re-encodes the data in fewer bits; lossless compression keeps all of the data."
+   },
+   {
+    "w": "A backup is a copy saved on the same hard drive.",
+    "r": "A backup should be stored on a separate device or location (external, network or cloud), ideally off-site."
+   },
+   {
+    "w": "Anti-malware will catch every virus forever once installed.",
+    "r": "It must be updated regularly with new signatures; it can only recognise malware it knows or behaviour it detects."
+   },
+   {
+    "w": "Utility software is application software.",
+    "r": "Utilities are system software that maintain and protect the computer rather than doing a user task."
+   },
+   {
+    "w": "An incremental backup copies everything that has changed since the full backup only.",
+    "r": "An incremental backup copies data changed since the LAST backup of any kind, so restoring needs the full backup plus every incremental one."
+   },
+   {
+    "w": "Defragmentation makes the computer faster. (no reason)",
+    "r": "It is faster because the read/write head has less distance to move when each file is stored in consecutive blocks."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of utility software.",
+    "marks": 1,
+    "model": [
+     "To maintain / protect / optimise the performance of a computer system"
+    ],
+    "tip": "One clear purpose is enough."
+   },
+   {
+    "q": "Give two examples of utility software.",
+    "marks": 2,
+    "model": [
+     "Any two of: backup",
+     "file repair, compression, defragmentation, anti-malware, encryption, disk clean-up"
+    ],
+    "tip": "Avoid naming the OS or an application."
+   },
+   {
+    "q": "Explain why data compression software might be used.",
+    "marks": 2,
+    "model": [
+     "To reduce file size so less storage space is used",
+     "so files can be transmitted/uploaded/emailed more quickly"
+    ],
+    "tip": "Storage and transmission benefits."
+   },
+   {
+    "q": "Describe how disk defragmentation improves the performance of a computer with a magnetic hard disk.",
+    "marks": 4,
+    "model": [
+     "Over time files become split into fragments stored in different places on the disk",
+     "The utility moves the fragments so each file is stored in consecutive/contiguous blocks",
+     "Free space is grouped together",
+     "So the read/write head moves less and files are read faster"
+    ],
+    "tip": "Problem, action, result, reason."
+   },
+   {
+    "q": "Explain why a defragmentation utility should not be used on a solid state drive.",
+    "marks": 2,
+    "model": [
+     "An SSD has no moving parts / read/write head so data can be accessed equally fast wherever it is stored",
+     "Defragmentation would give no speed benefit and the extra writes reduce the SSD's lifespan"
+    ],
+    "tip": "Link to how SSDs work."
+   },
+   {
+    "q": "Describe how anti-malware software protects a computer.",
+    "marks": 4,
+    "model": [
+     "Scans files/downloads/emails for malware",
+     "Compares files with a database of known malware signatures",
+     "Monitors behaviour to detect suspicious activity (heuristics)",
+     "Quarantines or deletes infected files; database updated regularly"
+    ],
+    "tip": "Detection method plus action taken."
+   },
+   {
+    "q": "Explain the difference between a full backup and an incremental backup.",
+    "marks": 2,
+    "model": [
+     "A full backup copies all of the selected data each time",
+     "An incremental backup copies only data that has changed since the last backup"
+    ],
+    "tip": "One mark for each type."
+   },
+   {
+    "q": "A student's file will not open after the computer lost power while saving. Name a utility that could help and explain how.",
+    "marks": 2,
+    "model": [
+     "File repair utility",
+     "scans the corrupted file/file system and fixes errors so the data can be recovered/opened"
+    ],
+    "tip": "Name then explain."
+   },
+   {
+    "q": "State why anti-malware software needs to be updated regularly.",
+    "marks": 1,
+    "model": [
+     "New malware is constantly created, so new signatures must be added to the database for it to be detected"
+    ],
+    "tip": "Mention signatures."
+   },
+   {
+    "q": "A small business stores all of its customer orders on one computer with a magnetic hard disk. Discuss the utility software the business should use to keep its data safe and its computer running efficiently.",
+    "marks": 6,
+    "model": [
+     "Backup: regular scheduled backups to cloud/off-site so orders can be restored after hardware failure, theft or ransomware",
+     "Explain full vs incremental: e.g. weekly full plus daily incremental balances storage and restore time",
+     "Anti-malware: scans and real-time protection with regular signature updates to prevent data being stolen or encrypted",
+     "Encryption: protects customer data if the computer is stolen",
+     "Defragmentation: regular defragmentation of the magnetic disk keeps file access fast as orders are added and deleted",
+     "Compression: archive old orders to save storage space",
+     "File repair: recover files corrupted by power cuts",
+     "Conclusion: backup and anti-malware most important for safety; defragmentation and compression for efficiency"
+    ],
+    "tip": "Cover both safety and efficiency and apply each utility to the business."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A photographer has 500 large image files to send to a client by email and a hard disk that is slow to open files. Recommend two utilities and justify each.",
+    "steps": [
+     "Problem 1: files are too large to email easily. Use compression software to reduce file size, e.g. by putting them in a compressed archive.",
+     "Justify: smaller files take less storage space and transfer faster; choose lossless if the client needs the exact original images.",
+     "Problem 2: the hard disk is slow to open files. Use a defragmentation utility, because the photographer saves and deletes many large files, so they are likely to be fragmented.",
+     "Justify: defragmenting puts each file in consecutive blocks so the read/write head moves less and files open faster.",
+     "Check: this only helps if it is a magnetic hard disk, which the question states."
+    ],
+    "ans": "Compression (smaller files, faster to send and store) and disk defragmentation (files stored contiguously, so faster to read from the magnetic disk)."
+   },
+   {
+    "q": "A school takes a full backup every Sunday and incremental backups Monday to Friday. The server fails on Thursday afternoon. Explain which backups are needed to restore the data and what data could be lost.",
+    "steps": [
+     "Start with Sunday's full backup, which contains all the data as it was on Sunday.",
+     "Apply Monday's incremental backup (changes since Sunday).",
+     "Apply Tuesday's incremental backup (changes since Monday).",
+     "Apply Wednesday's incremental backup (changes since Tuesday).",
+     "Thursday's backup had not yet run, so any work saved on Thursday before the failure is lost."
+    ],
+    "ans": "The Sunday full backup plus the Monday, Tuesday and Wednesday incremental backups, applied in order; changes made on Thursday before the failure would be lost."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.4",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.926Z"
+ },
+ "cs_edx.2.5": {
+  "summary": "**Robust software** keeps working correctly and safely even when it receives unexpected, invalid or malicious input, and it does not crash or expose data. Badly written code contains **vulnerabilities**: weaknesses such as missing input validation, buffer overflows or hard-coded passwords that attackers can exploit. For Edexcel you need to understand why robustness matters and how vulnerabilities are found and prevented, especially through **code reviews** and **audit trails**, supported by validation, thorough testing and keeping software up to date.",
+  "core": [
+   {
+    "h": "What robust software means",
+    "p": "A program is **robust** if it can cope with anything that is thrown at it: unusual data, mistakes by users and deliberate attacks. It should **not crash, give wrong results or let someone gain unauthorised access**.",
+    "bullets": [
+     "Handles **invalid input** (wrong type, out of range, empty) by rejecting it and asking again, rather than crashing.",
+     "Handles **unexpected events**, such as a missing file or lost network connection, with sensible error messages.",
+     "Resists **deliberate misuse** by attackers trying to break in or steal data.",
+     "Behaves **predictably** and gives correct results for all valid data."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Robust software",
+      "p": "Software that continues to function correctly and securely when given unexpected, invalid or malicious input, without crashing."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why robust software is important",
+    "p": "Software now runs banks, hospitals, cars and power grids. Weak code can cause **data breaches**, **financial loss**, **system failure** and even **danger to life**.",
+    "bullets": [
+     "Attackers look for weaknesses to **steal personal data**, money or passwords.",
+     "Crashes and errors cause **downtime**, lost work and lost customers.",
+     "Organisations can face **fines and legal action** if personal data is exposed (e.g. under data protection law).",
+     "Damage to **reputation**: customers stop trusting the company.",
+     "Fixing a vulnerability after release is far more **expensive** than preventing it during development."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must know",
+      "p": "A vulnerability is a weakness in software (or a system) that could be exploited to cause harm, e.g. gain unauthorised access or crash the program."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Common vulnerabilities in code",
+    "p": "Most vulnerabilities come from programmers **trusting input** they should not trust, or from careless shortcuts. Learn these typical examples and how each is exploited.",
+    "bullets": [
+     "**No input validation**: the program accepts any data, so wrong or harmful values can crash it or produce wrong results.",
+     "**SQL injection**: user input is placed straight into a database query, so an attacker can type database commands into a form field and read or change data.",
+     "**Buffer overflow**: more data is written into a fixed-size area of memory than it can hold, overwriting neighbouring memory; this can crash the program or let an attacker run their own code.",
+     "**Hard-coded passwords or keys** in the source code: anyone who sees the code (or decompiles it) can find them.",
+     "**Poor error handling**: error messages that reveal internal details (file paths, database structure) help attackers.",
+     "**Unpatched / out-of-date code or libraries** with known weaknesses that have published fixes.",
+     "**Weak authentication**: no limit on login attempts, allowing brute-force password guessing."
+    ],
+    "table": {
+     "head": [
+      "Vulnerability",
+      "How it is exploited",
+      "How to prevent it"
+     ],
+     "rows": [
+      [
+       "No input validation",
+       "Invalid data crashes program or gives wrong results",
+       "Validate all input: type, range, length, presence"
+      ],
+      [
+       "SQL injection",
+       "Commands typed into a form run on the database",
+       "Validate/sanitise input, use parameterised queries"
+      ],
+      [
+       "Buffer overflow",
+       "Excess data overwrites memory",
+       "Check length of input before storing it"
+      ],
+      [
+       "Hard-coded password",
+       "Password found by reading the code",
+       "Store credentials securely, never in code"
+      ],
+      [
+       "Unlimited login attempts",
+       "Brute-force guessing",
+       "Lock account after a few failed attempts"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "A bug is any error in code; a vulnerability is a weakness that could be exploited. Many bugs are vulnerabilities, but say how it could be exploited to show you understand."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Input validation",
+    "p": "**Validation** is an automatic check that input data is **sensible and within the rules** before the program uses it. It is the single most important defence, because most attacks arrive as input.",
+    "bullets": [
+     "**Range check**: number is between limits, e.g. 1 to 100.",
+     "**Type check**: data is the correct data type, e.g. an integer.",
+     "**Length check**: string has an allowed number of characters, e.g. a password of at least 8.",
+     "**Presence check**: required data has been entered and is not empty.",
+     "**Format check**: data matches a pattern, e.g. a postcode or date.",
+     "**Lookup check**: value is in a list of allowed values.",
+     "Invalid data is **rejected** with a helpful message and the user is asked to re-enter it, usually in a loop.",
+     "Validation checks data is reasonable, not that it is correct: a valid but wrong date of birth still gets through."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Validation",
+      "p": "Checking that input data is reasonable and meets set rules before it is accepted and processed."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A validation loop: the program keeps asking until the input passes every check, so invalid data never reaches the rest of the program.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='130' y='10' width='140' height='30' rx='6' fill='#dbeafe' stroke='#1e40af'/><text x='200' y='30' font-size='12' fill='#1b2540' text-anchor='middle'>Get user input</text><polygon points='200,62 285,100 200,138 115,100' fill='#fde68a' stroke='#92400e'/><text x='200' y='97' font-size='11' fill='#1b2540' text-anchor='middle'>Passes type and</text><text x='200' y='111' font-size='11' fill='#1b2540' text-anchor='middle'>range checks?</text><rect x='130' y='172' width='140' height='30' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='200' y='192' font-size='12' fill='#1b2540' text-anchor='middle'>Process data</text><rect x='298' y='85' width='96' height='30' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='346' y='105' font-size='11' fill='#1b2540' text-anchor='middle'>Error message</text><line x1='200' y1='40' x2='200' y2='56' stroke='#1b2540' stroke-width='2'/><polygon points='195,56 200,62 205,56' fill='#1b2540'/><line x1='200' y1='138' x2='200' y2='166' stroke='#1b2540' stroke-width='2'/><polygon points='195,166 200,172 205,166' fill='#1b2540'/><text x='214' y='158' font-size='11' fill='#166534'>Yes</text><line x1='285' y1='100' x2='298' y2='100' stroke='#1b2540' stroke-width='2'/><text x='290' y='80' font-size='11' fill='#991b1b' text-anchor='middle'>No</text><polyline points='346,85 346,25 276,25' fill='none' stroke='#991b1b' stroke-width='2'/><polygon points='278,20 270,25 278,30' fill='#991b1b'/><text x='200' y='226' font-size='11' fill='#475569' text-anchor='middle'>Only valid data continues</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Code reviews",
+    "p": "A **code review** is when one or more programmers **systematically read and examine** someone else's source code to find errors, vulnerabilities and poor practice **before** the code is released. Because the reviewer did not write the code, they spot problems the author has missed.",
+    "bullets": [
+     "Reviewers check that **all input is validated** and that errors are handled sensibly.",
+     "They look for **known vulnerabilities**: unchecked buffers, SQL built from user input, hard-coded passwords, missing authentication.",
+     "They check the code **meets the requirements** and follows the team's coding standards (meaningful names, comments, indentation), making it easier to maintain.",
+     "They look for **logic errors** and inefficient code.",
+     "Problems are recorded and returned to the author to fix; the fixed code is reviewed again.",
+     "Reviews can be done by colleagues (peer review) and helped by **automated tools** that scan code for common weaknesses.",
+     "Benefit: vulnerabilities are found **early**, when they are cheapest to fix, before attackers find them."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Code review",
+      "p": "A systematic examination of source code by people other than the author to find mistakes, vulnerabilities and poor practice before it is released."
+     },
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Say WHY a second person helps: the author is too familiar with the code and assumes it works, while a reviewer looks with fresh eyes."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The code review cycle. Code is written, reviewed by someone else, and any vulnerabilities or errors found are fixed and reviewed again until the code is approved for release.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='30' width='120' height='40' rx='8' fill='#dbeafe' stroke='#1e40af'/><text x='80' y='55' font-size='12' fill='#1b2540' text-anchor='middle'>Write code</text><rect x='260' y='30' width='120' height='40' rx='8' fill='#fde68a' stroke='#92400e'/><text x='320' y='55' font-size='12' fill='#1b2540' text-anchor='middle'>Peer review</text><rect x='260' y='150' width='120' height='40' rx='8' fill='#fecaca' stroke='#991b1b'/><text x='320' y='175' font-size='12' fill='#1b2540' text-anchor='middle'>Issues found</text><rect x='20' y='150' width='120' height='40' rx='8' fill='#e9d5ff' stroke='#6b21a8'/><text x='80' y='175' font-size='12' fill='#1b2540' text-anchor='middle'>Fix problems</text><rect x='150' y='92' width='100' height='36' rx='8' fill='#bbf7d0' stroke='#166534'/><text x='200' y='115' font-size='12' fill='#1b2540' text-anchor='middle'>Approved</text><line x1='140' y1='50' x2='254' y2='50' stroke='#1b2540' stroke-width='2'/><polygon points='252,45 260,50 252,55' fill='#1b2540'/><line x1='320' y1='70' x2='320' y2='144' stroke='#1b2540' stroke-width='2'/><polygon points='315,142 320,150 325,142' fill='#1b2540'/><line x1='260' y1='170' x2='146' y2='170' stroke='#1b2540' stroke-width='2'/><polygon points='148,165 140,170 148,175' fill='#1b2540'/><line x1='80' y1='150' x2='80' y2='76' stroke='#1b2540' stroke-width='2'/><polygon points='75,78 80,70 85,78' fill='#1b2540'/><line x1='282' y1='70' x2='250' y2='96' stroke='#166534' stroke-width='2'/><text x='286' y='92' font-size='11' fill='#166534'>no issues</text><text x='200' y='218' font-size='11' fill='#475569' text-anchor='middle'>Repeat until approved</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Audit trails",
+    "p": "An **audit trail** is a **chronological record (log)** of events and activity in a system: who did what, to which data, and when. It does not stop an attack by itself, but it lets problems and attacks be **detected, traced and investigated**.",
+    "bullets": [
+     "Records details such as **user ID, date and time, action** (login, view, edit, delete) and **what data** was affected.",
+     "Unusual patterns, such as many failed logins or a user opening thousands of records, can reveal an attack or misuse.",
+     "After an incident it shows **how** the attacker got in and **what** they accessed, which helps find and fix the vulnerability.",
+     "It provides **accountability**: users know their actions are recorded, which discourages misuse by insiders.",
+     "In development, audit trails of **code changes** (version control) show who changed which line and when, so a change that introduced a vulnerability can be found and reversed.",
+     "The audit trail itself must be **protected** so attackers cannot delete or alter it to hide their tracks."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Audit trail",
+      "p": "A chronological record of the activities and changes made in a system, showing who did what and when."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "An example audit trail. Repeated failed logins at 02:14 followed by a successful login and a large data export would alert an administrator to a likely attack on that account.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='22' font-size='13' fill='#1b2540' text-anchor='middle'>Audit trail (log)</text><rect x='10' y='34' width='380' height='26' fill='#1e40af' stroke='#1b2540'/><text x='50' y='51' font-size='12' fill='#ffffff' text-anchor='middle'>Time</text><text x='145' y='51' font-size='12' fill='#ffffff' text-anchor='middle'>User</text><text x='290' y='51' font-size='12' fill='#ffffff' text-anchor='middle'>Action</text><rect x='10' y='60' width='380' height='26' fill='#dbeafe' stroke='#1b2540'/><text x='50' y='77' font-size='11' fill='#1b2540' text-anchor='middle'>09:02</text><text x='145' y='77' font-size='11' fill='#1b2540' text-anchor='middle'>asmith</text><text x='290' y='77' font-size='11' fill='#1b2540' text-anchor='middle'>Login OK</text><rect x='10' y='86' width='380' height='26' fill='#dbeafe' stroke='#1b2540'/><text x='50' y='103' font-size='11' fill='#1b2540' text-anchor='middle'>09:10</text><text x='145' y='103' font-size='11' fill='#1b2540' text-anchor='middle'>asmith</text><text x='290' y='103' font-size='11' fill='#1b2540' text-anchor='middle'>Edit record 42</text><rect x='10' y='112' width='380' height='26' fill='#fecaca' stroke='#1b2540'/><text x='50' y='129' font-size='11' fill='#1b2540' text-anchor='middle'>02:14</text><text x='145' y='129' font-size='11' fill='#1b2540' text-anchor='middle'>jbrown</text><text x='290' y='129' font-size='11' fill='#1b2540' text-anchor='middle'>Login FAILED x20</text><rect x='10' y='138' width='380' height='26' fill='#fecaca' stroke='#1b2540'/><text x='50' y='155' font-size='11' fill='#1b2540' text-anchor='middle'>02:15</text><text x='145' y='155' font-size='11' fill='#1b2540' text-anchor='middle'>jbrown</text><text x='290' y='155' font-size='11' fill='#1b2540' text-anchor='middle'>Login OK</text><rect x='10' y='164' width='380' height='26' fill='#fecaca' stroke='#1b2540'/><text x='50' y='181' font-size='11' fill='#1b2540' text-anchor='middle'>02:16</text><text x='145' y='181' font-size='11' fill='#1b2540' text-anchor='middle'>jbrown</text><text x='290' y='181' font-size='11' fill='#1b2540' text-anchor='middle'>Export all records</text><line x1='90' y1='34' x2='90' y2='190' stroke='#1b2540'/><line x1='200' y1='34' x2='200' y2='190' stroke='#1b2540'/><text x='200' y='218' font-size='12' fill='#b91c1c' text-anchor='middle'>Red rows: suspicious activity</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Testing for robustness",
+    "p": "Testing tries to **break the program on purpose** before users or attackers do. A test plan uses different kinds of test data so that every type of input is checked.",
+    "bullets": [
+     "**Normal (valid) data**: typical data that should be accepted, e.g. 50 for a range of 1 to 100.",
+     "**Boundary (extreme) data**: values at the edges of the valid range, e.g. 1 and 100, and just outside, e.g. 0 and 101.",
+     "**Erroneous (invalid) data**: data that should be rejected, e.g. -7, 500 or the text 'ten'.",
+     "Check that each type gives the **expected result**: valid data accepted, invalid data rejected with a message and no crash.",
+     "**Penetration testing**: authorised testers deliberately attack the system to find vulnerabilities before criminals do."
+    ],
+    "table": {
+     "head": [
+      "Test data type",
+      "Example for 1 to 100",
+      "Expected result"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "50",
+       "Accepted"
+      ],
+      [
+       "Boundary",
+       "1, 100",
+       "Accepted"
+      ],
+      [
+       "Boundary (just outside)",
+       "0, 101",
+       "Rejected with message"
+      ],
+      [
+       "Erroneous",
+       "-7, 'ten', blank",
+       "Rejected with message"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Other techniques for robust code",
+    "p": "Robust software comes from **defensive design**: assuming that anything can go wrong and planning for it.",
+    "bullets": [
+     "**Authentication**: make users prove their identity with strong passwords; limit failed login attempts.",
+     "**Exception / error handling**: catch errors (e.g. file not found, divide by zero) so the program recovers instead of crashing, and show safe error messages that reveal no internal details.",
+     "**Least privilege**: give each user and program only the access it needs.",
+     "**Never hard-code secrets**; keep passwords hashed or encrypted.",
+     "**Maintainable code**: meaningful identifiers, comments, indentation and subprograms make code easier to review and fix.",
+     "**Patching and updates**: fix vulnerabilities discovered after release and keep libraries up to date."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Key idea",
+      "p": "Prevention (validation, authentication, careful coding) and detection (code reviews, testing, audit trails) work together. No single method finds every vulnerability."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Identifying a vulnerability in a code extract",
+    "p": "Edexcel questions may show a short piece of code and ask you to **identify a vulnerability** and **suggest how to fix it**. Read every line asking: what happens if the input is not what the programmer expected?",
+    "bullets": [
+     "Is input **validated** before it is used? Look for missing range, type, length or presence checks.",
+     "Is input used as a **list/array index** without checking it is in range? This could cause an out-of-range error and crash.",
+     "Is input converted (e.g. to an integer) **without handling** the case where the user types text?",
+     "Is there a password or key **written into the code**?",
+     "Is the user allowed **unlimited attempts** at a login or PIN?",
+     "Could a **division** use a value that might be zero?",
+     "Your fix should be specific: 'add a range check so the index is between 0 and 9 before accessing the list, and ask again if not'."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Quote or describe the exact line, state what input would break it, then give a precise fix. That is usually three marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Robustness across the development process",
+    "p": "Robustness is not a final add-on. It should be considered at **every stage** of developing software.",
+    "bullets": [
+     "**Design**: plan validation and error handling for every input; decide who has access to what.",
+     "**Writing code**: follow secure coding standards; avoid known dangerous patterns.",
+     "**Reviewing**: code reviews catch vulnerabilities before testing.",
+     "**Testing**: normal, boundary and erroneous data; penetration testing.",
+     "**Release and maintenance**: monitor audit trails, release patches when new vulnerabilities are found."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Robust software as a well-run bank branch",
+   "p": "A robust program is like a bank branch. The cashier checks every form is filled in properly and refuses nonsense (validation); a second member of staff double-checks large transactions before they go through (code review); CCTV and the transaction log record who did what and when (audit trail); and the doors lock after too many wrong PIN attempts (login limits). The analogy breaks down because software attackers can try millions of attacks per second automatically from anywhere in the world, and a tiny overlooked line of code can let them in, whereas a bank branch's threats are slower and physical."
+  },
+  "terms": [
+   {
+    "t": "Robust software",
+    "d": "Software that keeps working correctly and securely when given unexpected, invalid or malicious input."
+   },
+   {
+    "t": "Vulnerability",
+    "d": "A weakness in software or a system that could be exploited to cause harm or gain unauthorised access."
+   },
+   {
+    "t": "Exploit",
+    "d": "To take advantage of a vulnerability to attack a system."
+   },
+   {
+    "t": "Validation",
+    "d": "Automatic checking that input data is reasonable and meets set rules before it is processed."
+   },
+   {
+    "t": "Range check",
+    "d": "A validation check that a value lies between set lower and upper limits."
+   },
+   {
+    "t": "Presence check",
+    "d": "A validation check that data has been entered and is not left empty."
+   },
+   {
+    "t": "SQL injection",
+    "d": "An attack in which database commands are entered into an input field so they are run by the database."
+   },
+   {
+    "t": "Buffer overflow",
+    "d": "Writing more data into a fixed-size memory area than it can hold, overwriting nearby memory."
+   },
+   {
+    "t": "Code review",
+    "d": "A systematic examination of source code by others to find errors, vulnerabilities and poor practice before release."
+   },
+   {
+    "t": "Audit trail",
+    "d": "A chronological record of activities in a system showing who did what and when."
+   },
+   {
+    "t": "Defensive design",
+    "d": "Designing programs to anticipate misuse and errors so they cannot cause failure or a security breach."
+   },
+   {
+    "t": "Authentication",
+    "d": "Confirming the identity of a user, e.g. with a username and password."
+   },
+   {
+    "t": "Error (exception) handling",
+    "d": "Code that detects run-time errors and deals with them so the program does not crash."
+   },
+   {
+    "t": "Normal test data",
+    "d": "Typical valid data that the program should accept."
+   },
+   {
+    "t": "Boundary test data",
+    "d": "Data at, or just either side of, the limits of the valid range."
+   },
+   {
+    "t": "Erroneous test data",
+    "d": "Invalid data that the program should reject."
+   },
+   {
+    "t": "Penetration testing",
+    "d": "Authorised simulated attacks on a system to find vulnerabilities before criminals do."
+   },
+   {
+    "t": "Patch",
+    "d": "An update released to fix a bug or vulnerability in software."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Robust software means software that is fast.",
+    "r": "Robust means it keeps working correctly and securely with unexpected, invalid or malicious input and does not crash."
+   },
+   {
+    "w": "A code review is when the program is run with test data.",
+    "r": "A code review is reading and examining the source code (by someone other than the author) to find errors and vulnerabilities; running it is testing."
+   },
+   {
+    "w": "An audit trail prevents hackers getting in.",
+    "r": "An audit trail records who did what and when, so attacks and misuse can be detected and investigated; it does not stop them on its own."
+   },
+   {
+    "w": "Validation makes sure data is correct.",
+    "r": "Validation checks data is reasonable and follows rules; it cannot check that it is actually true (that is closer to verification)."
+   },
+   {
+    "w": "Fix the vulnerability by adding validation. (no detail)",
+    "r": "Name the specific check and the line: e.g. add a range check so the index is between 0 and 9 before the list is accessed."
+   },
+   {
+    "w": "Boundary data is any data outside the range.",
+    "r": "Boundary data is at the limits of the range (and just either side); data well outside the range is erroneous."
+   },
+   {
+    "w": "The programmer should review their own code.",
+    "r": "A different person should review it, because the author is likely to miss their own mistakes and assumptions."
+   },
+   {
+    "w": "Storing the admin password in the code is safe because users cannot see the code.",
+    "r": "Hard-coded passwords can be found by anyone who reads or decompiles the code; credentials must be stored securely outside the code."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by robust software.",
+    "marks": 1,
+    "model": [
+     "Software that does not crash / continues to work correctly and securely when given unexpected, invalid or malicious input"
+    ],
+    "tip": "Include unexpected input."
+   },
+   {
+    "q": "Define the term vulnerability in the context of software.",
+    "marks": 1,
+    "model": [
+     "A weakness in the code/system that could be exploited, e.g. to gain unauthorised access"
+    ],
+    "tip": "Weakness plus exploited."
+   },
+   {
+    "q": "Describe what is meant by a code review.",
+    "marks": 2,
+    "model": [
+     "Source code is examined/read by someone other than the programmer",
+     "to identify errors/vulnerabilities/poor practice before the code is released"
+    ],
+    "tip": "Who and why."
+   },
+   {
+    "q": "Explain how an audit trail helps to keep a system secure.",
+    "marks": 2,
+    "model": [
+     "It records who accessed/changed what data and when",
+     "so unusual/suspicious activity can be detected and an attack traced and investigated"
+    ],
+    "tip": "Record, then use of the record."
+   },
+   {
+    "q": "Give two reasons why it is important to develop robust software.",
+    "marks": 2,
+    "model": [
+     "To prevent data breaches / unauthorised access to personal data",
+     "To avoid crashes, lost data, financial loss, fines, damage to reputation"
+    ],
+    "tip": "Two different consequences."
+   },
+   {
+    "q": "A program asks for a test score between 0 and 50. Give one item of normal, boundary and erroneous test data.",
+    "marks": 3,
+    "model": [
+     "Normal: any whole number 1 to 49, e.g. 25",
+     "Boundary: 0 or 50 (or -1 / 51 as just outside)",
+     "Erroneous: e.g. 80, -5 or 'abc'"
+    ],
+    "tip": "Boundary values sit at the edges."
+   },
+   {
+    "q": "A program uses: choice = int(input('Pick a day 0-6')) then prints days[choice]. Identify one vulnerability and explain how to fix it.",
+    "marks": 3,
+    "model": [
+     "The input is not validated (no range/type check)",
+     "A value outside 0 to 6, or text, would cause an index/type error and crash the program",
+     "Add a type check and range check (0 to 6) in a loop that asks again until a valid value is entered"
+    ],
+    "tip": "Identify, consequence, precise fix."
+   },
+   {
+    "q": "Explain why code reviews may find vulnerabilities that testing misses.",
+    "marks": 2,
+    "model": [
+     "Testing only checks the inputs chosen in the test plan, so some paths/inputs may never be tried",
+     "A reviewer reads all of the code and can spot unsafe patterns, e.g. a hard-coded password, that do not show up as wrong output"
+    ],
+    "tip": "Compare what each method looks at."
+   },
+   {
+    "q": "Describe two features of code that could make a program vulnerable to attack.",
+    "marks": 4,
+    "model": [
+     "Lack of input validation",
+     "allows invalid/malicious data e.g. SQL injection or buffer overflow",
+     "Hard-coded passwords/keys in the code",
+     "can be read by anyone who obtains the code, giving unauthorised access"
+    ],
+    "tip": "Feature plus how it is exploited."
+   },
+   {
+    "q": "An online shop is developing a new website where customers create accounts and pay for goods. Discuss the methods the developers should use to make sure the website's software is robust and to identify vulnerabilities in the code.",
+    "marks": 6,
+    "model": [
+     "Validate all input (type, range, length, presence, format) to stop invalid data and attacks such as SQL injection",
+     "Strong authentication with limited login attempts to prevent brute-force attacks",
+     "Error handling so the site does not crash and messages do not reveal internal details",
+     "Code reviews by other developers to find vulnerabilities such as unvalidated input or hard-coded passwords before release",
+     "Audit trails to log logins, orders and changes so suspicious activity can be detected and investigated",
+     "Testing with normal, boundary and erroneous data, and penetration testing",
+     "Patching and keeping libraries up to date after release",
+     "Conclusion: combining prevention and detection protects customers' personal and payment data and the shop's reputation"
+    ],
+    "tip": "Use the scenario (accounts, payments) and include both code reviews and audit trails."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A login program has the code: password = 'Admin123' then loops 'while entered != password: entered = input('Password: ')'. Identify two vulnerabilities and fix them.",
+    "steps": [
+     "Read each line asking what an attacker could do.",
+     "Vulnerability 1: the password is hard-coded in the source code, so anyone who sees or decompiles the code knows it.",
+     "Fix 1: store the password securely outside the code (e.g. hashed in a protected file or database) and compare the hash of the input with it.",
+     "Vulnerability 2: the loop allows unlimited attempts, so an attacker can try password after password (brute force).",
+     "Fix 2: count failed attempts and lock the account (or add a delay) after, say, 3 failures, recording each failure in an audit trail."
+    ],
+    "ans": "Hard-coded password (store it securely and hashed instead) and unlimited login attempts (limit attempts, lock out and log failures)."
+   },
+   {
+    "q": "A school's online report system was accessed by an unknown person who changed several grades. Explain how an audit trail and a code review could be used after this incident.",
+    "steps": [
+     "Audit trail: examine the log to find which account made the changes, the date and time, and which records were changed.",
+     "It may show suspicious patterns, e.g. many failed logins then a success from that account, revealing how access was gained.",
+     "Use the record to restore the correct grades and to know exactly what was affected.",
+     "Code review: developers examine the login and grade-editing code for the weakness the attacker used, e.g. missing access-rights checks or no limit on login attempts.",
+     "Fix the vulnerability, review the fix, then test it before releasing a patch."
+    ],
+    "ans": "The audit trail shows who changed what and when, helping trace the attack and restore data; a code review then finds and fixes the vulnerability in the code so it cannot happen again."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.5",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.959Z"
+ },
+ "cs_edx.2.6": {
+  "summary": "Programming languages sit on a scale from **low-level** (machine code and assembly language, close to the hardware) to **high-level** (languages such as Python, close to human language). The CPU can only execute **machine code**, so every program written in assembly or a high-level language must be **translated** first. Low-level languages give direct control of the hardware and very efficient code, while high-level languages are quicker to write, easier to read and debug, and **portable** across different processors.",
+  "core": [
+   {
+    "h": "What a programming language is",
+    "p": "A programming language is a formal set of words, symbols and rules (syntax) used to write instructions for a computer. Languages are grouped by how close they are to the hardware (low-level) or to human language (high-level).",
+    "bullets": [
+     "The CPU only understands **binary machine code** instructions.",
+     "Every other language is a convenience for humans and must be **translated** into machine code before it can run.",
+     "**Low-level** = machine code and assembly language.",
+     "**High-level** = languages such as Python, Java and C#.",
+     "The further from the hardware, the more **abstraction** the language provides."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Only machine code runs",
+      "p": "The processor can directly execute machine code only. Assembly and high-level code always need a translator."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Machine code",
+    "p": "Machine code is the lowest level of language: instructions written as binary patterns that the CPU decodes and executes directly. Each instruction is made of an **opcode** (what to do) and usually an **operand** (the data or address to use).",
+    "bullets": [
+     "Written entirely in **binary** (0s and 1s), sometimes shown in hexadecimal for humans.",
+     "Executed **directly** by the CPU with no translation.",
+     "Specific to one **processor family** (its instruction set), so it is not portable.",
+     "Extremely hard for humans to read, write and debug.",
+     "Every program eventually ends up as machine code before it runs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Machine code",
+      "p": "Binary instructions that can be directly executed by the CPU."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Assembly language",
+    "p": "Assembly language replaces binary opcodes with short memorable words called **mnemonics** (for example LDA, ADD, STA). It is still low-level because each assembly instruction usually matches **one machine code instruction**.",
+    "bullets": [
+     "Uses **mnemonics** and labels instead of binary, so it is easier to read than machine code.",
+     "Has a **one-to-one** relationship with machine code instructions.",
+     "Must be translated by an **assembler** into machine code.",
+     "Still specific to one processor's **instruction set**, so not portable.",
+     "Gives the programmer direct access to **registers** and memory addresses."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Assembly language",
+      "p": "A low-level language that uses mnemonics to represent machine code instructions; it is translated by an assembler."
+     },
+     {
+      "k": "warn",
+      "t": "Assembler is not assembly",
+      "p": "Assembly language is the language. The assembler is the translator program that converts it to machine code."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "High-level languages",
+    "p": "High-level languages use English-like keywords (if, while, print) and mathematical notation so that programmers can focus on solving the problem rather than on how the hardware works.",
+    "bullets": [
+     "Examples: **Python**, Java, C#, Visual Basic.",
+     "**One statement** usually translates into **many** machine code instructions.",
+     "Provide built-in data structures (lists, arrays, records) and control structures (selection, iteration, subroutines).",
+     "Hide hardware details such as registers and memory addresses (**abstraction**).",
+     "Translated by a **compiler** or an **interpreter**.",
+     "**Portable**: the same source code can run on different processors once translated for each one."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "High-level language",
+      "p": "A programming language that uses English-like statements and is independent of the hardware; it must be translated by a compiler or interpreter."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The language levels",
+    "p": "It helps to picture the languages as a ladder. The higher you climb, the closer the language is to how humans think; the lower you go, the closer it is to the hardware.",
+    "bullets": [
+     "Top: high-level languages such as Python.",
+     "Middle: assembly language using mnemonics.",
+     "Bottom: machine code in binary.",
+     "Below that: the CPU hardware itself, which executes the machine code."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Language levels: high-level languages are closest to human language, machine code is closest to the hardware and is the only form the CPU can execute.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"20\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"170\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">High-level (Python)</text><rect x=\"60\" y=\"75\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"170\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Assembly (mnemonics)</text><rect x=\"60\" y=\"130\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"170\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Machine code (binary)</text><rect x=\"60\" y=\"185\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"170\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">CPU hardware</text><line x1=\"310\" y1=\"215\" x2=\"310\" y2=\"30\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"304,32 316,32 310,20\" fill=\"#1b2540\"/><text x=\"322\" y=\"40\" font-size=\"11\" fill=\"#166534\">Human</text><text x=\"322\" y=\"54\" font-size=\"11\" fill=\"#166534\">friendly</text><text x=\"322\" y=\"200\" font-size=\"11\" fill=\"#991b1b\">Close to</text><text x=\"322\" y=\"214\" font-size=\"11\" fill=\"#991b1b\">hardware</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why one line becomes many instructions",
+    "p": "A single high-level statement hides several low-level steps. For example total = a + b needs the CPU to load a value, add another value, then store the result in memory.",
+    "bullets": [
+     "High-level: **one-to-many** relationship with machine code.",
+     "Assembly: **one-to-one** relationship with machine code.",
+     "This is why high-level code is shorter and quicker to write.",
+     "It is also why the programmer has less control over exactly which instructions the CPU runs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "One-to-one vs one-to-many",
+      "p": "Assembly instruction to machine code is one-to-one; high-level statement to machine code is one-to-many."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "One high-level statement is translated into several low-level instructions (example mnemonics shown); each assembly line matches one machine code instruction.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"95\" width=\"120\" height=\"44\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"80\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">total = a + b</text><text x=\"80\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">High-level</text><line x1=\"140\" y1=\"117\" x2=\"200\" y2=\"55\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"140\" y1=\"117\" x2=\"200\" y2=\"117\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"140\" y1=\"117\" x2=\"200\" y2=\"179\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"200\" y=\"35\" width=\"170\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"285\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">LDA a (load)</text><rect x=\"200\" y=\"97\" width=\"170\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"285\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">ADD b (add)</text><rect x=\"200\" y=\"159\" width=\"170\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"285\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">STA total (store)</text><text x=\"285\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">Assembly: one-to-one</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Translators for each level",
+    "p": "Because the CPU only runs machine code, each kind of language has its own type of translator.",
+    "bullets": [
+     "Assembly language is translated by an **assembler**.",
+     "High-level languages are translated by a **compiler** or an **interpreter**.",
+     "Machine code needs **no translator**.",
+     "The details of how compilers and interpreters differ belong to spec point 3.3.2."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Every route ends in machine code: assembly uses an assembler, high-level languages use a compiler or interpreter.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"40\" width=\"115\" height=\"40\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"72\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">High-level code</text><rect x=\"15\" y=\"150\" width=\"115\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"72\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Assembly code</text><rect x=\"150\" y=\"40\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"210\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Compiler or</text><text x=\"210\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">interpreter</text><rect x=\"150\" y=\"150\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"210\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Assembler</text><rect x=\"295\" y=\"95\" width=\"95\" height=\"40\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"342\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Machine code</text><line x1=\"130\" y1=\"60\" x2=\"150\" y2=\"60\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"130\" y1=\"170\" x2=\"150\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"270\" y1=\"60\" x2=\"295\" y2=\"105\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"270\" y1=\"170\" x2=\"295\" y2=\"125\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"342\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">Runs on CPU</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Characteristics compared",
+    "p": "Exam questions often ask you to compare the two levels. Learn the table and always give the matching reason.",
+    "bullets": [
+     "Low-level: hardware-specific, efficient, hard to write.",
+     "High-level: portable, easier, less control over hardware."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Low-level",
+      "High-level"
+     ],
+     "rows": [
+      [
+       "Readability",
+       "Hard: binary or mnemonics",
+       "Easy: English-like keywords"
+      ],
+      [
+       "Link to machine code",
+       "One-to-one (assembly)",
+       "One-to-many"
+      ],
+      [
+       "Portability",
+       "Specific to one processor",
+       "Portable across processors"
+      ],
+      [
+       "Hardware control",
+       "Direct access to registers and memory",
+       "Hardware hidden by abstraction"
+      ],
+      [
+       "Speed and memory use",
+       "Can be very fast and compact",
+       "Usually less efficient"
+      ],
+      [
+       "Development time",
+       "Slow to write and debug",
+       "Quick to write and debug"
+      ],
+      [
+       "Translator",
+       "Assembler (none for machine code)",
+       "Compiler or interpreter"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Purposes of low-level languages",
+    "p": "Low-level languages are chosen when the programmer needs precise control of the hardware or the code must be as small and fast as possible.",
+    "bullets": [
+     "Programming **embedded systems** with little memory and slow processors (for example a washing machine controller).",
+     "Writing **device drivers** that talk directly to hardware.",
+     "Parts of an **operating system** that manage hardware.",
+     "Time-critical code where speed matters most.",
+     "Why: the programmer chooses exactly which instructions run, so no wasted instructions and minimal memory use."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Context answers",
+      "p": "If a scenario mentions limited memory, a simple processor or direct hardware control, the answer is low-level and you should say why."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Purposes of high-level languages",
+    "p": "Most software is written in high-level languages because development speed, readability and portability matter more than squeezing out every bit of performance.",
+    "bullets": [
+     "Applications such as games, apps, websites and business software.",
+     "Large projects with teams, where code must be **readable and maintainable**.",
+     "Software that must run on **many different devices** (portable).",
+     "Learning to program, because syntax is closer to English.",
+     "Built-in libraries and functions save time.",
+     "Debugging tools and clear error messages make errors easier to find."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages and disadvantages",
+    "p": "For each advantage you should be able to explain the reason behind it.",
+    "bullets": [
+     "High-level advantage: **easier to read and write**, so fewer errors and faster development.",
+     "High-level advantage: **portable**, because the source code does not depend on one processor's instruction set.",
+     "High-level disadvantage: the programmer has **less control** and the translated code may be **less efficient** in speed and memory.",
+     "Low-level advantage: **efficient** code that uses little memory and runs quickly.",
+     "Low-level advantage: **direct control** of hardware such as registers and memory locations.",
+     "Low-level disadvantage: **hard to learn, write and debug**, and **not portable**, so code must be rewritten for a different processor."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Not automatically faster",
+      "p": "Do not just write low-level is faster. Say it can be more efficient because the programmer controls every instruction, so nothing unnecessary is included."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Exam technique",
+    "p": "Most marks come from linking a characteristic to a consequence. Compare-style questions need both sides.",
+    "bullets": [
+     "Use the words **mnemonics**, **portable**, **one-to-one**, **one-to-many**, **abstraction**.",
+     "In 'explain why' questions, add a because clause to every point.",
+     "In 6 mark 'discuss' questions, weigh up both levels against the scenario and reach a justified conclusion.",
+     "Always say the CPU can only execute machine code when asked why translation is needed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Pair your points",
+      "p": "For a comparison, write a low-level point and the matching high-level point together, for example portability versus processor-specific."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Recipe at different levels",
+   "p": "A high-level language is like a recipe that says 'make a cake': short and easy for people. Assembly is like giving a robot every step using short code words such as GET EGG, CRACK, STIR. Machine code is those code words turned into the electrical signals the robot's motors respond to. A recipe written for one brand of robot (low-level) will not work on a different brand, but 'make a cake' (high-level) can be turned into steps for any robot. The analogy breaks down because real high-level code is still precise and unambiguous, unlike a vague human instruction, and translation is done automatically by a program, not a person."
+  },
+  "terms": [
+   {
+    "t": "Machine code",
+    "d": "Binary instructions that the CPU can execute directly."
+   },
+   {
+    "t": "Low-level language",
+    "d": "A language close to the hardware, such as machine code or assembly language, that is specific to one processor."
+   },
+   {
+    "t": "High-level language",
+    "d": "An English-like, hardware-independent language that must be translated by a compiler or interpreter."
+   },
+   {
+    "t": "Assembly language",
+    "d": "A low-level language that uses mnemonics; each instruction usually maps to one machine code instruction."
+   },
+   {
+    "t": "Mnemonic",
+    "d": "A short memorable code such as ADD or LDA that stands for a machine code operation."
+   },
+   {
+    "t": "Assembler",
+    "d": "A translator that converts assembly language into machine code."
+   },
+   {
+    "t": "Compiler",
+    "d": "A translator that converts all of a high-level program into machine code before it is run."
+   },
+   {
+    "t": "Interpreter",
+    "d": "A translator that translates and runs a high-level program one statement at a time."
+   },
+   {
+    "t": "Translator",
+    "d": "A program that converts source code into machine code."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer before translation."
+   },
+   {
+    "t": "Opcode",
+    "d": "The part of a machine code instruction that says which operation to perform."
+   },
+   {
+    "t": "Operand",
+    "d": "The part of an instruction that gives the data or memory address to work on."
+   },
+   {
+    "t": "Instruction set",
+    "d": "The complete set of machine code instructions a particular processor can execute."
+   },
+   {
+    "t": "Portability",
+    "d": "The ability of code to run on different types of processor or computer with little or no change."
+   },
+   {
+    "t": "Abstraction",
+    "d": "Hiding unnecessary detail, such as registers and memory addresses, so the programmer can focus on the problem."
+   },
+   {
+    "t": "Register",
+    "d": "A very fast storage location inside the CPU that low-level code can access directly."
+   },
+   {
+    "t": "Embedded system",
+    "d": "A computer system built into a larger device to perform a dedicated function, often programmed at low level."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Assembly language is a high-level language.",
+    "r": "Assembly language is a low-level language; it uses mnemonics that map one-to-one to machine code."
+   },
+   {
+    "w": "The CPU can run Python directly.",
+    "r": "The CPU can only execute machine code, so high-level code must be translated by a compiler or interpreter."
+   },
+   {
+    "w": "Low-level languages are faster.",
+    "r": "Low-level code can be more efficient because the programmer controls each instruction, so it can use less memory and processor time."
+   },
+   {
+    "w": "High-level languages are easier.",
+    "r": "High-level languages are easier to read and write because they use English-like keywords, so development and debugging are faster."
+   },
+   {
+    "w": "An assembler translates high-level code.",
+    "r": "An assembler translates assembly language; compilers and interpreters translate high-level languages."
+   },
+   {
+    "w": "Low-level code works on any computer.",
+    "r": "Low-level code is processor-specific because it is tied to one instruction set, so it is not portable."
+   },
+   {
+    "w": "High-level languages give more control over hardware.",
+    "r": "Low-level languages give direct control of registers and memory; high-level languages hide hardware through abstraction."
+   },
+   {
+    "w": "Machine code is written in hexadecimal.",
+    "r": "Machine code is binary; hexadecimal is only a shorthand humans may use to display it."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by machine code.",
+    "marks": 1,
+    "model": [
+     "Binary instructions that can be executed directly by the CPU."
+    ],
+    "tip": "Include both binary and executed directly."
+   },
+   {
+    "q": "Give two examples of low-level languages.",
+    "marks": 2,
+    "model": [
+     "Machine code.",
+     "Assembly language."
+    ],
+    "tip": "Python and Java are high-level, so they score nothing here."
+   },
+   {
+    "q": "State the name of the translator used to convert assembly language into machine code.",
+    "marks": 1,
+    "model": [
+     "Assembler."
+    ],
+    "tip": "Do not write compiler or interpreter."
+   },
+   {
+    "q": "Describe one characteristic of assembly language.",
+    "marks": 2,
+    "model": [
+     "Uses mnemonics to represent instructions...",
+     "...each of which maps to one machine code instruction (one-to-one)."
+    ],
+    "tip": "Characteristic plus expansion for the second mark."
+   },
+   {
+    "q": "Explain why programs written in a high-level language need to be translated.",
+    "marks": 2,
+    "model": [
+     "The CPU can only execute machine code...",
+     "...so high-level source code must be converted into machine code before it can run."
+    ],
+    "tip": "Name the CPU and machine code."
+   },
+   {
+    "q": "Explain one reason why a programmer might choose a low-level language.",
+    "marks": 2,
+    "model": [
+     "Gives direct control of hardware such as registers and memory...",
+     "...so code can be efficient, using little memory and running quickly, for example on an embedded system."
+    ],
+    "tip": "Give the reason and the benefit."
+   },
+   {
+    "q": "Explain two advantages of writing a program in a high-level language.",
+    "marks": 4,
+    "model": [
+     "Uses English-like keywords...",
+     "...so it is easier to read, write and debug, reducing development time.",
+     "Portable / not tied to one processor...",
+     "...so the same source code can be translated to run on different computers."
+    ],
+    "tip": "Two points, each with an explanation."
+   },
+   {
+    "q": "Explain one disadvantage of using assembly language.",
+    "marks": 2,
+    "model": [
+     "It is specific to one processor's instruction set / not portable...",
+     "...so the program must be rewritten to run on a different type of processor. (Or: hard to read and debug, so development takes longer.)"
+    ],
+    "tip": "One disadvantage, fully explained."
+   },
+   {
+    "q": "Compare low-level and high-level languages in terms of portability.",
+    "marks": 2,
+    "model": [
+     "Low-level code is processor-specific / tied to one instruction set.",
+     "High-level code is portable / can be translated to run on different processors."
+    ],
+    "tip": "Comparison needs both sides."
+   },
+   {
+    "q": "A company is writing software for a small fitness tracker with very little memory and a simple processor. Discuss whether the programmers should use a low-level or a high-level language.",
+    "marks": 6,
+    "model": [
+     "Low-level code can be compact and efficient, important with very little memory.",
+     "Low-level gives direct control of the hardware such as sensors and registers.",
+     "Low-level code can run quickly on a simple processor.",
+     "However low-level is harder to write and debug, so development takes longer and costs more.",
+     "High-level would be quicker to write and maintain and is portable to new tracker models.",
+     "But translated high-level code may be larger and less efficient.",
+     "Justified conclusion, e.g. low-level suits the memory limits, or a mix: high-level with low-level for time-critical parts."
+    ],
+    "tip": "Balance both sides, link every point to the tracker, and finish with a justified conclusion."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Explain why one line of Python can become several machine code instructions, but one line of assembly usually becomes one.",
+    "steps": [
+     "Recall: assembly mnemonics each stand for one machine code instruction (one-to-one).",
+     "Recall: high-level statements describe a whole task, not individual CPU operations.",
+     "Example: total = a + b needs the CPU to load a, add b and store the result in total.",
+     "So the compiler or interpreter produces several machine instructions for that one statement (one-to-many)."
+    ],
+    "ans": "Assembly is one-to-one with machine code because each mnemonic represents one instruction; a high-level statement is one-to-many because it describes a task that needs several CPU operations, such as load, add and store."
+   },
+   {
+    "q": "A games developer wants their game to run on both a PC and a games console with different processors. Which type of language should they use and why?",
+    "steps": [
+     "Identify the key need: running on two different processors.",
+     "Low-level code is tied to one instruction set so would need rewriting for each processor.",
+     "High-level code is portable: the same source code can be translated for each processor.",
+     "High-level code is also quicker to write and debug for a large project like a game."
+    ],
+    "ans": "A high-level language, because it is portable, so the same source code can be translated for both processors, and it is faster to write, read and maintain in a large project."
+   },
+   {
+    "q": "Write a 4 mark answer: explain one advantage and one disadvantage of low-level languages.",
+    "steps": [
+     "Advantage: gives direct control of hardware such as registers and memory addresses.",
+     "Expand: the programmer chooses each instruction, so code is efficient, fast and uses little memory.",
+     "Disadvantage: specific to one processor's instruction set.",
+     "Expand: not portable, so code must be rewritten for different hardware; it is also hard to read and debug."
+    ],
+    "ans": "Advantage: direct control of the hardware, so code can be very efficient in speed and memory. Disadvantage: processor-specific and hard to write, so it is not portable and takes longer to develop and debug."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.6",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.971Z"
+ },
+ "cs_edx.2.7": {
+  "summary": "High-level source code must be translated into machine code before the CPU can execute it, and the two translators for this are **compilers** and **interpreters**. A compiler translates the **whole program in one go** into a standalone **executable** file that runs fast and can be shared without the source code. An interpreter translates and runs the program **one line at a time** every time it is run, which makes testing and debugging easier but execution slower and needs the interpreter present.",
+  "core": [
+   {
+    "h": "Why translators are needed",
+    "p": "The CPU can only execute **machine code** (binary instructions). Programs written in high-level languages such as Python are human-friendly, so a translator program must convert the source code into machine code.",
+    "bullets": [
+     "**Source code** = the program written by the programmer.",
+     "**Translator** = a program that converts source code into machine code.",
+     "High-level languages are translated by a **compiler** or an **interpreter**.",
+     "Assembly language is translated by an **assembler** (covered in 3.3.1).",
+     "Both compilers and interpreters check the code for **syntax errors**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Same goal, different method",
+      "p": "Compilers and interpreters both turn high-level code into something the CPU can run; they differ in when and how much they translate."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What a compiler does",
+    "p": "A compiler reads the **entire** source code and translates it all into machine code **before** the program is run. The output is a separate **executable file** (object code) that can be run again and again without translating again.",
+    "bullets": [
+     "Translates the **whole program at once**.",
+     "Produces a standalone **executable** file.",
+     "Translation happens **once**; afterwards the executable runs without the compiler.",
+     "The compiled program runs **quickly** because it is already machine code.",
+     "Errors are reported **together at the end** of compilation.",
+     "If there are syntax errors, **no executable** is produced until they are fixed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Compiler",
+      "p": "A translator that converts the whole of a high-level program into machine code in one go, producing an executable file."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A compiler translates all of the source code once, producing an executable file that can be run many times without the compiler.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"90\" width=\"100\" height=\"60\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"65\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Whole</text><text x=\"65\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">source code</text><rect x=\"150\" y=\"95\" width=\"95\" height=\"50\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"197\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Compiler</text><rect x=\"280\" y=\"90\" width=\"105\" height=\"60\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"332\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Executable</text><text x=\"332\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">(machine code)</text><line x1=\"115\" y1=\"120\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"142,114 150,120 142,126\" fill=\"#1b2540\"/><line x1=\"245\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"272,114 280,120 272,126\" fill=\"#1b2540\"/><text x=\"197\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b21a8\">Translated once</text><line x1=\"332\" y1=\"150\" x2=\"332\" y2=\"180\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"282\" y=\"180\" width=\"100\" height=\"36\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"332\" y=\"203\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Run many times</text><text x=\"65\" y=\"175\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">Errors listed at end</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "What an interpreter does",
+    "p": "An interpreter translates **one line (statement) at a time** and executes it straight away before moving on to the next line. No executable file is produced, so the program is translated again **every time** it runs.",
+    "bullets": [
+     "Translates and executes **line by line**.",
+     "**No executable** file is created.",
+     "The **interpreter must be present** every time the program runs.",
+     "The program **stops at the first error** it finds and reports that line.",
+     "Code before the error **has already run**.",
+     "Runs **more slowly** than compiled code because translation happens during execution."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interpreter",
+      "p": "A translator that translates and executes a high-level program one statement at a time, without producing an executable file."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "An interpreter repeats translate then execute for each line in turn, and stops as soon as it meets an error.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"30\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"65\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Line 1</text><rect x=\"20\" y=\"90\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"65\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Line 2</text><rect x=\"20\" y=\"150\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"65\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Line 3 (error)</text><rect x=\"150\" y=\"30\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"195\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Translate</text><rect x=\"280\" y=\"30\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"325\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Execute</text><rect x=\"150\" y=\"90\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"195\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Translate</text><rect x=\"280\" y=\"90\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"325\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Execute</text><rect x=\"150\" y=\"150\" width=\"220\" height=\"30\" rx=\"5\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"260\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Stop and report error</text><line x1=\"110\" y1=\"45\" x2=\"150\" y2=\"45\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"240\" y1=\"45\" x2=\"280\" y2=\"45\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"110\" y1=\"105\" x2=\"150\" y2=\"105\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"240\" y1=\"105\" x2=\"280\" y2=\"105\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"110\" y1=\"165\" x2=\"150\" y2=\"165\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"200\" y=\"215\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">One line at a time</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Side-by-side comparison",
+    "p": "Most exam questions on this point ask you to compare. Learn the rows of this table as matching pairs.",
+    "bullets": [
+     "Compiler: translate once, run many times, fast.",
+     "Interpreter: translate every run, slower, easy to debug."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Compiler",
+      "Interpreter"
+     ],
+     "rows": [
+      [
+       "How much is translated",
+       "Whole program at once",
+       "One line at a time"
+      ],
+      [
+       "Output",
+       "Executable file",
+       "No executable file"
+      ],
+      [
+       "Execution speed",
+       "Fast once compiled",
+       "Slower, translates while running"
+      ],
+      [
+       "Error reporting",
+       "All errors listed after compiling",
+       "Stops at first error found"
+      ],
+      [
+       "Translator needed to run?",
+       "No, executable runs alone",
+       "Yes, every time"
+      ],
+      [
+       "Source code shared?",
+       "No, only executable distributed",
+       "Yes, source must be supplied"
+      ],
+      [
+       "Best for",
+       "Finished, distributed software",
+       "Development and testing"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages of compilers",
+    "p": "Compilers are the usual choice when a program is finished and ready to be given to users.",
+    "bullets": [
+     "The executable **runs quickly** because no translation happens at run time.",
+     "The executable can run **without the compiler** installed on the user's computer.",
+     "The **source code stays hidden**, so others cannot easily copy or change it (protects intellectual property).",
+     "Translation is done **once**, saving processing each time the program runs.",
+     "The compiler can **optimise** the machine code it produces."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Commercial software",
+      "p": "If a question mentions selling software or protecting code, the answer is a compiler, because only the executable is distributed."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages of compilers",
+    "p": "Compiling can slow down development and the result is tied to one platform.",
+    "bullets": [
+     "Errors are only reported **after the whole program is compiled**, which can make finding them harder.",
+     "The program must be **recompiled after every change** before testing.",
+     "Compiling a large program can **take time**.",
+     "The executable is built for one processor and operating system, so it must be **recompiled for other platforms**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages of interpreters",
+    "p": "Interpreters are popular while a program is being written and tested.",
+    "bullets": [
+     "**Easier debugging**: execution stops at the line with the error, so it is easy to locate.",
+     "Code can be **tested straight away** without waiting for a whole program to compile.",
+     "Parts of a program can run even if later parts are unfinished.",
+     "The same source code can run on **any machine that has the interpreter**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages of interpreters",
+    "p": "The line-by-line approach costs speed and means the source code must be shared.",
+    "bullets": [
+     "**Slower execution** because each line is translated every time it runs, including lines inside loops.",
+     "The **interpreter must be installed** on every computer that runs the program.",
+     "The **source code must be distributed**, so it can be copied or changed by others.",
+     "No standalone executable is produced."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Loops make it worse",
+      "p": "Inside a loop an interpreter translates the same lines again on every pass, which is a key reason interpreted code is slower."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Errors and debugging in detail",
+    "p": "The way each translator reports errors is a favourite exam question.",
+    "bullets": [
+     "Compiler: scans the whole program and produces an **error report listing all errors** found; no executable is made until they are fixed.",
+     "Interpreter: runs until it reaches an error, then **stops and reports that line**; earlier lines have already executed.",
+     "Interpreter debugging is easier because the error position is obvious and output up to the error can be seen.",
+     "Compiler error lists can be long, and one mistake may cause several follow-on messages."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Error reporting",
+      "p": "Compiler: errors reported together after translation. Interpreter: stops at the first error."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing the right translator",
+    "p": "Programmers often use both: an interpreter or quick test runs during development, then a compiler to build the final product.",
+    "bullets": [
+     "During **development and testing**: interpreter, for quick feedback and easy error finding.",
+     "For **distribution to customers**: compiler, for speed, no translator needed and hidden source code.",
+     "For code that must run on **many different platforms** from the same source: an interpreter on each platform can be convenient.",
+     "Always justify the choice using the scenario."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Typical use: interpret while writing and testing, then compile the finished program to distribute an executable.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"60\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"100\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Development</text><text x=\"100\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#92400e\">Interpreter</text><text x=\"100\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Quick testing</text><text x=\"100\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Easy debugging</text><rect x=\"220\" y=\"60\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"300\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Release</text><text x=\"300\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">Compiler</text><text x=\"300\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Fast executable</text><text x=\"300\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Source code hidden</text><line x1=\"180\" y1=\"115\" x2=\"220\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"212,109 220,115 212,121\" fill=\"#1b2540\"/><text x=\"200\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Write and test, then ship</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Exam technique",
+    "p": "Marks come from matched comparisons and explanations.",
+    "bullets": [
+     "Use the key phrases: **whole program**, **line by line**, **executable file**, **stops at first error**, **translator needed at run time**.",
+     "When comparing, write both sides in one sentence: 'a compiler ... whereas an interpreter ...'.",
+     "In explain questions add 'so ...' after each feature.",
+     "Do not say an interpreter produces machine code files: it produces **no executable**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use whereas",
+      "p": "A sentence with 'whereas' naturally gives both halves of a comparison mark."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Translating a book versus a live interpreter",
+   "p": "A compiler is like a translator who translates a whole French book into English and prints it: it takes time up front, but afterwards anyone can read the English copy quickly without the translator, and they never see the original. An interpreter is like a person standing beside you translating a French speech sentence by sentence: you get started straight away and any mistake is spotted at once, but it is slower, the interpreter must be there every time, and the speech is translated again each time it is given. The analogy breaks down because a computer interpreter stops completely at an error, whereas a human interpreter would usually carry on."
+  },
+  "terms": [
+   {
+    "t": "Translator",
+    "d": "A program that converts source code into machine code."
+   },
+   {
+    "t": "Compiler",
+    "d": "A translator that converts the whole high-level program into machine code at once, producing an executable file."
+   },
+   {
+    "t": "Interpreter",
+    "d": "A translator that translates and executes a high-level program one line at a time, without producing an executable."
+   },
+   {
+    "t": "Assembler",
+    "d": "A translator that converts assembly language into machine code."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer in a programming language."
+   },
+   {
+    "t": "Machine code",
+    "d": "Binary instructions that the CPU can execute directly."
+   },
+   {
+    "t": "Executable file",
+    "d": "A file of machine code produced by a compiler that can run without the source code or translator."
+   },
+   {
+    "t": "Object code",
+    "d": "The machine code output produced by a compiler."
+   },
+   {
+    "t": "Syntax error",
+    "d": "An error where code breaks the grammar rules of the language, so it cannot be translated."
+   },
+   {
+    "t": "Debugging",
+    "d": "Finding and fixing errors in a program."
+   },
+   {
+    "t": "Run time",
+    "d": "The period when a program is executing."
+   },
+   {
+    "t": "Execution speed",
+    "d": "How quickly a program runs once started."
+   },
+   {
+    "t": "Intellectual property",
+    "d": "Original work, such as code, that belongs to its creator; compiling helps protect it by hiding the source."
+   },
+   {
+    "t": "Platform",
+    "d": "The combination of processor and operating system a program runs on."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An interpreter produces an executable file.",
+    "r": "Only a compiler produces an executable; an interpreter translates and runs line by line with no executable."
+   },
+   {
+    "w": "A compiler runs the program line by line.",
+    "r": "A compiler translates the whole program at once before it runs."
+   },
+   {
+    "w": "Compiled programs are faster to translate.",
+    "r": "Compiled programs execute faster because translation is done once beforehand; the compiling itself can take time."
+   },
+   {
+    "w": "An interpreter finds all the errors at once.",
+    "r": "An interpreter stops at the first error it finds; a compiler reports all errors after translating the whole program."
+   },
+   {
+    "w": "Compilers translate assembly language.",
+    "r": "An assembler translates assembly language; compilers and interpreters translate high-level languages."
+   },
+   {
+    "w": "Interpreted programs do not need anything installed to run.",
+    "r": "The interpreter must be present every time an interpreted program runs."
+   },
+   {
+    "w": "Interpreters are better because they are easier.",
+    "r": "Interpreters make debugging easier because execution stops at the line with the error, so it is quick to locate."
+   },
+   {
+    "w": "Compiling protects code because it is encrypted.",
+    "r": "Compiling protects code because only the executable is distributed, so the source code is not shared."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of a translator.",
+    "marks": 1,
+    "model": [
+     "To convert source code (high-level or assembly) into machine code."
+    ],
+    "tip": "Mention machine code."
+   },
+   {
+    "q": "State one difference between a compiler and an interpreter.",
+    "marks": 1,
+    "model": [
+     "A compiler translates the whole program at once whereas an interpreter translates one line at a time (or: compiler produces an executable, interpreter does not)."
+    ],
+    "tip": "Give both sides."
+   },
+   {
+    "q": "Describe how an interpreter translates a program.",
+    "marks": 2,
+    "model": [
+     "Translates one line/statement at a time...",
+     "...and executes it before moving to the next line (stops when an error is found)."
+    ],
+    "tip": "Two linked steps."
+   },
+   {
+    "q": "Give two reasons why a software company would compile a program before selling it.",
+    "marks": 2,
+    "model": [
+     "Users do not need the compiler / translator to run it.",
+     "Source code is not distributed so it cannot easily be copied or changed.",
+     "Executable runs faster."
+    ],
+    "tip": "Any two."
+   },
+   {
+    "q": "Explain why a programmer might use an interpreter while developing a program.",
+    "marks": 2,
+    "model": [
+     "The interpreter stops at the line containing an error...",
+     "...so errors are easier to locate and fix / code can be tested quickly without compiling."
+    ],
+    "tip": "Feature plus consequence."
+   },
+   {
+    "q": "Explain why an interpreted program usually runs more slowly than a compiled one.",
+    "marks": 2,
+    "model": [
+     "Each line is translated while the program runs / every time it runs (including inside loops)...",
+     "...whereas compiled code is already machine code, so no translation is needed at run time."
+    ],
+    "tip": "Mention translation at run time."
+   },
+   {
+    "q": "Explain how a compiler and an interpreter differ in the way they report errors.",
+    "marks": 2,
+    "model": [
+     "A compiler reports all errors together after translating the whole program.",
+     "An interpreter stops and reports the first error it reaches."
+    ],
+    "tip": "One mark each side."
+   },
+   {
+    "q": "Explain two disadvantages of using an interpreter to run a finished program.",
+    "marks": 4,
+    "model": [
+     "Slower execution...",
+     "...because code is translated every time it runs.",
+     "Interpreter must be installed on every user's computer...",
+     "...and source code must be supplied, so it could be copied or altered."
+    ],
+    "tip": "Two disadvantages each with an explanation."
+   },
+   {
+    "q": "Explain one disadvantage of using a compiler during development.",
+    "marks": 2,
+    "model": [
+     "The whole program must be recompiled after every change...",
+     "...which slows down testing / errors only reported after full compilation, so harder to trace."
+    ],
+    "tip": "Disadvantage and reason."
+   },
+   {
+    "q": "A student is writing a game in a high-level language and wants to share the finished game with friends. Discuss the use of a compiler and an interpreter for this project.",
+    "marks": 6,
+    "model": [
+     "Interpreter during development: stops at first error so bugs are easy to find.",
+     "Interpreter allows quick testing of small parts without compiling the whole game.",
+     "But interpreted code is slower, which may matter for a game.",
+     "Compiler for the finished game: produces an executable that runs fast.",
+     "Friends do not need a translator installed and the source code is not shared.",
+     "Compiler drawback: must recompile after changes and for different platforms.",
+     "Justified conclusion: interpret while developing, compile to distribute."
+    ],
+    "tip": "Cover both translators, link to the game and friends, and finish with a justified recommendation."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A program has a syntax error on line 40 of 100. Describe what happens when it is run through an interpreter and when it is run through a compiler.",
+    "steps": [
+     "Interpreter: translates and executes lines 1 to 39 one by one, so their output appears.",
+     "At line 40 the interpreter finds the error, stops, and reports line 40.",
+     "Compiler: translates all 100 lines first and reports the error (and any others) in a list.",
+     "No executable is produced, so none of the program runs until the error is fixed."
+    ],
+    "ans": "The interpreter runs lines 1 to 39 then stops at line 40 and reports it; the compiler runs nothing, lists the error(s) after translating the whole program and creates no executable until fixed."
+   },
+   {
+    "q": "A bank's app will be installed on thousands of customers' phones. Recommend a translator and justify it.",
+    "steps": [
+     "Need: fast performance on many phones.",
+     "Need: customers should not have to install a translator.",
+     "Need: protect the bank's code from being copied or altered.",
+     "A compiler meets all three because it produces an executable of machine code and the source code is not distributed."
+    ],
+    "ans": "A compiler, because the executable runs quickly, needs no translator on the phones and keeps the source code private."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_edx.2.7",
+  "sid": "cs_edx",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-10T01:36:23.980Z"
  }
 }
