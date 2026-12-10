@@ -461,5 +461,930 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-12-08T22:52:43.717Z"
+ },
+ "geo_ocrb.11.0": {
+  "summary": "Mastering cartographic skills for OCR GCSE Geography B is essential for unlocking top marks across all three papers, particularly in Paper 3's Geographical Exploration. This comprehensive guide covers reading Ordnance Survey maps, interpreting 4-figure and 6-figure grid references, calculating accurate real-world distances using scale, constructing and analysing cross-sections, interpreting relief via contour lines and gradient calculations, and understanding the core layers of Geographical Information Systems (GIS). Securing a grade 9 requires meticulous precision in units, spatial awareness, and the application of geographical terminology.",
+  "core": [
+   {
+    "h": "1. Ordnance Survey Maps and Grid References",
+    "p": "Ordnance Survey (OS) maps use a standardized grid system to allow exact location identification anywhere in the UK. Understanding grid lines is fundamental for map work in Paper 3.",
+    "bullets": [
+     "Eastings are vertical lines running north-south, numbered eastwards from an origin point.",
+     "Northings are horizontal lines running east-west, numbered northwards from an origin point.",
+     "Four-figure grid references locate a 1km by 1km grid square (e.g., 4567).",
+     "Six-figure grid references locate a specific 100m by 100m square by mentally subdividing each grid square into tenths."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "mnemonic",
+      "t": "Remember the rule",
+      "p": "Always 'crawl along the corridor before you climb up the stairs' (Eastings first, then Northings)."
+     },
+     {
+      "k": "warn",
+      "t": "Grid Square vs Precise Point",
+      "p": "A 4-figure reference identifies a whole square; a 6-figure reference identifies a specific point or small building within that square."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 1: Method for reading a 6-figure grid reference by splitting a 1km square into tenths.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"40\" y=\"20\" width=\"160\" height=\"160\" fill=\"#f8fafc\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"40\" y1=\"73.3\" x2=\"200\" y2=\"73.3\" stroke=\"#cbd5e1\" stroke-dasharray=\"4\"/><line x1=\"106.6\" y1=\"20\" x2=\"106.6\" y2=\"180\" stroke=\"#cbd5e1\" stroke-dasharray=\"4\"/><text x=\"110\" y=\"100\" fill=\"#1b2540\" font-size=\"12\">Target Point</text><circle cx=\"106.6\" cy=\"73.3\" r=\"5\" fill=\"#ef4444\"/><text x=\"220\" y=\"60\" fill=\"#1b2540\" font-size=\"12\">Easting: 45 (base) + 6 (tenths)</text><text x=\"220\" y=\"90\" fill=\"#1b2540\" font-size=\"12\">Northing: 67 (base) + 3 (tenths)</text><text x=\"220\" y=\"120\" fill=\"#ef4444\" font-size=\"12\" font-weight=\"bold\">Result: 456673</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Scale and Distance Measurement",
+    "p": "Maps are representations of reality reduced in size. To find true ground distances, students must accurately convert map measurements using the given scale of the OS map.",
+    "bullets": [
+     "OS Landranger maps (1:50,000) mean 2cm on the map represents 1km (100,000cm) on the ground.",
+     "OS Explorer maps (1:25,000) mean 4cm on the map represents 1km (100,000cm) on the ground.",
+     "Straight-line distances are measured using a ruler or straight edge of paper, then converted using the scale bar.",
+     "Curving distances (e.g., rivers, winding roads) are measured using the edge of a strip of paper, pivoting along the curve, or using a piece of string."
+    ],
+    "table": {
+     "head": [
+      "OS Map Type",
+      "Scale Ratio",
+      "Map to Ground Conversion"
+     ],
+     "rows": [
+      [
+       "Explorer",
+       "1:25,000",
+       "4 cm = 1 km (1 unit = 25,000 units)"
+      ],
+      [
+       "Landranger",
+       "1:50,000",
+       "2 cm = 1 km (1 unit = 50,000 units)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Using Paper Strips",
+      "p": "Mark ticks on a straight edge of paper along a winding path, then lay the paper flat against the linear scale bar to read off the distance in kilometres."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Contour Lines and Relief",
+    "p": "Relief refers to the physical shape and height of the land. OS maps use contour lines—imaginary lines joining points of equal height above mean sea level—to represent 3D terrain on a 2D page.",
+    "bullets": [
+     "Contour interval on 1:25,000 maps is typically 5 metres; on 1:50,000 maps, it is typically 10 metres.",
+     "Close contour lines indicate a steep gradient; widely spaced contour lines indicate gently sloping or flat land.",
+     "Concentric closed loops with increasing values towards the centre indicate a hill or mountain peak.",
+     "Hachures (short ticks on contour lines) indicate depressions, hollows, or glacial cirques."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Contour Line",
+      "p": "An isoline drawn on a map connecting points of equal elevation above sea level."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 2: How contour patterns represent relief features like spurs, valleys, and steep cliffs.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><ellipse cx=\"120\" cy=\"120\" rx=\"80\" ry=\"50\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><ellipse cx=\"120\" cy=\"120\" rx=\"60\" ry=\"35\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><ellipse cx=\"120\" cy=\"120\" rx=\"40\" ry=\"20\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><ellipse cx=\"120\" cy=\"120\" rx=\"20\" ry=\"10\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" fill=\"#1b2540\" font-size=\"11\">100m</text><text x=\"100\" y=\"90\" fill=\"#1b2540\" font-size=\"11\">150m</text><text x=\"100\" y=\"110\" fill=\"#1b2540\" font-size=\"11\">200m</text><text x=\"240\" y=\"80\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Steep Slope</text><text x=\"240\" y=\"110\" fill=\"#64748b\" font-size=\"11\">Contours close together</text><text x=\"240\" y=\"150\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Gentle Slope</text><text x=\"240\" y=\"180\" fill=\"#64748b\" font-size=\"11\">Contours far apart</text><line x1=\"220\" y1=\"100\" x2=\"180\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"1.5\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Cross-Sections",
+    "p": "A cross-section is a side-profile slice through the landscape, showing changes in altitude along a specific straight-line transect between two points on an OS map.",
+    "bullets": [
+     "Step 1: Draw a straight line between the two specified points (e.g., A and B) on the map.",
+     "Step 2: Lay the edge of a blank strip of paper along line AB and mark every point where a contour line touches the paper edge, noting the contour value.",
+     "Step 3: Transfer these marks onto a graph where the vertical axis represents height (matching the contour intervals) and the horizontal axis represents distance.",
+     "Step 4: Join the plotted points with a smooth curve to reveal the topographical profile."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Vertical Exaggeration",
+      "p": "Be aware that vertical scales on cross-sections are often exaggerated to make relief features clear; never confuse vertical height with horizontal ground distance."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Gradient Calculation",
+    "p": "Gradient measures the steepness of a slope as a ratio or fraction. It is calculated by dividing the vertical interval (difference in height) by the horizontal equivalent (horizontal distance), using identical units.",
+    "bullets": [
+     "Formula: Gradient = Vertical Interval (VI) / Horizontal Equivalent (HE).",
+     "Both measurements must be converted into the exact same unit (usually centimetres or metres) before dividing.",
+     "The resulting fraction is typically simplified to 1 in X (e.g., 1 in 10 means for every 10 units travelled horizontally, you rise 1 unit vertically).",
+     "Steeper gradients yield smaller numbers for X (e.g., 1 in 3 is much steeper than 1 in 20)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Gradient Equation",
+      "p": "Gradient = Change in Height (VI) / Distance on Ground (HE)"
+     },
+     {
+      "k": "warn",
+      "t": "Unit Mismatch Trap",
+      "p": "Failing to convert both VI and HE into the same unit (meters or cm) is the #1 reason students lose marks on gradient calculations."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Geographical Information Systems (GIS)",
+    "p": "A Geographical Information System (GIS) is a computer-based system that captures, stores, manipulates, analyzes, manages, and presents spatial or geographical data.",
+    "bullets": [
+     "GIS operates by layering different sets of thematic spatial data over a base map.",
+     "Vector data represents features as points (e.g., weather stations), lines (e.g., roads, rivers), or polygons (e.g., woodlands, parish boundaries).",
+     "Raster data represents data in a grid of cells or pixels, where each cell holds a specific value (e.g., satellite imagery, elevation models).",
+     "Allows complex spatial queries, such as identifying all properties within 500m of a river that are located on slopes greater than 1 in 10."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Layering Data",
+      "p": "The core power of GIS is spatial overlay: combining physical data (relief, geology) with human data (population density, transport networks) to identify correlations."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 3: Layer cake model of GIS, showing how different data layers stack over a base map.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"50\" y=\"160\" width=\"300\" height=\"50\" fill=\"#e2e8f0\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"60\" y=\"190\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Base Map Layer</text><rect x=\"70\" y=\"110\" width=\"300\" height=\"50\" fill=\"#bbf7d0\" fill-opacity=\"0.7\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"80\" y=\"140\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Land Use / Vegetation Layer</text><rect x=\"90\" y=\"60\" width=\"300\" height=\"50\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"100\" y=\"90\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Hydrology / Rivers Layer</text><rect x=\"110\" y=\"10\" width=\"300\" height=\"50\" fill=\"#fecaca\" fill-opacity=\"0.7\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"120\" y=\"40\" fill=\"#1b2540\" font-size=\"12\" font-weight=\"bold\">Transport / Roads Layer</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "7. Map Symbols and Conventional Signs",
+    "p": "OS maps use standard symbols and colors to represent human-made and physical features across the landscape without cluttering the map face.",
+    "bullets": [
+     "Blue symbols represent water features (e.g., springs, marsh, rivers, lighthouses).",
+     "Black symbols represent man-made structures (e.g., buildings, roads, tracks, power lines, antiquities).",
+     "Red and Orange/Yellow indicate major roads (motorways, primary routes) and built-up areas.",
+     "Green represents vegetation (e.g., coniferous and deciduous woodland, orchards, National Trust land)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Check the Legend",
+      "p": "Always refer to the map margin or key provided in the exam resource booklet; never guess an unfamiliar symbol."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Direction, Bearings, and Orientation",
+    "p": "Navigating using an OS map requires an understanding of cardinal directions, intercardinal points, and directional bearings measured in degrees.",
+    "bullets": [
+     "Cardinal points: North, South, East, West (N, S, E, W).",
+     "Intercardinal points: North-East, South-East, South-West, North-West (NE, SE, SW, NW).",
+     "Grid bearings are measured clockwise from Grid North using a protractor, from 000° to 360°.",
+     "When asked 'What direction is B from A?', stand mentally at point A and look towards point B."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "From vs To Direction Trap",
+      "p": "'Direction of X from Y' means you measure starting at Y and looking towards X. Reversing this gives the exact opposite direction (180° out)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Intervisibility Analysis",
+    "p": "Intervisibility determines whether two points on a map can 'see' each other directly without a topographic obstruction (like a ridge or hill) blocking the line of sight.",
+    "bullets": [
+     "To test intervisibility, draw a straight line connecting the two points on the OS map.",
+     "Examine the contour heights along that transect line between the two points.",
+     "If a high contour or ridge lies between the points and has an elevation higher than the line of sight connecting them, they are **not intervisible**.",
+     "If terrain drops away or remains below the straight line of sight, the points **are intervisible**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Using Cross-Sections",
+      "p": "The quickest way to prove intervisibility in an exam question is to sketch or visualize a quick cross-section profile between the two points."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Area Measurement on Maps",
+    "p": "Calculating the surface area of irregular features (such as a forest, lake, or urban expansion zone) requires specific map techniques.",
+    "bullets": [
+     "For features bounded by grid squares, count the total number of full 1km squares.",
+     "Count partial squares and estimate fractions (e.g., combining two half-squares to make one whole square).",
+     "On 1:25,000 maps, each full grid square is 1 square kilometre (1 km²).",
+     "On 1:50,000 maps, each full grid square is also 1 square kilometre (1 km²), though individual grid subdivisions represent smaller areas."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Grid Square Area",
+      "p": "On standard OS maps, one grid square measures 1km by 1km, representing an area of 1 square kilometre (1 km²)."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Layered Digital Cake vs OS Map Paper Blueprint",
+   "p": "An Ordnance Survey map is like a detailed 2D architectural blueprint of a city, showing every pipe, wall, and contour of the terrain frozen in time. A GIS is like a multi-layered digital wedding cake: the base sponge is the OS topographic map, the jam layer is the road network, the cream layer is the river catchments, and the frosting on top is population density data. You can peel back or switch on layers independently to see how different factors interact. Where the analogy breaks down is that a real cake is static and homogenous, whereas a GIS allows dynamic spatial querying—you can ask the cake to highlight every spot where jam and frosting overlap at elevations above 200m, and it will instantly recalculate."
+  },
+  "terms": [
+   {
+    "t": "Cartography",
+    "d": "The science and art of making maps, including the representation of spatial data on a flat surface."
+   },
+   {
+    "t": "Easting",
+    "d": "Vertical grid lines on an OS map running from south to north, numbered eastwards."
+   },
+   {
+    "t": "Northing",
+    "d": "Horizontal grid lines on an OS map running from west to east, numbered northwards."
+   },
+   {
+    "t": "Contour Line",
+    "d": "An isoline joining points of equal height above mean sea level."
+   },
+   {
+    "t": "Vertical Interval",
+    "d": "The difference in elevation between consecutive contour lines on an OS map."
+   },
+   {
+    "t": "Horizontal Equivalent",
+    "d": "The actual horizontal ground distance between two points or contour lines."
+   },
+   {
+    "t": "Gradient",
+    "d": "The steepness of a slope expressed as a ratio of vertical rise to horizontal run."
+   },
+   {
+    "t": "Cross-Section",
+    "d": "A graphical side-profile showing changes in relief along a straight line transect."
+   },
+   {
+    "t": "Geographical Information System",
+    "d": "A computer system designed to capture, store, manipulate, analyse, and display spatial geographic data."
+   },
+   {
+    "t": "Vector Data",
+    "d": "Spatial data stored as discrete points, lines, or polygons with specific coordinates."
+   },
+   {
+    "t": "Raster Data",
+    "d": "Spatial data represented as a matrix of grid cells or pixels, each containing an attribute value."
+   },
+   {
+    "t": "Intervisibility",
+    "d": "The ability to see one point from another without any intervening topographic obstruction."
+   },
+   {
+    "t": "Relief",
+    "d": "The physical shape, elevation, and irregularities of the land surface."
+   },
+   {
+    "t": "Scale",
+    "d": "The ratio between a distance on a map and the corresponding distance on the ground."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Reading northings first, then eastings.",
+    "r": "Always crawl along the corridor (eastings) before you climb up the stairs (northings)."
+   },
+   {
+    "w": "Giving a 4-figure grid reference when a 6-figure reference is requested.",
+    "r": "A 4-figure ref locates a whole 1km square; a 6-figure ref is required for a precise point and needs 6 digits."
+   },
+   {
+    "w": "Dividing vertical interval by horizontal distance without converting units.",
+    "r": "Both VI and HE must be converted into the exact same unit (cm or meters) before calculating gradient."
+   },
+   {
+    "w": "Stating that 1cm on a 1:50,000 map equals 1km on the ground.",
+    "r": "On 1:50,000 maps, 2cm equals 1km (on 1:25,000 maps, 4cm equals 1km)."
+   },
+   {
+    "w": "Confusing 'direction of A from B' with 'direction of B from A'.",
+    "r": "Stand at B and look towards A. The bearing is exactly opposite (180° difference)."
+   },
+   {
+    "w": "Assuming contour spacing is always 10m on every OS map.",
+    "r": "Check the map key: Explorer maps (1:25,000) typically use a 5m interval, while Landranger maps (1:50,000) use 10m."
+   },
+   {
+    "w": "Describing GIS layers as paper overlays.",
+    "r": "GIS is digital, computer-based spatial analysis software linking attribute data to georeferenced layers."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the 6-figure grid reference for the triangulation pillar located in grid square 4289.",
+    "marks": 1,
+    "model": [
+     "423894 (accept within tolerance of +/- 1 for final digit)"
+    ],
+    "tip": "Split the 1km grid square into tenths carefully using a ruler."
+   },
+   {
+    "q": "Calculate the direct distance in kilometres on the ground between point A (342112) and point B (372152) on a 1:50,000 OS map.",
+    "marks": 2,
+    "model": [
+     "Measure map distance as 5.0 cm (or calculate hypotenuse of grid difference: 3cm east, 4cm north = 5cm map distance)",
+     "Convert using 1:50,000 scale (2cm = 1km) -> 5.0 cm / 2 = 2.5 km"
+    ],
+    "tip": "You can use Pythagoras on grid differences if measuring a straight line between grid coordinates."
+   },
+   {
+    "q": "Explain how contour patterns on an OS map indicate the presence of a glacial valley.",
+    "marks": 4,
+    "model": [
+     "Contour lines form U-shaped or branching valley shapes pointing uphill towards higher ground",
+     "Steep, closely spaced contours on valley sides indicate steep rock walls or cliffs",
+     "Widely spaced, flat contour lines on the valley floor indicate a flat depositional outwash plain or ribbon lake",
+     "Contour values decrease as you move down the valley towards the main river channel"
+    ],
+    "tip": "Reference specific contour characteristics (spacing, shape, values) to secure all 4 marks."
+   },
+   {
+    "q": "Calculate the gradient of the slope between contour 150m (grid 451232) and contour 250m (grid 451237), given the horizontal ground distance is 500 metres.",
+    "marks": 3,
+    "model": [
+     "Vertical Interval (VI) = 250m - 150m = 100m",
+     "Horizontal Equivalent (HE) = 500m (units already match)",
+     "Gradient = 100 / 500 = 1 in 5 (or 0.2)"
+    ],
+    "tip": "Show your working clearly for every step: VI, HE, and final simplified ratio."
+   },
+   {
+    "q": "Evaluate the usefulness of GIS compared to traditional paper OS maps for local council planners deciding where to build a new wind farm.",
+    "marks": 6,
+    "model": [
+     "GIS allows multiple data layers (wind speed, protected habitats, proximity to settlements, relief) to be overlaid simultaneously",
+     "Traditional paper OS maps require manual cross-referencing which is time-consuming and prone to human error",
+     "GIS can perform complex spatial queries instantly (e.g., highlighting all areas within 2km of transmission lines with slopes under 15 degrees)",
+     "However, paper OS maps do not require electricity, specialized software licenses, or digital infrastructure, making them reliable in the field",
+     "Conclusion: GIS is vastly superior for analytical multi-variable spatial planning, whereas paper maps remain useful for basic on-site field navigation"
+    ],
+    "tip": "A 6-mark evaluation requires balanced arguments (pros and cons) with a justified conclusion."
+   },
+   {
+    "q": "With reference to an OS map extract, determine whether point X (grid 331422) is intervisible with point Y (grid 351422).",
+    "marks": 2,
+    "model": [
+     "No, they are not intervisible",
+     "A ridge of higher ground at 342422 reaches 210m, which blocks the direct line of sight between X and Y"
+    ],
+    "tip": "Name the specific obstacle grid reference or height that breaks the line of sight."
+   },
+   {
+    "q": "Define the term 'vector data' in the context of Geographical Information Systems (GIS).",
+    "marks": 1,
+    "model": [
+     "Data that represents geographic features as points, lines, or polygons with precise coordinates."
+    ],
+    "tip": "Learn definitions word-for-word to secure quick 1-mark recall points."
+   },
+   {
+    "q": "Describe how to construct a cross-section from an OS map between two specified points.",
+    "marks": 3,
+    "model": [
+     "Align the straight edge of a piece of paper between the two points and mark every contour line intersection",
+     "Transfer these marked contour points onto the horizontal axis of a pre-scaled vertical height graph",
+     "Plot each point at the correct height and join them with a smooth line representing the surface profile"
+    ],
+    "tip": "Mention aligning paper, marking contours, and plotting against height axes."
+   },
+   {
+    "q": "Explain what is meant by a 1:25,000 OS Explorer map scale.",
+    "marks": 2,
+    "model": [
+     "One unit of measurement on the map represents 25,000 of the exact same units on the ground",
+     "Therefore, 4 cm on the map represents 100,000 cm (or 1 km) on the ground"
+    ],
+    "tip": "Always state the ratio principle and provide the specific cm-to-km conversion for the map type."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the gradient of a slope where the highest contour crossed is 300m and the lowest is 100m. The distance measured between these two points on a 1:25,000 map is 8cm.",
+    "steps": [
+     "Step 1: Calculate the Vertical Interval (VI). VI = 300m - 100m = 200m.",
+     "Step 2: Calculate the Horizontal Equivalent (HE) on the ground. Scale is 1:25,000 (4cm = 1km or 1cm = 250m). HE = 8 cm * 250m = 2,000 metres.",
+     "Step 3: Ensure units match (VI = 200m, HE = 2,000m).",
+     "Step 4: Apply the gradient formula: Gradient = VI / HE = 200 / 2,000 = 1 / 10."
+    ],
+    "ans": "1 in 10 (or 0.1)"
+   },
+   {
+    "q": "A student measures the winding course of a river on a 1:50,000 OS map using a strip of paper, obtaining a total map length of 14.6 cm. Calculate the actual river length in kilometres.",
+    "steps": [
+     "Step 1: Identify the scale of the OS Landranger map: 1:50,000.",
+     "Step 2: Recall the map-to-ground conversion for 1:50,000: 2 cm represents 1 km (or 1 cm represents 0.5 km).",
+     "Step 3: Multiply map length by the scale factor: 14.6 cm / 2 cm = 7.3 km (alternatively: 14.6 * 50,000 = 730,000 cm = 7.3 km)."
+    ],
+    "ans": "7.3 km"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 4: Detailed cross-section construction method showing how contour marks are transferred from a map line to an elevation graph.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"80\" fill=\"#f1f5f9\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"40\" y=\"50\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Map Transect Line AB</text><line x1=\"60\" y1=\"80\" x2=\"340\" y2=\"80\" stroke=\"#1b2540\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"4\" fill=\"#ef4444\"/><text x=\"90\" y=\"100\" fill=\"#ef4444\" font-size=\"10\">100m</text><circle cx=\"200\" cy=\"80\" r=\"4\" fill=\"#ef4444\"/><text x=\"190\" y=\"100\" fill=\"#ef4444\" font-size=\"10\">200m</text><circle cx=\"300\" cy=\"80\" r=\"4\" fill=\"#ef4444\"/><text x=\"290\" y=\"100\" fill=\"#ef4444\" font-size=\"10\">300m</text><rect x=\"30\" y=\"130\" width=\"340\" height=\"90\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"40\" y=\"150\" fill=\"#64748b\" font-size=\"10\">300m</text><text x=\"40\" y=\"175\" fill=\"#64748b\" font-size=\"10\">200m</text><text x=\"40\" y=\"200\" fill=\"#64748b\" font-size=\"10\">100m</text><polyline points=\"100,200 200,175 300,140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>"
+   },
+   {
+    "cap": "Figure 5: Diagram illustrating intervisibility between two points where an intervening ridge obstructs the line of sight.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><path d=\"M 40 180 Q 120 60 200 140 Q 280 180 360 160 L 360 210 L 40 210 Z\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"170\" r=\"5\" fill=\"#2563eb\"/><text x=\"50\" y=\"160\" fill=\"#2563eb\" font-size=\"11\" font-weight=\"bold\">Point A</text><circle cx=\"340\" cy=\"165\" r=\"5\" fill=\"#2563eb\"/><text x=\"330\" y=\"155\" fill=\"#2563eb\" font-size=\"11\" font-weight=\"bold\">Point B</text><line x1=\"60\" y1=\"170\" x2=\"340\" y2=\"165\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"130\" y=\"105\" fill=\"#ef4444\" font-size=\"11\" font-weight=\"bold\">Blocked Line of Sight</text><circle cx=\"160\" cy=\"105\" r=\"4\" fill=\"#1b2540\"/><text x=\"135\" y=\"90\" fill=\"#1b2540\" font-size=\"10\">Blocking Ridge</text></svg>"
+   }
+  ],
+  "pid": "geo_ocrb.11.0",
+  "sid": "geo_ocrb",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-flash-lite-latest",
+  "ts": "2026-12-10T00:26:15.334Z"
+ },
+ "geo_ocrb.11.2": {
+  "summary": "These top-level revision notes cover OCR GCSE Geography B Topic 9.3 Numerical and statistical skills, mastering central tendency, spread, percentages, relationships, and trend lines. They provide rigorous mathematical definitions, precise calculation methods, and examiner-approved terminology essential for maximum marks across all three papers. Designed for Grade 9 students, this guide unpacks how to handle raw data, construct best-fit lines, interpret anomalies, and avoid common traps in geographical enquiries.",
+  "core": [
+   {
+    "h": "Measures of Central Tendency: Mean, Median, and Mode",
+    "p": "Measures of central tendency summarize a large data set by identifying a single representative central value. In geography, these measures are used to compare environmental variables such as river velocity, pebble size, or pedestrian footfall across different sites.",
+    "bullets": [
+     "Mean: The arithmetic average calculated by summing all values and dividing by the total count (n).",
+     "Median: The middle value when raw data is ranked in ascending order; less affected by extreme anomalies.",
+     "Mode: The most frequently occurring value in a data set; useful for categorical or discrete data like land use types.",
+     "Selecting the right measure depends on data distribution; the median is preferred when extreme outliers are present."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Mean",
+      "p": "The sum of all values divided by the number of observations in the data set."
+     },
+     {
+      "k": "tip",
+      "t": "Exam Tip",
+      "p": "Always show your working out for the mean, even if you use a calculator, to gain method marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Measures of Spread: Range and Interquartile Range",
+    "p": "Spread measures how dispersed or varied data is around the central value. Knowing the spread prevents misinterpreting averages, as two rivers might have the same mean velocity but completely different consistency.",
+    "bullets": [
+     "Range: The difference between the highest and lowest values in a data set (Maximum minus Minimum).",
+     "Interquartile Range (IQR): The spread of the middle 50% of data (Upper Quartile minus Lower Quartile).",
+     "IQR removes the distorting effect of extreme outliers, giving a more reliable measure of spread.",
+     "Quartiles are found by dividing ranked data into four equal parts."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Range",
+      "p": "The difference between the maximum and minimum values in a statistical distribution."
+     },
+     {
+      "k": "warn",
+      "t": "Common Trap",
+      "p": "Do not write 'the range is 5 to 20'; the range is a single calculated numerical value (15)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Percentages, Proportions, and Percentage Change",
+    "p": "Percentages allow data sets of different sizes to be compared directly. In geographical investigations, they are vital for analyzing questionnaire responses, land use changes, and demographic shifts.",
+    "bullets": [
+     "Calculating percentages: (Part divided by Whole) multiplied by 100.",
+     "Percentage increase: (Increase divided by Original value) multiplied by 100.",
+     "Percentage decrease: (Decrease divided by Original value) multiplied by 100.",
+     "Proportions represent parts of a whole expressed as decimals or fractions before scaling to 100."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Percentage Change Formula",
+      "p": "Difference divided by Original value, then multiplied by 100. Always check if it is an increase or decrease."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Relationships and Scatter Graphs",
+    "p": "Relationships examine how two variables interact with one another. Geographers plot these on scatter graphs to test hypotheses, such as whether river depth increases downstream with distance from the source.",
+    "bullets": [
+     "Positive correlation: As independent variable x increases, dependent variable y also increases.",
+     "Negative correlation: As independent variable x increases, dependent variable y decreases.",
+     "No correlation: Data points are randomly scattered with no discernible pattern.",
+     "Anomaly: A data point that does not fit the general trend of the rest of the data set."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Correlation",
+      "p": "The degree of relationship or association between two sets of numerical data."
+     },
+     {
+      "k": "tip",
+      "t": "Describing Relationships",
+      "p": "When describing relationships in exams, always state the direction, strength, and quote supporting data."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Scatter graph showing positive correlation, negative correlation, and no correlation patterns.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"40\" y1=\"200\" x2=\"130\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"40\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"70\" y=\"220\" fill=\"#1b2540\" font-size=\"11\">Positive</text><circle cx=\"55\" cy=\"185\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"165\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"95\" cy=\"145\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"115\" cy=\"130\" r=\"3\" fill=\"#2563eb\"/><line x1=\"160\" y1=\"200\" x2=\"250\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"190\" y=\"220\" fill=\"#1b2540\" font-size=\"11\">Negative</text><circle cx=\"175\" cy=\"135\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"195\" cy=\"150\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"215\" cy=\"170\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"235\" cy=\"185\" r=\"3\" fill=\"#dc2626\"/><line x1=\"280\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"120\" x2=\"280\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"310\" y=\"220\" fill=\"#1b2540\" font-size=\"11\">No Pattern</text><circle cx=\"295\" cy=\"140\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"315\" cy=\"180\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"335\" cy=\"130\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"355\" cy=\"175\" r=\"3\" fill=\"#16a34a\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Trend Lines and Lines of Best Fit",
+    "p": "A line of best fit highlights the overall trend in scatter graph data by balancing points equally above and below the line. It enables geographers to interpolate and extrapolate values.",
+    "bullets": [
+     "Drawn manually with a transparent ruler to ensure balanced points on either side.",
+     "Must follow the general gradient of the clustered data points.",
+     "Interpolation: Estimating values within the range of collected data points.",
+     "Extrapolation: Extending the line beyond collected data to predict future or unmeasured trends."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Line of Best Fit",
+      "p": "A straight line on a scatter graph that best represents the general trend of the plotted data."
+     },
+     {
+      "k": "warn",
+      "t": "Common Trap",
+      "p": "Do not force a line of best fit through the graph origin unless the data specifically dictates it."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Constructing a line of best fit on a scatter graph with balanced points.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"180\" x2=\"330\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4\"/><circle cx=\"80\" cy=\"160\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"120\" cy=\"140\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"150\" cy=\"130\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"190\" cy=\"110\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"240\" cy=\"90\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"300\" cy=\"70\" r=\"4\" fill=\"#dc2626\"/><text x=\"160\" y=\"225\" fill=\"#1b2540\" font-size=\"12\">Independent Variable (x)</text><text x=\"15\" y=\"120\" fill=\"#1b2540\" font-size=\"12\" transform=\"rotate(-90 15 120)\">Dependent (y)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Anomalies and Data Cleaning",
+    "p": "Anomalies are unexpected results that deviate significantly from the rest of a data set. Identifying anomalies is crucial for maintaining data integrity during geographical enquiries.",
+    "bullets": [
+     "Can be caused by human recording error, faulty equipment, or genuine environmental extremes.",
+     "Must be identified on scatter graphs and data tables before final analysis.",
+     "Deciding whether to discard or include anomalies depends on whether they are errors or true events.",
+     "Discussing anomalies demonstrates high-level critical evaluation required for top-grade answers."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Anomaly",
+      "p": "An observation or data point that diverges markedly from other observations in the sample."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Frequency Distributions and Class Intervals",
+    "p": "When handling large amounts of continuous data, such as pebble roundness scores or questionnaire ages, data is grouped into class intervals to create frequency tables.",
+    "bullets": [
+     "Class intervals must be continuous and non-overlapping (e.g., 0-9, 10-19, 20-29).",
+     "Frequency tallies record how many data points fall into each class interval.",
+     "Allows easy identification of modal classes and data distribution patterns.",
+     "Forms the basis for constructing histograms and frequency polygons."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Modal Class",
+      "p": "The class interval containing the highest frequency of observations."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Index Numbers",
+    "p": "Index numbers allow comparisons of data over time against a chosen base year. They simplify complex economic or social datasets, such as house prices or visitor numbers.",
+    "bullets": [
+     "The base year is always assigned an index value of 100.",
+     "Calculated as: (Current value divided by Base value) multiplied by 100.",
+     "Enables rapid comparison of relative growth or decline across different years.",
+     "Removes confusion caused by varying absolute units or inflation."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Index Number",
+      "p": "A figure reflecting price or quantity compared with a standard or base value set at 100."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Cumulative Frequency and Median Estimation",
+    "p": "Cumulative frequency is the running total of frequencies, allowing geographers to track progression across ordered data categories and estimate statistical markers.",
+    "bullets": [
+     "Calculated by successively adding each class frequency to the total of all previous frequencies.",
+     "Plotted as an S-shaped (sigmoid) cumulative frequency curve.",
+     "Used to easily locate the median (50th percentile) and interquartile range (lower and upper quartiles).",
+     "Helps evaluate the spread and skewness of geographical datasets."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cumulative Frequency",
+      "p": "The running total of frequencies up to the upper boundary of each class interval."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "S-shaped cumulative frequency curve showing quartile and median estimation points.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"40\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><path d=\"M 40 195 Q 150 190 220 120 T 360 35\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"115\" x2=\"212\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"2\"/><line x1=\"212\" y1=\"115\" x2=\"212\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"2\"/><text x=\"220\" y=\"215\" fill=\"#1b2540\" font-size=\"11\">Median</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Sampling Strategies and Numerical Bias",
+    "p": "Before numerical analysis, data collection methods must be evaluated for statistical validity. Random, systematic, and stratified sampling methods impact how representative calculations are.",
+    "bullets": [
+     "Random sampling reduces human selection bias but might miss minority features.",
+     "Systematic sampling (e.g., every 10th pebble) gives even coverage but can introduce periodic sampling bias.",
+     "Stratified sampling divides populations into sub-groups proportional to their size.",
+     "Sample size directly affects reliability; larger samples reduce the impact of anomalies."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Stratified Sampling",
+      "p": "Sampling where the population is divided into strata and samples are taken in proportion to each stratum's size."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating Statistical Reliability and Limitations",
+    "p": "Grade 9 answers require critical reflection on numerical data. Statistical tests and measures of spread do not automatically guarantee absolute geographical truth.",
+    "bullets": [
+     "Small sample sizes can skew the mean and make percentage changes appear exaggerated.",
+     "Human error during field data collection can compromise the accuracy of numerical findings.",
+     "External factors (weather, tide times) can create anomalies in river or beach profiling data.",
+     "Triangulation (using multiple data types) strengthens overall geographical conclusions."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam Tip",
+      "p": "Always evaluate the reliability of your data when answering 6-mark enquiry conclusion questions."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Detective and the Crime Scene Evidence",
+   "p": "Imagine statistical techniques as a detective analyzing clues at a crime scene. Raw data are the scattered fingerprints, footprints, and witness statements. Measures of central tendency (mean, median, mode) tell the detective the 'typical' profile of the suspect, while measures of spread (range, IQR) tell them how much variation exists among the clues. Trend lines and scatter graphs act like a timeline, connecting clues to show a cause-and-effect relationship. However, just as a false clue (anomaly) can throw off an investigation, bad sampling or recording errors can ruin a geographical conclusion.\n\nWhere the analogy breaks down: Physical geography processes are dynamic and continuous, whereas criminal clues are discrete historical events."
+  },
+  "terms": [
+   {
+    "t": "Mean",
+    "d": "The arithmetic average calculated by summing all values and dividing by the count."
+   },
+   {
+    "t": "Median",
+    "d": "The middle value in a ranked set of numerical data."
+   },
+   {
+    "t": "Mode",
+    "d": "The most frequently occurring value in a data set."
+   },
+   {
+    "t": "Range",
+    "d": "The difference between the maximum and minimum values in a data set."
+   },
+   {
+    "t": "Interquartile Range",
+    "d": "The range of the middle 50 percent of a ranked data set (UQ minus LQ)."
+   },
+   {
+    "t": "Percentage Change",
+    "d": "The relative change in a value expressed as a percentage of the original amount."
+   },
+   {
+    "t": "Correlation",
+    "d": "The strength and direction of the relationship between two variables."
+   },
+   {
+    "t": "Line of Best Fit",
+    "d": "A straight line that best represents the general trend of points on a scatter graph."
+   },
+   {
+    "t": "Anomaly",
+    "d": "A data point that deviates significantly from the general trend or pattern."
+   },
+   {
+    "t": "Interpolation",
+    "d": "Estimating an unknown value within the range of known data points."
+   },
+   {
+    "t": "Extrapolation",
+    "d": "Estimating an unknown value beyond the range of known data points by extending a trend line."
+   },
+   {
+    "t": "Cumulative Frequency",
+    "d": "The running total of frequencies across ordered class intervals."
+   },
+   {
+    "t": "Stratified Sampling",
+    "d": "Sampling proportional to the size of distinct sub-groups within a population."
+   },
+   {
+    "t": "Modal Class",
+    "d": "The class interval containing the highest frequency in a frequency distribution."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Saying 'the range is 10 to 45'",
+    "r": "Stating 'the range is 35' (range is a single calculated numerical value, not two figures)."
+   },
+   {
+    "w": "Forcing the line of best fit through (0,0)",
+    "r": "Drawing the line of best fit to balance the points regardless of the origin unless mathematically required."
+   },
+   {
+    "w": "Confusing interpolation and extrapolation",
+    "r": "Knowing interpolation is inside measured data points, and extrapolation extends outside them."
+   },
+   {
+    "w": "Ignoring anomalies in analysis",
+    "r": "Explicitly discussing anomalies, suggesting reasons for them, and evaluating their impact."
+   },
+   {
+    "w": "Calculating percentage change using the new value as the denominator",
+    "r": "Always dividing the difference by the original base value."
+   },
+   {
+    "w": "Treating the median as the mean",
+    "r": "Finding the exact middle positional value for the median after ranking data."
+   },
+   {
+    "w": "Stating correlation proves causation",
+    "r": "Recognizing that correlation shows a relationship, but not necessarily a direct cause."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Calculate the median of the following pebble size measurements (mm): 12, 45, 22, 31, 19, 28, 35.",
+    "marks": 2,
+    "model": [
+     "Rank data in order: 12, 19, 22, 28, 31, 35, 45",
+     "Identify middle value (4th value): 28 mm"
+    ],
+    "tip": "Always rank raw data into ascending order before finding the median."
+   },
+   {
+    "q": "Explain one limitation of using the mean to summarize river depth data collected across a braided river channel.",
+    "marks": 2,
+    "model": [
+     "The mean can be distorted by extreme anomalies",
+     "Deep pools or shallow gravel bars skew the average, making it unrepresentative of typical depth"
+    ],
+    "tip": "Link your limitation directly to the specific geographical context provided."
+   },
+   {
+    "q": "Calculate the percentage increase in tourist visitors to a coastal town if numbers rose from 15,000 to 18,600.",
+    "marks": 2,
+    "model": [
+     "Find difference: 18,600 - 15,000 = 3,600",
+     "Divide by original and multiply by 100: (3,600 / 15,000) * 100 = 24%"
+    ],
+    "tip": "Always show your subtraction step before dividing by the original number."
+   },
+   {
+    "q": "Describe the relationship shown on a scatter graph plotting river velocity against distance from source.",
+    "marks": 3,
+    "model": [
+     "State direction of correlation: positive correlation",
+     "Provide supporting evidence: as distance from source increases from 2km to 40km, velocity increases from 0.4m/s to 1.8m/s",
+     "Note any anomalies or strength of fit"
+    ],
+    "tip": "A grade 9 answer requires direction, statement of variables, and data quotation."
+   },
+   {
+    "q": "Define the term 'interquartile range' and explain why geographers use it instead of the range.",
+    "marks": 3,
+    "model": [
+     "Definition: The difference between the upper quartile (Q3) and lower quartile (Q1)",
+     "Measures the spread of the middle 50% of data",
+     "Explanation: It removes extreme outliers/anomalies, giving a more reliable measure of spread than the range"
+    ],
+    "tip": "Include both the definition and the 'why' (advantages over range) to secure all 3 marks."
+   },
+   {
+    "q": "A student measures pebble roundness at 5 sites along a river. Site 3 has an anomaly. Suggest one reason why this anomaly occurred.",
+    "marks": 2,
+    "model": [
+     "Local human input such as rip-rap or sea defense construction introducing angular boulders",
+     "Measurement error by the student using the Powers roundness scale incorrectly"
+    ],
+    "tip": "Keep your suggestion grounded in physical geography fieldwork realities."
+   },
+   {
+    "q": "Explain the difference between interpolation and extrapolation when using a line of best fit.",
+    "marks": 2,
+    "model": [
+     "Interpolation is estimating values within the range of collected data points",
+     "Extrapolation is extending the line to predict values outside the collected data range"
+    ],
+    "tip": "Use clear geographical vocabulary; note that extrapolation carries higher uncertainty."
+   },
+   {
+    "q": "Describe how to construct a systematic sampling strategy for measuring beach profile angles.",
+    "marks": 2,
+    "model": [
+     "Decide on a fixed sampling interval (e.g., every 50 meters along the beach)",
+     "Measure the profile angle at each predetermined regular interval systematically"
+    ],
+    "tip": "Systematic means at regular, fixed intervals without human selection bias."
+   },
+   {
+    "q": "Evaluate the use of index numbers when comparing urban deprivation scores over a 20-year period.",
+    "marks": 4,
+    "model": [
+     "Index numbers set a base year to 100, making relative change easy to track",
+     "They allow comparison of disparate datasets without unit confusion",
+     "However, they hide absolute values and changes",
+     "The choice of base year can skew perceptions of long-term trends"
+    ],
+    "tip": "For 4-mark evaluation questions, always balance advantages with limitations."
+   },
+   {
+    "q": "Using cumulative frequency data, explain how to determine the interquartile range.",
+    "marks": 3,
+    "model": [
+     "Find the total frequency (N) and calculate N/4 (Lower Quartile) and 3N/4 (Upper Quartile)",
+     "Read across from these values on the cumulative frequency axis down to the horizontal data axis",
+     "Subtract Lower Quartile value from Upper Quartile value (IQR = UQ - LQ)"
+    ],
+    "tip": "State the exact percentile values (25th and 75th) corresponding to the quartiles."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the mean, range, and median of the following pebble roundness scores: 3, 5, 2, 7, 4, 6, 5.",
+    "steps": [
+     "Step 1: Calculate the mean. Sum all values: 3 + 5 + 2 + 7 + 4 + 6 + 5 = 32. Divide by count (7): 32 / 7 = 4.57.",
+     "Step 2: Calculate the range. Maximum value is 7, Minimum value is 2. Range = 7 - 2 = 5.",
+     "Step 3: Calculate the median. Rank data in order: 2, 3, 4, 5, 5, 6, 7. Find the middle (4th) value, which is 5."
+    ],
+    "ans": "Mean = 4.57, Range = 5, Median = 5."
+   },
+   {
+    "q": "Calculate the percentage decrease in river discharge when it drops from 45 cumecs to 31.5 cumecs following a dry spell.",
+    "steps": [
+     "Step 1: Find the absolute difference: 45 - 31.5 = 13.5 cumecs.",
+     "Step 2: Divide the difference by the original value (45): 13.5 / 45 = 0.3.",
+     "Step 3: Multiply by 100 to convert to a percentage: 0.3 * 100 = 30%."
+    ],
+    "ans": "Percentage decrease = 30%."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Cumulative frequency curve showing Q1, Median (Q2), and Q3 quartile extraction points.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><line x1=\"40\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><path d=\"M 40 195 Q 120 190 200 110 T 360 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"140\" x2=\"140\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"2\"/><line x1=\"140\" y1=\"140\" x2=\"140\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"2\"/><text x=\"145\" y=\"215\" fill=\"#1b2540\" font-size=\"11\">Q1 (25%)</text><line x1=\"40\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"2\"/><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"2\"/><text x=\"205\" y=\"215\" fill=\"#1b2540\" font-size=\"11\">Median</text></svg>"
+   }
+  ],
+  "pid": "geo_ocrb.11.2",
+  "sid": "geo_ocrb",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-flash-lite-latest",
+  "ts": "2026-12-10T00:26:26.339Z"
  }
 }
