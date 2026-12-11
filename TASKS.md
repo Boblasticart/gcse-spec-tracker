@@ -8,7 +8,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 RUN LOCK:       running since 2026-12-11 01:10 UTC, session session_01Sm3c8iW7iHBrAKHTSL42NN
 CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
 CURRENT STEPS:  none
-LAST RUN ENDED: 2026-12-10 run IN PROGRESS (if still here, it was cut off). 6 Dec run was cut off: it wrote 40 (pe_edx 5.0-8.2, pe_aqa 0.0-3.2); no runs 7-9 Dec. 10 Dec so far: 22 pe_aqa (finished) + 66 cs_edx (finished). Next: cs_eduqas, then cs_aqa (working backwards through the pipeline order). Subagents: 4 points each, ~100k tokens each; brief = scratchpad brief.md style (prompt, write, check until OK).
+LAST RUN ENDED: 2026-12-11 run IN PROGRESS (if still here, it was cut off). 10 Dec run (cut off before logging): 22 pe_aqa + 66 cs_edx. 11 Dec so far: 24 cs_eduqas (0.0-3.5). Next: rest of cs_eduqas, then cs_aqa. Subagents: 4 points each, ~100k tokens each; brief = scratchpad brief.md style (prompt, write, check until OK).
 ```
 
 ## Claude is also writing notes (owner asked in chat, 2026-11-16; restarted 2026-11-20: "lets utilise groq key more until limit and well let you write notes lets aim for 500 every day")
