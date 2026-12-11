@@ -1,0 +1,1344 @@
+{
+ "cs_eduqas.1.0": {
+  "summary": "Computers make decisions using **Boolean logic**, where every value is either **1 (TRUE)** or **0 (FALSE)**. The four logical operators are **AND** (1 only if both inputs are 1), **OR** (1 if at least one input is 1), **NOT** (reverses its single input) and **XOR** (1 only if the inputs are different). A **truth table** lists the output for every possible combination of inputs, and you must be able to complete truth tables, read and draw logic circuits, write Boolean expressions from real-life scenarios and apply the operators to binary numbers.",
+  "core": [
+   {
+    "h": "Boolean values and logic",
+    "p": "Inside a computer, transistors are either **on or off**, so everything is built from two states. **Boolean logic** works with just two values: **1 meaning TRUE** (on) and **0 meaning FALSE** (off). A **logical operator** takes one or two Boolean inputs and produces one Boolean output. Combining operators lets a computer make complex decisions.",
+    "bullets": [
+     "Boolean values: **1 = TRUE**, **0 = FALSE**.",
+     "Inputs are usually named with capital letters such as **A, B, C**; the output is often **Q** (or another letter such as X or P).",
+     "**Logic gates** are the electronic circuits that carry out each operator in hardware.",
+     "The same logic is used in programming conditions such as IF score > 50 AND lives > 0.",
+     "Each operator's behaviour is fully described by its **truth table**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Truth table",
+      "p": "A table that shows the output of a logic expression or circuit for every possible combination of inputs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The AND operator",
+    "p": "**AND** gives an output of **1 only when both inputs are 1**. If either input is 0, the output is 0. Think of it as 'this AND that must both be true'.",
+    "bullets": [
+     "Written as **A AND B**, or in Boolean notation **A.B** (sometimes A ∧ B).",
+     "Only **one row** of the two-input truth table gives 1: when A = 1 and B = 1.",
+     "Real example: a car starts only if the key is turned AND the brake is pressed.",
+     "AND is like **multiplication**: 1 x 1 = 1, and anything x 0 = 0."
+    ],
+    "table": {
+     "head": [
+      "A",
+      "B",
+      "A AND B"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "AND rule",
+      "p": "Output is 1 **only if all inputs are 1**."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Logic gate symbols for AND (flat back, rounded front) and OR (curved back, pointed front), each with two inputs A and B and one output Q, plus their Boolean notation.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='100' y='30' font-size='13' font-weight='bold' text-anchor='middle' fill='#1e3a8a'>AND gate</text><text x='300' y='30' font-size='13' font-weight='bold' text-anchor='middle' fill='#166534'>OR gate</text><line x1='35' y1='85' x2='75' y2='85' stroke='#1b2540' stroke-width='2'/><line x1='35' y1='105' x2='75' y2='105' stroke='#1b2540' stroke-width='2'/><path d='M75,70 h30 a25,25 0 0 1 0,50 h-30 z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='130' y1='95' x2='168' y2='95' stroke='#1b2540' stroke-width='2'/><text x='22' y='89' font-size='12' fill='#1b2540'>A</text><text x='22' y='109' font-size='12' fill='#1b2540'>B</text><text x='174' y='99' font-size='12' fill='#1b2540'>Q</text><text x='100' y='160' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A AND B</text><text x='100' y='184' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A.B</text><text x='100' y='214' font-size='11' text-anchor='middle' fill='#1e3a8a'>1 only if both are 1</text><line x1='230' y1='85' x2='278' y2='85' stroke='#1b2540' stroke-width='2'/><line x1='230' y1='105' x2='278' y2='105' stroke='#1b2540' stroke-width='2'/><path d='M270,70 Q290,95 270,120 Q315,120 335,95 Q315,70 270,70 z' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><line x1='335' y1='95' x2='368' y2='95' stroke='#1b2540' stroke-width='2'/><text x='218' y='89' font-size='12' fill='#1b2540'>A</text><text x='218' y='109' font-size='12' fill='#1b2540'>B</text><text x='374' y='99' font-size='12' fill='#1b2540'>Q</text><text x='300' y='160' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A OR B</text><text x='300' y='184' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A + B</text><text x='300' y='214' font-size='11' text-anchor='middle' fill='#166534'>1 if at least one is 1</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The OR operator",
+    "p": "**OR** gives an output of **1 when at least one input is 1**. It only gives 0 when **both inputs are 0**. This is called **inclusive OR**, because it includes the case where both are 1.",
+    "bullets": [
+     "Written as **A OR B**, or in Boolean notation **A + B** (sometimes A ∨ B).",
+     "Three of the four rows give 1; only A = 0, B = 0 gives 0.",
+     "Real example: a doorbell rings if the front button OR the back button is pressed (or both).",
+     "Careful: in everyday English 'or' often means 'one or the other but not both'. That is **XOR**, not OR."
+    ],
+    "table": {
+     "head": [
+      "A",
+      "B",
+      "A OR B"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "OR rule",
+      "p": "Output is 1 if **any input is 1**; it is 0 only when **all inputs are 0**."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The NOT operator",
+    "p": "**NOT** has **only one input**. It **reverses (inverts)** the input: 1 becomes 0 and 0 becomes 1. NOT is often combined with other operators, for example NOT (A AND B).",
+    "bullets": [
+     "Written as **NOT A**, or in Boolean notation as A with a **bar over it** (Ā), sometimes ¬A.",
+     "Its truth table has only **two rows**, because one input has only two possible values.",
+     "The gate symbol is a **triangle with a small circle** on the output; the circle means 'invert'.",
+     "Applying NOT twice gives the original value: NOT (NOT A) = A.",
+     "Real example: a fridge light is on when the door is NOT closed."
+    ],
+    "table": {
+     "head": [
+      "A",
+      "NOT A"
+     ],
+     "rows": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "NOT only ever has **one input**. A NOT gate drawn with two inputs is always wrong."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Logic gate symbols for NOT (a triangle with an inverting circle, one input) and XOR (like OR but with an extra curved line at the back), with their Boolean notation.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='100' y='30' font-size='13' font-weight='bold' text-anchor='middle' fill='#991b1b'>NOT gate</text><text x='300' y='30' font-size='13' font-weight='bold' text-anchor='middle' fill='#6b21a8'>XOR gate</text><line x1='40' y1='95' x2='80' y2='95' stroke='#1b2540' stroke-width='2'/><polygon points='80,75 80,115 120,95' fill='#fecaca' stroke='#991b1b' stroke-width='2'/><circle cx='125' cy='95' r='5' fill='#ffffff' stroke='#991b1b' stroke-width='2'/><line x1='130' y1='95' x2='168' y2='95' stroke='#1b2540' stroke-width='2'/><text x='26' y='99' font-size='12' fill='#1b2540'>A</text><text x='174' y='99' font-size='12' fill='#1b2540'>Q</text><text x='100' y='160' font-size='12' text-anchor='middle' fill='#1b2540'>Q = NOT A</text><text x='100' y='214' font-size='11' text-anchor='middle' fill='#991b1b'>Output is the opposite</text><line x1='230' y1='85' x2='278' y2='85' stroke='#1b2540' stroke-width='2'/><line x1='230' y1='105' x2='278' y2='105' stroke='#1b2540' stroke-width='2'/><path d='M262,70 Q282,95 262,120' fill='none' stroke='#6b21a8' stroke-width='2'/><path d='M272,70 Q292,95 272,120 Q317,120 337,95 Q317,70 272,70 z' fill='#e9d5ff' stroke='#6b21a8' stroke-width='2'/><line x1='337' y1='95' x2='368' y2='95' stroke='#1b2540' stroke-width='2'/><text x='218' y='89' font-size='12' fill='#1b2540'>A</text><text x='218' y='109' font-size='12' fill='#1b2540'>B</text><text x='374' y='99' font-size='12' fill='#1b2540'>Q</text><text x='300' y='160' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A XOR B</text><text x='300' y='184' font-size='12' text-anchor='middle' fill='#1b2540'>Q = A ⊕ B</text><text x='300' y='214' font-size='11' text-anchor='middle' fill='#6b21a8'>1 if inputs are different</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The XOR operator",
+    "p": "**XOR** (exclusive OR) gives an output of **1 when the inputs are different** and **0 when they are the same**. It is 'one or the other, but **not both**'.",
+    "bullets": [
+     "Written as **A XOR B**, or in Boolean notation **A ⊕ B** (a plus sign inside a circle).",
+     "It differs from OR in **only one row**: when A = 1 and B = 1, OR gives 1 but XOR gives 0.",
+     "Useful as a **difference detector**: it outputs 1 when two bits do not match.",
+     "Real example: a landing light with switches at the top and bottom of the stairs; flipping either switch changes the light.",
+     "XOR can be built from the other operators: A XOR B = (A OR B) AND NOT (A AND B).",
+     "In binary addition, the **sum bit** of adding two bits is A XOR B (and the carry is A AND B)."
+    ],
+    "table": {
+     "head": [
+      "A",
+      "B",
+      "A XOR B"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "0"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "XOR",
+      "p": "Exclusive OR: outputs 1 if exactly one of the two inputs is 1 (the inputs are different), otherwise outputs 0."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Summary of the four operators",
+    "p": "Learn this table so you can switch quickly between words, notation, gate shape and output rule.",
+    "bullets": [
+     "AND and OR need **two (or more) inputs**; NOT has **one**; XOR at GCSE has **two**.",
+     "OR and XOR agree on every row **except 1,1**.",
+     "NOT (A AND B) is called **NAND** and NOT (A OR B) is called **NOR**; these are just combinations, not extra operators you need here."
+    ],
+    "table": {
+     "head": [
+      "Operator",
+      "Notation",
+      "Output is 1 when...",
+      "Gate shape"
+     ],
+     "rows": [
+      [
+       "AND",
+       "A.B",
+       "both inputs are 1",
+       "Flat back, round front (D)"
+      ],
+      [
+       "OR",
+       "A + B",
+       "at least one input is 1",
+       "Curved back, pointed front"
+      ],
+      [
+       "NOT",
+       "Ā (bar over A)",
+       "the input is 0",
+       "Triangle with circle"
+      ],
+      [
+       "XOR",
+       "A ⊕ B",
+       "the inputs are different",
+       "OR shape with extra back curve"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "If a question uses symbols you are unsure of, translate them into words first (. = AND, + = OR, bar = NOT, ⊕ = XOR) before working out the answer."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Building truth tables",
+    "p": "A truth table must include **every possible combination** of inputs. Each input can be 0 or 1, so with n inputs there are **2 to the power n** rows.",
+    "bullets": [
+     "1 input: 2 rows. 2 inputs: **4 rows**. 3 inputs: **8 rows**. 4 inputs: 16 rows.",
+     "List the inputs by **counting up in binary** from 0, so no combination is missed or repeated: 000, 001, 010, 011, 100, 101, 110, 111.",
+     "For three inputs, the first column is four 0s then four 1s; the second is pairs (0,0,1,1...); the last alternates (0,1,0,1...).",
+     "Add **intermediate columns** for each part of the expression, then work out the final output column from them.",
+     "Check your answer by testing one row against the scenario or circuit."
+    ],
+    "table": {
+     "head": [
+      "Inputs",
+      "Rows needed"
+     ],
+     "rows": [
+      [
+       "1",
+       "2"
+      ],
+      [
+       "2",
+       "4"
+      ],
+      [
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "16"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Three inputs need **8** rows, not 6. The number of rows is 2 to the power of the number of inputs, not 2 x the number of inputs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Combining operators in expressions",
+    "p": "Real problems combine several operators, such as Q = (A AND B) OR NOT C. Work from the **inside out**: brackets first, then the outer operators. Using intermediate columns makes this reliable.",
+    "bullets": [
+     "Work out anything **in brackets first**.",
+     "**NOT** applies to the term straight after it (or to the whole bracket if it is in front of one).",
+     "The usual order is **brackets, then NOT, then AND, then OR**; if unsure, use brackets to make the meaning clear.",
+     "NOT (A AND B) is **not the same** as (NOT A) AND (NOT B): check with a truth table.",
+     "Each intermediate result becomes an input for the next operator."
+    ],
+    "table": {
+     "head": [
+      "A",
+      "B",
+      "C",
+      "A AND B",
+      "NOT C",
+      "Q"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0",
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "1",
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "1",
+       "1",
+       "0",
+       "1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Even if the question does not ask for intermediate columns, adding them in the space next to the table helps you avoid errors."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Logic circuits",
+    "p": "A **logic circuit** joins gates together so the output of one becomes the input of another. You need to be able to **write the expression for a circuit** and **draw a circuit for an expression**.",
+    "bullets": [
+     "To write an expression, **follow each wire from the inputs to the output**, writing what each gate does.",
+     "Label the output of each gate (for example D and E) to break the circuit into small steps.",
+     "To draw a circuit, start with the innermost part of the expression (the brackets) and work outwards.",
+     "Use the correct gate shapes; examiners do not award marks for a box labelled 'AND' if the symbol is required.",
+     "Wires may split to send one input to two gates, but each gate input connects to only one wire."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "A logic circuit for Q = (A AND B) OR NOT C. A and B enter an AND gate, C enters a NOT gate, and both results feed an OR gate to give Q. Its truth table is shown in the section above.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><line x1='50' y1='55' x2='90' y2='55' stroke='#1b2540' stroke-width='2'/><line x1='50' y1='75' x2='90' y2='75' stroke='#1b2540' stroke-width='2'/><path d='M90,40 h30 a25,25 0 0 1 0,50 h-30 z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><line x1='50' y1='165' x2='110' y2='165' stroke='#1b2540' stroke-width='2'/><polygon points='110,147 110,183 146,165' fill='#fecaca' stroke='#991b1b' stroke-width='2'/><circle cx='151' cy='165' r='5' fill='#ffffff' stroke='#991b1b' stroke-width='2'/><polyline points='145,65 200,65 200,105 258,105' fill='none' stroke='#1b2540' stroke-width='2'/><polyline points='156,165 220,165 220,125 258,125' fill='none' stroke='#1b2540' stroke-width='2'/><path d='M250,90 Q270,115 250,140 Q295,140 315,115 Q295,90 250,90 z' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><line x1='315' y1='115' x2='358' y2='115' stroke='#1b2540' stroke-width='2'/><text x='36' y='59' font-size='12' fill='#1b2540'>A</text><text x='36' y='79' font-size='12' fill='#1b2540'>B</text><text x='36' y='169' font-size='12' fill='#1b2540'>C</text><text x='364' y='119' font-size='12' fill='#1b2540'>Q</text><text x='158' y='56' font-size='11' fill='#1e3a8a'>A.B</text><text x='164' y='156' font-size='11' fill='#991b1b'>NOT C</text><text x='200' y='222' font-size='12' text-anchor='middle' fill='#1b2540'>Q = (A AND B) OR NOT C</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Problem solving: from a scenario to an expression",
+    "p": "Exam questions often describe a real system in words. Your job is to **turn each condition into a Boolean input**, then connect them with the right operators.",
+    "bullets": [
+     "Step 1: give each condition a letter and say what **1** means (for example D = 1 when the door is open).",
+     "Step 2: find the key words: 'and', 'or', 'not', 'either ... but not both' (XOR), 'unless' (often AND NOT).",
+     "Step 3: write the expression using **brackets** to group conditions that belong together.",
+     "Step 4: check it with a truth table or by testing the scenario's examples.",
+     "Example: an alarm (Q) sounds if the system is armed (S) AND either a window (W) OR the door (D) is opened: **Q = S AND (W OR D)**.",
+     "Without the brackets, S AND W OR D would sound the alarm whenever the door opens, even if the system is not armed, which is wrong."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must know",
+      "p": "Brackets change the meaning. **S AND (W OR D)** is different from **(S AND W) OR D**."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Applying operators to binary numbers",
+    "p": "Logical operators can be applied to **whole binary numbers**, one pair of bits at a time. This is called a **bitwise** operation and is used for tasks such as checking or changing particular bits (masking).",
+    "bullets": [
+     "Line the numbers up and apply the operator to each **column of bits** separately; there are no carries.",
+     "Example: 1010 AND 0110 = **0010**.",
+     "Example: 1010 OR 0110 = **1110**.",
+     "Example: 1010 XOR 0110 = **1100**.",
+     "Example: NOT 1010 = **0101** (every bit is flipped).",
+     "AND with a mask keeps bits where the mask is 1 and clears the rest; OR with a mask sets bits to 1; XOR with a mask flips bits."
+    ],
+    "table": {
+     "head": [
+      "Operation",
+      "Bits",
+      "Result"
+     ],
+     "rows": [
+      [
+       "1010 AND 0110",
+       "1.0 0.1 1.1 0.0",
+       "0010"
+      ],
+      [
+       "1010 OR 0110",
+       "column by column",
+       "1110"
+      ],
+      [
+       "1010 XOR 0110",
+       "1 where bits differ",
+       "1100"
+      ],
+      [
+       "NOT 1010",
+       "flip every bit",
+       "0101"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not add the numbers. Bitwise operations work on each column **independently** with no carrying."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Logical operators in programs",
+    "p": "The same operators appear in program conditions, which is why this topic links to programming. Each part of the condition evaluates to TRUE or FALSE, then the operators combine them.",
+    "bullets": [
+     "IF age >= 13 AND age <= 19 THEN print teenager: both conditions must be TRUE.",
+     "IF day = 'Saturday' OR day = 'Sunday' THEN weekend: either condition makes it TRUE.",
+     "IF NOT loggedIn THEN show login screen: reverses the Boolean variable.",
+     "A truth table can be used to test that a condition gives the correct result for every combination.",
+     "Using the wrong operator (for example OR instead of AND) is a common logic error in programs."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Doors and guards",
+   "p": "Picture a club with guards who decide whether you get in (output 1). The **AND guard** needs you to show a ticket AND ID: missing either one and you are turned away. The **OR guard** lets you in if you have a ticket OR you are on the guest list, or both. The **XOR guard** runs a strange game: you get in if you wear a hat or a scarf, but not both and not neither. The **NOT guard** is contrary: he lets in only people who were refused by the door before him. Linking guards one after another is like a logic circuit, where one guard's decision becomes the next guard's input. Where it breaks down: real guards can make judgements and exceptions, but logic gates always give exactly the same output for the same inputs, and they work almost instantly on electrical signals, not people."
+  },
+  "terms": [
+   {
+    "t": "Boolean",
+    "d": "A data value that can only be TRUE (1) or FALSE (0)."
+   },
+   {
+    "t": "Logical operator",
+    "d": "An operator (AND, OR, NOT, XOR) that combines or changes Boolean values to give a Boolean result."
+   },
+   {
+    "t": "Logic gate",
+    "d": "An electronic circuit that carries out a logical operation on one or more inputs to produce one output."
+   },
+   {
+    "t": "Truth table",
+    "d": "A table showing the output for every possible combination of inputs."
+   },
+   {
+    "t": "AND",
+    "d": "Outputs 1 only when both inputs are 1; written A.B."
+   },
+   {
+    "t": "OR",
+    "d": "Outputs 1 when at least one input is 1; written A + B."
+   },
+   {
+    "t": "NOT",
+    "d": "Outputs the opposite of its single input; written with a bar over the letter."
+   },
+   {
+    "t": "XOR (exclusive OR)",
+    "d": "Outputs 1 only when the two inputs are different; written A ⊕ B."
+   },
+   {
+    "t": "Inclusive OR",
+    "d": "The ordinary OR, which gives 1 when both inputs are 1 as well as when only one is."
+   },
+   {
+    "t": "Boolean expression",
+    "d": "A statement made from inputs and logical operators, such as Q = (A AND B) OR NOT C."
+   },
+   {
+    "t": "Logic circuit",
+    "d": "Several logic gates connected so that outputs of some gates become inputs to others."
+   },
+   {
+    "t": "Input",
+    "d": "A Boolean value fed into a gate or expression, usually labelled A, B, C."
+   },
+   {
+    "t": "Output",
+    "d": "The Boolean result of a gate or expression, often labelled Q."
+   },
+   {
+    "t": "Intermediate column",
+    "d": "An extra column in a truth table showing the result of part of an expression."
+   },
+   {
+    "t": "Bitwise operation",
+    "d": "Applying a logical operator to each pair of corresponding bits in two binary numbers."
+   },
+   {
+    "t": "Mask",
+    "d": "A binary pattern used with AND, OR or XOR to clear, set or flip chosen bits."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "OR gives 0 when both inputs are 1.",
+    "r": "OR (inclusive OR) gives 1 when both inputs are 1; it is XOR that gives 0 for 1,1."
+   },
+   {
+    "w": "A three-input truth table has 6 rows.",
+    "r": "Number of rows = 2 to the power of the number of inputs, so 3 inputs need 8 rows."
+   },
+   {
+    "w": "Rows listed in a random order, missing or repeating combinations.",
+    "r": "List inputs by counting up in binary (000 to 111) so every combination appears exactly once."
+   },
+   {
+    "w": "Drawing a NOT gate with two inputs.",
+    "r": "A NOT gate has exactly one input and one output; it is a triangle with a small circle on the output."
+   },
+   {
+    "w": "Mixing up the AND and OR symbols.",
+    "r": "AND has a flat back and round front (D shape); OR has a curved back and pointed front; XOR is OR with an extra curved line."
+   },
+   {
+    "w": "Writing S AND W OR D for 'armed and either window or door'.",
+    "r": "Use brackets to show grouping: S AND (W OR D)."
+   },
+   {
+    "w": "NOT (A AND B) is the same as NOT A AND NOT B.",
+    "r": "They are different: NOT (A AND B) is 1 unless both are 1, while NOT A AND NOT B is 1 only when both are 0."
+   },
+   {
+    "w": "1010 AND 0110 = 10000 (adding the numbers).",
+    "r": "Bitwise AND works column by column with no carrying: 1010 AND 0110 = 0010."
+   },
+   {
+    "w": "XOR gives 1 when both inputs are 1.",
+    "r": "XOR gives 1 only when the inputs are different; 1 XOR 1 = 0."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the output of 1 XOR 1.",
+    "marks": 1,
+    "model": [
+     "0"
+    ],
+    "tip": "XOR is 1 only when the inputs differ."
+   },
+   {
+    "q": "Complete the truth table for A OR B.",
+    "marks": 2,
+    "model": [
+     "0,0 gives 0",
+     "0,1 gives 1; 1,0 gives 1; 1,1 gives 1"
+    ],
+    "tip": "Only one row of OR gives 0."
+   },
+   {
+    "q": "Complete the truth table for A XOR B and state how it differs from A OR B.",
+    "marks": 3,
+    "model": [
+     "0,0 gives 0; 0,1 gives 1; 1,0 gives 1",
+     "1,1 gives 0",
+     "Differs from OR only when both inputs are 1 (OR gives 1, XOR gives 0)"
+    ],
+    "tip": "Always point to the 1,1 row when comparing OR and XOR."
+   },
+   {
+    "q": "Draw the logic gate symbol for NOT and state its output when the input is 1.",
+    "marks": 2,
+    "model": [
+     "Triangle with a small circle on the output, one input",
+     "Output is 0"
+    ],
+    "tip": "One input only; the circle is essential."
+   },
+   {
+    "q": "State how many rows are needed in a truth table with four inputs. Explain your answer.",
+    "marks": 2,
+    "model": [
+     "16",
+     "Each input has 2 possible values, so 2 x 2 x 2 x 2 = 2 to the power 4 = 16 combinations"
+    ],
+    "tip": "Give the formula as well as the number."
+   },
+   {
+    "q": "Complete a truth table for Q = (A AND B) OR NOT C.",
+    "marks": 4,
+    "model": [
+     "All 8 input combinations listed (000 to 111)",
+     "Correct A AND B column (1 only for A=1, B=1)",
+     "Correct NOT C column (1 when C = 0)",
+     "Q = 1 for 000, 010, 100, 110, 111 and 0 otherwise"
+    ],
+    "tip": "Use intermediate columns to earn method marks."
+   },
+   {
+    "q": "Write the Boolean expression for a circuit where A and B go into an OR gate, and its output and C go into an AND gate to give Q.",
+    "marks": 2,
+    "model": [
+     "Q = (A OR B) AND C",
+     "Correct use of brackets / correct operators"
+    ],
+    "tip": "Follow the wires from left to right."
+   },
+   {
+    "q": "Calculate 1100 XOR 1010.",
+    "marks": 1,
+    "model": [
+     "0110"
+    ],
+    "tip": "Bit is 1 where the two numbers differ."
+   },
+   {
+    "q": "A security light (L) turns on when it is dark (D = 1) AND movement is detected (M = 1), or when the manual switch (S = 1) is on. Write a Boolean expression for L and draw the logic circuit.",
+    "marks": 4,
+    "model": [
+     "L = (D AND M) OR S",
+     "Brackets/grouping correct",
+     "Circuit: D and M into an AND gate",
+     "Output of AND gate and S into an OR gate giving L, with correct gate symbols"
+    ],
+    "tip": "Define what 1 means for each input before writing the expression."
+   },
+   {
+    "q": "A water tank has two sensors: H = 1 when the water is above the high level and L = 1 when the water is above the low level. A pump (P) must switch on only when the water is below the low level, and a warning (W) must sound if the sensors give an impossible combination (above high level but not above low level). Write Boolean expressions for P and W and complete a truth table to show they work.",
+    "marks": 6,
+    "model": [
+     "P = NOT L (pump on when water is not above the low level)",
+     "W = H AND NOT L",
+     "Truth table lists all four combinations of H and L",
+     "H=0, L=0: P = 1, W = 0",
+     "H=0, L=1: P = 0, W = 0 and H=1, L=1: P = 0, W = 0",
+     "H=1, L=0: P = 1, W = 1 (impossible combination flagged)",
+     "Explanation that each output matches the scenario"
+    ],
+    "tip": "Levels/points marked: translate each condition carefully and prove your expressions with the full truth table."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A heating system (H) switches on when the room is cold (C = 1) AND someone is at home (P = 1), OR when frost protection is turned on (F = 1). Write the Boolean expression and complete the truth table.",
+    "steps": [
+     "Identify inputs: C (cold), P (person home), F (frost protection). Output: H.",
+     "Translate the words: (C AND P) is one condition, F is the other, joined by OR.",
+     "Expression: H = (C AND P) OR F.",
+     "Three inputs, so 2 to the power 3 = 8 rows: count from 000 to 111 for C, P, F.",
+     "Intermediate column C AND P is 1 only for C=1, P=1 (rows 110 and 111).",
+     "H = 1 whenever C AND P = 1 or F = 1: rows 001, 011, 101, 110, 111.",
+     "H = 0 for rows 000, 010 and 100."
+    ],
+    "ans": "H = (C AND P) OR F. H is 1 for CPF = 001, 011, 101, 110, 111 and 0 for 000, 010, 100."
+   },
+   {
+    "q": "Show using a truth table that A XOR B gives the same output as (A OR B) AND NOT (A AND B).",
+    "steps": [
+     "List the four combinations of A and B: 00, 01, 10, 11.",
+     "A OR B column: 0, 1, 1, 1.",
+     "A AND B column: 0, 0, 0, 1.",
+     "NOT (A AND B) column: 1, 1, 1, 0.",
+     "(A OR B) AND NOT (A AND B): 0 AND 1 = 0, 1 AND 1 = 1, 1 AND 1 = 1, 1 AND 0 = 0.",
+     "A XOR B column: 0, 1, 1, 0.",
+     "The two final columns match in every row."
+    ],
+    "ans": "Both give 0, 1, 1, 0 for inputs 00, 01, 10, 11, so A XOR B = (A OR B) AND NOT (A AND B)."
+   },
+   {
+    "q": "An 8-bit number 10110110 is stored. Use a mask to (a) keep only the lowest 4 bits and (b) flip all 8 bits.",
+    "steps": [
+     "(a) To keep chosen bits, AND with a mask that has 1s in those positions: mask = 00001111.",
+     "10110110 AND 00001111: the top four columns give 0 (anything AND 0 = 0), the bottom four keep their value.",
+     "Result = 00000110.",
+     "(b) To flip bits, XOR with 1s: mask = 11111111.",
+     "10110110 XOR 11111111: each bit becomes its opposite.",
+     "Result = 01001001 (the same as NOT 10110110)."
+    ],
+    "ans": "(a) 00000110 (b) 01001001"
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.1.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:20:50.938Z"
+ },
+ "cs_eduqas.1.1": {
+  "summary": "Simplifying a Boolean expression means rewriting it so it uses fewer operators and terms but gives exactly the same output for every combination of inputs. You do this by applying **Boolean identities** (laws) one step at a time, such as A.1 = A, A + NOT A = 1, the distributive law, absorption and De Morgan's laws. A simpler expression needs fewer logic gates, so the circuit is cheaper, smaller, faster and uses less power, and you can always prove your answer is right with a truth table.",
+  "core": [
+   {
+    "h": "What simplifying means",
+    "p": "A Boolean expression describes a logic circuit using inputs (such as A and B) and operators (AND, OR, NOT, XOR). Two expressions are **equivalent** if they produce the same output for every possible input combination. Simplifying means finding an equivalent expression that is shorter.",
+    "bullets": [
+     "The output must stay **identical for all inputs** - you are changing the form, not the meaning.",
+     "A simpler expression has **fewer terms** and **fewer operators**.",
+     "Each operator corresponds to a logic gate, so fewer operators means **fewer gates**.",
+     "You simplify by applying **Boolean identities** (also called laws or rules) one at a time.",
+     "Write each step on a new line and name the law used - examiners award method marks for steps."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Simplification",
+      "p": "Rewriting a Boolean expression, using Boolean identities, so that it contains fewer terms and operators while producing the same output for every combination of inputs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Notation used in Eduqas papers",
+    "p": "Eduqas questions write Boolean expressions using symbols. You must read and write them fluently, because a misread symbol ruins the whole simplification.",
+    "bullets": [
+     "**A.B** means A AND B (the dot is AND).",
+     "**A + B** means A OR B (the plus is OR, not addition).",
+     "A bar over a letter means NOT; in these notes it is written **NOT A**.",
+     "**A XOR B** is often written with a circled plus symbol.",
+     "Brackets work like maths: evaluate the inside first.",
+     "Order of precedence: **NOT first, then AND, then OR**, unless brackets say otherwise.",
+     "So A + B.C means A OR (B AND C), not (A OR B) AND C."
+    ],
+    "table": {
+     "head": [
+      "Operator",
+      "Symbol",
+      "Output is 1 when"
+     ],
+     "rows": [
+      [
+       "AND",
+       ". (dot)",
+       "both inputs are 1"
+      ],
+      [
+       "OR",
+       "+",
+       "at least one input is 1"
+      ],
+      [
+       "NOT",
+       "bar over letter",
+       "the input is 0"
+      ],
+      [
+       "XOR",
+       "circled plus",
+       "inputs are different"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Plus is not addition",
+      "p": "In Boolean algebra 1 + 1 = 1, not 2. There are only two values, 0 and 1."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why we simplify",
+    "p": "Every operator in an expression becomes a physical gate on a chip. Removing unnecessary operators makes the circuit better in several linked ways.",
+    "bullets": [
+     "**Fewer gates** are needed, so the circuit is **cheaper** to manufacture.",
+     "Fewer gates take up **less space** on the chip.",
+     "Fewer gates use **less power** and give off **less heat**.",
+     "Signals pass through fewer gates, so the circuit is **faster** (less delay).",
+     "A simpler circuit has fewer parts that could fail, so it is **more reliable**.",
+     "Simpler expressions are **easier to read, check and debug**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Two-mark answer",
+      "p": "For 'why simplify?' give two distinct reasons, e.g. fewer gates so cheaper, and faster because signals pass through fewer gates."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Identities with 0 and 1",
+    "p": "These rules show what happens when a variable is combined with a constant 0 (false) or 1 (true). Think of 0 and 1 as switches that are always off or always on.",
+    "bullets": [
+     "**A.0 = 0** - AND needs both to be 1, and 0 never is, so the result is always 0.",
+     "**A.1 = A** - AND with 1 lets A pass straight through.",
+     "**A + 0 = A** - OR with 0 lets A pass straight through.",
+     "**A + 1 = 1** - OR only needs one input to be 1, and 1 always is.",
+     "0 is the identity for OR; 1 is the identity for AND.",
+     "0 dominates AND; 1 dominates OR."
+    ],
+    "table": {
+     "head": [
+      "Law",
+      "AND form",
+      "OR form"
+     ],
+     "rows": [
+      [
+       "Identity",
+       "A.1 = A",
+       "A + 0 = A"
+      ],
+      [
+       "Null (annulment)",
+       "A.0 = 0",
+       "A + 1 = 1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Memory hook",
+      "p": "AND is like multiplying (anything times 0 is 0, times 1 is itself). OR with 1 is always 1."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Idempotent, complement and double negation",
+    "p": "These rules deal with a variable combined with itself or with its own opposite.",
+    "bullets": [
+     "**A.A = A** - A AND A is just A (idempotent law).",
+     "**A + A = A** - A OR A is just A (idempotent law).",
+     "**A.NOT A = 0** - a value cannot be both 1 and 0 at the same time (complement law).",
+     "**A + NOT A = 1** - one of A or NOT A is always 1 (complement law).",
+     "**NOT(NOT A) = A** - two NOTs cancel out (double negation).",
+     "These are the laws that usually make terms disappear completely."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common slip",
+      "p": "A.NOT A is 0, but A + NOT A is 1. Students often swap these. Check with a quick truth table if unsure."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Commutative and associative laws",
+    "p": "These laws let you reorder and regroup terms so that you can spot patterns for other laws.",
+    "bullets": [
+     "**Commutative**: A.B = B.A and A + B = B + A - order does not matter.",
+     "**Associative**: (A.B).C = A.(B.C) and (A + B) + C = A + (B + C) - grouping does not matter when the operator is the same.",
+     "They do not change the number of gates on their own.",
+     "Use them to bring matching terms next to each other, e.g. B.A + A.B becomes A.B + A.B = A.B.",
+     "Associativity only works within one operator; you cannot regroup a mix of AND and OR freely."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Distributive laws and factorising",
+    "p": "Distribution lets you expand brackets or, more usefully when simplifying, take out a common factor. Factorising is often the key step.",
+    "bullets": [
+     "**A.(B + C) = A.B + A.C** - AND distributes over OR, like normal algebra.",
+     "**A + (B.C) = (A + B).(A + C)** - OR also distributes over AND (this one is not like normal algebra).",
+     "Factorise when two terms share a variable: A.B + A.C = A.(B + C).",
+     "Classic pattern: A.B + A.NOT B = A.(B + NOT B) = A.1 = A.",
+     "Expanding can also help: (A + B).(A + C) can be multiplied out then tidied.",
+     "After factorising, look inside the bracket for a complement or 1 that collapses."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Look for shared letters",
+      "p": "If two terms have a letter in common, factorise it out first. Then check if the bracket becomes X + NOT X = 1."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Absorption laws",
+    "p": "Absorption removes a whole term that is already covered by a simpler one.",
+    "bullets": [
+     "**A + A.B = A** - if A is 1 the output is 1 anyway; if A is 0 then A.B is 0 too.",
+     "**A.(A + B) = A** - if A is 0 the output is 0; if A is 1 the bracket is 1.",
+     "Proof of A + A.B: A.1 + A.B = A.(1 + B) = A.1 = A.",
+     "On a Venn diagram, A.B lies completely inside A, so adding it changes nothing.",
+     "Spot it when one term contains another term entirely, e.g. B + A.B.C = B."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Absorption shortcut",
+      "p": "If a term is a smaller part of another term joined by OR, the larger term (with more letters) disappears."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Venn diagram of absorption: the overlap A.B already sits inside circle A, so A + A.B covers exactly the area of A.",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'><rect x='0' y='0' width='400' height='240' fill='#ffffff'/><text x='140' y='28' font-size='13' fill='#1b2540'>A + A.B = A</text><rect x='40' y='45' width='320' height='150' fill='#f8fafc' stroke='#1b2540' stroke-width='2'/><circle cx='240' cy='120' r='60' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><circle cx='160' cy='120' r='60' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><path d='M200 75.3 A60 60 0 0 1 200 164.7 A60 60 0 0 1 200 75.3 Z' fill='#fde68a' stroke='#92400e' stroke-width='2'/><text x='125' y='124' font-size='13' fill='#166534'>A</text><text x='190' y='124' font-size='11' fill='#92400e'>A.B</text><text x='268' y='124' font-size='13' fill='#1e3a8a'>B</text><text x='110' y='220' font-size='12' fill='#1b2540'>Result covers only circle A</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "De Morgan's laws",
+    "p": "De Morgan's laws tell you how to remove a NOT from over a whole bracket. They are vital when an expression has a long bar across several letters.",
+    "bullets": [
+     "**NOT(A.B) = NOT A + NOT B** - break the bar and change AND to OR.",
+     "**NOT(A + B) = NOT A . NOT B** - break the bar and change OR to AND.",
+     "Rule of thumb: **break the line, change the sign**.",
+     "Used in reverse: NOT A + NOT B can be written as NOT(A.B), which is one NAND gate.",
+     "After applying De Morgan, look for double negations to cancel, e.g. NOT(NOT A . NOT B) = A + B.",
+     "Always keep track of brackets when applying it to bigger expressions."
+    ],
+    "table": {
+     "head": [
+      "Expression",
+      "Equivalent"
+     ],
+     "rows": [
+      [
+       "NOT(A.B)",
+       "NOT A + NOT B"
+      ],
+      [
+       "NOT(A + B)",
+       "NOT A . NOT B"
+      ],
+      [
+       "NOT(NOT A . NOT B)",
+       "A + B"
+      ],
+      [
+       "NOT(NOT A + NOT B)",
+       "A.B"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not just split the NOT",
+      "p": "NOT(A.B) is NOT the same as NOT A . NOT B. You must change the operator as well as splitting the bar."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "XOR in expressions",
+    "p": "XOR is true when the inputs are different. It can be written using AND, OR and NOT, which lets you recognise it inside a longer expression and replace it with one gate.",
+    "bullets": [
+     "**A XOR B = A.NOT B + NOT A.B**.",
+     "If you see A.NOT B + NOT A.B, it can be simplified to a single XOR.",
+     "A XOR A = 0 and A XOR 0 = A.",
+     "A XOR 1 = NOT A.",
+     "XOR is commutative: A XOR B = B XOR A."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "A step-by-step method",
+    "p": "Simplification can be attacked in a fixed order. Following a method stops you going round in circles.",
+    "bullets": [
+     "1. Remove any **double negations** and apply **De Morgan** to big bars.",
+     "2. **Expand** brackets if that exposes repeated terms.",
+     "3. Use **commutative** law to put letters in the same order inside each term.",
+     "4. Remove repeated letters (A.A = A) and any term containing X.NOT X (= 0).",
+     "5. **Factorise** common letters and look for X + NOT X = 1 inside brackets.",
+     "6. Apply **absorption** to delete terms covered by simpler ones.",
+     "7. **Check with a truth table** that the original and final expressions match."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Show every line",
+      "p": "Write one law per line, e.g. '= A.(B + NOT B)  distributive'. Even if the final answer is wrong you can still pick up method marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Proving with a truth table",
+    "p": "A truth table is the safest way to prove two expressions are equivalent because it tests every input combination. With n inputs there are 2 to the power n rows.",
+    "bullets": [
+     "Two inputs give **4 rows**, three inputs give **8 rows**.",
+     "Add a column for each sub-expression (e.g. A.B) to avoid mistakes.",
+     "If the final column of both expressions matches on **every row**, they are equivalent.",
+     "One mismatching row proves they are **not** equivalent.",
+     "Use the pattern 00, 01, 10, 11 so you never miss a row."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Equivalence",
+      "p": "Two expressions are equivalent only if their outputs agree on every single row of the truth table."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Truth table proving absorption: the A column and the A + A.B column are identical on all four rows.",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'><rect x='0' y='0' width='400' height='240' fill='#ffffff'/><rect x='40' y='30' width='60' height='150' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><rect x='100' y='30' width='60' height='150' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><rect x='160' y='30' width='80' height='150' fill='#fde68a' stroke='#92400e' stroke-width='2'/><rect x='240' y='30' width='110' height='150' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><line x1='40' y1='60' x2='350' y2='60' stroke='#1b2540' stroke-width='2'/><text x='65' y='50' font-size='13' fill='#1b2540'>A</text><text x='125' y='50' font-size='13' fill='#1b2540'>B</text><text x='188' y='50' font-size='13' fill='#1b2540'>A.B</text><text x='268' y='50' font-size='13' fill='#1b2540'>A + A.B</text><text x='65' y='82' font-size='13' fill='#1b2540'>0</text><text x='125' y='82' font-size='13' fill='#1b2540'>0</text><text x='196' y='82' font-size='13' fill='#1b2540'>0</text><text x='292' y='82' font-size='13' fill='#1b2540'>0</text><text x='65' y='112' font-size='13' fill='#1b2540'>0</text><text x='125' y='112' font-size='13' fill='#1b2540'>1</text><text x='196' y='112' font-size='13' fill='#1b2540'>0</text><text x='292' y='112' font-size='13' fill='#1b2540'>0</text><text x='65' y='142' font-size='13' fill='#1b2540'>1</text><text x='125' y='142' font-size='13' fill='#1b2540'>0</text><text x='196' y='142' font-size='13' fill='#1b2540'>0</text><text x='292' y='142' font-size='13' fill='#1b2540'>1</text><text x='65' y='172' font-size='13' fill='#1b2540'>1</text><text x='125' y='172' font-size='13' fill='#1b2540'>1</text><text x='196' y='172' font-size='13' fill='#1b2540'>1</text><text x='292' y='172' font-size='13' fill='#1b2540'>1</text><text x='100' y='215' font-size='12' fill='#166534'>Green columns match exactly</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Simplifying to reduce a circuit",
+    "p": "Questions often show a logic circuit, ask for its expression, then ask you to simplify it and say how many gates are saved. Count gates before and after.",
+    "bullets": [
+     "Write the expression for each gate's output, working left to right.",
+     "Combine into one expression for the final output Q.",
+     "Simplify using the laws.",
+     "Count the gates in the simplified version: each AND, OR, NOT, XOR is one gate.",
+     "Some expressions simplify to a single input - then **no gates** are needed at all.",
+     "Some simplify to a constant 0 or 1, meaning the output never changes."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Before simplification Q = A + A.B needs an AND gate and an OR gate. After applying absorption Q = A, so the output is just a wire from input A.",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240'><rect x='0' y='0' width='400' height='240' fill='#ffffff'/><text x='10' y='22' font-size='12' fill='#1b2540'>Before: Q = A + A.B</text><text x='20' y='60' font-size='13' fill='#1b2540'>A</text><text x='20' y='90' font-size='13' fill='#1b2540'>B</text><line x1='35' y1='56' x2='120' y2='56' stroke='#1b2540' stroke-width='2'/><line x1='35' y1='86' x2='120' y2='86' stroke='#1b2540' stroke-width='2'/><path d='M120 45 L145 45 A25 25 0 0 1 145 95 L120 95 Z' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='124' y='75' font-size='11' fill='#1e3a8a'>AND</text><line x1='170' y1='70' x2='238' y2='70' stroke='#1b2540' stroke-width='2'/><circle cx='80' cy='56' r='3' fill='#1b2540'/><line x1='80' y1='56' x2='80' y2='115' stroke='#1b2540' stroke-width='2'/><line x1='80' y1='115' x2='238' y2='115' stroke='#1b2540' stroke-width='2'/><path d='M230 60 Q250 92 230 125 Q285 125 305 92 Q285 60 230 60 Z' fill='#fde68a' stroke='#92400e' stroke-width='2'/><text x='252' y='96' font-size='11' fill='#92400e'>OR</text><line x1='305' y1='92' x2='355' y2='92' stroke='#1b2540' stroke-width='2'/><text x='362' y='96' font-size='13' fill='#1b2540'>Q</text><line x1='10' y1='140' x2='390' y2='140' stroke='#94a3b8' stroke-width='1'/><text x='10' y='162' font-size='12' fill='#1b2540'>After: Q = A</text><text x='20' y='196' font-size='13' fill='#1b2540'>A</text><line x1='35' y1='192' x2='300' y2='192' stroke='#166534' stroke-width='3'/><text x='310' y='196' font-size='13' fill='#1b2540'>Q</text><text x='120' y='222' font-size='12' fill='#166534'>No gates needed</text></svg>"
+     }
+    ]
+   }
+  ],
+  "analogy": {
+   "t": "Tidying a set of directions",
+   "p": "Simplifying a Boolean expression is like rewriting directions to a friend's house. 'Turn left, turn right, turn right, turn left, then go straight' might really just mean 'go straight'. The destination (the output) is the same, but the shorter version is quicker to follow and has fewer places to go wrong - like a circuit with fewer gates. Where it breaks down: with directions, a shortcut might take you along a different road that only works some of the time, but a correct Boolean simplification must give exactly the same output for every possible input, with no exceptions."
+  },
+  "terms": [
+   {
+    "t": "Boolean expression",
+    "d": "A statement using inputs, the values 0 and 1, and logical operators (AND, OR, NOT, XOR) that evaluates to 0 or 1."
+   },
+   {
+    "t": "Simplification",
+    "d": "Rewriting a Boolean expression with fewer terms and operators so that it gives the same output for all inputs."
+   },
+   {
+    "t": "Equivalent expressions",
+    "d": "Two expressions that produce identical outputs for every combination of inputs."
+   },
+   {
+    "t": "Boolean identity",
+    "d": "A rule (law) that is always true, used to replace part of an expression with an equivalent, simpler form."
+   },
+   {
+    "t": "Term",
+    "d": "A part of an expression joined to the rest by OR, for example A.B in A.B + C."
+   },
+   {
+    "t": "Identity law",
+    "d": "A.1 = A and A + 0 = A."
+   },
+   {
+    "t": "Null (annulment) law",
+    "d": "A.0 = 0 and A + 1 = 1."
+   },
+   {
+    "t": "Idempotent law",
+    "d": "A.A = A and A + A = A."
+   },
+   {
+    "t": "Complement law",
+    "d": "A.NOT A = 0 and A + NOT A = 1."
+   },
+   {
+    "t": "Double negation",
+    "d": "NOT(NOT A) = A; two NOTs cancel each other out."
+   },
+   {
+    "t": "Commutative law",
+    "d": "Order does not matter: A.B = B.A and A + B = B + A."
+   },
+   {
+    "t": "Associative law",
+    "d": "Grouping does not matter for the same operator: (A.B).C = A.(B.C)."
+   },
+   {
+    "t": "Distributive law",
+    "d": "A.(B + C) = A.B + A.C and A + B.C = (A + B).(A + C)."
+   },
+   {
+    "t": "Absorption law",
+    "d": "A + A.B = A and A.(A + B) = A."
+   },
+   {
+    "t": "De Morgan's laws",
+    "d": "NOT(A.B) = NOT A + NOT B and NOT(A + B) = NOT A . NOT B."
+   },
+   {
+    "t": "Truth table",
+    "d": "A table showing the output of an expression for every possible combination of inputs; 2 to the power n rows for n inputs."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A + 1 = 2",
+    "r": "In Boolean algebra A + 1 = 1, because OR gives 1 if any input is 1."
+   },
+   {
+    "w": "A.NOT A = 1",
+    "r": "A.NOT A = 0, because A and NOT A can never both be 1. It is A + NOT A that equals 1."
+   },
+   {
+    "w": "NOT(A.B) = NOT A . NOT B",
+    "r": "De Morgan: NOT(A.B) = NOT A + NOT B. Break the bar and change the sign."
+   },
+   {
+    "w": "Reading A + B.C as (A + B).C",
+    "r": "AND has higher precedence than OR, so A + B.C means A + (B.C)."
+   },
+   {
+    "w": "Giving only the final answer with no working",
+    "r": "Show each step and name the law used; method marks are given for correct steps."
+   },
+   {
+    "w": "A + A.B = A.B",
+    "r": "Absorption gives A + A.B = A: the larger term is absorbed into the smaller one."
+   },
+   {
+    "w": "Simplifying 'fewer gates' as the only benefit with no reason",
+    "r": "State the consequence: fewer gates so cheaper, smaller, less power, faster or more reliable."
+   },
+   {
+    "w": "Missing rows in a proof truth table",
+    "r": "Use all 2 to the power n combinations, e.g. 8 rows for three inputs, in order 000 to 111."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the result of simplifying A.1",
+    "marks": 1,
+    "model": [
+     "A"
+    ],
+    "tip": "AND with 1 lets the input pass through unchanged."
+   },
+   {
+    "q": "State the result of simplifying A + NOT A",
+    "marks": 1,
+    "model": [
+     "1"
+    ],
+    "tip": "One of A or NOT A is always 1, so OR gives 1."
+   },
+   {
+    "q": "Give two reasons why it is useful to simplify a Boolean expression before building it as a circuit.",
+    "marks": 2,
+    "model": [
+     "Fewer logic gates are needed so the circuit is cheaper to make",
+     "Signals pass through fewer gates so the circuit is faster / uses less power / takes less space"
+    ],
+    "tip": "Each reason must be a different benefit, linked to fewer gates."
+   },
+   {
+    "q": "Simplify A.B + A.NOT B, showing your working.",
+    "marks": 2,
+    "model": [
+     "A.(B + NOT B) (factorise / distributive law)",
+     "= A.1 = A"
+    ],
+    "tip": "Factorise out the shared letter, then spot the complement inside the bracket."
+   },
+   {
+    "q": "Simplify A + A.B and name the law you have used.",
+    "marks": 2,
+    "model": [
+     "A",
+     "Absorption law"
+    ],
+    "tip": "You could also show A.(1 + B) = A.1 = A."
+   },
+   {
+    "q": "Use De Morgan's law to write NOT(A + B) without a bar over the whole expression.",
+    "marks": 1,
+    "model": [
+     "NOT A . NOT B"
+    ],
+    "tip": "Break the bar and change OR to AND."
+   },
+   {
+    "q": "Simplify NOT(NOT A . NOT B).",
+    "marks": 2,
+    "model": [
+     "Apply De Morgan: NOT(NOT A) + NOT(NOT B)",
+     "Double negation gives A + B"
+    ],
+    "tip": "Apply De Morgan first, then cancel the double NOTs."
+   },
+   {
+    "q": "Simplify the expression (A + B).(A + NOT B), showing each step.",
+    "marks": 4,
+    "model": [
+     "Expand: A.A + A.NOT B + B.A + B.NOT B",
+     "A.A = A and B.NOT B = 0, giving A + A.NOT B + A.B",
+     "Factorise: A.(1 + NOT B + B)",
+     "1 + anything = 1, so A.1 = A"
+    ],
+    "tip": "Alternative full marks: distributive law A + (B.NOT B) = A + 0 = A."
+   },
+   {
+    "q": "Complete a truth table to show that A.(A + B) is equivalent to A.",
+    "marks": 4,
+    "model": [
+     "All four input rows 00, 01, 10, 11 listed",
+     "A + B column correct: 0, 1, 1, 1",
+     "A.(A + B) column correct: 0, 0, 1, 1",
+     "Statement that this column matches the A column on every row so they are equivalent"
+    ],
+    "tip": "Include an intermediate column for the bracket and finish with a conclusion sentence."
+   },
+   {
+    "q": "Simplify A.B.C + A.B.NOT C + A.NOT B and explain how many gates are saved compared with building the original. Show all working.",
+    "marks": 6,
+    "model": [
+     "Factorise first two terms: A.B.(C + NOT C)",
+     "C + NOT C = 1 so they become A.B",
+     "Expression is now A.B + A.NOT B",
+     "Factorise: A.(B + NOT B) = A.1",
+     "Final answer: A",
+     "No gates are needed in the simplified circuit, so every gate in the original is saved (the original needs several AND gates, NOT gates and OR gates)"
+    ],
+    "tip": "Work in stages and name a law at each stage; finish by comparing gate counts."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Simplify A.B + A.NOT B.",
+    "steps": [
+     "Both terms contain A, so factorise: A.(B + NOT B)  (distributive law)",
+     "Inside the bracket B + NOT B = 1  (complement law)",
+     "So the expression becomes A.1",
+     "A.1 = A  (identity law)"
+    ],
+    "ans": "A.B + A.NOT B = A. The value of B makes no difference to the output."
+   },
+   {
+    "q": "Simplify (A + B).(A + NOT B).",
+    "steps": [
+     "Use OR distributing over AND in reverse: (A + B).(A + NOT B) = A + (B.NOT B)",
+     "B.NOT B = 0  (complement law)",
+     "So the expression is A + 0",
+     "A + 0 = A  (identity law)",
+     "Check: when A = 1 both brackets are 1, output 1; when A = 0 the output is B.NOT B = 0. Matches A."
+    ],
+    "ans": "(A + B).(A + NOT B) = A."
+   },
+   {
+    "q": "Simplify NOT(NOT A . NOT B) and say which single gate the result needs.",
+    "steps": [
+     "Apply De Morgan's law: NOT(X.Y) = NOT X + NOT Y",
+     "So NOT(NOT A . NOT B) = NOT(NOT A) + NOT(NOT B)",
+     "Double negation: NOT(NOT A) = A and NOT(NOT B) = B",
+     "Result: A + B"
+    ],
+    "ans": "A + B, which needs only one OR gate instead of two NOT gates, an AND gate and another NOT gate."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.1.1",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:20:50.961Z"
+ }
+}

@@ -1,0 +1,1562 @@
+{
+ "cs_eduqas.9.0": {
+  "summary": "Processors can only execute **machine code** (binary), so any program written in a **high-level language** or **assembly language** must be converted by a **translator**. A **compiler** translates the whole high-level program in one go into an executable file; an **interpreter** translates and executes a high-level program one statement at a time; an **assembler** converts assembly language mnemonics into machine code. Choosing the right translator depends on whether the priority is fast execution and distribution (compiler), easy testing and debugging (interpreter), or direct hardware control (assembler).",
+  "core": [
+   {
+    "h": "Why translators are needed",
+    "p": "The CPU can only understand and execute **machine code**: instructions in binary that are specific to its **instruction set**. People find it far easier to write programs in **high-level languages** such as Python or Java, or in **assembly language**. A **translator** converts the program the programmer wrote (**source code**) into machine code that the processor can run.",
+    "bullets": [
+     "**Machine code** is binary, e.g. 10110000 01100001; hard for humans to read and write",
+     "**High-level languages** use English-like keywords and are **portable** between processor types",
+     "**Assembly language** uses **mnemonics** such as LDA, ADD, STA; it is low-level",
+     "All three main translators: **compiler**, **interpreter**, **assembler**",
+     "The program before translation is **source code**; after translation (for a compiler) it is **object code** or an executable"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Translator",
+      "p": "A program that converts source code written in a high-level or assembly language into machine code."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The three translators and the languages they work on. Compilers and interpreters translate high-level languages; an assembler translates assembly language. All produce or run machine code.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"120\" height=\"60\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"22\" y=\"56\" font-size=\"12\" fill=\"#1b2540\">High-level</text><text x=\"22\" y=\"74\" font-size=\"12\" fill=\"#1b2540\">language</text><rect x=\"10\" y=\"160\" width=\"120\" height=\"60\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"22\" y=\"186\" font-size=\"12\" fill=\"#1b2540\">Assembly</text><text x=\"22\" y=\"204\" font-size=\"12\" fill=\"#1b2540\">language</text><rect x=\"160\" y=\"14\" width=\"90\" height=\"36\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"176\" y=\"37\" font-size=\"12\" fill=\"#1b2540\">Compiler</text><rect x=\"160\" y=\"74\" width=\"90\" height=\"36\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"170\" y=\"97\" font-size=\"12\" fill=\"#1b2540\">Interpreter</text><rect x=\"160\" y=\"172\" width=\"90\" height=\"36\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"172\" y=\"195\" font-size=\"12\" fill=\"#1b2540\">Assembler</text><rect x=\"280\" y=\"80\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"292\" y=\"108\" font-size=\"12\" fill=\"#1b2540\">Machine code</text><text x=\"292\" y=\"126\" font-size=\"11\" fill=\"#15803d\">0110 1001</text><line x1=\"132\" y1=\"50\" x2=\"156\" y2=\"34\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"70\" x2=\"156\" y2=\"90\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"132\" y1=\"190\" x2=\"156\" y2=\"190\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"252\" y1=\"34\" x2=\"290\" y2=\"78\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"252\" y1=\"96\" x2=\"276\" y2=\"106\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"252\" y1=\"188\" x2=\"300\" y2=\"154\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Compilers",
+    "p": "A **compiler** translates the **whole** high-level source code into machine code (**object code**) **in one go**, before the program is run. The result is an **executable file** that can be run again and again **without the compiler** and without re-translating.",
+    "bullets": [
+     "Translates **all** the source code at once, before execution",
+     "Produces an **executable file** (object code) that is saved",
+     "Program **runs fast** because translation has already been done",
+     "Executable can be **distributed** without the source code, so code is **protected** from copying or changing",
+     "Users do **not need the compiler** to run the program",
+     "Reports **all errors together** at the end of compilation; no executable is produced until all syntax errors are fixed",
+     "Every change to the code means the **whole program must be recompiled**, which can take time",
+     "The executable is for a **specific processor/platform**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Compiler",
+      "p": "A translator that converts the whole of a high-level language program into machine code in one go, producing an executable file."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A compiler translates the entire source program first, producing an executable. The executable can then be run many times with no translator present.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"60\" width=\"100\" height=\"110\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"20\" y=\"80\" font-size=\"12\" fill=\"#1d4ed8\">Source code</text><line x1=\"20\" y1=\"100\" x2=\"95\" y2=\"100\" stroke=\"#1d4ed8\"/><line x1=\"20\" y1=\"115\" x2=\"90\" y2=\"115\" stroke=\"#1d4ed8\"/><line x1=\"20\" y1=\"130\" x2=\"95\" y2=\"130\" stroke=\"#1d4ed8\"/><line x1=\"20\" y1=\"145\" x2=\"80\" y2=\"145\" stroke=\"#1d4ed8\"/><rect x=\"145\" y=\"90\" width=\"90\" height=\"50\" rx=\"8\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"162\" y=\"119\" font-size=\"12\" fill=\"#1b2540\">Compiler</text><text x=\"128\" y=\"186\" font-size=\"11\" fill=\"#b45309\">Whole program at once</text><line x1=\"112\" y1=\"115\" x2=\"141\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c)\"/><rect x=\"270\" y=\"60\" width=\"120\" height=\"110\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"280\" y=\"80\" font-size=\"12\" fill=\"#15803d\">Executable file</text><text x=\"280\" y=\"110\" font-size=\"11\" font-family=\"monospace\" fill=\"#1b2540\">10110000</text><text x=\"280\" y=\"126\" font-size=\"11\" font-family=\"monospace\" fill=\"#1b2540\">01100001</text><text x=\"280\" y=\"142\" font-size=\"11\" font-family=\"monospace\" fill=\"#1b2540\">11001010</text><line x1=\"237\" y1=\"115\" x2=\"266\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c)\"/><text x=\"275\" y=\"192\" font-size=\"11\" fill=\"#15803d\">Run many times</text><text x=\"275\" y=\"208\" font-size=\"11\" fill=\"#15803d\">No compiler needed</text><text x=\"10\" y=\"30\" font-size=\"13\" fill=\"#1b2540\">Compilation</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Interpreters",
+    "p": "An **interpreter** translates and executes a high-level program **one statement (line) at a time**. It reads a line, translates it, runs it, then moves on to the next line. **No executable file** is produced, so the program must be interpreted **every time** it runs.",
+    "bullets": [
+     "Translates and **executes line by line**",
+     "**Stops at the first error** it finds and reports it, so errors are found one at a time",
+     "Code that has run so far is **already executed**, which helps the programmer see how far it got",
+     "Good for **development and debugging**: changes can be tested immediately without recompiling",
+     "**Slower to execute**, because each line is translated every time it runs, even inside loops",
+     "**No executable** produced, so the **source code must be distributed**, which is easier to copy or change",
+     "The user needs the **interpreter installed** to run the program",
+     "Source code can run on **any platform** that has an interpreter for that language"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interpreter",
+      "p": "A translator that converts and executes a high-level language program one line (statement) at a time, without producing an executable file."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "An interpreter does not translate the whole program and then run it. It translates and runs each line before moving to the next."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "An interpreter repeats a cycle: read the next line, translate it, execute it. If a line contains an error, execution stops at that line.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"d\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"10\" y=\"24\" font-size=\"13\" fill=\"#1b2540\">Interpretation cycle</text><rect x=\"30\" y=\"50\" width=\"110\" height=\"40\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"44\" y=\"74\" font-size=\"12\" fill=\"#1b2540\">Read next line</text><rect x=\"250\" y=\"50\" width=\"110\" height=\"40\" rx=\"8\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"274\" y=\"74\" font-size=\"12\" fill=\"#1b2540\">Translate</text><rect x=\"140\" y=\"150\" width=\"110\" height=\"40\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"170\" y=\"174\" font-size=\"12\" fill=\"#1b2540\">Execute</text><line x1=\"142\" y1=\"70\" x2=\"246\" y2=\"70\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d)\"/><line x1=\"300\" y1=\"92\" x2=\"240\" y2=\"146\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d)\"/><line x1=\"150\" y1=\"148\" x2=\"90\" y2=\"94\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#d)\"/><rect x=\"290\" y=\"170\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"300\" y=\"194\" font-size=\"12\" fill=\"#b91c1c\">Error: stop</text><line x1=\"330\" y1=\"92\" x2=\"340\" y2=\"166\" stroke=\"#b91c1c\" stroke-width=\"2\" marker-end=\"url(#d)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Compiler versus interpreter",
+    "p": "This comparison is one of the most frequently examined topics. Learn the differences as **pairs**, so you can write comparative sentences.",
+    "bullets": [
+     "Compiler: **whole program at once**; interpreter: **line by line**",
+     "Compiler: **executable** produced; interpreter: **no executable**",
+     "Compiler: **fast execution**; interpreter: **slower execution**",
+     "Compiler: **errors listed together** after compiling; interpreter: **stops at first error**",
+     "Compiler: source code **not needed** by users; interpreter: source code **must be supplied**"
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Compiler",
+      "Interpreter"
+     ],
+     "rows": [
+      [
+       "Translation",
+       "Whole program in one go",
+       "One line at a time"
+      ],
+      [
+       "Output",
+       "Executable / object code file",
+       "No executable file"
+      ],
+      [
+       "Execution speed",
+       "Fast",
+       "Slow"
+      ],
+      [
+       "Error reporting",
+       "All errors after compilation",
+       "Stops at first error found"
+      ],
+      [
+       "Translator needed to run?",
+       "No",
+       "Yes, every time"
+      ],
+      [
+       "Source code protected?",
+       "Yes, only executable shared",
+       "No, source code shared"
+      ],
+      [
+       "Best for",
+       "Finished, distributed software",
+       "Development and debugging"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Comparative answers",
+      "p": "Write 'A compiler ... whereas an interpreter ...'. A point about only one translator usually earns only half the mark."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Assemblers",
+    "p": "An **assembler** translates **assembly language** into **machine code**. Assembly language uses short codes called **mnemonics** (such as LDA, ADD, STA) that each stand for a single machine code instruction, so translation is mostly **one-to-one**: each assembly instruction becomes one machine code instruction.",
+    "bullets": [
+     "Input: **assembly language** source code (low-level)",
+     "Output: **machine code** (object code)",
+     "Each **mnemonic** maps to one **opcode**; operands are converted to binary addresses or values",
+     "Usually **one assembly instruction = one machine code instruction**",
+     "Assembly language is **specific to one processor's instruction set**, so it is **not portable**",
+     "Used where the programmer needs **direct control of hardware**, very **fast** or very **small** code"
+    ],
+    "table": {
+     "head": [
+      "Assembly (mnemonic)",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "LDA 20",
+       "Load the value at address 20 into the accumulator"
+      ],
+      [
+       "ADD 21",
+       "Add the value at address 21 to the accumulator"
+      ],
+      [
+       "STA 22",
+       "Store the accumulator at address 22"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Assembler",
+      "p": "A translator that converts assembly language (mnemonics) into machine code."
+     },
+     {
+      "k": "warn",
+      "t": "Not for high-level code",
+      "p": "An assembler cannot translate Python or Java. It only translates assembly language."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "High-level and low-level languages: context",
+    "p": "Which translator you need depends on the **type of language**. High-level languages need a compiler or interpreter because one high-level statement may become **many** machine code instructions. Low-level assembly needs an assembler.",
+    "bullets": [
+     "**High-level**: English-like, easier to write and debug, portable, one statement becomes many machine instructions",
+     "**Low-level (assembly)**: close to machine code, processor-specific, gives precise control of memory and registers",
+     "**Machine code** needs **no translation**; the CPU executes it directly",
+     "High-level code is translated by a **compiler or interpreter**",
+     "Assembly code is translated by an **assembler**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "One-to-many vs one-to-one",
+      "p": "High-level to machine code is one-to-many. Assembly to machine code is (mostly) one-to-one."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Appropriate use: when to use a compiler",
+    "p": "Use a compiler when the program is **finished** and will be given or sold to users, or when **speed** matters. The extra time to compile is paid once, and every later run is fast.",
+    "bullets": [
+     "**Commercial software** for sale: executable only, so source code (intellectual property) is protected",
+     "Programs where **fast execution** is important, e.g. games, video editing, operating systems",
+     "Users do **not need** a translator installed, so the program is easier to distribute",
+     "Users cannot easily **change** the code, reducing tampering"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Appropriate use: when to use an interpreter",
+    "p": "Use an interpreter while a program is being **developed and tested**, or when it must run on **many different platforms**. Instant feedback after each change makes it ideal for learners and for debugging.",
+    "bullets": [
+     "**Development and debugging**: errors are found one at a time at the exact line, and code can be run straight after editing",
+     "**Learning to program**: beginners get instant feedback",
+     "**Cross-platform** scripts: the same source code runs anywhere an interpreter exists",
+     "Small programs where speed of execution does not matter much",
+     "Many programmers **develop with an interpreter**, then **compile the finished version**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Typical exam answer",
+      "p": "Interpreter during development (easier debugging), compiler for the final release (fast, protected executable)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Appropriate use: when to use an assembler",
+    "p": "Assembly language, and therefore an assembler, is used when the programmer needs **precise control of the hardware** or must make code as **small and fast** as possible, often on devices with very limited memory.",
+    "bullets": [
+     "**Embedded systems** with little memory, e.g. washing machine controllers",
+     "**Device drivers** that control hardware directly",
+     "Parts of programs that must run **extremely fast**",
+     "Accessing specific **registers and memory addresses**",
+     "Drawback: code takes **longer to write**, is **harder to debug** and is **not portable** to other processors"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Errors and translators",
+    "p": "How a translator handles errors is a key difference. A **compiler** checks the whole program and lists every syntax error it finds; no executable is produced until they are fixed. An **interpreter** runs code until it reaches an error, then stops at that line.",
+    "bullets": [
+     "Compiler: full **error report** after compiling, can be long and confusing for beginners",
+     "Compiler: errors can be fixed in a batch before running",
+     "Interpreter: error found **at the line** where execution stopped, easy to locate",
+     "Interpreter: an error in a rarely used branch may **not be found** until that line is actually run",
+     "Neither translator can detect **logic errors**; these need testing"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Trap",
+      "p": "An interpreter only checks lines it actually reaches, so a syntax error in an untested IF branch can remain hidden."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Exam technique",
+    "p": "Translator questions reward precise vocabulary and comparison. Questions on 'appropriate use' want you to **link a property of the translator to the situation** given.",
+    "bullets": [
+     "Use the key phrases: **whole program at once**, **line by line**, **executable file**, **mnemonics**, **machine code**",
+     "For 'compare' questions, mention **both** translators in each point",
+     "For 'which translator and why', state the translator **and** give a reason tied to the scenario",
+     "Do not say an interpreter 'produces machine code files': it produces **no executable**",
+     "Remember machine code needs **no translator**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Six-mark questions",
+      "p": "Structure: describe compiler, describe interpreter, compare, then judge which suits the scenario and why."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Translating a speech",
+   "p": "A **compiler** is like a translator who takes your whole speech, translates the entire thing into a written French document, and hands it over. The French audience can read it as many times as they like, quickly, without the translator, and never sees your English original. An **interpreter** is like a live interpreter standing beside you, translating each sentence as you say it. If you say something that makes no sense, they stop at that sentence. It is slower, and they must be present every time you give the speech. An **assembler** is like converting text-speak abbreviations back into full words: each short code stands for exactly one word. Where it breaks down: a human translator may reword sentences freely, but a compiler must keep the meaning exactly, and computer translators cannot fix a speech that says the wrong thing (a logic error)."
+  },
+  "terms": [
+   {
+    "t": "Translator",
+    "d": "A program that converts source code into machine code."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer in a high-level or assembly language."
+   },
+   {
+    "t": "Machine code",
+    "d": "Binary instructions that the CPU can execute directly."
+   },
+   {
+    "t": "Object code",
+    "d": "Machine code output produced by a compiler or assembler."
+   },
+   {
+    "t": "Executable file",
+    "d": "A file of machine code that can be run without translating again."
+   },
+   {
+    "t": "Compiler",
+    "d": "Translates a whole high-level program into machine code in one go, producing an executable."
+   },
+   {
+    "t": "Interpreter",
+    "d": "Translates and executes a high-level program one line at a time; no executable is produced."
+   },
+   {
+    "t": "Assembler",
+    "d": "Translates assembly language into machine code."
+   },
+   {
+    "t": "Assembly language",
+    "d": "A low-level language using mnemonics, each representing one machine code instruction."
+   },
+   {
+    "t": "Mnemonic",
+    "d": "A short code such as LDA or ADD that represents a machine code instruction."
+   },
+   {
+    "t": "High-level language",
+    "d": "A programming language with English-like statements that is independent of the processor, e.g. Python."
+   },
+   {
+    "t": "Low-level language",
+    "d": "A language close to machine code, such as assembly, specific to a processor."
+   },
+   {
+    "t": "Instruction set",
+    "d": "The set of machine code instructions a particular processor can execute."
+   },
+   {
+    "t": "Portable",
+    "d": "Able to run on different types of computer or processor."
+   },
+   {
+    "t": "Syntax error",
+    "d": "An error where code breaks the rules of the language and cannot be translated."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An interpreter translates the whole program then runs it.",
+    "r": "An interpreter translates and executes **one line at a time**."
+   },
+   {
+    "w": "An interpreter produces an executable file.",
+    "r": "An interpreter produces **no executable**; the program is translated every time it is run."
+   },
+   {
+    "w": "A compiler runs the program line by line.",
+    "r": "A compiler translates the **whole program in one go** into an executable before it runs."
+   },
+   {
+    "w": "An assembler translates high-level languages.",
+    "r": "An assembler translates **assembly language (mnemonics)** into machine code."
+   },
+   {
+    "w": "Compiled programs are slower because they have to be compiled.",
+    "r": "Compiling takes time **once**; the executable then **runs faster** than interpreted code."
+   },
+   {
+    "w": "An interpreter is better because it has no errors.",
+    "r": "An interpreter **stops at the first error** and shows where it is, which makes **debugging easier**; it does not prevent errors."
+   },
+   {
+    "w": "Translators find logic errors.",
+    "r": "Translators detect **syntax errors**; logic errors must be found by **testing**."
+   },
+   {
+    "w": "Compiler: faster (without comparison).",
+    "r": "Compare both: 'compiled code executes faster **than** interpreted code because translation is done in advance.'"
+   }
+  ],
+  "exam": [
+   {
+    "q": "State why a translator is needed.",
+    "marks": 1,
+    "model": [
+     "The CPU can only execute machine code, so source code must be converted into machine code"
+    ],
+    "tip": "Mention machine code."
+   },
+   {
+    "q": "State what an assembler does.",
+    "marks": 1,
+    "model": [
+     "Translates assembly language (mnemonics) into machine code"
+    ],
+    "tip": "Name both the input and output."
+   },
+   {
+    "q": "Describe how a compiler translates a program.",
+    "marks": 2,
+    "model": [
+     "Translates the whole source code in one go / before execution",
+     "into machine code, producing an executable/object code file"
+    ],
+    "tip": "Whole program plus executable."
+   },
+   {
+    "q": "Describe how an interpreter translates a program.",
+    "marks": 2,
+    "model": [
+     "Translates and executes one line/statement at a time",
+     "Stops when it finds an error / no executable is produced"
+    ],
+    "tip": "Line by line is the key phrase."
+   },
+   {
+    "q": "Give two advantages of using a compiler rather than an interpreter.",
+    "marks": 2,
+    "model": [
+     "Compiled program executes faster",
+     "Executable can be distributed without source code / code protected / translator not needed to run"
+    ],
+    "tip": "Phrase as comparisons."
+   },
+   {
+    "q": "Explain why an interpreter is useful while a program is being developed.",
+    "marks": 2,
+    "model": [
+     "Stops at the line containing an error so it is easy to find",
+     "Code can be run/tested immediately after changes without recompiling the whole program"
+    ],
+    "tip": "Link both points to debugging."
+   },
+   {
+    "q": "Compare compilers and interpreters.",
+    "marks": 4,
+    "model": [
+     "Compiler translates whole program at once; interpreter translates line by line",
+     "Compiler produces an executable; interpreter does not",
+     "Compiled code runs faster; interpreted code slower as it is retranslated each time",
+     "Compiler reports all errors after compiling; interpreter stops at first error"
+    ],
+    "tip": "Each mark needs both sides."
+   },
+   {
+    "q": "A company is about to sell a new game. State which translator it should use for the final version and explain why.",
+    "marks": 3,
+    "model": [
+     "Compiler",
+     "Executable runs fast, which is important for a game",
+     "Source code is not distributed so it cannot be copied/changed / users do not need a translator"
+    ],
+    "tip": "Tie reasons to selling a game."
+   },
+   {
+    "q": "Explain why a programmer might write part of a program in assembly language.",
+    "marks": 2,
+    "model": [
+     "Gives direct control of hardware/registers/memory",
+     "Code can be smaller/faster, useful for embedded systems or device drivers"
+    ],
+    "tip": "Mention a situation."
+   },
+   {
+    "q": "Discuss the use of compilers, interpreters and assemblers, including when each is appropriate.",
+    "marks": 6,
+    "model": [
+     "Compiler translates whole high-level program in one go into an executable",
+     "Compiled programs run fast, can be distributed without source code, protecting it, and need no translator to run",
+     "Compiler reports errors only after full compilation; recompiling after each change takes time",
+     "Interpreter translates and executes line by line, stopping at the first error, so it is good for development/debugging and learners",
+     "Interpreted programs are slower and need the interpreter and source code each time, but can be run on any platform with an interpreter",
+     "Assembler translates assembly mnemonics into machine code, mostly one-to-one",
+     "Assembly is used for direct hardware control, embedded systems and speed-critical code, but is processor-specific",
+     "Judgement: interpreter during development, compiler for final release, assembler for low-level hardware tasks"
+    ],
+    "tip": "Cover all three, give appropriate uses with reasons, and finish with a judgement."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A student writes a 200-line Python program with a syntax error on line 150. Describe what happens if the program is (a) interpreted and (b) compiled.",
+    "steps": [
+     "(a) Interpreter: lines 1 to 149 are translated and executed one at a time, so their output appears.",
+     "On reaching line 150 the interpreter finds the error, stops and reports it with the line number.",
+     "The student fixes line 150 and runs again immediately.",
+     "(b) Compiler: the whole program is translated before anything runs.",
+     "The compiler reports the error on line 150 (and any others) and no executable is produced, so nothing runs.",
+     "After fixing all errors the program is recompiled and the executable can be run."
+    ],
+    "ans": "The interpreter runs lines 1 to 149 and stops at 150; the compiler runs nothing, lists the error(s) and produces an executable only once all syntax errors are fixed."
+   },
+   {
+    "q": "Choose the most appropriate translator for each: (1) a beginner learning to code, (2) software for a washing machine controller with very little memory, (3) a commercial photo-editing app.",
+    "steps": [
+     "(1) Interpreter: instant feedback, stops at the exact line of an error, easy to test small changes.",
+     "(2) Assembler: assembly code gives direct hardware control and very compact, fast machine code for limited memory.",
+     "(3) Compiler: fast execution for processing images, executable can be sold without revealing source code."
+    ],
+    "ans": "(1) Interpreter, (2) Assembler, (3) Compiler, each justified by linking a property of the translator to the situation."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.9.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.145Z"
+ },
+ "cs_eduqas.9.1": {
+  "summary": "A compiler does not translate a whole program in one go: it works through a series of **stages of compilation**. **Lexical analysis** breaks the source code into tokens, **syntax analysis** checks the tokens follow the grammar of the language, **semantic analysis** checks the code makes sense (for example data types), **code generation** produces object (machine) code, and **optimisation** makes that code faster or smaller. Each stage hands its output to the next, and errors found early stop the later stages from running.",
+  "core": [
+   {
+    "h": "Why compilation has stages",
+    "p": "Source code written in a high-level language is just text to the computer. Turning it into machine code is a big job, so the compiler splits it into smaller jobs that each do one thing well. Each stage takes the output of the stage before it, so the process is a **pipeline**.",
+    "bullets": [
+     "Input: **source code** in a high-level language (e.g. Python, C, Java)",
+     "Output: **object code** (machine code) that the processor can execute",
+     "The five stages: **lexical analysis, syntax analysis, semantic analysis, code generation, optimisation**",
+     "Splitting the job makes each stage simpler to design and lets errors be reported precisely",
+     "If an early stage finds an error, the compiler reports it and does not produce object code",
+     "The order matters: you cannot check grammar until you know what the words (tokens) are"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Remember the order",
+      "p": "Lexical, Syntax, Semantic, Code generation, Optimisation. A memory hook: **L**azy **S**tudents **S**eldom **C**ode **O**ptimally."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Stage 1: Lexical analysis",
+    "p": "Lexical analysis reads the source code character by character and groups the characters into meaningful units called **tokens**. It is like reading a sentence and picking out the individual words and punctuation.",
+    "bullets": [
+     "**Whitespace** (spaces, tabs, blank lines) that is not needed is removed",
+     "**Comments** are removed because the processor does not need them",
+     "Each keyword, identifier, operator and literal becomes a **token** (e.g. IF, total, =, +, 5)",
+     "Each token is given a type, such as keyword, identifier, operator or number",
+     "Identifiers (variable and subroutine names) are added to the **symbol table**",
+     "Some errors can be found here, such as an illegal character or a badly formed number"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Lexical analysis",
+      "p": "The stage of compilation that removes whitespace and comments and converts the source code into a sequence of tokens, adding identifiers to the symbol table."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tokens and the symbol table",
+    "p": "A **token** is the smallest meaningful item in the program. The **symbol table** is a data structure the compiler builds to keep track of every identifier it meets, and it is used again by later stages.",
+    "bullets": [
+     "Example line: total = price + 5 gives five tokens: total, =, price, +, 5",
+     "The symbol table records each identifier's name",
+     "Later it also records information such as the **data type** and **scope** of each identifier",
+     "Semantic analysis uses the symbol table to check types and declarations",
+     "Code generation uses it to decide **memory addresses** for variables"
+    ],
+    "table": {
+     "head": [
+      "Lexeme",
+      "Token type"
+     ],
+     "rows": [
+      [
+       "total",
+       "identifier"
+      ],
+      [
+       "=",
+       "assignment operator"
+      ],
+      [
+       "price",
+       "identifier"
+      ],
+      [
+       "+",
+       "arithmetic operator"
+      ],
+      [
+       "5",
+       "integer literal"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "If asked what happens in lexical analysis, give three separate actions: remove whitespace, remove comments, create tokens, build the symbol table. Each is usually a mark."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Stage 2: Syntax analysis",
+    "p": "Syntax analysis takes the stream of tokens and checks that they are arranged according to the **rules (grammar) of the programming language**. It is like checking that the words in a sentence are in a grammatically correct order.",
+    "bullets": [
+     "Tokens are checked against the language's **syntax rules**",
+     "The compiler builds a **parse tree** (also called a syntax tree) showing how the tokens fit together",
+     "**Syntax errors** are detected and reported here, e.g. a missing bracket or a misspelt keyword",
+     "Example: total = price + is invalid because + needs something on both sides",
+     "If there are syntax errors, a list of them (with line numbers) is produced and compilation stops"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Syntax analysis",
+      "p": "The stage of compilation that checks the tokens follow the grammar rules of the language, builds a parse (syntax) tree and reports any syntax errors."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Stage 3: Semantic analysis",
+    "p": "Code can be grammatically correct but still make no sense. Semantic analysis checks the **meaning** of the program, using the parse tree and the symbol table.",
+    "bullets": [
+     "Checks **data types** are used correctly, e.g. not adding a string to an integer where the language forbids it",
+     "Checks variables are **declared before they are used** (in languages that need declaration)",
+     "Checks identifiers are used within their **scope**",
+     "Checks subroutines are called with the right number and type of **parameters**",
+     "Type information is added to the symbol table",
+     "Example: age = \"ten\" * 3 may be valid grammar but fails a type check"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Semantic analysis",
+      "p": "The stage of compilation that checks the program makes sense, for example that data types match and variables have been declared, before code is generated."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Syntax is about grammar (the form of the code); semantics is about meaning. Do not say semantic analysis checks for missing brackets."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Stage 4: Code generation",
+    "p": "Once the program is known to be correct, the compiler turns the parse tree into **object code**: the machine code instructions the processor will run.",
+    "bullets": [
+     "Each high-level statement usually becomes **several machine code instructions**",
+     "Memory addresses are allocated for variables, using the symbol table",
+     "The output is **object code**, which may still need **linking** with library code",
+     "The object code is specific to a particular **processor (instruction set)**",
+     "Once generated, the object code can be run again and again without recompiling"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Code generation",
+      "p": "The stage of compilation that converts the checked program into object code (machine code) for the target processor."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Stage 5: Optimisation",
+    "p": "Optimisation improves the generated code so that the finished program **runs faster** and/or **uses less memory**, without changing what the program does.",
+    "bullets": [
+     "**Redundant** instructions that have no effect are removed",
+     "Code that can never be reached (**dead code**) can be removed",
+     "Calculations with fixed values can be worked out once at compile time, e.g. x = 2 * 3 becomes x = 6",
+     "A value calculated many times inside a loop may be calculated once outside it",
+     "The **output of the program must stay the same**: only efficiency changes",
+     "Optimisation makes compilation take **longer**, which is a trade-off for faster running"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Optimisation",
+      "p": "The stage of compilation that makes the object code more efficient, so it runs faster or uses less memory, while keeping the same results."
+     },
+     {
+      "k": "key",
+      "t": "Why bother?",
+      "p": "A program is compiled once but may be run millions of times, so spending extra time optimising at compile time pays off every time it runs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Summary of the stages",
+    "p": "This table is the quickest way to revise what each stage takes in, what it does and what it produces.",
+    "bullets": [
+     "Each stage's output is the next stage's input",
+     "Errors are reported by the stage that finds them",
+     "Only a program that passes all checks reaches code generation"
+    ],
+    "table": {
+     "head": [
+      "Stage",
+      "Input",
+      "Main job",
+      "Output"
+     ],
+     "rows": [
+      [
+       "Lexical analysis",
+       "Source code",
+       "Remove whitespace and comments, make tokens",
+       "Tokens and symbol table"
+      ],
+      [
+       "Syntax analysis",
+       "Tokens",
+       "Check grammar rules",
+       "Parse (syntax) tree or syntax errors"
+      ],
+      [
+       "Semantic analysis",
+       "Parse tree and symbol table",
+       "Check meaning, types, declarations",
+       "Checked tree or semantic errors"
+      ],
+      [
+       "Code generation",
+       "Checked tree",
+       "Produce machine instructions",
+       "Object code"
+      ],
+      [
+       "Optimisation",
+       "Object code",
+       "Make code faster or smaller",
+       "Optimised object code"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Which errors are found where",
+    "p": "Exam questions often ask which stage would detect a given mistake. Match the type of mistake to the job of each stage.",
+    "bullets": [
+     "Illegal character or badly formed number: **lexical analysis**",
+     "Missing bracket, missing colon, misspelt keyword: **syntax analysis**",
+     "Type mismatch or undeclared variable: **semantic analysis**",
+     "Logic errors (wrong algorithm) are **not** found by the compiler at all, because the code is valid",
+     "Run-time errors such as dividing by zero happen when the program runs, after compilation"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "A compiler cannot tell that you meant to write + instead of -. That is a logic error and only testing will reveal it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Linking the ideas together",
+    "p": "Understanding why the stages exist helps with longer answers. Each stage depends on the one before, and the symbol table connects them.",
+    "bullets": [
+     "Lexical analysis creates the symbol table; semantic analysis and code generation use it",
+     "Syntax analysis needs tokens, so it cannot happen before lexical analysis",
+     "Code generation only makes sense once syntax and semantics are known to be correct",
+     "Optimisation works on generated code, so it comes last in the GCSE model",
+     "Because the whole program is analysed before running, a compiler can report all errors together and produce an executable file"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "6-mark answers",
+      "p": "For a describe-the-stages question, name each stage in order and give at least one specific action for each, using the words tokens, symbol table, grammar, parse tree, data types, object code and efficient."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Translating a recipe into another language",
+   "p": "Imagine a translator turning an English recipe into French. First they pick out each word and ignore doodles in the margin (lexical analysis, removing comments). Next they check the sentences are grammatical (syntax analysis). Then they check the recipe makes sense, for example that you are not told to bake the oven (semantic analysis). They then write out the French version (code generation) and finally tidy it so it is shorter and clearer without changing the dish (optimisation). Where it breaks down: a human translator can guess what you meant and fix mistakes, but a compiler cannot guess; it simply reports the error and stops. Also a recipe is read by a person, while object code is run by a processor that needs exact binary instructions."
+  },
+  "terms": [
+   {
+    "t": "Compiler",
+    "d": "A translator that converts the whole of a high-level program into object code in one go before it is run."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer in a high-level language."
+   },
+   {
+    "t": "Object code",
+    "d": "The machine code produced by the compiler, which the processor can execute."
+   },
+   {
+    "t": "Lexical analysis",
+    "d": "The stage that removes whitespace and comments and converts source code into tokens."
+   },
+   {
+    "t": "Token",
+    "d": "The smallest meaningful unit of a program, such as a keyword, identifier, operator or literal."
+   },
+   {
+    "t": "Lexeme",
+    "d": "The actual sequence of characters in the source code that forms a token, e.g. total."
+   },
+   {
+    "t": "Symbol table",
+    "d": "A data structure built by the compiler that stores each identifier with details such as its data type and scope."
+   },
+   {
+    "t": "Identifier",
+    "d": "A name given by the programmer to a variable, constant or subroutine."
+   },
+   {
+    "t": "Syntax analysis",
+    "d": "The stage that checks tokens follow the grammar rules of the language and builds a parse tree."
+   },
+   {
+    "t": "Parse tree",
+    "d": "A tree structure showing how the tokens of a statement fit together according to the grammar rules; also called a syntax tree."
+   },
+   {
+    "t": "Syntax error",
+    "d": "A mistake that breaks the grammar rules of the language, so the code cannot be translated."
+   },
+   {
+    "t": "Semantic analysis",
+    "d": "The stage that checks the program makes sense, such as type checking and checking variables are declared."
+   },
+   {
+    "t": "Type checking",
+    "d": "Checking that operations are carried out on values of suitable data types."
+   },
+   {
+    "t": "Code generation",
+    "d": "The stage that converts the checked program into object code for the target processor."
+   },
+   {
+    "t": "Optimisation",
+    "d": "The stage that makes the object code run faster or use less memory without changing its results."
+   },
+   {
+    "t": "Redundant code",
+    "d": "Instructions that have no effect on the result and can be removed during optimisation."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Lexical analysis checks the program for syntax errors.",
+    "r": "Lexical analysis removes whitespace and comments and produces tokens; syntax errors are found in syntax analysis."
+   },
+   {
+    "w": "Optimisation makes the program work properly.",
+    "r": "Optimisation makes already-working code run faster or use less memory; it must not change the program's results."
+   },
+   {
+    "w": "The compiler finds logic errors.",
+    "r": "Logic errors produce valid code, so the compiler cannot detect them; they are found by testing."
+   },
+   {
+    "w": "Semantic analysis checks the spelling of keywords.",
+    "r": "Misspelt keywords break grammar and are found in syntax analysis; semantic analysis checks meaning such as data types and declarations."
+   },
+   {
+    "w": "Code generation produces source code.",
+    "r": "Code generation produces object code (machine code) from the checked program."
+   },
+   {
+    "w": "Comments are translated into machine code.",
+    "r": "Comments are removed during lexical analysis because the processor does not need them."
+   },
+   {
+    "w": "Listing the stages in any order.",
+    "r": "The stages run in order: lexical, syntax, semantic, code generation, optimisation, because each needs the previous stage's output."
+   },
+   {
+    "w": "The symbol table stores the values of variables while the program runs.",
+    "r": "The symbol table is built at compile time and stores identifiers with details such as data type and scope, not run-time values."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Name the first stage of compilation.",
+    "marks": 1,
+    "model": [
+     "Lexical analysis"
+    ],
+    "tip": "Spell it lexical, not lexicon."
+   },
+   {
+    "q": "State two actions carried out during lexical analysis.",
+    "marks": 2,
+    "model": [
+     "Whitespace / comments are removed",
+     "Source code is converted into tokens",
+     "Identifiers are added to the symbol table (any two)"
+    ],
+    "tip": "Give two different actions, not the same action reworded."
+   },
+   {
+    "q": "Describe what happens during syntax analysis.",
+    "marks": 2,
+    "model": [
+     "Tokens are checked against the grammar / rules of the language",
+     "A parse / syntax tree is built",
+     "Syntax errors are reported (any two)"
+    ],
+    "tip": "Use the word grammar or rules."
+   },
+   {
+    "q": "Explain the difference between syntax analysis and semantic analysis.",
+    "marks": 2,
+    "model": [
+     "Syntax analysis checks that code follows the grammar rules of the language",
+     "Semantic analysis checks that the code makes sense / its meaning, e.g. data types match, variables are declared"
+    ],
+    "tip": "Give an example for semantic analysis to secure the mark."
+   },
+   {
+    "q": "State what is produced by the code generation stage.",
+    "marks": 1,
+    "model": [
+     "Object code / machine code"
+    ],
+    "tip": "Not source code and not executable source."
+   },
+   {
+    "q": "Describe the purpose of optimisation in compilation.",
+    "marks": 2,
+    "model": [
+     "To make the program run faster / more efficiently",
+     "To make the program use less memory / be smaller",
+     "Without changing what the program does (any two)"
+    ],
+    "tip": "Mention that the output stays the same."
+   },
+   {
+    "q": "A programmer writes: IF score > 10 THEN with the closing ENDIF missing. State which stage of compilation would detect this error and explain why.",
+    "marks": 2,
+    "model": [
+     "Syntax analysis",
+     "Because the tokens do not follow the grammar rules of the language / the IF structure is incomplete"
+    ],
+    "tip": "Name the stage, then link to grammar."
+   },
+   {
+    "q": "Explain what the symbol table is and how it is used by later stages of compilation.",
+    "marks": 4,
+    "model": [
+     "A data structure that stores identifiers / variable names",
+     "Created / filled during lexical analysis",
+     "Stores details such as data type and scope",
+     "Used in semantic analysis to check types / declarations",
+     "Used in code generation to allocate memory addresses"
+    ],
+    "tip": "One mark for what it is, the rest for when it is made and how it is used."
+   },
+   {
+    "q": "Describe the stages of compilation. Your answer should name each stage in order and explain what happens at each one.",
+    "marks": 6,
+    "model": [
+     "Lexical analysis: removes whitespace and comments",
+     "Lexical analysis: converts code into tokens and builds the symbol table",
+     "Syntax analysis: checks tokens against the grammar rules, builds a parse tree, reports syntax errors",
+     "Semantic analysis: checks meaning, e.g. type checking and variables declared before use",
+     "Code generation: produces object / machine code",
+     "Optimisation: makes the code faster or use less memory without changing results",
+     "Stages are carried out in order with each using the previous stage's output"
+    ],
+    "tip": "Level-marked: you need all five stages in the right order, each with a specific action, for the top band."
+   },
+   {
+    "q": "Give one reason why optimisation increases the time taken to compile but is still worthwhile.",
+    "marks": 2,
+    "model": [
+     "The compiler has to analyse and change the code, which takes extra time",
+     "But the program is compiled once and run many times, so faster running saves more time overall"
+    ],
+    "tip": "Two parts: the cost and the benefit."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Show how the line  total = price + 5  # add delivery  is handled by lexical analysis.",
+    "steps": [
+     "Read the characters from left to right",
+     "Remove the comment # add delivery, as it is not needed",
+     "Remove the spaces between items",
+     "Group the characters into tokens: total, =, price, +, 5",
+     "Give each token a type: identifier, assignment operator, identifier, arithmetic operator, integer literal",
+     "Add the identifiers total and price to the symbol table"
+    ],
+    "ans": "Five tokens are produced (total, =, price, +, 5), the comment and spaces are removed, and total and price are recorded in the symbol table."
+   },
+   {
+    "q": "For each faulty line, state the stage of compilation that detects the error: (a) x = (4 + 3  (b) name = \"Sam\" * 2.5 in a language where this is a type error  (c) a line containing the character £ that is not allowed in the language.",
+    "steps": [
+     "(a) The closing bracket is missing, so the tokens break the grammar rules: syntax analysis",
+     "(b) The grammar is fine, but multiplying a string by a real number makes no sense: semantic analysis (type checking)",
+     "(c) £ cannot form any valid token, so it is rejected when tokens are made: lexical analysis"
+    ],
+    "ans": "(a) syntax analysis, (b) semantic analysis, (c) lexical analysis."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "The five stages of compilation as a pipeline. Source code enters lexical analysis, and each stage passes its output to the next until optimised object code is produced.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a1' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='#1b2540'/></marker></defs><rect x='10' y='20' width='110' height='40' rx='6' fill='#e9d5ff' stroke='#1b2540'/><text x='65' y='44' font-size='12' text-anchor='middle' fill='#1b2540'>Source code</text><rect x='145' y='20' width='110' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='200' y='44' font-size='11' text-anchor='middle' fill='#1b2540'>Lexical analysis</text><rect x='280' y='20' width='110' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='335' y='44' font-size='11' text-anchor='middle' fill='#1b2540'>Syntax analysis</text><rect x='280' y='100' width='110' height='40' rx='6' fill='#fde68a' stroke='#1b2540'/><text x='335' y='124' font-size='11' text-anchor='middle' fill='#1b2540'>Semantic analysis</text><rect x='145' y='100' width='110' height='40' rx='6' fill='#bbf7d0' stroke='#1b2540'/><text x='200' y='124' font-size='11' text-anchor='middle' fill='#1b2540'>Code generation</text><rect x='10' y='100' width='110' height='40' rx='6' fill='#bbf7d0' stroke='#1b2540'/><text x='65' y='124' font-size='11' text-anchor='middle' fill='#1b2540'>Optimisation</text><rect x='10' y='180' width='110' height='40' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='65' y='204' font-size='12' text-anchor='middle' fill='#1b2540'>Object code</text><line x1='120' y1='40' x2='143' y2='40' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/><line x1='255' y1='40' x2='278' y2='40' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/><line x1='335' y1='60' x2='335' y2='98' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/><line x1='280' y1='120' x2='257' y2='120' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/><line x1='145' y1='120' x2='122' y2='120' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/><line x1='65' y1='140' x2='65' y2='178' stroke='#1b2540' stroke-width='2' marker-end='url(#a1)'/></svg>"
+   },
+   {
+    "cap": "Lexical analysis splits the line total = price + 5 into five tokens, each with a type. The identifiers total and price are added to the symbol table.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='100' y='12' width='200' height='30' rx='5' fill='#e9d5ff' stroke='#1b2540'/><text x='200' y='32' font-size='13' text-anchor='middle' fill='#1b2540'>total = price + 5</text><line x1='200' y1='42' x2='200' y2='66' stroke='#1b2540' stroke-width='2'/><rect x='7' y='70' width='72' height='50' rx='5' fill='#dbeafe' stroke='#1b2540'/><text x='43' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>total</text><text x='43' y='108' font-size='11' text-anchor='middle' fill='#1b2540'>identifier</text><rect x='85' y='70' width='72' height='50' rx='5' fill='#fde68a' stroke='#1b2540'/><text x='121' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>=</text><text x='121' y='108' font-size='11' text-anchor='middle' fill='#1b2540'>assign</text><rect x='163' y='70' width='72' height='50' rx='5' fill='#dbeafe' stroke='#1b2540'/><text x='199' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>price</text><text x='199' y='108' font-size='11' text-anchor='middle' fill='#1b2540'>identifier</text><rect x='241' y='70' width='72' height='50' rx='5' fill='#fde68a' stroke='#1b2540'/><text x='277' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>+</text><text x='277' y='108' font-size='11' text-anchor='middle' fill='#1b2540'>operator</text><rect x='319' y='70' width='72' height='50' rx='5' fill='#bbf7d0' stroke='#1b2540'/><text x='355' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>5</text><text x='355' y='108' font-size='11' text-anchor='middle' fill='#1b2540'>number</text><rect x='100' y='150' width='200' height='80' rx='5' fill='#fecaca' stroke='#1b2540'/><text x='200' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>Symbol table</text><line x1='100' y1='178' x2='300' y2='178' stroke='#1b2540'/><text x='200' y='196' font-size='12' text-anchor='middle' fill='#1b2540'>total</text><text x='200' y='218' font-size='12' text-anchor='middle' fill='#1b2540'>price</text></svg>"
+   },
+   {
+    "cap": "Syntax analysis builds a parse tree for total = price + 5. The assignment is at the root, and the addition price + 5 is a branch below it, showing the grammar is valid.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><line x1='200' y1='50' x2='110' y2='115' stroke='#1b2540' stroke-width='2'/><line x1='200' y1='50' x2='290' y2='115' stroke='#1b2540' stroke-width='2'/><line x1='290' y1='115' x2='225' y2='190' stroke='#1b2540' stroke-width='2'/><line x1='290' y1='115' x2='355' y2='190' stroke='#1b2540' stroke-width='2'/><circle cx='200' cy='45' r='24' fill='#fde68a' stroke='#1b2540' stroke-width='2'/><text x='200' y='50' font-size='13' text-anchor='middle' fill='#1b2540'>=</text><circle cx='110' cy='120' r='28' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><text x='110' y='125' font-size='12' text-anchor='middle' fill='#1b2540'>total</text><circle cx='290' cy='120' r='24' fill='#fde68a' stroke='#1b2540' stroke-width='2'/><text x='290' y='125' font-size='13' text-anchor='middle' fill='#1b2540'>+</text><circle cx='225' cy='195' r='28' fill='#dbeafe' stroke='#1b2540' stroke-width='2'/><text x='225' y='200' font-size='12' text-anchor='middle' fill='#1b2540'>price</text><circle cx='355' cy='195' r='24' fill='#bbf7d0' stroke='#1b2540' stroke-width='2'/><text x='355' y='200' font-size='13' text-anchor='middle' fill='#1b2540'>5</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.9.1",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.150Z"
+ },
+ "cs_eduqas.9.2": {
+  "summary": "Programs can go wrong in several different ways, and Eduqas expects you to name and explain six types of error: **syntax**, **logical**, **run-time**, **linking**, **rounding** and **truncation**. They differ in **when** they are found (during translation, linking, running or only when you check the output) and **what causes them**. Knowing which error is which lets you diagnose a fault from a code example and suggest how to fix it.",
+  "core": [
+   {
+    "h": "Why classify errors?",
+    "p": "Every type of error has a different cause and is found at a different time. If you can say what kind of error you have, you know where to look and how to fix it.",
+    "bullets": [
+     "Some errors stop the program being **translated** (syntax)",
+     "Some stop the program being **built** into a complete executable (linking)",
+     "Some make the program **crash while running** (run-time)",
+     "Some let the program run but give the **wrong answer** (logical)",
+     "Some are caused by how **numbers are stored** with limited precision (rounding and truncation)",
+     "A good answer always gives the **cause**, an **example** and the **effect**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Questions often show a few lines of code and ask you to identify the error type and correct it. Name the type, say the line, and write the corrected line."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Syntax errors",
+    "p": "A syntax error is a mistake that **breaks the grammar rules** of the programming language. The translator cannot understand the code, so it cannot convert it into machine code.",
+    "bullets": [
+     "Examples: misspelt keyword (pritn instead of print), missing bracket, missing colon, missing quotation mark",
+     "Found by the **translator** (compiler or interpreter) during syntax analysis",
+     "A compiler lists all syntax errors and produces **no object code**",
+     "An interpreter stops at the **first line** with a syntax error",
+     "Usually the easiest errors to fix, because the translator tells you the line number"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Syntax error",
+      "p": "An error where the code does not follow the rules or grammar of the programming language, so it cannot be translated."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Logical errors",
+    "p": "A logical (logic) error means the program is valid code and **runs**, but it does **not do what the programmer intended**. The translator cannot spot it, because nothing breaks the language rules.",
+    "bullets": [
+     "Examples: using + instead of -, using > instead of >=, wrong order of steps, a loop that runs one time too many",
+     "The program produces **incorrect output** or behaves unexpectedly",
+     "Not detected by the translator; found by **testing** with expected results, trace tables or dry runs",
+     "Often the hardest errors to find because there is no error message",
+     "Example: average = a + b / 2 instead of average = (a + b) / 2"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Logical error",
+      "p": "An error where the program runs but does not produce the expected result because the algorithm or code is wrong."
+     },
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "A logical error does not usually crash the program. If it crashes, it is more likely a run-time error."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Run-time errors",
+    "p": "A run-time error (also called an execution error) happens **while the program is running**. The code translated without problems, but the processor is asked to do something impossible, so the program **crashes** or halts.",
+    "bullets": [
+     "**Division by zero**, e.g. result = total / count when count is 0",
+     "Trying to access an **array index that does not exist** (out of range)",
+     "Trying to open a **file that does not exist**",
+     "Running out of memory, e.g. an infinite recursion",
+     "**Overflow**: a value too large to be stored in the space available",
+     "May only happen with certain data, so it might not appear in every test",
+     "Prevented with **validation** and **error handling** (e.g. checking count is not 0 first)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Run-time error",
+      "p": "An error that occurs while the program is being executed, causing it to crash or stop, for example dividing by zero."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Linking errors",
+    "p": "Programs often use code from **libraries** or other modules. After compiling, a **linker** joins the object code with this library code to make one executable. A linking error happens when the linker **cannot find** code that the program refers to.",
+    "bullets": [
+     "Example: calling a subroutine from a library that has **not been included / imported**",
+     "Example: calling a subroutine by the **wrong name**, so no matching code exists",
+     "Example: the library file is missing or the wrong version",
+     "Found at the **linking stage**, after compilation but before the program runs",
+     "The program **cannot be turned into an executable** until it is fixed"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Linking error",
+      "p": "An error that occurs when the program calls a subroutine or library that the linker cannot find or that has not been included."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Rounding errors",
+    "p": "Computers store real (decimal) numbers in a **fixed number of bits**, so many values cannot be stored exactly. A rounding error happens when a value is **rounded up or down** to the nearest value that can be stored, so it is slightly wrong.",
+    "bullets": [
+     "Example: 2 / 3 = 0.6666... stored to 2 decimal places is **0.67**",
+     "Example: 7.68 rounded to 1 decimal place is **7.7**",
+     "The stored value is a close **approximation**, not the exact value",
+     "Small errors can **build up** when many calculations are done (e.g. in a loop)",
+     "Some simple decimals such as 0.1 cannot be stored exactly in binary, so 0.1 + 0.2 may not equal exactly 0.3",
+     "Matters in banking and science, where tiny differences add up"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Rounding error",
+      "p": "An error caused when a number is rounded up or down to fit the available storage, so the stored value differs from the true value."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Truncation errors",
+    "p": "Truncation means **cutting off** digits after a certain point, with **no rounding**. The digits beyond the limit are simply thrown away, so the stored value is always moved towards zero.",
+    "bullets": [
+     "Example: 0.6666... truncated to 2 decimal places is **0.66** (rounding would give 0.67)",
+     "Example: 7.68 truncated to 1 decimal place is **7.6**",
+     "Example: integer division or converting 9.9 to an integer gives **9**, not 10",
+     "Happens when there are **not enough bits / digits** to store the whole number",
+     "Like rounding errors, small truncation errors can accumulate over many calculations"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Truncation error",
+      "p": "An error caused when digits beyond a certain point are cut off rather than rounded, so the stored value is less accurate."
+     },
+     {
+      "k": "key",
+      "t": "Rounding vs truncation",
+      "p": "Rounding chooses the nearest value (can go up or down). Truncation just chops the extra digits off (never rounds up)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing the six errors",
+    "p": "Use this table to compare when each error is detected and what happens.",
+    "bullets": [
+     "Syntax and linking errors stop an executable being made",
+     "Run-time errors stop a running program",
+     "Logical, rounding and truncation errors give wrong results without a crash"
+    ],
+    "table": {
+     "head": [
+      "Error",
+      "When found",
+      "Effect",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Syntax",
+       "During translation",
+       "Code will not translate",
+       "prnt(\"Hi\")"
+      ],
+      [
+       "Linking",
+       "At linking stage",
+       "No executable produced",
+       "Library not imported"
+      ],
+      [
+       "Run-time",
+       "While running",
+       "Program crashes",
+       "Divide by zero"
+      ],
+      [
+       "Logical",
+       "Testing the output",
+       "Wrong result",
+       "Using < instead of <="
+      ],
+      [
+       "Rounding",
+       "Checking results",
+       "Slightly inaccurate value",
+       "2/3 stored as 0.67"
+      ],
+      [
+       "Truncation",
+       "Checking results",
+       "Slightly inaccurate value",
+       "2/3 stored as 0.66"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Finding and fixing errors",
+    "p": "Different errors need different tools. Translators help with syntax errors, but logic errors need careful testing.",
+    "bullets": [
+     "**Error messages** from the translator give the line number of syntax errors",
+     "**Trace tables** and **dry runs** follow variable values to find logical errors",
+     "**Test data**: normal, boundary and erroneous data reveal logic and run-time errors",
+     "**Breakpoints** and **stepping** through code in an IDE show where things go wrong",
+     "**Validation** and **exception handling** stop run-time errors from crashing the program",
+     "Using enough precision (e.g. more decimal places or storing money in pence as integers) reduces rounding and truncation problems"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "When asked how to fix a run-time error such as divide by zero, say check the divisor first, e.g. IF count <> 0 THEN average = total / count."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Errors and translators",
+    "p": "The type of translator changes how and when errors are reported, which links this point to the rest of the topic.",
+    "bullets": [
+     "A **compiler** reports all syntax errors at the end of compilation; no program runs until they are fixed",
+     "An **interpreter** stops at the first error it meets, so part of the program may already have run",
+     "Linking errors happen with compiled programs that are joined with libraries",
+     "Logical, rounding and truncation errors are never reported by any translator"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not say a compiler finds logical errors. It only checks that the code is valid, not that it is correct."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Building flat-pack furniture",
+   "p": "A syntax error is like instructions printed in broken sentences: you cannot even start. A linking error is like the instructions telling you to use a part from bag C when bag C is not in the box. A run-time error is like the shelf collapsing while you are building because you were told to stand on it. A logical error is like following perfect instructions for the wrong furniture: you finish, but you have a table instead of a chair. Rounding is like cutting a 7.68 cm piece to 7.7 cm because your ruler only shows millimetres to one place, and truncation is like always cutting at 7.6 cm because you ignore anything after the first digit. Where it breaks down: a person can improvise and fix problems as they go, while a computer follows instructions exactly and cannot guess what was meant."
+  },
+  "terms": [
+   {
+    "t": "Syntax",
+    "d": "The rules or grammar that define how statements in a programming language must be written."
+   },
+   {
+    "t": "Syntax error",
+    "d": "An error where code breaks the rules of the language, so it cannot be translated."
+   },
+   {
+    "t": "Logical error",
+    "d": "An error where the program runs but gives an incorrect or unexpected result."
+   },
+   {
+    "t": "Run-time error",
+    "d": "An error that happens while the program is executing, causing it to crash or halt."
+   },
+   {
+    "t": "Linking error",
+    "d": "An error where the linker cannot find a subroutine or library that the program refers to."
+   },
+   {
+    "t": "Linker",
+    "d": "A utility that combines compiled object code with library code to make one executable program."
+   },
+   {
+    "t": "Library",
+    "d": "A collection of pre-written, pre-compiled subroutines that programs can use."
+   },
+   {
+    "t": "Rounding error",
+    "d": "An inaccuracy caused when a value is rounded up or down to fit the storage available."
+   },
+   {
+    "t": "Truncation error",
+    "d": "An inaccuracy caused when digits beyond a limit are cut off without rounding."
+   },
+   {
+    "t": "Precision",
+    "d": "How many digits or bits are used to store a number, which limits how accurately it can be represented."
+   },
+   {
+    "t": "Overflow",
+    "d": "When a value is too large to be stored in the number of bits available."
+   },
+   {
+    "t": "Division by zero",
+    "d": "An attempt to divide a number by 0, which is undefined and causes a run-time error."
+   },
+   {
+    "t": "Trace table",
+    "d": "A table used to record the values of variables as a program is dry run, to find logical errors."
+   },
+   {
+    "t": "Test data",
+    "d": "Data chosen to test a program, including normal, boundary and erroneous data."
+   },
+   {
+    "t": "Exception handling",
+    "d": "Code that catches a run-time error and deals with it so the program does not crash."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A logical error is when the program crashes.",
+    "r": "A logical error means the program runs but gives the wrong result; a crash is usually a run-time error."
+   },
+   {
+    "w": "A syntax error is any mistake in the code.",
+    "r": "A syntax error specifically breaks the grammar or rules of the language, so the code cannot be translated."
+   },
+   {
+    "w": "Rounding and truncation are the same thing.",
+    "r": "Rounding moves to the nearest value (up or down); truncation cuts the extra digits off without rounding."
+   },
+   {
+    "w": "A linking error is when you spell print wrong.",
+    "r": "A misspelt keyword is a syntax error; a linking error is when a called subroutine or library cannot be found by the linker."
+   },
+   {
+    "w": "The compiler finds run-time errors.",
+    "r": "Run-time errors only occur when the program is executed, after translation, often only with certain data."
+   },
+   {
+    "w": "Dividing by zero is a logical error.",
+    "r": "Division by zero is a run-time error because the program cannot carry out the operation and crashes."
+   },
+   {
+    "w": "Truncating 4.79 to 1 decimal place gives 4.8.",
+    "r": "Truncation chops off digits, giving 4.7; 4.8 is the rounded value."
+   },
+   {
+    "w": "Logical errors are found by the translator.",
+    "r": "Logical errors are found by testing, trace tables and dry runs, because the code is valid."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a syntax error.",
+    "marks": 1,
+    "model": [
+     "An error that breaks the rules / grammar of the programming language"
+    ],
+    "tip": "Use the word rules or grammar."
+   },
+   {
+    "q": "Give one example of a run-time error.",
+    "marks": 1,
+    "model": [
+     "Division by zero / array index out of range / file not found / overflow (any one)"
+    ],
+    "tip": "One clear example is enough."
+   },
+   {
+    "q": "Explain the difference between a logical error and a syntax error.",
+    "marks": 2,
+    "model": [
+     "A syntax error breaks the rules of the language so the code will not translate / run",
+     "A logical error lets the program run but it produces the wrong result"
+    ],
+    "tip": "Say what happens for each one."
+   },
+   {
+    "q": "Describe what is meant by a linking error and give an example.",
+    "marks": 2,
+    "model": [
+     "An error where the linker cannot find code / a subroutine / library the program refers to",
+     "e.g. calling a library subroutine without importing the library / using the wrong subroutine name"
+    ],
+    "tip": "Mention the linker or libraries to show you know when it happens."
+   },
+   {
+    "q": "The value 5.678 is stored using two decimal places. State the value stored if (a) it is rounded (b) it is truncated.",
+    "marks": 2,
+    "model": [
+     "(a) 5.68",
+     "(b) 5.67"
+    ],
+    "tip": "Truncation never rounds up."
+   },
+   {
+    "q": "Explain why rounding errors can become a problem in a program that carries out many calculations.",
+    "marks": 2,
+    "model": [
+     "Each calculation stores a slightly inaccurate value",
+     "The small errors accumulate / build up over many calculations, giving a noticeably wrong result"
+    ],
+    "tip": "The key idea is that errors add up."
+   },
+   {
+    "q": "A program contains the line  average = total / count. Identify the type of error that could occur and explain how it could be prevented.",
+    "marks": 2,
+    "model": [
+     "Run-time error (division by zero) if count is 0",
+     "Check count is not 0 before dividing / validate input / use exception handling"
+    ],
+    "tip": "Give the error and a specific fix."
+   },
+   {
+    "q": "A program should output PASS when mark is 50 or more, but uses IF mark > 50 THEN. State the type of error, describe its effect and correct the line.",
+    "marks": 4,
+    "model": [
+     "Logical error",
+     "A mark of exactly 50 outputs FAIL / does not output PASS",
+     "The program still runs with no error message",
+     "Corrected: IF mark >= 50 THEN"
+    ],
+    "tip": "Boundary values are where logical errors with comparison operators show up."
+   },
+   {
+    "q": "Describe how a programmer could find logical errors in a program.",
+    "marks": 4,
+    "model": [
+     "Use test data with known expected outputs",
+     "Include normal, boundary and erroneous data",
+     "Dry run the code / use a trace table to follow variable values",
+     "Use breakpoints / step through code in an IDE",
+     "Compare actual results with expected results"
+    ],
+    "tip": "Name techniques and say how each one helps."
+   },
+   {
+    "q": "Discuss the different types of programming error a developer might meet, explaining when each is found and how it affects the program.",
+    "marks": 6,
+    "model": [
+     "Syntax error: breaks language rules, found by the translator, code will not translate",
+     "Linking error: library or subroutine cannot be found, found by the linker, no executable made",
+     "Run-time error: e.g. divide by zero, happens while running, program crashes",
+     "Logical error: program runs but gives wrong output, found by testing",
+     "Rounding error: value rounded to fit storage, gives slight inaccuracy",
+     "Truncation error: digits cut off, gives slight inaccuracy",
+     "Rounding and truncation errors can accumulate in repeated calculations"
+    ],
+    "tip": "Level-marked: cover all six types with when, effect and an example to reach the top band."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Identify the error in each line and name its type: (a) pritn(\"Hello\") (b) x = 10 / y when y is 0 (c) area = length + width for a rectangle (d) result = maths.sqrt(16) with the maths library not imported.",
+    "steps": [
+     "(a) The keyword print is misspelt, breaking the language rules: syntax error. Fix: print(\"Hello\")",
+     "(b) The code is valid but cannot be carried out when y is 0, so the program crashes: run-time error. Fix: check y <> 0 first",
+     "(c) The code runs but area should be length * width, so the answer is wrong: logical error",
+     "(d) The program refers to a library subroutine that the linker cannot find: linking error. Fix: import the maths library"
+    ],
+    "ans": "(a) syntax, (b) run-time, (c) logical, (d) linking."
+   },
+   {
+    "q": "A program stores 1 / 3 using 4 decimal places, then adds this value three times. Compare the totals if the value is rounded or truncated.",
+    "steps": [
+     "1 / 3 = 0.33333...",
+     "Rounded to 4 d.p.: 0.3333 (the next digit is 3, so it rounds down)",
+     "Truncated to 4 d.p.: 0.3333 (digits after the 4th place are cut off)",
+     "Adding three times: 0.3333 + 0.3333 + 0.3333 = 0.9999",
+     "The true total is 1, so both give an error of 0.0001",
+     "Now try 2 / 3 = 0.66666...: rounded gives 0.6667, truncated gives 0.6666, so the methods differ"
+    ],
+    "ans": "For 1/3 both give 0.9999 instead of 1, showing errors accumulate; for 2/3 rounding gives 0.6667 and truncation 0.6666."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Each type of error is detected at a different stage. Syntax errors stop translation, linking errors stop the executable being built, run-time errors crash a running program and logical errors only show up when the output is checked.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='b1' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='#1b2540'/></marker></defs><rect x='8' y='30' width='86' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='51' y='54' font-size='12' text-anchor='middle' fill='#1b2540'>Translate</text><rect x='106' y='30' width='86' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='149' y='54' font-size='12' text-anchor='middle' fill='#1b2540'>Link</text><rect x='204' y='30' width='86' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='247' y='54' font-size='12' text-anchor='middle' fill='#1b2540'>Run</text><rect x='302' y='30' width='90' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='347' y='54' font-size='11' text-anchor='middle' fill='#1b2540'>Check output</text><line x1='94' y1='50' x2='104' y2='50' stroke='#1b2540' stroke-width='2' marker-end='url(#b1)'/><line x1='192' y1='50' x2='202' y2='50' stroke='#1b2540' stroke-width='2' marker-end='url(#b1)'/><line x1='290' y1='50' x2='300' y2='50' stroke='#1b2540' stroke-width='2' marker-end='url(#b1)'/><line x1='51' y1='70' x2='51' y2='138' stroke='#b91c1c' stroke-width='2' marker-end='url(#b1)'/><line x1='149' y1='70' x2='149' y2='138' stroke='#b91c1c' stroke-width='2' marker-end='url(#b1)'/><line x1='247' y1='70' x2='247' y2='138' stroke='#b91c1c' stroke-width='2' marker-end='url(#b1)'/><line x1='347' y1='70' x2='347' y2='138' stroke='#b91c1c' stroke-width='2' marker-end='url(#b1)'/><rect x='8' y='140' width='86' height='40' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='51' y='164' font-size='11' text-anchor='middle' fill='#1b2540'>Syntax error</text><rect x='106' y='140' width='86' height='40' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='149' y='164' font-size='11' text-anchor='middle' fill='#1b2540'>Linking error</text><rect x='204' y='140' width='86' height='40' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='247' y='164' font-size='11' text-anchor='middle' fill='#1b2540'>Run-time error</text><rect x='302' y='140' width='90' height='40' rx='6' fill='#fde68a' stroke='#1b2540'/><text x='347' y='164' font-size='11' text-anchor='middle' fill='#1b2540'>Logical error</text></svg>"
+   },
+   {
+    "cap": "Storing 7.68 to one decimal place. Rounding moves to the nearest stored value, 7.7, while truncation simply cuts off the extra digit, giving 7.6. Both stored values differ from the true value.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='b2' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='#1b2540'/></marker></defs><text x='200' y='28' font-size='13' text-anchor='middle' fill='#1b2540'>Storing 7.68 to 1 d.p.</text><line x1='40' y1='130' x2='360' y2='130' stroke='#1b2540' stroke-width='2'/><line x1='40' y1='122' x2='40' y2='138' stroke='#1b2540' stroke-width='2'/><line x1='147' y1='122' x2='147' y2='138' stroke='#1b2540' stroke-width='2'/><line x1='253' y1='122' x2='253' y2='138' stroke='#1b2540' stroke-width='2'/><line x1='360' y1='122' x2='360' y2='138' stroke='#1b2540' stroke-width='2'/><text x='40' y='156' font-size='12' text-anchor='middle' fill='#1b2540'>7.5</text><text x='147' y='156' font-size='12' text-anchor='middle' fill='#1b2540'>7.6</text><text x='253' y='156' font-size='12' text-anchor='middle' fill='#1b2540'>7.7</text><text x='360' y='156' font-size='12' text-anchor='middle' fill='#1b2540'>7.8</text><circle cx='232' cy='130' r='6' fill='#e9d5ff' stroke='#1b2540' stroke-width='2'/><text x='232' y='70' font-size='12' text-anchor='middle' fill='#1b2540'>7.68</text><line x1='232' y1='76' x2='232' y2='122' stroke='#1b2540' stroke-dasharray='3,3'/><path d='M236,118 Q245,100 251,122' fill='none' stroke='#15803d' stroke-width='2' marker-end='url(#b2)'/><path d='M226,118 Q190,90 150,122' fill='none' stroke='#b91c1c' stroke-width='2' marker-end='url(#b2)'/><rect x='95' y='178' width='104' height='28' rx='5' fill='#fecaca' stroke='#1b2540'/><text x='147' y='197' font-size='12' text-anchor='middle' fill='#1b2540'>Truncated: 7.6</text><rect x='205' y='178' width='96' height='28' rx='5' fill='#bbf7d0' stroke='#1b2540'/><text x='253' y='197' font-size='12' text-anchor='middle' fill='#1b2540'>Rounded: 7.7</text></svg>"
+   },
+   {
+    "cap": "A decision path for diagnosing an error. Ask each question in turn: if the answer is no, the box on the right names the type of error.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='b3' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='#1b2540'/></marker></defs><rect x='20' y='10' width='150' height='30' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='95' y='29' font-size='12' text-anchor='middle' fill='#1b2540'>Translates OK?</text><rect x='20' y='70' width='150' height='30' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='95' y='89' font-size='12' text-anchor='middle' fill='#1b2540'>Links OK?</text><rect x='20' y='130' width='150' height='30' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='95' y='149' font-size='12' text-anchor='middle' fill='#1b2540'>Runs to the end?</text><rect x='20' y='190' width='150' height='30' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='95' y='209' font-size='12' text-anchor='middle' fill='#1b2540'>Output correct?</text><rect x='250' y='10' width='130' height='30' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='315' y='29' font-size='12' text-anchor='middle' fill='#1b2540'>Syntax error</text><rect x='250' y='70' width='130' height='30' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='315' y='89' font-size='12' text-anchor='middle' fill='#1b2540'>Linking error</text><rect x='250' y='130' width='130' height='30' rx='6' fill='#fecaca' stroke='#1b2540'/><text x='315' y='149' font-size='12' text-anchor='middle' fill='#1b2540'>Run-time error</text><rect x='250' y='190' width='130' height='30' rx='6' fill='#fde68a' stroke='#1b2540'/><text x='315' y='209' font-size='12' text-anchor='middle' fill='#1b2540'>Logical error</text><line x1='170' y1='25' x2='248' y2='25' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><line x1='170' y1='85' x2='248' y2='85' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><line x1='170' y1='145' x2='248' y2='145' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><line x1='170' y1='205' x2='248' y2='205' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><text x='209' y='58' font-size='11' text-anchor='middle' fill='#b91c1c'>No</text><line x1='95' y1='40' x2='95' y2='68' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><line x1='95' y1='100' x2='95' y2='128' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><line x1='95' y1='160' x2='95' y2='188' stroke='#1b2540' stroke-width='2' marker-end='url(#b3)'/><text x='118' y='58' font-size='11' text-anchor='middle' fill='#15803d'>Yes</text><text x='118' y='118' font-size='11' text-anchor='middle' fill='#15803d'>Yes</text><text x='118' y='178' font-size='11' text-anchor='middle' fill='#15803d'>Yes</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.9.2",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.159Z"
+ }
+}

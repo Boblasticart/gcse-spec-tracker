@@ -1,0 +1,550 @@
+{
+ "cs_eduqas.6.0": {
+  "summary": "Computers can only execute **machine code**: binary instructions specific to their processor. **Low-level languages** (machine code and assembly language) sit close to the hardware and give direct control of the CPU and memory, while **high-level languages** such as Python or Java use English-like statements that are easier to write, read and move between machines. Each has to be chosen for the job: high-level for most software, low-level when speed, small size or direct hardware control really matter.",
+  "core": [
+   {
+    "h": "Why there are different levels of language",
+    "p": "A CPU only understands **binary machine code**. Writing directly in binary is slow and error-prone for humans, so languages were developed at different **levels of abstraction**. The higher the level, the further the language is from the hardware and the closer it is to human language.",
+    "bullets": [
+     "**Abstraction** means hiding hardware detail so the programmer can focus on solving the problem.",
+     "**Low-level** = close to the hardware: machine code and assembly language.",
+     "**High-level** = close to human language: e.g. Python, Java, C#, Visual Basic.",
+     "Every program, whatever language it is written in, must end up as **machine code** before the CPU can execute it.",
+     "The trade-off is between **ease of programming** (high-level) and **control and efficiency** (low-level)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The one fact behind everything",
+      "p": "The processor can only execute **machine code**. All other languages must be **translated** into machine code first."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The levels of language. Moving up the ladder makes code easier for humans to read; moving down brings it closer to what the CPU actually executes.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"60\" y=\"20\" width=\"200\" height=\"44\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"160\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">High-level language</text><text x=\"160\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">total = a + b</text><rect x=\"60\" y=\"96\" width=\"200\" height=\"44\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"160\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Assembly language</text><text x=\"160\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">LDA a / ADD b / STA total</text><rect x=\"60\" y=\"172\" width=\"200\" height=\"44\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"160\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Machine code</text><text x=\"160\" y=\"208\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">0001 0101 ...</text><line x1=\"300\" y1=\"210\" x2=\"300\" y2=\"30\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"294,34 300,22 306,34\" fill=\"#1b2540\"/><text x=\"312\" y=\"40\" font-size=\"11\" fill=\"#1b2540\">Easier</text><text x=\"312\" y=\"54\" font-size=\"11\" fill=\"#1b2540\">for humans</text><text x=\"312\" y=\"192\" font-size=\"11\" fill=\"#1b2540\">Closer to</text><text x=\"312\" y=\"206\" font-size=\"11\" fill=\"#1b2540\">hardware</text><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"94\" stroke=\"#1b2540\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"170\" stroke=\"#1b2540\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Machine code",
+    "p": "**Machine code** is the lowest level: instructions written as **binary** patterns that the CPU executes directly with no translation. Each instruction is usually split into an **opcode** (what to do) and an **operand** (the data or address to use).",
+    "bullets": [
+     "Executed **directly** by the processor: no translator needed.",
+     "Written in **binary** (sometimes shown in hexadecimal to make it shorter to read).",
+     "**Processor-specific**: machine code for one family of CPU (its instruction set) will not run on a different family.",
+     "Very hard for humans to read, write and debug because it is just strings of 1s and 0s.",
+     "Each instruction does a very small job, such as load a value, add or store."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Machine code",
+      "p": "Binary instructions that can be executed directly by the CPU without translation."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Assembly language",
+    "p": "**Assembly language** replaces binary opcodes with short memorable codes called **mnemonics**, such as LDA (load), ADD, STA (store) and JMP (jump). It is still low-level because, in general, **one assembly instruction translates to one machine code instruction**.",
+    "bullets": [
+     "Uses **mnemonics** instead of binary, so it is easier to read than machine code.",
+     "Can use **labels** and names for memory locations instead of raw addresses.",
+     "Translated into machine code by an **assembler**.",
+     "Still **processor-specific**: written for one instruction set.",
+     "Gives the programmer **direct control** of registers and memory addresses.",
+     "Needs a detailed knowledge of how the CPU works."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Assembly language",
+      "p": "A low-level language that uses mnemonics to represent machine code instructions, with each instruction normally translating to one machine code instruction."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Each assembly mnemonic maps one-to-one onto a machine code instruction. The binary codes here are illustrative only, because real opcodes depend on the processor.",
+      "svg": "<svg viewBox='0 0 400 240'><text x='90' y='30' font-size='13' text-anchor='middle' fill='#1b2540'>Assembly</text><text x='310' y='30' font-size='13' text-anchor='middle' fill='#1b2540'>Machine code</text><rect x='30' y='50' width='120' height='34' rx='5' fill='#fde68a' stroke='#92400e'/><text x='90' y='72' font-size='12' text-anchor='middle' fill='#1b2540'>LDA 12</text><rect x='250' y='50' width='120' height='34' rx='5' fill='#fecaca' stroke='#991b1b'/><text x='310' y='72' font-size='12' text-anchor='middle' fill='#1b2540'>0001 1100</text><rect x='30' y='110' width='120' height='34' rx='5' fill='#fde68a' stroke='#92400e'/><text x='90' y='132' font-size='12' text-anchor='middle' fill='#1b2540'>ADD 13</text><rect x='250' y='110' width='120' height='34' rx='5' fill='#fecaca' stroke='#991b1b'/><text x='310' y='132' font-size='12' text-anchor='middle' fill='#1b2540'>0010 1101</text><rect x='30' y='170' width='120' height='34' rx='5' fill='#fde68a' stroke='#92400e'/><text x='90' y='192' font-size='12' text-anchor='middle' fill='#1b2540'>STA 14</text><rect x='250' y='170' width='120' height='34' rx='5' fill='#fecaca' stroke='#991b1b'/><text x='310' y='192' font-size='12' text-anchor='middle' fill='#1b2540'>0011 1110</text><line x1='150' y1='67' x2='246' y2='67' stroke='#1b2540' stroke-width='2'/><line x1='150' y1='127' x2='246' y2='127' stroke='#1b2540' stroke-width='2'/><line x1='150' y1='187' x2='246' y2='187' stroke='#1b2540' stroke-width='2'/><text x='200' y='226' font-size='11' text-anchor='middle' fill='#1b2540'>one to one</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "High-level languages",
+    "p": "**High-level languages** use English-like keywords (if, while, print) and mathematical notation, so one line of code can do the work of many machine code instructions. They are designed around the **problem** rather than the hardware.",
+    "bullets": [
+     "Easier to **read, write, understand and debug**, so programs are written faster.",
+     "**One statement translates to many machine code instructions**.",
+     "**Portable**: the same source code can be translated to run on different types of processor.",
+     "Provide built-in features such as **data structures** (arrays, records), **selection** and **iteration**, and libraries of ready-made subroutines.",
+     "The programmer does not need to know how the CPU or memory is organised.",
+     "Must be translated by a **compiler** or an **interpreter**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "High-level language",
+      "p": "A programming language that uses English-like statements, is independent of the processor and must be translated into machine code before it can be executed."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Translation: how each level reaches machine code",
+    "p": "Because only machine code can be executed, every other language needs a **translator**. The type of translator depends on the level of the language.",
+    "bullets": [
+     "**Assembler**: translates assembly language into machine code.",
+     "**Compiler**: translates the whole high-level program into machine code in one go, producing an executable file.",
+     "**Interpreter**: translates and executes a high-level program one line at a time.",
+     "Machine code needs **no translation**.",
+     "Translation is why high-level programs can be portable: a different compiler produces machine code for a different processor."
+    ],
+    "table": {
+     "head": [
+      "Language",
+      "Translator",
+      "Ratio of instructions"
+     ],
+     "rows": [
+      [
+       "High-level",
+       "Compiler or interpreter",
+       "One statement to many machine code instructions"
+      ],
+      [
+       "Assembly",
+       "Assembler",
+       "One instruction to one machine code instruction"
+      ],
+      [
+       "Machine code",
+       "None",
+       "Executed directly"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Every route ends at machine code, which is the only thing the CPU can run. High-level code uses a compiler or interpreter; assembly uses an assembler.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"ah\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 8,4 0,8\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"80\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">High-level code</text><rect x=\"20\" y=\"160\" width=\"120\" height=\"40\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"80\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Assembly code</text><rect x=\"160\" y=\"30\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"210\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Compiler or</text><text x=\"210\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">interpreter</text><rect x=\"160\" y=\"160\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"210\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Assembler</text><rect x=\"290\" y=\"95\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"340\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Machine code</text><line x1=\"140\" y1=\"50\" x2=\"156\" y2=\"50\" stroke=\"#1b2540\" marker-end=\"url(#ah)\"/><line x1=\"140\" y1=\"180\" x2=\"156\" y2=\"180\" stroke=\"#1b2540\" marker-end=\"url(#ah)\"/><line x1=\"260\" y1=\"50\" x2=\"300\" y2=\"92\" stroke=\"#1b2540\" marker-end=\"url(#ah)\"/><line x1=\"260\" y1=\"180\" x2=\"300\" y2=\"138\" stroke=\"#1b2540\" marker-end=\"url(#ah)\"/><text x=\"340\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Run by CPU</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Advantages of high-level languages",
+    "p": "High-level languages are used for almost all modern software because they make programmers far more **productive** and programs easier to **maintain**.",
+    "bullets": [
+     "**Faster to write**: fewer lines are needed for the same task.",
+     "**Easier to understand**: English-like keywords and meaningful variable names.",
+     "**Easier to debug and maintain**: errors are easier to spot, and other programmers can follow the code.",
+     "**Portable**: not tied to one processor, so the program can be recompiled for other machines.",
+     "**Built-in functions and libraries** save the programmer writing common routines.",
+     "Less chance of errors with memory, because the language manages much of the hardware detail."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages of high-level languages",
+    "p": "The convenience of a high-level language comes at a cost: the programmer gives up fine control of the hardware.",
+    "bullets": [
+     "Must be **translated** before it can run, which takes time.",
+     "The machine code produced by a translator may be **less efficient** (slower or larger) than carefully hand-written low-level code.",
+     "The programmer has **less direct control** over how memory and the CPU's registers are used.",
+     "Programs may need more memory, which matters on devices with very little RAM."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not overstate it",
+      "p": "High-level programs are not always slow. Modern compilers optimise well. The exam point is that low-level code **can be** more efficient because the programmer controls exactly which instructions are used."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Advantages of low-level languages",
+    "p": "Low-level code is written for one specific processor, so a skilled programmer can make the most of that hardware.",
+    "bullets": [
+     "**Direct control of hardware**: specific memory addresses, registers and devices can be accessed.",
+     "Can be written to **execute very quickly**, because each instruction is chosen by the programmer.",
+     "Programs can be very **small**, using very little memory (a **small memory footprint**).",
+     "Machine code needs **no translation**, and assembly needs only a simple assembler.",
+     "Useful when no high-level language is available for a particular chip."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages of low-level languages",
+    "p": "Low-level programming is slow, specialist work, which is why it is only used where it is really needed.",
+    "bullets": [
+     "**Difficult to write, read and debug**: many instructions are needed for even simple tasks.",
+     "**Not portable**: code is specific to one processor's instruction set and must be rewritten for another.",
+     "The programmer needs a detailed knowledge of the **CPU architecture** (registers, addressing).",
+     "Takes much **longer to develop**, which makes projects more expensive.",
+     "Harder for another programmer to maintain later."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Side by side comparison",
+    "p": "This table is the core of most exam answers. Learn each row as a pair of opposites.",
+    "bullets": [
+     "Use a **comparison word** (whereas, but, however) when answering compare questions.",
+     "Each row is usually worth a mark if both sides are given."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "High-level",
+      "Low-level"
+     ],
+     "rows": [
+      [
+       "Readability",
+       "English-like, easy to read",
+       "Binary or mnemonics, hard to read"
+      ],
+      [
+       "Instructions",
+       "One statement = many machine instructions",
+       "One instruction = one machine instruction (assembly)"
+      ],
+      [
+       "Portability",
+       "Portable across processors",
+       "Specific to one processor"
+      ],
+      [
+       "Hardware control",
+       "Little direct control",
+       "Direct control of memory and registers"
+      ],
+      [
+       "Translation",
+       "Compiler or interpreter",
+       "Assembler (assembly) or none (machine code)"
+      ],
+      [
+       "Speed and size",
+       "Can be less efficient",
+       "Can be very fast and compact"
+      ],
+      [
+       "Development time",
+       "Quick to write and debug",
+       "Slow to write and debug"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "When each is appropriate",
+    "p": "Exam questions often give a scenario and ask which level to use and **why**. Link your choice to the needs of that scenario.",
+    "bullets": [
+     "**High-level** for most applications: games, apps, websites, business software, school projects.",
+     "Choose **high-level** when the program must run on **different types of computer**, must be developed **quickly**, or will be **maintained by a team**.",
+     "**Low-level** for **embedded systems** with limited memory and processing power, such as a washing machine controller or a microwave.",
+     "**Low-level** for **device drivers** and parts of **operating systems** that need direct hardware access.",
+     "**Low-level** for code that must run **as fast as possible**, such as time-critical routines.",
+     "**Low-level** for very small programs stored in limited ROM, such as boot code."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Scenario questions",
+      "p": "Always justify: name the level, then give a reason tied to the scenario, e.g. 'low-level, because the microcontroller has very little memory so the code must be compact'."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Matching the job to the language level: choose low-level when hardware control, speed or tiny memory matter most, and high-level for everything else.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"20\" width=\"175\" height=\"200\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"102\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">High-level</text><text x=\"30\" y=\"80\" font-size=\"12\" fill=\"#1b2540\">Apps and games</text><text x=\"30\" y=\"110\" font-size=\"12\" fill=\"#1b2540\">Websites</text><text x=\"30\" y=\"140\" font-size=\"12\" fill=\"#1b2540\">Business software</text><text x=\"30\" y=\"170\" font-size=\"12\" fill=\"#1b2540\">Runs on many machines</text><text x=\"30\" y=\"200\" font-size=\"12\" fill=\"#1b2540\">Quick development</text><rect x=\"210\" y=\"20\" width=\"175\" height=\"200\" rx=\"8\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"297\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Low-level</text><text x=\"225\" y=\"80\" font-size=\"12\" fill=\"#1b2540\">Embedded systems</text><text x=\"225\" y=\"110\" font-size=\"12\" fill=\"#1b2540\">Device drivers</text><text x=\"225\" y=\"140\" font-size=\"12\" fill=\"#1b2540\">Operating system kernel</text><text x=\"225\" y=\"170\" font-size=\"12\" fill=\"#1b2540\">Very little memory</text><text x=\"225\" y=\"200\" font-size=\"12\" fill=\"#1b2540\">Maximum speed</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Grade 9 reasoning: why the trade-off exists",
+    "p": "The deeper reason for the differences is **abstraction**. A high-level language hides the hardware, so the programmer thinks about the problem, and a translator decides which machine instructions to use. Hiding the detail makes code easier and portable, but the programmer can no longer choose every instruction, so the result may not be the most efficient possible.",
+    "bullets": [
+     "More abstraction leads to easier code, more portability, but less control.",
+     "Less abstraction leads to more control and efficiency, but harder, processor-specific code.",
+     "Portability comes from translation: the high-level source is the same, only the translator changes for each processor.",
+     "Low-level code is not portable because it uses one processor's **instruction set** directly.",
+     "Many real systems mix both: mostly high-level, with small time-critical parts in assembly."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Link the ideas",
+      "p": "Processor-specific means not portable; English-like means easier to debug; direct hardware access means suitable for embedded systems and drivers."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Ordering food abroad",
+   "p": "Using a **high-level language** is like ordering in a restaurant in your own language through a waiter (the **translator**): you say 'one pizza, please' and the waiter turns it into all the detailed instructions the kitchen needs. It is easy, and works in any restaurant that has a waiter who speaks your language (**portability**). Using **assembly** is like walking into the kitchen and telling the chef every single step in the chef's own shorthand: slow and difficult, but you control exactly how the dish is made, so it can be quicker and use fewer ingredients. **Machine code** is the chef's own private thoughts: exactly what happens, but no visitor can easily follow it. Where it breaks down: a waiter translates while you wait, like an interpreter, but a compiler translates the whole program before it runs, and a real translator never misunderstands you; it either translates the code or reports a syntax error."
+  },
+  "terms": [
+   {
+    "t": "Machine code",
+    "d": "Binary instructions that the CPU can execute directly without translation."
+   },
+   {
+    "t": "Low-level language",
+    "d": "A language close to the hardware, such as machine code or assembly language, that is specific to a processor."
+   },
+   {
+    "t": "High-level language",
+    "d": "An English-like, processor-independent language that must be translated into machine code before it runs."
+   },
+   {
+    "t": "Assembly language",
+    "d": "A low-level language using mnemonics, where each instruction usually translates to one machine code instruction."
+   },
+   {
+    "t": "Mnemonic",
+    "d": "A short code, such as ADD or LDA, that represents a machine code instruction in assembly language."
+   },
+   {
+    "t": "Assembler",
+    "d": "A translator that converts assembly language into machine code."
+   },
+   {
+    "t": "Compiler",
+    "d": "A translator that converts a whole high-level program into machine code in one go, producing an executable file."
+   },
+   {
+    "t": "Interpreter",
+    "d": "A translator that translates and executes a high-level program one line at a time."
+   },
+   {
+    "t": "Translator",
+    "d": "A program that converts source code into machine code (assembler, compiler or interpreter)."
+   },
+   {
+    "t": "Portable",
+    "d": "Able to run on different types of processor or computer with little or no change to the source code."
+   },
+   {
+    "t": "Instruction set",
+    "d": "The set of machine code instructions that a particular processor can execute."
+   },
+   {
+    "t": "Opcode",
+    "d": "The part of a machine code instruction that says which operation to perform."
+   },
+   {
+    "t": "Operand",
+    "d": "The part of a machine code instruction that holds the data or address the operation uses."
+   },
+   {
+    "t": "Abstraction",
+    "d": "Hiding unnecessary detail, such as hardware details, so the programmer can focus on the problem."
+   },
+   {
+    "t": "Embedded system",
+    "d": "A computer system built into a larger device to perform a dedicated function, often with limited memory and processing power."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer, before translation."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Assembly language is a high-level language because it uses words.",
+    "r": "Assembly is **low-level**: it uses mnemonics but each instruction maps to one machine code instruction and it is processor-specific."
+   },
+   {
+    "w": "A compiler translates assembly language.",
+    "r": "An **assembler** translates assembly language; compilers and interpreters translate high-level languages."
+   },
+   {
+    "w": "High-level languages are faster.",
+    "r": "High-level languages are faster **to write**; low-level code **can execute** faster and use less memory."
+   },
+   {
+    "w": "Low-level languages are portable because they are close to the hardware.",
+    "r": "Low-level code is **not portable**: it is written for one processor's instruction set."
+   },
+   {
+    "w": "Computers understand Python.",
+    "r": "The CPU only executes **machine code**; Python must be **translated** first."
+   },
+   {
+    "w": "High-level is easier because it is simpler.",
+    "r": "Give the reason: it uses **English-like keywords**, so it is easier to read, write and debug."
+   },
+   {
+    "w": "Low-level is used for big applications because it is efficient.",
+    "r": "Low-level is used where **hardware control, speed or limited memory** matter, e.g. **embedded systems** and **device drivers**."
+   },
+   {
+    "w": "One line of high-level code becomes one machine code instruction.",
+    "r": "One high-level statement translates into **many** machine code instructions; assembly is roughly **one to one**."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by machine code.",
+    "marks": 1,
+    "model": [
+     "Binary instructions that can be executed directly by the CPU (without translation)."
+    ],
+    "tip": "Include 'binary' and 'executed directly'."
+   },
+   {
+    "q": "Give two examples of low-level languages.",
+    "marks": 2,
+    "model": [
+     "Machine code.",
+     "Assembly language."
+    ],
+    "tip": "Do not name a high-level language like C."
+   },
+   {
+    "q": "Name the translator used to convert assembly language into machine code.",
+    "marks": 1,
+    "model": [
+     "Assembler."
+    ],
+    "tip": "Not compiler or interpreter."
+   },
+   {
+    "q": "Give two characteristics of a high-level language.",
+    "marks": 2,
+    "model": [
+     "Uses English-like keywords / statements.",
+     "Portable / not processor-specific.",
+     "One statement translates to many machine code instructions.",
+     "Must be translated by a compiler or interpreter."
+    ],
+    "tip": "Any two distinct points."
+   },
+   {
+    "q": "Explain why a program written in assembly language may not run on a different type of computer.",
+    "marks": 2,
+    "model": [
+     "Assembly language is processor-specific / written for one instruction set.",
+     "A different processor has a different instruction set, so the code would need rewriting."
+    ],
+    "tip": "Use the phrase 'instruction set'."
+   },
+   {
+    "q": "Describe two differences between high-level and low-level languages.",
+    "marks": 4,
+    "model": [
+     "High-level uses English-like statements, whereas low-level uses binary or mnemonics.",
+     "High-level is portable, whereas low-level is specific to one processor.",
+     "High-level gives little direct hardware control, whereas low-level allows direct access to memory and registers.",
+     "One high-level statement becomes many machine code instructions, whereas one assembly instruction becomes one machine code instruction."
+    ],
+    "tip": "Each difference needs both sides for 2 marks."
+   },
+   {
+    "q": "Give two advantages of writing a program in a high-level language rather than a low-level language.",
+    "marks": 2,
+    "model": [
+     "Easier / quicker to write, read and debug.",
+     "Portable to different processors.",
+     "Built-in functions and libraries.",
+     "Programmer does not need to know hardware detail."
+    ],
+    "tip": "Avoid just saying 'easier'; say what is easier."
+   },
+   {
+    "q": "A company is writing software for the controller in a washing machine, which has a small amount of memory. Explain why a low-level language may be chosen.",
+    "marks": 2,
+    "model": [
+     "Low-level code can be very compact / uses little memory, which suits the small memory.",
+     "It gives direct control of the hardware (e.g. motor, sensors) / runs quickly."
+    ],
+    "tip": "Tie each point to the washing machine."
+   },
+   {
+    "q": "Explain why most application software is written in high-level languages.",
+    "marks": 4,
+    "model": [
+     "Faster to develop because fewer lines of code are needed.",
+     "Easier to read, so easier to debug and maintain by a team.",
+     "Portable, so the same program can be compiled for different platforms.",
+     "Libraries and built-in functions reduce the code that must be written.",
+     "Efficiency is less critical on computers with plenty of memory and processing power."
+    ],
+    "tip": "Four separate reasons, each linked to developing applications."
+   },
+   {
+    "q": "Discuss the use of high-level and low-level languages for developing software. Your answer should include advantages and disadvantages of each, and when each is appropriate.",
+    "marks": 6,
+    "model": [
+     "High-level languages use English-like statements so are easier to write, read and debug.",
+     "High-level code is portable because it can be translated for different processors.",
+     "High-level code needs a compiler or interpreter, and the result may be less efficient.",
+     "Low-level languages (machine code and assembly) give direct control of memory and registers.",
+     "Low-level code can be very fast and compact, but is hard to write and debug and is processor-specific.",
+     "High-level is appropriate for most applications; low-level is appropriate for embedded systems, device drivers and time-critical code.",
+     "A justified conclusion linking the choice to the needs of the program."
+    ],
+    "tip": "Level-marked: cover both languages, both sides, and give examples of when each is used."
+   },
+   {
+    "q": "State what is meant by a mnemonic in assembly language.",
+    "marks": 1,
+    "model": [
+     "A short code (e.g. ADD, LDA) that represents a machine code instruction."
+    ],
+    "tip": "Give an example to be safe."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A games studio and a company making a heart-rate monitor chip each need software. Recommend a language level for each and justify your choices.",
+    "steps": [
+     "Identify the needs of the games studio: large program, team of programmers, release on several platforms, quick development.",
+     "These needs match high-level: English-like code is easier for a team to maintain, and it is portable so it can be compiled for different consoles.",
+     "Identify the needs of the heart-rate chip: tiny memory, must react instantly, direct control of the sensor.",
+     "These needs match low-level: compact, fast code with direct hardware access.",
+     "Note the cost: low-level code takes longer to write and only works on that chip, which is acceptable because the hardware is fixed."
+    ],
+    "ans": "Games studio: high-level, because it is quicker to develop, easier to maintain and portable. Heart-rate chip: low-level, because the code must be small, fast and control the hardware directly."
+   },
+   {
+    "q": "The statement total = a + b is written in a high-level language. Show how it might look in assembly language and explain what this shows about the two levels.",
+    "steps": [
+     "Break the statement into the CPU's small steps: load a, add b, store the result in total.",
+     "Write the assembly: LDA a, ADD b, STA total.",
+     "Count: one high-level statement has become three assembly instructions.",
+     "Each assembly instruction is then translated by the assembler into one machine code instruction.",
+     "So the high-level version is shorter and easier to read, while the assembly version shows exactly what the CPU does."
+    ],
+    "ans": "LDA a / ADD b / STA total. One high-level statement translates to several low-level instructions, which shows that high-level code is more abstract and easier to write, while low-level code gives step-by-step control."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.6.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.036Z"
+ }
+}

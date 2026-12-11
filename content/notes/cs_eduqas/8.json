@@ -1,0 +1,1621 @@
+{
+ "cs_eduqas.8.0": {
+  "summary": "An **Integrated Development Environment (IDE)** is a single piece of software that brings together all the tools a programmer needs to write, translate, run and debug code. For this spec point you must know the **editing tools**: the **editor** itself, automatic **formatting** (such as indentation), **line numbering**, **colour coding** (syntax highlighting) and **statement completion** (auto-complete). Each one exists to make code faster to write, easier to read and less likely to contain errors, and exam questions usually ask you to describe a tool and then explain how it helps the programmer.",
+  "core": [
+   {
+    "h": "What is an IDE?",
+    "p": "An **IDE** is a software application that combines the tools needed for program development in one place, so the programmer does not have to keep switching between separate programs. A typical IDE contains an editor, a translator (compiler or interpreter), a run-time environment and debugging tools. This spec point focuses on the tools that help you **write** code.",
+    "bullets": [
+     "Integrated means **all tools in one interface**",
+     "Saves time because code can be written, run and tested without leaving the program",
+     "Examples of IDEs include IDLE (Python), Visual Studio and Eclipse",
+     "Editing tools covered here: **editor, formatting, line numbering, colour coding, statement completion**",
+     "Debugging tools and translators are separate spec points, but they live in the same IDE"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Integrated Development Environment (IDE)",
+      "p": "A single software package that provides a set of tools to help a programmer write, edit, translate, test and debug programs."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A simplified IDE window. The gutter on the left shows line numbers, the code is colour coded, the indentation shows formatting, a pop-up offers statement completion, and the bottom pane reports errors with a line number.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#f8fafc\" stroke=\"#1b2540\"/><rect x=\"10\" y=\"10\" width=\"380\" height=\"24\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><text x=\"20\" y=\"27\" font-size=\"12\" fill=\"#1b2540\">IDE window</text><rect x=\"10\" y=\"34\" width=\"30\" height=\"140\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"20\" y=\"54\" font-size=\"12\" fill=\"#6d28d9\">1</text><text x=\"20\" y=\"72\" font-size=\"12\" fill=\"#6d28d9\">2</text><text x=\"20\" y=\"90\" font-size=\"12\" fill=\"#6d28d9\">3</text><text x=\"20\" y=\"108\" font-size=\"12\" fill=\"#6d28d9\">4</text><text x=\"20\" y=\"126\" font-size=\"12\" fill=\"#6d28d9\">5</text><text x=\"48\" y=\"54\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\"><tspan fill=\"#7c3aed\">def</tspan> area(r):</text><text x=\"48\" y=\"72\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">  pi = <tspan fill=\"#b45309\">3.14</tspan></text><text x=\"48\" y=\"90\" font-size=\"12\" font-family=\"monospace\" fill=\"#15803d\">  # radius</text><text x=\"48\" y=\"108\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">  <tspan fill=\"#7c3aed\">return</tspan> pi*r*r</text><text x=\"48\" y=\"126\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">pri</text><rect x=\"70\" y=\"134\" width=\"80\" height=\"34\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"78\" y=\"155\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print()</text><text x=\"250\" y=\"54\" font-size=\"12\" fill=\"#6d28d9\">Line numbers</text><line x1=\"246\" y1=\"50\" x2=\"42\" y2=\"50\" stroke=\"#6d28d9\"/><text x=\"250\" y=\"86\" font-size=\"12\" fill=\"#15803d\">Colour coding</text><line x1=\"246\" y1=\"82\" x2=\"130\" y2=\"86\" stroke=\"#15803d\"/><text x=\"250\" y=\"118\" font-size=\"12\" fill=\"#1d4ed8\">Indentation</text><line x1=\"246\" y1=\"114\" x2=\"62\" y2=\"112\" stroke=\"#1d4ed8\"/><text x=\"250\" y=\"155\" font-size=\"12\" fill=\"#b45309\">Statement completion</text><line x1=\"246\" y1=\"151\" x2=\"152\" y2=\"151\" stroke=\"#b45309\"/><rect x=\"10\" y=\"180\" width=\"380\" height=\"50\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"20\" y=\"200\" font-size=\"12\" fill=\"#b91c1c\">Output and error pane</text><text x=\"20\" y=\"220\" font-size=\"11\" fill=\"#1b2540\">Error on line 5</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The editor",
+    "p": "The **editor** is the part of the IDE where the programmer types and changes the **source code**. It is like a word processor designed specially for code: it works in plain text and adds programming features on top. Most of the other tools in this spec point are features **of the editor**.",
+    "bullets": [
+     "Allows source code to be **entered, edited and saved**",
+     "Provides normal text tools: copy, paste, cut, undo, find and replace",
+     "**Find and replace** lets you rename a variable everywhere at once, reducing mistakes",
+     "Saves code as plain text so a translator can read it",
+     "Usually hosts line numbering, colour coding, formatting and statement completion",
+     "Can often open several files in tabs, useful for larger programs split into modules"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Editor",
+      "p": "The part of an IDE that allows the programmer to enter and edit source code."
+     },
+     {
+      "k": "warn",
+      "t": "Not a word processor",
+      "p": "A word processor adds hidden formatting such as fonts and bold. A code editor must save plain text, or the translator could not read it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Formatting",
+    "p": "**Formatting** tools automatically lay the code out neatly, for example by **indenting** the lines inside a loop, selection or subroutine, and by spacing code consistently. Well laid-out code shows its **structure** at a glance, so it is easier to read, understand and maintain.",
+    "bullets": [
+     "**Auto-indentation**: after typing a line such as 'while x < 10:' the next line is indented automatically",
+     "Shows clearly which statements belong **inside** a loop or IF block",
+     "Some IDEs can **reformat** (tidy) a whole file in one click",
+     "Makes it easier to spot a statement that is in the **wrong block**, a common cause of logic errors",
+     "Gives **consistent style** across a team so everyone can read each other's code",
+     "In Python, indentation is part of the syntax, so auto-indentation also helps **prevent syntax errors**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Explain the benefit",
+      "p": "For 2 marks: describe what it does (indents code automatically) and why it helps (shows structure, so the code is easier to read and errors are easier to spot)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Before and after automatic formatting. The same code becomes far easier to read when the IDE indents the statements inside the loop and the IF block.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"30\" width=\"180\" height=\"170\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><rect x=\"210\" y=\"30\" width=\"180\" height=\"170\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"20\" y=\"22\" font-size=\"13\" fill=\"#b91c1c\">Before</text><text x=\"220\" y=\"22\" font-size=\"13\" fill=\"#15803d\">After formatting</text><text x=\"20\" y=\"56\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">for i in range(5):</text><text x=\"20\" y=\"76\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">if i > 2:</text><text x=\"20\" y=\"96\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(i)</text><text x=\"20\" y=\"116\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">else:</text><text x=\"20\" y=\"136\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(0)</text><text x=\"20\" y=\"180\" font-size=\"12\" fill=\"#b91c1c\">Structure hidden</text><text x=\"220\" y=\"56\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">for i in range(5):</text><text x=\"236\" y=\"76\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">if i > 2:</text><text x=\"252\" y=\"96\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(i)</text><text x=\"236\" y=\"116\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">else:</text><text x=\"252\" y=\"136\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(0)</text><text x=\"220\" y=\"180\" font-size=\"12\" fill=\"#15803d\">Structure clear</text><line x1=\"192\" y1=\"115\" x2=\"208\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"208,110 208,120 214,115\" fill=\"#1b2540\" stroke=\"#1b2540\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Line numbering",
+    "p": "**Line numbering** displays a number next to every line of code in the editor. Its main purpose is to help the programmer **find a specific line quickly**, especially when an error message or a team-mate refers to that line.",
+    "bullets": [
+     "Each line has a number in a **margin (gutter)** at the side of the editor",
+     "**Error messages** from the translator usually give a line number, for example 'Syntax error on line 42'",
+     "The programmer can go **straight to** that line instead of searching through hundreds of lines",
+     "Makes it easy to **refer to code** when talking to others: 'look at line 17'",
+     "Helps when setting **break points** or following a trace, which also refer to line numbers",
+     "Many IDEs have a 'go to line' command that uses the numbers"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Key link",
+      "p": "Line numbering is most useful **together with error diagnostics**: the error message gives the line number, and line numbering lets you find it instantly."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Colour coding (syntax highlighting)",
+    "p": "**Colour coding**, also called **syntax highlighting**, displays different parts of the code in different colours depending on what they are: keywords, variables, strings, numbers and comments. Because the colour comes from the language's rules, a word in the **wrong colour** is a quick clue that something is mistyped.",
+    "bullets": [
+     "**Keywords** (such as if, while, def) shown in one colour",
+     "**Strings** in another colour, so an unclosed quotation mark turns the rest of the line the wrong colour",
+     "**Comments** usually in a faded colour, separating notes from working code",
+     "**Numbers** and built-in functions may have their own colours",
+     "A **misspelt keyword** (for example 'whlie') will not change colour, so it stands out",
+     "Makes code **easier to read** because the eye can pick out different parts quickly",
+     "Helps spot **syntax errors before running** the program, saving time"
+    ],
+    "table": {
+     "head": [
+      "Part of code",
+      "Example",
+      "Why colour helps"
+     ],
+     "rows": [
+      [
+       "Keyword",
+       "while",
+       "A misspelt keyword stays uncoloured"
+      ],
+      [
+       "String",
+       "'Hello'",
+       "A missing closing quote colours the rest of the line"
+      ],
+      [
+       "Comment",
+       "# total score",
+       "Notes are clearly separated from code"
+      ],
+      [
+       "Number",
+       "3.14",
+       "Easy to find fixed values to change"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Colour coding",
+      "p": "The editor displays different elements of the code, such as keywords, variables, strings and comments, in different colours to make the code easier to read and errors easier to spot."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Statement completion (auto-complete)",
+    "p": "**Statement completion** predicts what the programmer is typing and offers to finish it, for example suggesting a variable name, keyword or function after the first few letters. It can also automatically add a closing bracket or quotation mark. This means **less typing** and **fewer spelling mistakes**.",
+    "bullets": [
+     "Offers a **list of suggestions** after a few characters are typed",
+     "Suggests **keywords, variable names, subroutine names** and built-in functions",
+     "May show the **parameters** a function expects, so you call it correctly",
+     "Can automatically insert **closing brackets and quotes** in pairs",
+     "Speeds up coding because long identifiers do not need to be typed in full",
+     "Reduces **spelling errors** in identifiers, which would otherwise cause errors such as an undefined variable",
+     "Encourages the use of **meaningful (long) variable names** because they are no slower to type"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "It does not check logic",
+      "p": "Statement completion only helps you type correctly. It cannot tell whether you chose the right variable or the right calculation."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How the tools work together",
+    "p": "The editing tools are designed to catch problems **as early as possible**, while the code is being typed, rather than when it is run. Finding an error early is much cheaper in time than finding it after the program has been translated and tested.",
+    "bullets": [
+     "Statement completion **prevents** many typing mistakes in the first place",
+     "Colour coding **reveals** mistakes that slip through, before running",
+     "Formatting **shows structure**, so wrongly placed statements are noticed",
+     "Line numbering lets you **locate** any error the translator does report",
+     "Together they reduce **development time** and so reduce cost"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The editing tools act as a series of checks while code is being written. Each stage catches a different kind of slip before the program is ever run.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"150\" height=\"50\" rx=\"8\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"40\" y=\"52\" font-size=\"12\" fill=\"#1b2540\">Statement</text><text x=\"40\" y=\"68\" font-size=\"12\" fill=\"#1b2540\">completion</text><rect x=\"230\" y=\"30\" width=\"150\" height=\"50\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"250\" y=\"52\" font-size=\"12\" fill=\"#1b2540\">Colour coding</text><text x=\"250\" y=\"68\" font-size=\"11\" fill=\"#15803d\">reveals typos</text><rect x=\"230\" y=\"140\" width=\"150\" height=\"50\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"250\" y=\"162\" font-size=\"12\" fill=\"#1b2540\">Formatting</text><text x=\"250\" y=\"178\" font-size=\"11\" fill=\"#1d4ed8\">shows structure</text><rect x=\"20\" y=\"140\" width=\"150\" height=\"50\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"40\" y=\"162\" font-size=\"12\" fill=\"#1b2540\">Line numbering</text><text x=\"40\" y=\"178\" font-size=\"11\" fill=\"#6d28d9\">locates errors</text><line x1=\"172\" y1=\"55\" x2=\"226\" y2=\"55\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a)\"/><line x1=\"305\" y1=\"82\" x2=\"305\" y2=\"136\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a)\"/><line x1=\"228\" y1=\"165\" x2=\"174\" y2=\"165\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"100\" y=\"222\" font-size=\"12\" fill=\"#1b2540\">Fewer errors, faster coding</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why IDE tools matter for teams and maintenance",
+    "p": "Real programs are written by teams and changed for years after release. Editing tools make code **readable by people other than the original author**, which makes **maintenance** quicker and cheaper.",
+    "bullets": [
+     "Consistent **formatting** means every programmer's code looks the same",
+     "**Line numbers** let team members point each other to exact lines",
+     "**Colour coding** helps a new programmer understand unfamiliar code faster",
+     "Readable code is easier to **debug, update and extend** later",
+     "Fewer errors at the writing stage means **less testing time**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Maintainability",
+      "p": "Code that is easy to read is easier to maintain. Formatting and colour coding directly improve readability."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What the editing tools cannot do",
+    "p": "Students often over-claim. The editing tools help with **syntax and readability** but they **cannot find logic errors**, because a logically wrong program can still be perfectly valid code. Finding logic errors needs testing and the debugging tools.",
+    "bullets": [
+     "Colour coding cannot tell you that you used + instead of -",
+     "Statement completion may suggest the **wrong** variable if two names are similar",
+     "Formatting can make wrong code look tidy, but it is still wrong",
+     "Line numbering only helps once you know **which line** to look at",
+     "Logic errors are found by **testing** with test data and by debugging tools such as trace and variable watch"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not say colour coding 'fixes errors'. It only helps the programmer **spot** some syntax errors; the programmer still fixes them."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "IDE editor compared with a basic text editor",
+    "p": "You could write code in a basic text editor such as Notepad, but you would lose all of these tools. Comparing the two is a common way to explain why IDEs are used.",
+    "bullets": [
+     "Basic text editors show every word in the same colour",
+     "No automatic indentation, so structure must be typed by hand",
+     "No line numbers, so finding line 230 means counting",
+     "No suggestions, so every identifier must be typed in full"
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "IDE editor",
+      "Basic text editor"
+     ],
+     "rows": [
+      [
+       "Line numbering",
+       "Yes",
+       "Usually no"
+      ],
+      [
+       "Colour coding",
+       "Yes",
+       "No"
+      ],
+      [
+       "Auto formatting",
+       "Yes",
+       "No"
+      ],
+      [
+       "Statement completion",
+       "Yes",
+       "No"
+      ],
+      [
+       "Run and debug code",
+       "Yes, built in",
+       "No, needs other software"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Choosing the right tool in a scenario",
+    "p": "Exam questions often describe a problem and ask which IDE tool would help. Match the problem to the tool and explain **how** it helps in that situation.",
+    "bullets": [
+     "'Error on line 87' reported: **line numbering**",
+     "Programmer keeps misspelling a long variable name: **statement completion**",
+     "Missing closing quote not noticed: **colour coding**",
+     "Code hard to read, unsure which lines are inside a loop: **formatting** (indentation)",
+     "Need to rename a variable throughout: **editor** find and replace"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the scenario",
+      "p": "Always refer back to the situation in the question. A generic answer often only gets the first mark."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A smart kitchen for a chef",
+   "p": "An IDE is like a fully equipped kitchen. The **editor** is the worktop where you prepare the food. **Line numbering** is like numbered steps in the recipe, so if someone says 'step 12 went wrong' you find it instantly. **Colour coding** is like colour-coded chopping boards: meat on red, vegetables on green, so anything on the wrong board stands out. **Formatting** is keeping every ingredient laid out neatly in order, so you can see the structure of the meal. **Statement completion** is an assistant who hands you the next utensil before you ask. Where it breaks down: kitchen tools cannot tell you the recipe tastes bad, just as IDE editing tools cannot detect logic errors; and unlike an assistant, statement completion only guesses from what you have typed so far."
+  },
+  "terms": [
+   {
+    "t": "IDE",
+    "d": "Integrated Development Environment: one software package providing tools to write, translate, run and debug programs."
+   },
+   {
+    "t": "Editor",
+    "d": "The part of the IDE used to enter and edit source code."
+   },
+   {
+    "t": "Source code",
+    "d": "The program as written by the programmer in a high-level (or assembly) language."
+   },
+   {
+    "t": "Formatting",
+    "d": "Automatically laying out code neatly, especially indenting blocks, to show its structure."
+   },
+   {
+    "t": "Auto-indentation",
+    "d": "The editor automatically indents the lines inside a loop, selection or subroutine."
+   },
+   {
+    "t": "Line numbering",
+    "d": "Displaying a number beside each line of code so specific lines can be found and referred to."
+   },
+   {
+    "t": "Colour coding",
+    "d": "Showing keywords, strings, comments and other elements in different colours; also called syntax highlighting."
+   },
+   {
+    "t": "Syntax highlighting",
+    "d": "Another name for colour coding."
+   },
+   {
+    "t": "Statement completion",
+    "d": "The editor suggests and completes keywords, identifiers and functions as you type; also called auto-complete."
+   },
+   {
+    "t": "Keyword",
+    "d": "A word reserved by the language with a special meaning, such as if, while or def."
+   },
+   {
+    "t": "Identifier",
+    "d": "A name chosen by the programmer for a variable, constant or subroutine."
+   },
+   {
+    "t": "Syntax error",
+    "d": "An error where code breaks the grammar rules of the language, so it cannot be translated."
+   },
+   {
+    "t": "Logic error",
+    "d": "An error where the program runs but gives the wrong result."
+   },
+   {
+    "t": "Readability",
+    "d": "How easy code is for a person to read and understand."
+   },
+   {
+    "t": "Maintenance",
+    "d": "Changing a program after it is written, to fix errors or add features."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Colour coding fixes syntax errors.",
+    "r": "Colour coding helps the programmer **spot** syntax errors, for example a misspelt keyword not changing colour; the programmer fixes them."
+   },
+   {
+    "w": "Line numbering makes the program run faster.",
+    "r": "Line numbering has no effect on the program; it helps the programmer **locate a line**, such as one named in an error message."
+   },
+   {
+    "w": "Statement completion checks the code is correct.",
+    "r": "It **suggests and completes** keywords and identifiers to reduce typing and spelling mistakes; it does not check logic."
+   },
+   {
+    "w": "Formatting means changing the font or making text bold.",
+    "r": "In an IDE, formatting means laying out code, mainly **automatic indentation**, to show the structure of blocks."
+   },
+   {
+    "w": "An IDE is a translator.",
+    "r": "An IDE **contains** a translator along with other tools such as the editor and debugger; it is a whole package."
+   },
+   {
+    "w": "Colour coding makes the code look nice.",
+    "r": "Give the purpose: it makes code **easier to read** and makes some **errors easier to identify**."
+   },
+   {
+    "w": "These tools find logic errors.",
+    "r": "Editing tools help with syntax and readability; logic errors are found through **testing and debugging tools**."
+   },
+   {
+    "w": "Describing a tool without a benefit in an 'explain' question.",
+    "r": "State **what the tool does** and **how it helps the programmer** for each mark pair."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by an IDE.",
+    "marks": 1,
+    "model": [
+     "Software that provides a set of tools (in one package) to help a programmer write, test and debug programs"
+    ],
+    "tip": "Mention it is one package with several tools."
+   },
+   {
+    "q": "Describe what is meant by the editor in an IDE.",
+    "marks": 2,
+    "model": [
+     "The part of the IDE where source code is entered",
+     "and edited/changed/saved (with features such as copy, paste, find and replace)"
+    ],
+    "tip": "Two separate points: entering and editing."
+   },
+   {
+    "q": "Explain how line numbering helps a programmer.",
+    "marks": 2,
+    "model": [
+     "Displays a number beside each line of code",
+     "Error messages give a line number so the programmer can quickly find the line with the error"
+    ],
+    "tip": "Link it to error messages for the second mark."
+   },
+   {
+    "q": "Explain how colour coding helps a programmer.",
+    "marks": 2,
+    "model": [
+     "Displays keywords, strings, comments etc. in different colours",
+     "Makes code easier to read / mistyped keywords or unclosed strings stand out, so syntax errors are spotted before running"
+    ],
+    "tip": "Give a concrete example such as a misspelt keyword."
+   },
+   {
+    "q": "Describe statement completion and give one benefit.",
+    "marks": 2,
+    "model": [
+     "The editor suggests/completes keywords, variable names or functions as the programmer types",
+     "Benefit: less typing / faster / fewer spelling mistakes in identifiers"
+    ],
+    "tip": "Name what gets completed, e.g. variable names."
+   },
+   {
+    "q": "Explain why automatic formatting (indentation) is useful.",
+    "marks": 2,
+    "model": [
+     "Indents code inside loops, selection and subroutines automatically",
+     "Shows the structure so code is easier to read/maintain and statements in the wrong block are easier to spot"
+    ],
+    "tip": "Say 'structure' - it is the word examiners look for."
+   },
+   {
+    "q": "A programmer receives the message 'Error: undefined variable totl on line 63'. Identify two IDE editing tools that would help and explain how.",
+    "marks": 4,
+    "model": [
+     "Line numbering",
+     "lets the programmer go straight to line 63",
+     "Statement completion",
+     "would have suggested the existing variable name total, so the spelling mistake would not have been made"
+    ],
+    "tip": "Apply each tool to the actual scenario."
+   },
+   {
+    "q": "Give two reasons why a programmer would use an IDE rather than a basic text editor.",
+    "marks": 2,
+    "model": [
+     "IDE has tools such as colour coding / line numbering / statement completion that a text editor lacks",
+     "IDE can translate, run and debug code in the same program, saving time"
+    ],
+    "tip": "Any two distinct reasons."
+   },
+   {
+    "q": "Discuss how the software tools in an IDE editor help a team of programmers develop a large program.",
+    "marks": 6,
+    "model": [
+     "Editor allows code to be entered and edited, with find and replace to rename identifiers consistently",
+     "Formatting/auto-indentation gives consistent layout so all team members can read each other's code",
+     "Formatting shows structure so misplaced statements are easier to spot",
+     "Line numbering lets errors in error messages be located quickly",
+     "Line numbering lets team members refer to exact lines when discussing code",
+     "Colour coding makes code easier to read and helps spot syntax errors such as misspelt keywords or unclosed strings",
+     "Statement completion speeds up typing and reduces spelling errors in identifiers / shows parameters",
+     "Overall reduces development time and makes maintenance easier, but tools cannot find logic errors"
+    ],
+    "tip": "Cover every tool, link each to a benefit for a team, and finish with an evaluative point."
+   },
+   {
+    "q": "State one limitation of colour coding.",
+    "marks": 1,
+    "model": [
+     "It cannot detect logic errors / it only highlights syntax, not whether the code does the right thing"
+    ],
+    "tip": "Keep it short."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Explain how two IDE tools could help a student who has typed: whlie count < 10 print('Hello) and cannot run it.",
+    "steps": [
+     "Identify the problems: 'whlie' is a misspelt keyword and the string has no closing quote.",
+     "Colour coding: the correct keyword while would appear in the keyword colour; 'whlie' stays plain, so it stands out.",
+     "Colour coding: because the closing quote is missing, the rest of the line is shown in the string colour, showing where the string has not ended.",
+     "Statement completion: typing 'wh' would offer 'while', and typing the opening quote would automatically add the closing quote.",
+     "So the errors could be prevented or spotted before running the program."
+    ],
+    "ans": "Colour coding highlights the misspelt keyword and the unclosed string; statement completion would have completed the keyword correctly and paired the quotes, preventing both syntax errors."
+   },
+   {
+    "q": "A 500-line program reports 'IndentationError on line 212'. Describe how the IDE helps fix this.",
+    "steps": [
+     "Line numbering: go directly to line 212 instead of scrolling and counting.",
+     "Formatting: auto-indentation shows which block each line belongs to, so the badly indented line is visible.",
+     "Use the IDE's reformat or indent tool to correct the layout.",
+     "Run the code again to check the error has gone."
+    ],
+    "ans": "Line numbering locates line 212 instantly and the formatting tools show and correct the indentation so the code structure is valid."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.8.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.125Z"
+ },
+ "cs_eduqas.8.1": {
+  "summary": "After source code is translated, it is usually not yet a complete program: it calls code held in other modules and **libraries**. A **linker** joins the separately translated object code files and library routines into **one executable file**, resolving the references between them. A **loader**, part of the operating system, then copies that executable from secondary storage into **main memory (RAM)** and prepares it to run. **Libraries** and **standard functions** are collections of pre-written, pre-tested code that programmers reuse so they do not have to write common routines themselves.",
+  "core": [
+   {
+    "h": "The big picture: from source code to a running program",
+    "p": "Writing a program is only the first step. The code must be **translated**, **linked** and **loaded** before the processor can run it. Each step is done by a different piece of software, and the exam expects you to know the job of each one and the order they happen in.",
+    "bullets": [
+     "**Translator** (compiler or assembler) turns source code into **object code** (machine code)",
+     "Large programs are written as **separate modules**, each translated separately",
+     "Modules use routines from **libraries**, which are already translated",
+     "**Linker** combines all the object code into **one executable file**",
+     "**Loader** copies the executable into **RAM** so it can be run",
+     "The CPU then fetches and executes the instructions from RAM"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Order to remember",
+      "p": "Translate, then link, then load, then run."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The route from source code to a running program. Separately compiled modules and library routines are joined by the linker into one executable, which the loader copies into RAM.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"80\" height=\"34\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"18\" y=\"41\" font-size=\"11\" fill=\"#1b2540\">Source code</text><rect x=\"10\" y=\"80\" width=\"80\" height=\"34\" rx=\"5\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"22\" y=\"101\" font-size=\"11\" fill=\"#1b2540\">Compiler</text><rect x=\"10\" y=\"140\" width=\"80\" height=\"34\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"18\" y=\"161\" font-size=\"11\" fill=\"#1b2540\">Object code</text><rect x=\"10\" y=\"196\" width=\"80\" height=\"34\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"22\" y=\"217\" font-size=\"11\" fill=\"#1b2540\">Library</text><line x1=\"50\" y1=\"56\" x2=\"50\" y2=\"76\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"50\" y1=\"116\" x2=\"50\" y2=\"136\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><rect x=\"130\" y=\"160\" width=\"70\" height=\"40\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"145\" y=\"184\" font-size=\"12\" fill=\"#1b2540\">Linker</text><line x1=\"92\" y1=\"157\" x2=\"126\" y2=\"172\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><line x1=\"92\" y1=\"213\" x2=\"126\" y2=\"192\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><rect x=\"225\" y=\"160\" width=\"75\" height=\"40\" rx=\"5\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"232\" y=\"184\" font-size=\"11\" fill=\"#1b2540\">Executable</text><line x1=\"202\" y1=\"180\" x2=\"221\" y2=\"180\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><rect x=\"225\" y=\"90\" width=\"75\" height=\"40\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"240\" y=\"114\" font-size=\"12\" fill=\"#1b2540\">Loader</text><line x1=\"262\" y1=\"158\" x2=\"262\" y2=\"134\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/><rect x=\"320\" y=\"20\" width=\"70\" height=\"110\" rx=\"5\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"340\" y=\"40\" font-size=\"12\" fill=\"#1b2540\">RAM</text><text x=\"328\" y=\"80\" font-size=\"11\" fill=\"#1b2540\">Program</text><text x=\"328\" y=\"96\" font-size=\"11\" fill=\"#1b2540\">runs here</text><line x1=\"302\" y1=\"110\" x2=\"316\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#a)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Object code and modules",
+    "p": "When a compiler or assembler translates source code, it produces **object code**: machine code that is not yet a complete runnable program. Large programs are split into **modules** (separate files) so different programmers can work on them and each can be translated and tested on its own.",
+    "bullets": [
+     "Object code is **machine code** but may contain **unresolved references** to code in other modules or libraries",
+     "For example, module A calls a subroutine that is written in module B",
+     "The compiler of module A does not know **where** B's subroutine will be in memory",
+     "These gaps must be filled before the program can run, which is the **linker's** job",
+     "Splitting into modules means a change to one module only needs **that module** re-translated"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Object code",
+      "p": "The machine code output of a translator, which may need to be linked with other object code before it can be run."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The linker",
+    "p": "A **linker** is a utility that takes one or more object code files, together with any library routines they use, and combines them into a **single executable file**. Its key job is to **resolve the references** (links) between modules, putting in the correct memory addresses for subroutines and variables that are defined in a different file.",
+    "bullets": [
+     "**Combines** separately compiled object code modules into one program",
+     "Includes the required **library routines** in the program (or links to them)",
+     "**Resolves references**: replaces calls to external subroutines with their actual addresses",
+     "Produces a single **executable file** that can be run",
+     "If a referenced subroutine cannot be found, the linker reports an error (a **linking error**)",
+     "Allows programs to be built from **reusable, separately written** parts"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Linker",
+      "p": "A program that combines object code files and library routines into a single executable program, resolving the references between them."
+     },
+     {
+      "k": "warn",
+      "t": "Not a translator",
+      "p": "The linker does not translate code. It works on code that has already been translated into object code."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Static and dynamic linking",
+    "p": "There are two ways the linker can bring in library code. In **static linking** the library code is **copied into** the executable. In **dynamic linking** the executable just contains a **reference** to a shared library file, which is linked in when the program is loaded or run.",
+    "bullets": [
+     "**Static**: the executable contains everything it needs, so it runs even if the library is not installed",
+     "**Static**: the executable file is **larger**, and if the library is updated the program must be re-linked",
+     "**Dynamic**: the executable is **smaller** and many programs can **share** one copy of the library in memory",
+     "**Dynamic**: updating the shared library updates every program that uses it",
+     "**Dynamic**: the program fails to run if the library file is **missing** or is an incompatible version",
+     "On Windows, dynamic libraries are DLL files (dynamic link libraries)"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Static linking",
+      "Dynamic linking"
+     ],
+     "rows": [
+      [
+       "Library code",
+       "Copied into executable",
+       "Kept in a separate shared file"
+      ],
+      [
+       "File size",
+       "Larger",
+       "Smaller"
+      ],
+      [
+       "Library missing?",
+       "Still runs",
+       "Will not run"
+      ],
+      [
+       "Library updated",
+       "Must re-link",
+       "Picks up update automatically"
+      ],
+      [
+       "Memory use",
+       "Each program has its own copy",
+       "One copy can be shared"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Static linking copies the library routine into each executable. Dynamic linking leaves a reference, so several programs share one library file.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"40\" y=\"22\" font-size=\"13\" fill=\"#1d4ed8\">Static linking</text><text x=\"240\" y=\"22\" font-size=\"13\" fill=\"#15803d\">Dynamic linking</text><line x1=\"200\" y1=\"10\" x2=\"200\" y2=\"230\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"40\" width=\"150\" height=\"80\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"30\" y=\"60\" font-size=\"12\" fill=\"#1b2540\">Program A</text><rect x=\"30\" y=\"74\" width=\"130\" height=\"34\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"40\" y=\"95\" font-size=\"11\" fill=\"#1b2540\">Library copy</text><rect x=\"20\" y=\"136\" width=\"150\" height=\"80\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"30\" y=\"156\" font-size=\"12\" fill=\"#1b2540\">Program B</text><rect x=\"30\" y=\"170\" width=\"130\" height=\"34\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"40\" y=\"191\" font-size=\"11\" fill=\"#1b2540\">Library copy</text><rect x=\"215\" y=\"40\" width=\"90\" height=\"40\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"225\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">Program A</text><rect x=\"215\" y=\"176\" width=\"90\" height=\"40\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"225\" y=\"200\" font-size=\"12\" fill=\"#1b2540\">Program B</text><rect x=\"320\" y=\"100\" width=\"70\" height=\"50\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"328\" y=\"121\" font-size=\"11\" fill=\"#1b2540\">Shared</text><text x=\"328\" y=\"137\" font-size=\"11\" fill=\"#1b2540\">library</text><line x1=\"305\" y1=\"62\" x2=\"340\" y2=\"98\" stroke=\"#15803d\" stroke-width=\"2\"/><line x1=\"305\" y1=\"194\" x2=\"340\" y2=\"152\" stroke=\"#15803d\" stroke-width=\"2\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The loader",
+    "p": "A **loader** is part of the **operating system**. When the user runs a program, the loader **copies the executable file from secondary storage into main memory (RAM)**, because the CPU can only execute instructions that are in main memory. It then prepares the program and starts it running.",
+    "bullets": [
+     "**Copies** the executable from secondary storage (e.g. SSD or hard disk) **into RAM**",
+     "**Allocates memory** space for the program and its data",
+     "**Adjusts (relocates) memory addresses** in the program to match where it was actually placed in RAM",
+     "Links any **dynamic (shared) libraries** the program needs",
+     "Passes control to the program by setting the **program counter** to its first instruction",
+     "Without a loader the program would stay on disk and could not run"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Loader",
+      "p": "Part of the operating system that copies a program from secondary storage into main memory, ready for it to be executed."
+     },
+     {
+      "k": "key",
+      "t": "Why relocation?",
+      "p": "The program does not know in advance where in RAM it will be placed, so addresses are adjusted when it is loaded."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The loader copies the executable from secondary storage into a free area of RAM, alongside the operating system and any shared library already in memory.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"80\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"30\" y=\"104\" font-size=\"12\" fill=\"#1b2540\">Secondary</text><text x=\"30\" y=\"120\" font-size=\"12\" fill=\"#1b2540\">storage</text><text x=\"30\" y=\"146\" font-size=\"11\" fill=\"#6d28d9\">game.exe</text><text x=\"152\" y=\"104\" font-size=\"12\" fill=\"#15803d\">Loader</text><line x1=\"134\" y1=\"120\" x2=\"236\" y2=\"120\" stroke=\"#15803d\" stroke-width=\"2\" marker-end=\"url(#b)\"/><text x=\"280\" y=\"22\" font-size=\"13\" fill=\"#1b2540\">RAM</text><rect x=\"240\" y=\"30\" width=\"140\" height=\"46\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"250\" y=\"57\" font-size=\"12\" fill=\"#1b2540\">Operating system</text><rect x=\"240\" y=\"76\" width=\"140\" height=\"46\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"250\" y=\"103\" font-size=\"12\" fill=\"#1b2540\">Shared library</text><rect x=\"240\" y=\"122\" width=\"140\" height=\"46\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"250\" y=\"149\" font-size=\"12\" fill=\"#1b2540\">game.exe</text><rect x=\"240\" y=\"168\" width=\"140\" height=\"46\" fill=\"#f8fafc\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"195\" font-size=\"12\" fill=\"#64748b\">Free memory</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Linker versus loader",
+    "p": "These two are easy to mix up because their names are similar and they work one after the other. The **linker builds** the executable file; the **loader puts it into memory** so it can run.",
+    "bullets": [
+     "Linker works at **build time**; loader works at **run time** (when the program is started)",
+     "Linker output is a **file**; loader output is a program **in RAM**",
+     "Linker is a **utility/development tool**; loader is part of the **operating system**"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Linker",
+      "Loader"
+     ],
+     "rows": [
+      [
+       "Input",
+       "Object code and libraries",
+       "Executable file"
+      ],
+      [
+       "Output",
+       "One executable file",
+       "Program in main memory"
+      ],
+      [
+       "When",
+       "After translation",
+       "When the program is run"
+      ],
+      [
+       "Main job",
+       "Resolve references between modules",
+       "Copy into RAM and adjust addresses"
+      ],
+      [
+       "Part of",
+       "Development tools",
+       "Operating system"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Memory hook",
+      "p": "Link = join together. Load = put into memory."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Libraries",
+    "p": "A **library** is a collection of **pre-written, pre-compiled and tested** subroutines (procedures and functions) that a programmer can use in their own programs. Instead of writing code to, say, draw graphics or work with dates, the programmer **imports** a library and calls its routines.",
+    "bullets": [
+     "Contains ready-made **subroutines** for common tasks, e.g. maths, graphics, file handling, networking",
+     "Already **compiled**, so it is linked in rather than translated again",
+     "Already **tested**, so it is likely to be **reliable** and free of errors",
+     "Often written by **experts**, so routines are usually **efficient**",
+     "The programmer only needs to know the routine's **name, parameters and return value** (its interface), not how it works inside",
+     "Examples: Python's math and random modules"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Library",
+      "p": "A collection of pre-written (and pre-compiled) subroutines that can be used in other programs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Standard functions",
+    "p": "A **standard function** is a function that is **built into** the programming language and is always available without the programmer writing it. Because they are part of the language, they are thoroughly tested and well documented.",
+    "bullets": [
+     "Examples: **print**, **input**, **len** (length of a string or list), **int** and **str** (type conversion), **round**, **abs**",
+     "Common tasks programmers need again and again",
+     "Usually **return a value**, e.g. len('cat') returns 3",
+     "Saves time, because the programmer does not need to write or test them",
+     "Makes code **easier to read**, because other programmers recognise standard function names",
+     "Some standard functions are provided through a **standard library** that comes with the language"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Standard function",
+      "p": "A pre-written function supplied as part of a programming language, available for any program to use."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Advantages of using libraries and standard functions",
+    "p": "Reusing code is one of the most important ideas in software development. Libraries and standard functions mean programmers do not 'reinvent the wheel', which reduces development time and errors.",
+    "bullets": [
+     "**Saves time**: no need to write, translate or test the routine",
+     "**Reliable**: already tested and used by many programmers",
+     "**Efficient**: often optimised by expert programmers",
+     "Allows programmers to use **complex code** (e.g. encryption, graphics) they could not easily write themselves",
+     "**Reduces program size** of source code and makes it shorter and easier to read",
+     "**Consistent**: everyone uses the same well-known routines, making maintenance easier"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why tested matters",
+      "p": "Because library code has already been tested, the programmer can focus their testing on their own new code."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages and limitations",
+    "p": "For a balanced answer you should know the drawbacks too. A library routine was written for general use, not for your exact problem.",
+    "bullets": [
+     "May **not do exactly** what is needed, so code may need adapting or a workaround",
+     "The programmer **cannot easily see or change** how the routine works",
+     "Including a whole library (static linking) can make the executable **larger**",
+     "Relies on the library being **maintained**; a bug or security flaw in it affects your program",
+     "Dynamically linked libraries must be **present** on the user's computer, with a compatible version",
+     "Need time to **learn** how to use the library correctly"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not overstate",
+      "p": "Library code is less likely to contain errors, but you cannot say it is guaranteed bug-free."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Linking errors",
+    "p": "A **linking error** happens when the linker cannot complete its job, so no executable is produced. This links this spec point to the programming errors topic.",
+    "bullets": [
+     "A subroutine is called but its module or library was **not included**",
+     "The subroutine name is **misspelt**, so the linker cannot match the call to the routine",
+     "The required library file is **missing**",
+     "The code may have compiled with no syntax errors, but still fails at the linking stage"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Spot the clue",
+      "p": "If a question says the code translated successfully but the program could not be built because a routine could not be found, the answer is a linking error."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Building flat-pack furniture with a delivery service",
+   "p": "Each **module** is a pre-cut panel made in a different factory (object code). **Library routines** are the standard screws and hinges you buy rather than make yourself, because they are reliable and already tested. The **linker** is the person who reads the instructions, works out which hole matches which screw (resolving references) and assembles everything into one finished wardrobe (the executable). The **loader** is the delivery team who carry the finished wardrobe from the warehouse (secondary storage) into your bedroom (RAM) and put it in the free space, ready to use. Where it breaks down: a real wardrobe is only built once, but a loader copies the program into memory every time it runs, and with dynamic linking some of the 'hinges' are only attached when it is delivered."
+  },
+  "terms": [
+   {
+    "t": "Source code",
+    "d": "Program code written by the programmer in a high-level or assembly language."
+   },
+   {
+    "t": "Object code",
+    "d": "Machine code produced by a translator that may still need linking before it can run."
+   },
+   {
+    "t": "Executable file",
+    "d": "A complete machine code program that can be loaded and run."
+   },
+   {
+    "t": "Module",
+    "d": "A separate part of a program, written and translated on its own."
+   },
+   {
+    "t": "Linker",
+    "d": "Combines object code modules and library routines into one executable, resolving references between them."
+   },
+   {
+    "t": "Resolving references",
+    "d": "Replacing a call to a routine in another module with that routine's actual address."
+   },
+   {
+    "t": "Static linking",
+    "d": "Library code is copied into the executable file."
+   },
+   {
+    "t": "Dynamic linking",
+    "d": "The executable refers to a shared library file that is linked in when the program is loaded or run."
+   },
+   {
+    "t": "DLL",
+    "d": "Dynamic link library: a shared library file used with dynamic linking (Windows)."
+   },
+   {
+    "t": "Loader",
+    "d": "Part of the operating system that copies an executable from secondary storage into main memory ready to run."
+   },
+   {
+    "t": "Relocation",
+    "d": "Adjusting the memory addresses in a program to match where it has been placed in RAM."
+   },
+   {
+    "t": "Library",
+    "d": "A collection of pre-written, pre-compiled and tested subroutines for use in other programs."
+   },
+   {
+    "t": "Standard function",
+    "d": "A function built into a programming language, such as len or print."
+   },
+   {
+    "t": "Subroutine",
+    "d": "A named block of code (procedure or function) that performs a specific task and can be called."
+   },
+   {
+    "t": "Linking error",
+    "d": "An error where the linker cannot find or join a referenced routine, so no executable is produced."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "The linker translates the code into machine code.",
+    "r": "The **translator** produces machine code; the linker **combines** already-translated object code and libraries into one executable."
+   },
+   {
+    "w": "The loader links the files together.",
+    "r": "The loader **copies the executable into RAM** (and adjusts addresses); joining files is the linker's job."
+   },
+   {
+    "w": "The loader loads the program onto the hard disk.",
+    "r": "The loader copies the program **from secondary storage into main memory (RAM)**."
+   },
+   {
+    "w": "A library is a place where programs are stored.",
+    "r": "A library is a **collection of pre-written, pre-compiled subroutines** that can be used in other programs."
+   },
+   {
+    "w": "Libraries mean the program has no errors.",
+    "r": "Library routines are **already tested so are reliable**, but your own code still needs testing."
+   },
+   {
+    "w": "Standard functions are functions the programmer writes.",
+    "r": "Standard functions are **built into the language**, e.g. len, print, int."
+   },
+   {
+    "w": "Using a library saves time (with no reason).",
+    "r": "Explain why: the code is **already written and tested**, so the programmer does not need to write or test it."
+   },
+   {
+    "w": "Dynamic linking makes the executable bigger.",
+    "r": "**Static** linking makes it bigger because library code is copied in; dynamic linking keeps it smaller."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of a linker.",
+    "marks": 1,
+    "model": [
+     "To combine object code (modules and library routines) into a single executable program"
+    ],
+    "tip": "Use 'combine' and 'executable'."
+   },
+   {
+    "q": "State the purpose of a loader.",
+    "marks": 1,
+    "model": [
+     "To copy a program from secondary storage into main memory/RAM so it can be executed"
+    ],
+    "tip": "Say both where from and where to."
+   },
+   {
+    "q": "Describe what is meant by a library.",
+    "marks": 2,
+    "model": [
+     "A collection of pre-written / pre-compiled subroutines",
+     "that can be used (imported) in other programs"
+    ],
+    "tip": "Pre-written plus reusable."
+   },
+   {
+    "q": "Give two examples of standard functions.",
+    "marks": 2,
+    "model": [
+     "Any two from: print, input, len, int, str, round, abs, random"
+    ],
+    "tip": "Real function names, not descriptions."
+   },
+   {
+    "q": "Explain two advantages of using library routines.",
+    "marks": 4,
+    "model": [
+     "Saves development time",
+     "because the code does not need to be written from scratch",
+     "Reliable / fewer errors",
+     "because the routines have already been tested (by many users)"
+    ],
+    "tip": "Each advantage needs a reason for the second mark."
+   },
+   {
+    "q": "Describe the role of the linker when a program has been split into several modules.",
+    "marks": 2,
+    "model": [
+     "Each module is translated separately into object code",
+     "The linker joins the modules and resolves references between them (e.g. calls to subroutines in other modules) into one executable"
+    ],
+    "tip": "Mention resolving references for the higher mark."
+   },
+   {
+    "q": "Describe the tasks performed by a loader.",
+    "marks": 4,
+    "model": [
+     "Copies executable from secondary storage into RAM",
+     "Allocates memory space for the program",
+     "Adjusts/relocates memory addresses to match where it was loaded",
+     "Links dynamic libraries / sets the program counter to start execution"
+    ],
+    "tip": "Four distinct tasks for four marks."
+   },
+   {
+    "q": "Compare static and dynamic linking.",
+    "marks": 4,
+    "model": [
+     "Static copies library code into the executable; dynamic stores a reference to a shared library",
+     "Static executable is larger; dynamic is smaller",
+     "Static runs without the library installed; dynamic needs the library present",
+     "Dynamic libraries can be shared in memory / updated without re-linking"
+    ],
+    "tip": "Write comparative sentences that mention both."
+   },
+   {
+    "q": "State one disadvantage of using a library routine.",
+    "marks": 1,
+    "model": [
+     "May not do exactly what is required / cannot see or modify its code / may increase program size / depends on library being available"
+    ],
+    "tip": "Any one valid point."
+   },
+   {
+    "q": "Discuss the process of turning separately written source code modules into a running program, including the roles of the linker, loader and libraries.",
+    "marks": 6,
+    "model": [
+     "Each module's source code is translated by a compiler/assembler into object code",
+     "Object code may contain unresolved references to other modules or library routines",
+     "Libraries provide pre-written, pre-compiled, tested routines used by the modules",
+     "The linker combines the object code files and library routines into one executable, resolving references/addresses",
+     "Linking may be static (library copied in, larger file) or dynamic (shared library referenced)",
+     "The loader (part of the OS) copies the executable from secondary storage into RAM",
+     "The loader allocates memory, relocates addresses and starts execution",
+     "If a routine cannot be found, a linking error occurs"
+    ],
+    "tip": "Follow the sequence in order and name each piece of software's job."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A team writes a game as three modules: graphics, physics and main. Main calls a subroutine jump() in physics and uses a maths library. Explain how this becomes a program the user can run.",
+    "steps": [
+     "Each module is compiled separately into object code. Main's object code contains a call to jump() but no address for it yet.",
+     "The maths library is already compiled, so it is not translated again.",
+     "The linker combines graphics, physics and main object code with the maths library routines.",
+     "The linker resolves the reference: the call to jump() in main is given the address of jump() in physics.",
+     "The result is one executable file saved on secondary storage.",
+     "When the user runs the game, the loader copies the executable into RAM, allocates memory, adjusts addresses and starts it."
+    ],
+    "ans": "Compile each module to object code, link them with the library into one executable (resolving references such as jump()), then the loader copies the executable into RAM and starts it."
+   },
+   {
+    "q": "A programmer needs the square root of a number. Explain why they should use the library function sqrt() rather than writing their own.",
+    "steps": [
+     "sqrt() is already written, so no development time is spent on it.",
+     "It has been tested by many users, so it is reliable and gives accurate results.",
+     "It was written by experts, so it is likely to be efficient.",
+     "Other programmers recognise sqrt(), so the code is easier to read and maintain.",
+     "A drawback: the programmer cannot change how it works, but for square root this is not needed."
+    ],
+    "ans": "Using sqrt() saves time, is reliable because it is tested, is efficient and makes code easier to read, so it is the better choice."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.8.1",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.131Z"
+ },
+ "cs_eduqas.8.2": {
+  "summary": "An IDE contains **debugging tools** that help a programmer find and fix errors. **Error diagnostics** report what went wrong and where; a **trace** shows the order lines are executed and how values change; **break points** pause the program at a chosen line; a **variable watch** displays the current values of chosen variables; and a **memory inspector** shows the contents of memory locations. Once a program works, **code optimisation** makes it run faster or use less memory without changing what it does.",
+  "core": [
+   {
+    "h": "Why debugging tools are needed",
+    "p": "A **bug** is an error in a program. Syntax errors are usually reported by the translator, but **logic errors** and **run-time errors** are much harder to find because the program may run but give the wrong answer, or crash part way. Debugging tools let the programmer **look inside** the running program instead of guessing.",
+    "bullets": [
+     "**Debugging** means finding and removing errors from a program",
+     "Without tools, programmers add extra print statements and guess, which is slow",
+     "Debugging tools show **where** the program is, **what values** variables have and **what path** it took",
+     "They are especially useful for **logic errors**, which the translator cannot detect",
+     "They save time, so programs are developed and maintained more cheaply"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Debugging",
+      "p": "The process of finding and correcting errors (bugs) in a program."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Error diagnostics",
+    "p": "**Error diagnostics** are the messages the translator or IDE gives when it finds an error. A good diagnostic tells the programmer the **type of error**, a **description** of it and the **line number** where it was detected, so the programmer knows where to look and what to fix.",
+    "bullets": [
+     "Reports the **line number** where the error was found",
+     "States the **type** of error, e.g. syntax error, type error, division by zero",
+     "Gives a **description**, e.g. 'name total is not defined'",
+     "Some IDEs **highlight** the line or **underline** the faulty code",
+     "May **suggest a fix**, e.g. 'did you mean total?'",
+     "Mainly helps with **syntax errors** and **run-time errors**; it cannot detect most logic errors"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Error diagnostics",
+      "p": "Messages produced by the IDE or translator that identify an error, its type and where in the code it occurred."
+     },
+     {
+      "k": "warn",
+      "t": "Not always the exact line",
+      "p": "The line reported is where the error was **detected**, which may be after the real mistake, e.g. a missing bracket on the line before."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Trace",
+    "p": "A **trace** follows the execution of a program **one statement at a time**, showing the order in which lines run and, usually, the values of variables after each step. This is the computer doing the same job as a **trace table** on paper. Stepping through code line by line is often called **single stepping**.",
+    "bullets": [
+     "Shows the **path of execution**: which lines run and in what order",
+     "Shows which branch of an **IF** was taken and how many times a **loop** repeated",
+     "Often displays variable values at **each step**",
+     "The programmer can **step** through one line at a time and compare with what they expected",
+     "Very good for finding **logic errors**, such as a loop that runs one time too many",
+     "Can be slow for long programs, so it is often combined with **break points**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Trace",
+      "p": "A tool that shows the sequence of statements executed and the values of variables as the program runs, step by step."
+     },
+     {
+      "k": "tip",
+      "t": "Link to trace tables",
+      "p": "A trace tool is an automatic version of the trace table you complete in exam questions."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Single stepping through a loop. The arrow shows the line about to run and the table records how variables change at each step, just like a trace table.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"20\" width=\"190\" height=\"120\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"20\" y=\"14\" font-size=\"12\" fill=\"#1d4ed8\">Code</text><text x=\"36\" y=\"44\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">total = 0</text><text x=\"36\" y=\"64\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">for i in 1 to 3</text><text x=\"36\" y=\"84\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">  total += i</text><text x=\"36\" y=\"104\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(total)</text><polygon points=\"16,76 28,80 16,84\" fill=\"#b91c1c\" stroke=\"#b91c1c\"/><rect x=\"220\" y=\"20\" width=\"170\" height=\"140\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"230\" y=\"14\" font-size=\"12\" fill=\"#b45309\">Trace output</text><text x=\"232\" y=\"40\" font-size=\"12\" fill=\"#1b2540\">Step</text><text x=\"282\" y=\"40\" font-size=\"12\" fill=\"#1b2540\">i</text><text x=\"322\" y=\"40\" font-size=\"12\" fill=\"#1b2540\">total</text><line x1=\"224\" y1=\"46\" x2=\"386\" y2=\"46\" stroke=\"#b45309\"/><text x=\"240\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">1</text><text x=\"282\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">-</text><text x=\"330\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">0</text><text x=\"240\" y=\"84\" font-size=\"12\" fill=\"#1b2540\">2</text><text x=\"282\" y=\"84\" font-size=\"12\" fill=\"#1b2540\">1</text><text x=\"330\" y=\"84\" font-size=\"12\" fill=\"#1b2540\">1</text><text x=\"240\" y=\"104\" font-size=\"12\" fill=\"#1b2540\">3</text><text x=\"282\" y=\"104\" font-size=\"12\" fill=\"#1b2540\">2</text><text x=\"330\" y=\"104\" font-size=\"12\" fill=\"#1b2540\">3</text><text x=\"240\" y=\"124\" font-size=\"12\" fill=\"#1b2540\">4</text><text x=\"282\" y=\"124\" font-size=\"12\" fill=\"#1b2540\">3</text><text x=\"330\" y=\"124\" font-size=\"12\" fill=\"#1b2540\">6</text><rect x=\"10\" y=\"180\" width=\"190\" height=\"40\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"20\" y=\"204\" font-size=\"12\" fill=\"#1b2540\">Step button: next line</text><text x=\"230\" y=\"204\" font-size=\"12\" fill=\"#b91c1c\">Red arrow = next line</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Break points",
+    "p": "A **break point** is a marker the programmer places on a line of code. When the program runs, it executes normally until it reaches that line and then **pauses**. While paused, the programmer can inspect variable values and then step through or continue.",
+    "bullets": [
+     "Set by clicking in the **line number margin**; usually shown as a **red dot**",
+     "Program **runs at normal speed** up to the break point, then stops",
+     "Lets the programmer check the **state of the program** at a precise point",
+     "Useful to test whether a section of code is **reached at all**",
+     "Several break points can be set to **narrow down** where an error starts",
+     "Avoids stepping through hundreds of lines that are known to work"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Break point",
+      "p": "A point set in the code where execution will pause so that the programmer can examine the values of variables."
+     },
+     {
+      "k": "key",
+      "t": "Works with the others",
+      "p": "Break points are usually combined with a variable watch: pause at the break point, then read the watched values."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A break point on line 4. The program runs lines 1 to 3 at full speed and pauses before line 4, so the programmer can look at the values in the variable watch window.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"20\" width=\"220\" height=\"130\" fill=\"#f8fafc\" stroke=\"#1b2540\"/><rect x=\"10\" y=\"20\" width=\"40\" height=\"130\" fill=\"#e9d5ff\" stroke=\"#6d28d9\"/><text x=\"34\" y=\"44\" font-size=\"12\" fill=\"#6d28d9\">1</text><text x=\"34\" y=\"68\" font-size=\"12\" fill=\"#6d28d9\">2</text><text x=\"34\" y=\"92\" font-size=\"12\" fill=\"#6d28d9\">3</text><text x=\"34\" y=\"116\" font-size=\"12\" fill=\"#6d28d9\">4</text><text x=\"34\" y=\"140\" font-size=\"12\" fill=\"#6d28d9\">5</text><circle cx=\"21\" cy=\"112\" r=\"6\" fill=\"#dc2626\" stroke=\"#991b1b\"/><rect x=\"51\" y=\"102\" width=\"178\" height=\"20\" fill=\"#fde68a\" stroke=\"#fde68a\"/><text x=\"58\" y=\"44\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">a = 10</text><text x=\"58\" y=\"68\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">b = 0</text><text x=\"58\" y=\"92\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">b = b - 5</text><text x=\"58\" y=\"116\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">c = a / b</text><text x=\"58\" y=\"140\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">print(c)</text><rect x=\"250\" y=\"20\" width=\"140\" height=\"100\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"260\" y=\"40\" font-size=\"12\" fill=\"#15803d\">Variable watch</text><text x=\"262\" y=\"64\" font-size=\"12\" fill=\"#1b2540\">a = 10</text><text x=\"262\" y=\"84\" font-size=\"12\" fill=\"#1b2540\">b = -5</text><text x=\"262\" y=\"104\" font-size=\"12\" fill=\"#1b2540\">c = (not set)</text><text x=\"10\" y=\"180\" font-size=\"12\" fill=\"#dc2626\">Red dot = break point</text><text x=\"10\" y=\"204\" font-size=\"12\" fill=\"#b45309\">Yellow line = paused here</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Variable watch",
+    "p": "A **variable watch** (watch window) lets the programmer choose variables to **monitor**. Their **current values** are displayed and updated as the program runs or is stepped through. This lets the programmer see the moment a value becomes **wrong**.",
+    "bullets": [
+     "Programmer selects the variables to **watch**",
+     "Shows each variable's **current value** (and often its data type)",
+     "Values update as the program **steps** or when it **pauses** at a break point",
+     "Helps spot a variable that has an **unexpected value**, e.g. a negative total",
+     "Some IDEs can pause when a watched value **changes** or meets a condition",
+     "Much quicker than adding print statements and removing them later"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Variable watch",
+      "p": "A tool that displays the current values of selected variables while a program is running, so changes can be monitored."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Memory inspector",
+    "p": "A **memory inspector** displays the **contents of memory locations** used by the program, usually as addresses with their values in **hexadecimal** (and sometimes as characters). It lets the programmer see what is really stored in RAM, which is useful for lower-level problems that a variable watch would not show.",
+    "bullets": [
+     "Shows **memory addresses** and the **data stored** at each one",
+     "Values are often shown in **hexadecimal**, sometimes with an ASCII view",
+     "Lets the programmer see how data such as arrays and strings is laid out in memory",
+     "Helps find problems such as data being written to the **wrong location** or past the end of an array",
+     "Most useful with **low-level** languages such as assembly, where you work with addresses directly",
+     "Can show whether memory is being used **efficiently**"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Memory inspector",
+      "p": "A tool that displays the contents of memory locations (addresses) used by a program while it runs."
+     },
+     {
+      "k": "tip",
+      "t": "Watch vs inspector",
+      "p": "Variable watch = values of named variables. Memory inspector = raw contents of memory addresses."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A memory inspector shows each address and the byte stored there in hexadecimal, plus the matching ASCII character. Here the string CAT is stored in three addresses in a row.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"110\" y=\"22\" font-size=\"13\" fill=\"#1b2540\">Memory inspector</text><rect x=\"60\" y=\"34\" width=\"280\" height=\"26\" fill=\"#1b2540\" stroke=\"#1b2540\"/><text x=\"80\" y=\"52\" font-size=\"12\" fill=\"#ffffff\">Address</text><text x=\"180\" y=\"52\" font-size=\"12\" fill=\"#ffffff\">Hex</text><text x=\"260\" y=\"52\" font-size=\"12\" fill=\"#ffffff\">ASCII</text><rect x=\"60\" y=\"60\" width=\"280\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"80\" y=\"78\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">00A0</text><text x=\"180\" y=\"78\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">43</text><text x=\"270\" y=\"78\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">C</text><rect x=\"60\" y=\"86\" width=\"280\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"80\" y=\"104\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">00A1</text><text x=\"180\" y=\"104\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">41</text><text x=\"270\" y=\"104\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">A</text><rect x=\"60\" y=\"112\" width=\"280\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"80\" y=\"130\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">00A2</text><text x=\"180\" y=\"130\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">54</text><text x=\"270\" y=\"130\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">T</text><rect x=\"60\" y=\"138\" width=\"280\" height=\"26\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"80\" y=\"156\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">00A3</text><text x=\"180\" y=\"156\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">FF</text><text x=\"270\" y=\"156\" font-size=\"12\" font-family=\"monospace\" fill=\"#1b2540\">?</text><text x=\"60\" y=\"192\" font-size=\"12\" fill=\"#1d4ed8\">Blue rows: string CAT</text><text x=\"60\" y=\"212\" font-size=\"12\" fill=\"#b91c1c\">Red row: unexpected value</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Comparing the debugging tools",
+    "p": "Exam questions often give a scenario and ask which tool would be most useful. Learn what each tool **shows** and what kind of problem it is best for.",
+    "bullets": [
+     "Need to know **where** an error is reported: error diagnostics",
+     "Need to know **which path** the code took: trace",
+     "Need to **stop** at a specific point: break point",
+     "Need to see **how a value changes**: variable watch",
+     "Need to see **raw memory contents**: memory inspector"
+    ],
+    "table": {
+     "head": [
+      "Tool",
+      "What it does",
+      "Best for"
+     ],
+     "rows": [
+      [
+       "Error diagnostics",
+       "Reports error type, message and line number",
+       "Syntax and run-time errors"
+      ],
+      [
+       "Trace",
+       "Shows each line executed and values step by step",
+       "Logic errors in loops and selection"
+      ],
+      [
+       "Break point",
+       "Pauses execution at a chosen line",
+       "Checking state at a key point"
+      ],
+      [
+       "Variable watch",
+       "Displays current values of chosen variables",
+       "Seeing when a value goes wrong"
+      ],
+      [
+       "Memory inspector",
+       "Shows contents of memory addresses",
+       "Low-level and memory problems"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Using the tools together",
+    "p": "In practice a programmer uses the tools in combination. A typical approach to a logic error is to set a break point just before the suspect code, run to it, check the watched variables, then single step (trace) until a value becomes wrong.",
+    "bullets": [
+     "1. Test the program and notice the **wrong output**",
+     "2. Set a **break point** before the section you suspect",
+     "3. Add the important variables to the **variable watch**",
+     "4. Run to the break point, then **step** through line by line",
+     "5. Note the exact line where a watched value becomes **unexpected**",
+     "6. Fix the code and **re-test** with the same test data"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Re-test",
+      "p": "After fixing a bug, always re-run the tests, because a fix can introduce new errors."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Code optimisation",
+    "p": "**Code optimisation** means changing a program so that it **runs faster** and/or **uses fewer resources** such as memory, while still producing **exactly the same results**. It can be done by the programmer, and many compilers also optimise code automatically as their final stage.",
+    "bullets": [
+     "Aim: **faster execution** and/or **less memory** (and smaller file size)",
+     "The program's **output and behaviour must not change**",
+     "**Remove redundant code**: statements that are never used or never reached",
+     "Move calculations that give the same answer every time **outside a loop**",
+     "Use **efficient algorithms**, e.g. binary search instead of linear search on sorted data",
+     "Avoid **repeating** work: store a result in a variable rather than recalculating it",
+     "Choose suitable **data types** so less memory is used",
+     "Compilers may optimise automatically, for example by simplifying expressions"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Code optimisation",
+      "p": "Modifying code so that it executes more quickly and/or uses less memory, without changing what the program does."
+     },
+     {
+      "k": "warn",
+      "t": "Trade-off",
+      "p": "Heavily optimised code can be harder to read and maintain, and optimising takes development time."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why optimise?",
+    "p": "Optimisation matters most when a program runs on limited hardware, handles huge amounts of data, or must respond very quickly. A small saving inside a loop that runs a million times becomes a large saving overall.",
+    "bullets": [
+     "Programs on **embedded systems** may have little memory and a slow processor",
+     "**Faster programs** give a better user experience, e.g. games and websites",
+     "Less processing means **lower power use**, so longer battery life",
+     "Servers handling many users save money with efficient code",
+     "Optimise **after** the program works correctly; correctness comes first"
+    ],
+    "table": {
+     "head": [
+      "Before optimisation",
+      "After optimisation"
+     ],
+     "rows": [
+      [
+       "Calculates rate * 1.2 inside the loop every time",
+       "Calculates it once before the loop"
+      ],
+      [
+       "Linear search through sorted list",
+       "Binary search"
+      ],
+      [
+       "Unused variables and subroutines left in",
+       "Redundant code removed"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Exam technique for debugging questions",
+    "p": "Most marks come from **describing** a tool and then **explaining how it helps** in the given situation. Generic answers lose marks.",
+    "bullets": [
+     "Use the exact names: **error diagnostics, trace, break point, variable watch, memory inspector**",
+     "For each tool: say **what it does**, then **how it helps find the error**",
+     "Refer to the **scenario**: name the variable or line in the question",
+     "Remember that debugging tools help **find** errors; the programmer **fixes** them",
+     "For optimisation, always say the code does the **same job** but faster or with less memory"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Two-step answer",
+      "p": "'A break point pauses the program at line 12 (what), so the programmer can check the value of score at that moment (how it helps).'"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Investigating a car that makes a strange noise",
+   "p": "**Error diagnostics** are the warning lights on the dashboard: they tell you what kind of fault and roughly where. A **trace** is a dash-cam recording every move the car made, in order. A **break point** is pulling over at a chosen junction to look under the bonnet. A **variable watch** is the set of gauges you keep an eye on (speed, temperature, fuel) as you drive. The **memory inspector** is the mechanic plugging a laptop into the engine to read raw sensor data. **Optimisation** is tuning the engine so it goes faster and uses less fuel while still getting you to the same place. Where it breaks down: a car can only be inspected while it is actually running on the road, but a program can be paused, stepped backwards in thought, and re-run with exactly the same input as many times as you like."
+  },
+  "terms": [
+   {
+    "t": "Bug",
+    "d": "An error in a program."
+   },
+   {
+    "t": "Debugging",
+    "d": "Finding and correcting errors in a program."
+   },
+   {
+    "t": "Error diagnostics",
+    "d": "Messages that identify an error, its type and the line where it was found."
+   },
+   {
+    "t": "Trace",
+    "d": "Shows the sequence of statements executed and variable values step by step."
+   },
+   {
+    "t": "Single stepping",
+    "d": "Executing a program one statement at a time."
+   },
+   {
+    "t": "Break point",
+    "d": "A marker on a line where execution pauses so the program's state can be examined."
+   },
+   {
+    "t": "Variable watch",
+    "d": "A window showing the current values of chosen variables as the program runs."
+   },
+   {
+    "t": "Memory inspector",
+    "d": "A tool that displays the contents of memory addresses used by the program."
+   },
+   {
+    "t": "Memory address",
+    "d": "A number that identifies a location in memory."
+   },
+   {
+    "t": "Hexadecimal",
+    "d": "Base 16 number system often used to display memory contents compactly."
+   },
+   {
+    "t": "Syntax error",
+    "d": "Code that breaks the grammar rules of the language so it cannot be translated."
+   },
+   {
+    "t": "Logic error",
+    "d": "The program runs but produces the wrong result."
+   },
+   {
+    "t": "Run-time error",
+    "d": "An error that occurs while the program is running, e.g. division by zero."
+   },
+   {
+    "t": "Code optimisation",
+    "d": "Changing code so it runs faster and/or uses less memory without changing its results."
+   },
+   {
+    "t": "Redundant code",
+    "d": "Code that is never executed or whose result is never used."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A break point stops the program.",
+    "r": "A break point **pauses** execution at a chosen line so variable values can be **examined**; the program can then continue."
+   },
+   {
+    "w": "Debugging tools fix the errors.",
+    "r": "They help the programmer **find/locate** errors; the programmer then corrects them."
+   },
+   {
+    "w": "A variable watch shows all the memory.",
+    "r": "A variable watch shows the **current values of selected variables**; a **memory inspector** shows contents of memory locations."
+   },
+   {
+    "w": "Error diagnostics find logic errors.",
+    "r": "Diagnostics report **syntax and run-time errors** with a line number; logic errors need trace, break points and watches."
+   },
+   {
+    "w": "Trace means drawing a trace table.",
+    "r": "A trace tool shows **each line executed in order** and the variable values; it automates what a trace table does."
+   },
+   {
+    "w": "Optimisation makes the program do more.",
+    "r": "Optimisation makes code **faster or use less memory** while producing **the same results**."
+   },
+   {
+    "w": "Optimisation removes errors.",
+    "r": "Optimisation improves **efficiency**; removing errors is **debugging**."
+   },
+   {
+    "w": "Naming a tool without explaining how it helps.",
+    "r": "State what the tool does **and** how it helps locate the error in the scenario."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a break point.",
+    "marks": 1,
+    "model": [
+     "A point in the code where execution pauses (so values can be checked)"
+    ],
+    "tip": "Say 'pauses', not just 'stops'."
+   },
+   {
+    "q": "Describe how a variable watch helps a programmer debug a program.",
+    "marks": 2,
+    "model": [
+     "Displays the current values of selected variables as the program runs",
+     "so the programmer can see when a variable takes an unexpected value / where the error occurs"
+    ],
+    "tip": "What it does, then how it helps."
+   },
+   {
+    "q": "Describe what is meant by a trace.",
+    "marks": 2,
+    "model": [
+     "Shows the order/sequence in which statements are executed",
+     "and the values of variables at each step"
+    ],
+    "tip": "Two points: path and values."
+   },
+   {
+    "q": "Describe the purpose of a memory inspector.",
+    "marks": 2,
+    "model": [
+     "Displays the contents of memory locations/addresses",
+     "so the programmer can check what data is actually stored / spot data in the wrong place"
+    ],
+    "tip": "Mention addresses."
+   },
+   {
+    "q": "State two pieces of information an error diagnostic message may give.",
+    "marks": 2,
+    "model": [
+     "Line number of the error",
+     "Type of error / description of the error / suggested fix"
+    ],
+    "tip": "Line number is the most reliable mark."
+   },
+   {
+    "q": "What is meant by code optimisation?",
+    "marks": 2,
+    "model": [
+     "Modifying code so it runs faster / uses less memory",
+     "without changing what the program does / its output"
+    ],
+    "tip": "The 'same result' point is often missed."
+   },
+   {
+    "q": "Give two ways a programmer could optimise code.",
+    "marks": 2,
+    "model": [
+     "Remove redundant/unused code",
+     "Move repeated calculations out of loops / use a more efficient algorithm / avoid recalculating values / use suitable data types"
+    ],
+    "tip": "Be specific."
+   },
+   {
+    "q": "A program to calculate the average of 10 marks gives the wrong answer but no error message. Explain how two debugging tools could help find the error.",
+    "marks": 4,
+    "model": [
+     "Break point: set a break point before the average is calculated",
+     "so the program pauses and the total/count can be inspected",
+     "Variable watch: watch total and count",
+     "to see which value is wrong / when it becomes wrong (e.g. count is 9 not 10)"
+    ],
+    "tip": "No error message means a logic error, so diagnostics are not the best answer."
+   },
+   {
+    "q": "Explain the difference between a variable watch and a memory inspector.",
+    "marks": 2,
+    "model": [
+     "Variable watch shows values of selected named variables",
+     "Memory inspector shows the raw contents of memory addresses"
+    ],
+    "tip": "One point about each."
+   },
+   {
+    "q": "Discuss how the debugging tools in an IDE help programmers to produce working, efficient programs.",
+    "marks": 6,
+    "model": [
+     "Error diagnostics report type of error and line number, so syntax/run-time errors are located quickly",
+     "Trace shows the sequence of statements and values, so the path through selection/loops can be checked",
+     "Break points pause execution at a chosen line so the state can be examined without stepping the whole program",
+     "Variable watch displays values of chosen variables so the point where a value goes wrong is found",
+     "Memory inspector shows contents of memory locations, useful for low-level/memory problems",
+     "Tools are used together, e.g. break point plus watch plus stepping, to locate logic errors",
+     "Tools find errors; programmer fixes them and re-tests",
+     "Code optimisation then makes the working program faster/use less memory without changing results, though it can reduce readability"
+    ],
+    "tip": "Cover all five tools plus optimisation and finish with a judgement."
+   }
+  ],
+  "worked": [
+   {
+    "q": "This code should print the total of 1 to 5 but prints 10. total = 0, for i = 1 to 4: total = total + i, next i, print(total). Show how a trace and variable watch find the error.",
+    "steps": [
+     "Add total and i to the variable watch.",
+     "Set a break point on the print line, or single step through the loop.",
+     "Trace output: i = 1, total = 1; i = 2, total = 3; i = 3, total = 6; i = 4, total = 10.",
+     "The trace shows the loop ends after i = 4. The value 5 is never added.",
+     "So the loop limit is wrong: it should be 1 to 5. Fix and re-test: total = 15."
+    ],
+    "ans": "The trace and watch show the loop stops at i = 4, so the logic error is the loop limit; changing it to 1 to 5 gives the correct total of 15."
+   },
+   {
+    "q": "Optimise this code: for each of 1000 items: price = cost * (1 + vatRate / 100); taxFactor = 1 + vatRate / 100; unusedCount = 0.",
+    "steps": [
+     "Notice that 1 + vatRate / 100 gives the same answer every time round the loop.",
+     "Calculate taxFactor = 1 + vatRate / 100 once, before the loop.",
+     "Inside the loop use price = cost * taxFactor.",
+     "unusedCount is never used, so it is redundant code: remove it.",
+     "The output is identical, but the division is done once instead of 2000 times."
+    ],
+    "ans": "Move the VAT calculation outside the loop, reuse taxFactor and delete the unused variable: same results, fewer operations, so faster."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.8.2",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.136Z"
+ }
+}
