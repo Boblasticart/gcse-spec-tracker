@@ -1,0 +1,1156 @@
+{
+ "cs_eduqas.4.0": {
+  "summary": "A **data structure** is a way of organising and storing related data so it can be used efficiently in a program. A **record** groups together **fields of different data types** that describe one item (such as one student), while an **array** stores a **fixed number of items of the same data type** under one identifier, each reached by an **index**. A **one-dimensional array** is like a single list, a **two-dimensional array** is like a table or grid needing two indexes (row and column), and a top answer can **select and justify** the most appropriate structure for a given problem.",
+  "core": [
+   {
+    "h": "What is a data structure?",
+    "p": "A **data structure** is an organised way of storing a collection of related data under a single name so that a program can store, find and process it efficiently. Without data structures, a program storing 30 test scores would need 30 separate variables, which is slow to write, hard to read and impossible to loop through.",
+    "bullets": [
+     "Groups related data together under **one identifier**.",
+     "Lets a program process lots of data using **loops** instead of repeated code.",
+     "Makes code shorter, clearer and easier to maintain.",
+     "The data structures in this point: **records**, **one-dimensional arrays** and **two-dimensional arrays**.",
+     "Choosing the right structure depends on whether the data items are the **same type** or **different types**, and whether they form a **list** or a **table**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Data structure",
+      "p": "A way of organising and storing related data so that it can be accessed and used efficiently."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Records",
+    "p": "A **record** is a data structure that stores a collection of related **fields**, which can be of **different data types**, about **one item or entity**. For example, a student record might hold an ID (integer), a surname (string), a grade (character), a height (real) and whether they have free meals (Boolean). Each field has a **field name** and is accessed by that name, usually written as recordName.fieldName.",
+    "bullets": [
+     "A record describes **one** thing: one student, one book, one product.",
+     "Made up of **fields**; each field holds one piece of data.",
+     "Fields can be of **different data types**, unlike an array.",
+     "Each field is accessed by its **name**, e.g. student.surname, not by a number.",
+     "A collection of records of the same type is often stored in an **array of records** or a **file**.",
+     "A **key field** (such as StudentID) can be used to uniquely identify each record."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Record",
+      "p": "A data structure made up of a number of fields, which can be of different data types, holding related data about one item."
+     },
+     {
+      "k": "def",
+      "t": "Field",
+      "p": "A single item of data within a record, e.g. surname."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A record for one student. Each row is a field with a name and its data type. A record can hold fields of different data types, which an array cannot.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Student record</text><rect x=\"60\" y=\"36\" width=\"280\" height=\"176\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"60\" y=\"36\" width=\"280\" height=\"36\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"220\" y1=\"36\" x2=\"220\" y2=\"212\" stroke=\"#1b2540\" stroke-width=\"1\"/><g font-size=\"12\" fill=\"#1b2540\"><text x=\"75\" y=\"59\">Field name</text><text x=\"235\" y=\"59\">Data type</text><text x=\"75\" y=\"94\">StudentID</text><text x=\"235\" y=\"94\">Integer</text><text x=\"75\" y=\"122\">Surname</text><text x=\"235\" y=\"122\">String</text><text x=\"75\" y=\"150\">Grade</text><text x=\"235\" y=\"150\">Character</text><text x=\"75\" y=\"178\">Height</text><text x=\"235\" y=\"178\">Real</text><text x=\"75\" y=\"204\">FreeMeals</text><text x=\"235\" y=\"204\">Boolean</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "h": "One-dimensional arrays",
+    "p": "A **one-dimensional (1D) array** is a data structure that holds a **fixed number** of items (called **elements**) that are all of the **same data type**, stored under **one identifier**. Each element is accessed using its **index**, which is its position in the array. Think of it as a single numbered list. In these notes indexes start at 0, which is common in programming; always check the convention used in the question.",
+    "bullets": [
+     "**Same data type** for every element (e.g. all integers).",
+     "**Fixed size** (static): the number of elements is set when the array is declared.",
+     "Each element has an **index**: scores[0] is the first element, scores[5] the sixth.",
+     "Elements are stored **contiguously** (next to each other) in memory, so any element can be accessed directly using its index.",
+     "Because of the index, an array can be processed easily with a **FOR loop**.",
+     "Example: an array of 6 test scores, or the names of 30 students in a class."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Array",
+      "p": "A data structure that stores a fixed number of elements of the same data type under a single identifier, each accessed by an index."
+     },
+     {
+      "k": "warn",
+      "t": "Off by one",
+      "p": "If indexes start at 0, an array of 6 elements has indexes 0 to 5. scores[6] does not exist and would cause an error."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A one-dimensional array called scores with 6 elements, indexed 0 to 5. Every element holds the same data type (integer). scores[3] refers to the fourth element, which holds 33.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><text x=\"200\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">scores: a 1D array</text><text x=\"8\" y=\"78\" font-size=\"12\" fill=\"#1b2540\">Index</text><text x=\"8\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">Value</text><g stroke=\"#1b2540\" stroke-width=\"1.5\"><rect x=\"50\" y=\"90\" width=\"50\" height=\"40\" fill=\"#bbf7d0\"/><rect x=\"100\" y=\"90\" width=\"50\" height=\"40\" fill=\"#bbf7d0\"/><rect x=\"150\" y=\"90\" width=\"50\" height=\"40\" fill=\"#bbf7d0\"/><rect x=\"200\" y=\"90\" width=\"50\" height=\"40\" fill=\"#fde68a\"/><rect x=\"250\" y=\"90\" width=\"50\" height=\"40\" fill=\"#bbf7d0\"/><rect x=\"300\" y=\"90\" width=\"50\" height=\"40\" fill=\"#bbf7d0\"/></g><g font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\"><text x=\"75\" y=\"78\">0</text><text x=\"125\" y=\"78\">1</text><text x=\"175\" y=\"78\">2</text><text x=\"225\" y=\"78\">3</text><text x=\"275\" y=\"78\">4</text><text x=\"325\" y=\"78\">5</text><text x=\"75\" y=\"115\">12</text><text x=\"125\" y=\"115\">45</text><text x=\"175\" y=\"115\">7</text><text x=\"225\" y=\"115\">33</text><text x=\"275\" y=\"115\">21</text><text x=\"325\" y=\"115\">9</text></g><line x1=\"225\" y1=\"132\" x2=\"225\" y2=\"160\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"225\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b45309\">scores[3] = 33</text><text x=\"200\" y=\"215\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">All elements: same data type</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Using a 1D array in code",
+    "p": "Arrays are powerful because a **loop counter** can be used as the index, so the same instructions are applied to every element. Typical tasks are **inputting** values, **outputting** them, **totalling**, finding the **largest/smallest**, and **searching**.",
+    "bullets": [
+     "Declare the array with its size, e.g. an array scores of 6 integers.",
+     "Assign a value: scores[2] = 7.",
+     "Read a value: output scores[2].",
+     "Total all elements: total = 0, then for i = 0 to 5: total = total + scores[i], next i.",
+     "Find the largest: max = scores[0], then for i = 1 to 5: if scores[i] > max then max = scores[i].",
+     "Search: loop through each element and compare it with the target value."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Loop bounds",
+      "p": "In code questions, make sure the loop runs from the first index to the last index. Using 1 to 6 on a 0-indexed array of 6 misses the first element and goes past the end."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Two-dimensional arrays",
+    "p": "A **two-dimensional (2D) array** stores data in a **table or grid** of **rows and columns**. Like a 1D array, it has a **fixed size** and every element has the **same data type**. Each element is accessed using **two indexes**, one for the row and one for the column. You can think of a 2D array as an **array of arrays**: each row is itself a 1D array.",
+    "bullets": [
+     "Needs **two indexes** to access an element, e.g. temps[1][2] or temps[1,2].",
+     "A common convention is **[row][column]**; always follow the order stated in the question.",
+     "Total elements = number of rows x number of columns (a 3 x 4 array has 12 elements).",
+     "Ideal for **grids and tables**: a seating plan, a game board, a timetable, temperatures per day per week, a pixel image.",
+     "All elements must still be the **same data type**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Two-dimensional array",
+      "p": "An array that stores elements of the same data type in rows and columns, where each element is accessed using two indexes."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A 2D array called temps with 3 rows and 4 columns (12 elements). The highlighted element is in row 1, column 2, so temps[1][2] = 18 using the [row][column] convention.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><text x=\"200\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">temps: a 2D array (3 x 4)</text><text x=\"220\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7c3aed\">Column index</text><text x=\"20\" y=\"118\" font-size=\"12\" fill=\"#2563eb\">Row</text><g font-size=\"12\" text-anchor=\"middle\" fill=\"#7c3aed\"><text x=\"130\" y=\"52\">0</text><text x=\"190\" y=\"52\">1</text><text x=\"250\" y=\"52\">2</text><text x=\"310\" y=\"52\">3</text></g><g font-size=\"12\" text-anchor=\"middle\" fill=\"#2563eb\"><text x=\"80\" y=\"82\">0</text><text x=\"80\" y=\"118\">1</text><text x=\"80\" y=\"154\">2</text></g><g stroke=\"#1b2540\" stroke-width=\"1.5\" fill=\"#dbeafe\"><rect x=\"100\" y=\"60\" width=\"60\" height=\"36\"/><rect x=\"160\" y=\"60\" width=\"60\" height=\"36\"/><rect x=\"220\" y=\"60\" width=\"60\" height=\"36\"/><rect x=\"280\" y=\"60\" width=\"60\" height=\"36\"/><rect x=\"100\" y=\"96\" width=\"60\" height=\"36\"/><rect x=\"160\" y=\"96\" width=\"60\" height=\"36\"/><rect x=\"220\" y=\"96\" width=\"60\" height=\"36\" fill=\"#fde68a\"/><rect x=\"280\" y=\"96\" width=\"60\" height=\"36\"/><rect x=\"100\" y=\"132\" width=\"60\" height=\"36\"/><rect x=\"160\" y=\"132\" width=\"60\" height=\"36\"/><rect x=\"220\" y=\"132\" width=\"60\" height=\"36\"/><rect x=\"280\" y=\"132\" width=\"60\" height=\"36\"/></g><g font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\"><text x=\"130\" y=\"82\">12</text><text x=\"190\" y=\"82\">14</text><text x=\"250\" y=\"82\">15</text><text x=\"310\" y=\"82\">11</text><text x=\"130\" y=\"118\">16</text><text x=\"190\" y=\"118\">17</text><text x=\"250\" y=\"118\">18</text><text x=\"310\" y=\"118\">13</text><text x=\"130\" y=\"154\">9</text><text x=\"190\" y=\"154\">10</text><text x=\"250\" y=\"154\">8</text><text x=\"310\" y=\"154\">7</text></g><text x=\"200\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b45309\">temps[1][2] = 18</text><text x=\"200\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Row 1, column 2</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Using a 2D array in code",
+    "p": "To visit every element of a 2D array you use **nested loops**: an outer loop for the rows and an inner loop for the columns. For each row, the inner loop goes through every column before moving on to the next row.",
+    "bullets": [
+     "Outer loop: for row = 0 to 2.",
+     "Inner loop: for col = 0 to 3.",
+     "Inside: total = total + temps[row][col].",
+     "The inner loop runs completely for each pass of the outer loop, so 3 x 4 = 12 elements are visited.",
+     "To total just one row, fix the row index and loop through the columns.",
+     "To total just one column, fix the column index and loop through the rows."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Nested loops",
+      "p": "Processing every element of a 2D array needs a loop inside a loop: one for rows, one for columns."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing records, 1D arrays and 2D arrays",
+    "p": "The key differences are the **data types** allowed, the **shape** of the data, and **how elements are accessed**. Learn this table; it underpins every 'choose a structure' question.",
+    "bullets": [
+     "Record: different types, one item, accessed by field name.",
+     "1D array: same type, a list, accessed by one index.",
+     "2D array: same type, a table, accessed by two indexes.",
+     "Arrays are fixed in size; the number of elements cannot change while the program runs."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Record",
+      "1D array",
+      "2D array"
+     ],
+     "rows": [
+      [
+       "Data types",
+       "Can be different",
+       "All the same",
+       "All the same"
+      ],
+      [
+       "Shape",
+       "Fields about one item",
+       "Single list",
+       "Table of rows and columns"
+      ],
+      [
+       "Accessed by",
+       "Field name",
+       "One index",
+       "Two indexes"
+      ],
+      [
+       "Example",
+       "One student's details",
+       "30 test scores",
+       "Seats in a cinema"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Arrays and mixed types",
+      "p": "An array cannot hold a mix of data types such as a name (string) and an age (integer). That needs a record, or separate arrays."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Arrays of records",
+    "p": "Real programs often need to store **many items, each with several fields of different types**, such as details of every student in a school. The solution is an **array of records**: each element of the array is a whole record. This combines the strengths of both structures.",
+    "bullets": [
+     "Each **element** of the array is **one record**.",
+     "Access a field of one record with the index and the field name: students[2].surname.",
+     "A loop can process every record, e.g. output the surname of every student.",
+     "It looks like a table where each **row is a record** and each **column is a field**.",
+     "This is the same idea as records in a file, which is covered in file design."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Best of both",
+      "p": "An array of records lets you loop through many items (array) while each item holds mixed data types (record)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "An array of records shown as a table. Each row is one record (one student) and each column is one field. students[1].Name would give Sam.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#f8fafc\"/><text x=\"180\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Array of student records</text><g stroke=\"#1b2540\" stroke-width=\"1.5\"><rect x=\"30\" y=\"40\" width=\"100\" height=\"30\" fill=\"#e9d5ff\"/><rect x=\"130\" y=\"40\" width=\"100\" height=\"30\" fill=\"#e9d5ff\"/><rect x=\"230\" y=\"40\" width=\"100\" height=\"30\" fill=\"#e9d5ff\"/><rect x=\"30\" y=\"70\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/><rect x=\"130\" y=\"70\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/><rect x=\"230\" y=\"70\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/><rect x=\"30\" y=\"100\" width=\"100\" height=\"30\" fill=\"#fde68a\"/><rect x=\"130\" y=\"100\" width=\"100\" height=\"30\" fill=\"#fde68a\"/><rect x=\"230\" y=\"100\" width=\"100\" height=\"30\" fill=\"#fde68a\"/><rect x=\"30\" y=\"130\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/><rect x=\"130\" y=\"130\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/><rect x=\"230\" y=\"130\" width=\"100\" height=\"30\" fill=\"#dbeafe\"/></g><g font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\"><text x=\"80\" y=\"60\">StudentID</text><text x=\"180\" y=\"60\">Name</text><text x=\"280\" y=\"60\">Score</text><text x=\"80\" y=\"90\">1001</text><text x=\"180\" y=\"90\">Aled</text><text x=\"280\" y=\"90\">67</text><text x=\"80\" y=\"120\">1002</text><text x=\"180\" y=\"120\">Sam</text><text x=\"280\" y=\"120\">82</text><text x=\"80\" y=\"150\">1003</text><text x=\"180\" y=\"150\">Priya</text><text x=\"280\" y=\"150\">74</text></g><line x1=\"334\" y1=\"115\" x2=\"342\" y2=\"115\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"346\" y=\"119\" font-size=\"12\" fill=\"#b45309\">Record</text><line x1=\"180\" y1=\"162\" x2=\"180\" y2=\"180\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7c3aed\">Field (column)</text><text x=\"180\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Each row is one record</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Selecting an appropriate data structure",
+    "p": "Exam questions often describe a problem and ask you to **choose and justify** a data structure. Ask yourself three questions: **Are the items the same data type? Is it a list or a table? Is it about one item or many?** Then explain your choice using those features.",
+    "bullets": [
+     "Many values of the **same type** forming a **list** (e.g. 7 daily rainfall readings): **1D array**.",
+     "Same type values in a **grid or table** (e.g. rainfall for 7 days over 52 weeks, a noughts and crosses board): **2D array**.",
+     "Several **different types** of data about **one item** (e.g. a book's title, author, price, in stock): **record**.",
+     "**Many items**, each with **different types** of data (e.g. all books in a library): **array of records** or a **file of records**.",
+     "Justify using the features: 'a 2D array because the data has rows and columns and all values are integers'."
+    ],
+    "table": {
+     "head": [
+      "Scenario",
+      "Best structure",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Names of 30 students in a class",
+       "1D array",
+       "Same type (string), a single list"
+      ],
+      [
+       "Chess board positions",
+       "2D array",
+       "Grid of 8 x 8, same type"
+      ],
+      [
+       "One customer's name, age, member status",
+       "Record",
+       "Different data types about one item"
+      ],
+      [
+       "Details of every product in a shop",
+       "Array of records",
+       "Many items, each with mixed types"
+      ],
+      [
+       "Marks for 25 students in 6 tests",
+       "2D array",
+       "Table of rows (students) and columns (tests)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify, don't just name",
+      "p": "Marks come from the reason: mention data type (same or different), shape (list or table) and how elements are accessed."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Advantages of using arrays and records",
+    "p": "Using data structures instead of lots of separate variables has clear benefits, and examiners often ask for them.",
+    "bullets": [
+     "One identifier for many values: fewer variable names to declare and remember.",
+     "Loops can process every element, making code **shorter** and **less error prone**.",
+     "Easy to **search** and **sort** data held in an array.",
+     "Code is **easier to read and maintain**: adding more students means changing the array size, not adding new variables.",
+     "Records keep related data **together**, so all the details of one item can be passed around or stored as one unit.",
+     "Direct access by index makes reading or changing a particular element fast."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Limitations to be aware of",
+    "p": "Arrays and records have limits, and recognising them shows grade 9 understanding when evaluating a choice.",
+    "bullets": [
+     "Arrays are **fixed size** (static): if you need more elements than declared, the array cannot simply grow.",
+     "Declaring an array too large **wastes memory**; too small and data will not fit.",
+     "An array can only hold **one data type**, so mixed data needs records or parallel arrays.",
+     "Accessing an index outside the array's range causes an **error** (index out of range).",
+     "Data in arrays and records in memory is lost when the program ends unless it is saved to a **file**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Parallel arrays",
+      "p": "Using separate arrays (names, ages) linked by the same index works, but a record or array of records keeps the data together and is less error prone."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Egg boxes, an ID card and a car park",
+   "p": "A **1D array** is like an **egg box**: a fixed number of identical slots in a row, each holding the same kind of thing, and you find one by its position number. A **2D array** is like a **multi-storey car park**: every space holds a car, and you find one with two numbers, the level (row) and the bay (column). A **record** is like a **student ID card**: it holds different kinds of information (photo, name, date of birth, ID number) all about one person, each in its own labelled box (field). Where it breaks down: an egg box can hold a mix of eggs of different sizes, but an array must hold one data type; and you can add a new label to a real card, while a record's fields are fixed by its design."
+  },
+  "terms": [
+   {
+    "t": "Data structure",
+    "d": "A way of organising and storing related data so it can be accessed and used efficiently."
+   },
+   {
+    "t": "Record",
+    "d": "A data structure of related fields, which can be of different data types, about one item."
+   },
+   {
+    "t": "Field",
+    "d": "One item of data in a record, with its own name and data type."
+   },
+   {
+    "t": "Field name",
+    "d": "The identifier used to access a field, e.g. student.surname."
+   },
+   {
+    "t": "Key field",
+    "d": "A field whose value uniquely identifies each record, such as StudentID."
+   },
+   {
+    "t": "Array",
+    "d": "A fixed-size data structure holding elements of the same data type under one identifier, accessed by index."
+   },
+   {
+    "t": "Element",
+    "d": "A single item stored in an array."
+   },
+   {
+    "t": "Index",
+    "d": "The number giving the position of an element in an array."
+   },
+   {
+    "t": "One-dimensional array",
+    "d": "An array that stores elements as a single list, accessed with one index."
+   },
+   {
+    "t": "Two-dimensional array",
+    "d": "An array that stores elements in rows and columns, accessed with two indexes."
+   },
+   {
+    "t": "Static data structure",
+    "d": "A structure whose size is fixed when it is created and cannot change while the program runs."
+   },
+   {
+    "t": "Identifier",
+    "d": "The name given to a variable, array or record."
+   },
+   {
+    "t": "Array of records",
+    "d": "An array in which each element is a record."
+   },
+   {
+    "t": "Nested loop",
+    "d": "A loop inside another loop, used to process every element of a 2D array."
+   },
+   {
+    "t": "Index out of range",
+    "d": "An error caused by trying to access an array position that does not exist."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An array can store data of different types, like a name and an age.",
+    "r": "All elements of an array must be the same data type; use a record for mixed types."
+   },
+   {
+    "w": "A record is a list of items of the same type.",
+    "r": "A record is a collection of related fields that can be of different data types, about one item."
+   },
+   {
+    "w": "The first element of scores is scores[1] and the last of 6 is scores[6].",
+    "r": "With zero-based indexing the first is scores[0] and the last is scores[5]; follow the question's convention."
+   },
+   {
+    "w": "A 2D array is two separate arrays.",
+    "r": "A 2D array is one structure with rows and columns, accessed with two indexes (row and column)."
+   },
+   {
+    "w": "Choosing 'an array' without a reason.",
+    "r": "Name the structure and justify it: same data type, list or table, accessed by index."
+   },
+   {
+    "w": "temps[2][1] and temps[1][2] are the same element.",
+    "r": "The order of the indexes matters: [row][column], so they are different elements."
+   },
+   {
+    "w": "Arrays can grow when more data is added.",
+    "r": "Arrays are fixed size (static); the size is set when they are declared."
+   },
+   {
+    "w": "Using one loop to process every element of a 2D array.",
+    "r": "Use nested loops: an outer loop for rows and an inner loop for columns."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term array.",
+    "marks": 2,
+    "model": [
+     "A data structure that holds a fixed number of elements under a single identifier.",
+     "All elements are of the same data type and are accessed by an index."
+    ],
+    "tip": "Mention 'same data type' and 'index' for both marks."
+   },
+   {
+    "q": "State what is meant by a record.",
+    "marks": 1,
+    "model": [
+     "A collection of related fields (which can be of different data types) about one item."
+    ],
+    "tip": "The phrase 'different data types' is what separates it from an array."
+   },
+   {
+    "q": "An array called names holds 5 strings: Ali, Ben, Cara, Dev, Ela. Using zero-based indexing, state the value of names[3].",
+    "marks": 1,
+    "model": [
+     "Dev."
+    ],
+    "tip": "Count from 0: Ali is 0, Ben 1, Cara 2, Dev 3."
+   },
+   {
+    "q": "Describe the difference between a one-dimensional array and a two-dimensional array.",
+    "marks": 2,
+    "model": [
+     "A 1D array stores data as a single list and needs one index.",
+     "A 2D array stores data in a table of rows and columns and needs two indexes."
+    ],
+    "tip": "Compare both shape and number of indexes."
+   },
+   {
+    "q": "Explain why a record is more suitable than an array to store the details of one book: title, author, price and whether it is in stock.",
+    "marks": 2,
+    "model": [
+     "The details are of different data types (string, string, real, Boolean).",
+     "An array can only hold one data type, but a record's fields can have different data types."
+    ],
+    "tip": "Name the data types to make the reason concrete."
+   },
+   {
+    "q": "A 2D array marks[3][4] stores the marks of 3 students (rows) in 4 tests (columns). State how many elements the array holds and how you would refer to the second student's third test using zero-based [row][column] indexing.",
+    "marks": 2,
+    "model": [
+     "12 elements (3 x 4).",
+     "marks[1][2]."
+    ],
+    "tip": "Second student = row 1, third test = column 2 when counting from 0."
+   },
+   {
+    "q": "Write an algorithm that uses a loop to find and output the total of the 10 integers stored in an array called values (indexes 0 to 9).",
+    "marks": 4,
+    "model": [
+     "Set total to 0 before the loop.",
+     "Use a loop from 0 to 9 (e.g. for i = 0 to 9).",
+     "Inside the loop add values[i] to total.",
+     "Output total after the loop ends."
+    ],
+    "tip": "Initialise before the loop and output after it; marks are lost for outputting inside the loop."
+   },
+   {
+    "q": "Write an algorithm to output the largest value in an array called temps of 7 real numbers (indexes 0 to 6).",
+    "marks": 4,
+    "model": [
+     "Set max to temps[0].",
+     "Loop through the remaining elements (i = 1 to 6).",
+     "If temps[i] > max then set max to temps[i].",
+     "After the loop, output max."
+    ],
+    "tip": "Start max at the first element, not 0, in case all values are negative."
+   },
+   {
+    "q": "A cinema has 12 rows of 20 seats. The program must record whether each seat is booked. Identify a suitable data structure and justify your choice.",
+    "marks": 4,
+    "model": [
+     "A two-dimensional array (12 x 20).",
+     "The seats form a grid of rows and columns, matching the array's rows and columns.",
+     "Every element is the same data type (Boolean: booked or not).",
+     "Each seat can be accessed directly using its row and seat number as the two indexes."
+    ],
+    "tip": "Link each feature of the structure to the scenario."
+   },
+   {
+    "q": "A school wants a program to store each student's ID number, name, year group, average mark and whether they have paid for a trip. Discuss the data structures that could be used and recommend the most appropriate one.",
+    "marks": 6,
+    "model": [
+     "Each student has data of different types: integer ID, string name, integer year group, real average, Boolean paid.",
+     "A record could be designed with one field for each item, with suitable data types.",
+     "A single array is not suitable because an array can only hold one data type.",
+     "Parallel 1D arrays (one per field) could work but the data for one student is spread across arrays and is harder to manage.",
+     "Because there are many students, the best choice is an array of records (or a file of records), one record per student.",
+     "This allows a loop to process every student while keeping each student's mixed data together; StudentID can act as a key field."
+    ],
+    "tip": "Consider more than one structure, explain why some are unsuitable, then recommend and justify."
+   }
+  ],
+  "worked": [
+   {
+    "q": "The array scores holds [12, 45, 7, 33, 21, 9] at indexes 0 to 5. Trace an algorithm that totals the array and finds the largest value.",
+    "steps": [
+     "Start: total = 0, max = scores[0] = 12.",
+     "i = 0: total = 0 + 12 = 12. (max unchanged; max loop starts at 1)",
+     "i = 1: total = 12 + 45 = 57; 45 > 12 so max = 45.",
+     "i = 2: total = 57 + 7 = 64; 7 is not > 45.",
+     "i = 3: total = 64 + 33 = 97; 33 is not > 45.",
+     "i = 4: total = 97 + 21 = 118; 21 is not > 45.",
+     "i = 5: total = 118 + 9 = 127; 9 is not > 45.",
+     "After the loop: output total and max."
+    ],
+    "ans": "Total = 127, largest = 45."
+   },
+   {
+    "q": "Using the temps 2D array (rows 0 to 2, columns 0 to 3): row 0 = 12, 14, 15, 11; row 1 = 16, 17, 18, 13; row 2 = 9, 10, 8, 7. Find temps[2][1] and the total of row 1.",
+    "steps": [
+     "temps[2][1] means row 2, column 1.",
+     "Row 2 is 9, 10, 8, 7, so column 1 is 10.",
+     "To total row 1, fix row = 1 and loop col from 0 to 3.",
+     "16 + 17 + 18 + 13 = 64."
+    ],
+    "ans": "temps[2][1] = 10; total of row 1 = 64."
+   },
+   {
+    "q": "Design a record to store the details of a product in a shop: a product code, a description, a price, the number in stock and whether it is on offer. Then choose a structure to store 500 products.",
+    "steps": [
+     "List the fields: ProductCode, Description, Price, StockLevel, OnOffer.",
+     "Choose a data type for each: ProductCode string (it may contain letters or leading zeros), Description string, Price real, StockLevel integer, OnOffer Boolean.",
+     "ProductCode is unique, so it can be the key field.",
+     "For 500 products, each with mixed data types, use an array of 500 of these records (or store them in a file).",
+     "Access one field like products[10].Price, and use a loop to process all products."
+    ],
+    "ans": "Record Product: ProductCode (string, key field), Description (string), Price (real), StockLevel (integer), OnOffer (Boolean); store 500 products in an array of records."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_eduqas.4.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:29.973Z"
+ },
+ "cs_eduqas.4.1": {
+  "summary": "File design is about deciding how the data for a real application (a library, a school, a shop) will be stored. A **file** is a collection of related **records**, each record is about one item or person, and each record is made of **fields** that each hold one piece of data. Good file design means choosing sensible field names, the right **data type** and **field length** for each field, a unique **key field**, and **validation** so only sensible data is stored. You must be able to design a record structure for a given scenario and work out how much storage the file will need.",
+  "core": [
+   {
+    "h": "Files, records and fields",
+    "p": "Data in an application is organised in layers. The **file** holds everything about one kind of thing, a **record** holds everything about one instance of that thing, and a **field** holds one single item of data about it. This structure lets the computer find, sort and update data quickly because every record has the same layout.",
+    "bullets": [
+     "**Field**: one item of data, e.g. Surname or DateOfBirth.",
+     "**Record**: a collection of related fields about one person or object, e.g. all the details of one student.",
+     "**File**: a collection of related records, e.g. all the student records in a school.",
+     "Every record in the same file has the **same fields in the same order**, so programs know where to find each item.",
+     "Fields are like the columns of a table; records are like the rows.",
+     "A file is usually stored on **backing storage** so that the data is kept when the computer is switched off."
+    ],
+    "table": {
+     "head": [
+      "Level",
+      "Example in a library system"
+     ],
+     "rows": [
+      [
+       "File",
+       "All member records"
+      ],
+      [
+       "Record",
+       "Everything about member M1042"
+      ],
+      [
+       "Field",
+       "Member surname: Jones"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Record",
+      "p": "A collection of related fields that describes one item, person or event."
+     },
+     {
+      "k": "def",
+      "t": "Field",
+      "p": "A single item of data within a record, such as a name or a date."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Designing a record structure",
+    "p": "In the exam you are often given an application, such as a cinema booking system, and asked to design the record structure. A good design is usually shown as a table listing every field with its name, data type, length and an example. This is called a **record structure** or **data dictionary**.",
+    "bullets": [
+     "Read the scenario and list **every item of data** the application must store.",
+     "Give each field a **meaningful name** with no spaces, e.g. CustomerID, not Field1.",
+     "Choose the most suitable **data type** for each field.",
+     "Set a sensible **field length** (size in characters or bytes).",
+     "Choose a **key field** that is unique for every record.",
+     "Add a **validation check** for each field where possible.",
+     "Give a realistic **example** of the data, so the design can be checked."
+    ],
+    "table": {
+     "head": [
+      "Field name",
+      "Data type",
+      "Length",
+      "Example",
+      "Validation"
+     ],
+     "rows": [
+      [
+       "MemberID",
+       "String",
+       "5",
+       "M1042",
+       "Format check"
+      ],
+      [
+       "Surname",
+       "String",
+       "20",
+       "Jones",
+       "Presence check"
+      ],
+      [
+       "DateJoined",
+       "Date",
+       "8",
+       "12/09/2025",
+       "Type check"
+      ],
+      [
+       "Fines",
+       "Real",
+       "4",
+       "2.50",
+       "Range 0 to 50"
+      ],
+      [
+       "Junior",
+       "Boolean",
+       "1",
+       "True",
+       "Lookup Y or N"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use a table",
+      "p": "Always set out a record design as a table with headings. It is clearer and examiners can award each column."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing data types",
+    "p": "Each field must be given the data type that matches how the data will be used. The wrong data type can waste storage, lose information or stop calculations from working.",
+    "bullets": [
+     "**Integer**: whole numbers used in calculations, e.g. NumberOfLoans.",
+     "**Real (float)**: numbers with a decimal part, e.g. Price 4.99.",
+     "**Character**: a single letter or symbol, e.g. Grade 'A'.",
+     "**String**: text of several characters, e.g. Surname.",
+     "**Boolean**: only two values, True or False, e.g. Paid.",
+     "**Date**: a date value, which can then be compared and sorted correctly.",
+     "Telephone numbers and postcodes should be **strings**, because they can start with 0, contain spaces and are never used in calculations.",
+     "Choosing Boolean or Integer instead of String where possible **saves storage** and makes validation easier."
+    ],
+    "table": {
+     "head": [
+      "Data",
+      "Best type",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Phone 01632 960123",
+       "String",
+       "Leading 0, no maths"
+      ],
+      [
+       "Age 15",
+       "Integer",
+       "Whole number"
+      ],
+      [
+       "Price 3.75",
+       "Real",
+       "Has decimals"
+      ],
+      [
+       "Member? yes or no",
+       "Boolean",
+       "Two values only"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Phone numbers",
+      "p": "Storing a phone number as an integer loses the leading zero. Always use a string."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Field lengths and fixed or variable length records",
+    "p": "The **field length** is how much space a field may use. In a **fixed length record** every field has a set size, so every record is the same size. In a **variable length record** fields only use the space their data needs.",
+    "bullets": [
+     "Fixed length records are **easy to process**: the computer can work out exactly where each record starts, which allows fast direct access.",
+     "Fixed length records can **waste space** if data is shorter than the field, and can **truncate** data that is too long.",
+     "Variable length records **save storage** because no space is wasted.",
+     "Variable length records are **harder to process** because markers are needed to show where each field and record ends.",
+     "Choose a field length that fits the **longest sensible value**, e.g. 20 characters for a surname, but not so large that it wastes space."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Fixed length",
+      "Variable length"
+     ],
+     "rows": [
+      [
+       "Storage",
+       "May waste space",
+       "Uses only what is needed"
+      ],
+      [
+       "Processing",
+       "Simple and fast",
+       "Needs end markers"
+      ],
+      [
+       "Record size",
+       "Always the same",
+       "Changes per record"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Key fields",
+    "p": "A **key field** (primary key) is a field that holds a value that is **unique** for every record in the file. It lets the computer identify and find exactly one record, even when two people share the same name.",
+    "bullets": [
+     "Names are not suitable as key fields because two people can have the **same name**.",
+     "Good key fields are **ID numbers or codes**, e.g. StudentID, ProductCode, ISBN.",
+     "The key field is often used to **sort** the file and to **search** for records.",
+     "Key fields can also **link** files together, e.g. a MemberID in a loans file links to the member file.",
+     "A key field should never be **left empty** and should not change."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Key field",
+      "p": "A field that contains a unique value for each record, so that each record can be identified."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Validation in file design",
+    "p": "Validation is an automatic check made by the computer that data entered is **sensible and reasonable** before it is stored. Building validation into the file design stops many errors getting into the file.",
+    "bullets": [
+     "**Presence check**: the field cannot be left blank, e.g. Surname.",
+     "**Range check**: value is between limits, e.g. Age 11 to 18.",
+     "**Length check**: the right number of characters, e.g. a 5 character ID.",
+     "**Type check**: the data is the right data type, e.g. a number in a numeric field.",
+     "**Format check**: the data follows a pattern, e.g. two letters then three digits.",
+     "**Lookup check**: the data matches a list of allowed values, e.g. Y or N.",
+     "**Check digit**: an extra digit calculated from the others, used on codes like ISBNs and barcodes.",
+     "Validation cannot prove data is **correct**, only that it is **reasonable**: a valid date of birth may still be the wrong one."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Validation is not verification",
+      "p": "Validation checks data is sensible. Verification checks data has been copied or typed in accurately, e.g. by double entry."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Calculating record and file size",
+    "p": "Designers estimate how much storage a file needs so that suitable backing storage can be chosen. You add up the sizes of all fields to get the record size, then multiply by the number of records.",
+    "bullets": [
+     "Typical sizes: **1 byte per character** in a string, **1 byte** for a Boolean or character, **2 or 4 bytes** for an integer, **4 or 8 bytes** for a real, **8 bytes** for a date stored as text.",
+     "**Record size** = sum of all field sizes.",
+     "**File size** = record size x number of records.",
+     "Many exam questions then ask you to add an extra amount (e.g. 10%) for **overheads** such as file headers.",
+     "Convert units at the end: 1 KB = 1000 bytes (or 1024 if the question says so)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Show working",
+      "p": "Write each field size, the record total and the final multiplication. Method marks are given even if the final answer is wrong."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Applying file design to a scenario",
+    "p": "Questions give an application and ask you to choose suitable fields. The best answers pick data the application really needs and avoid storing data that can be worked out from other fields.",
+    "bullets": [
+     "Only store data that is **needed** for the application to work.",
+     "Avoid storing **derived data**: store DateOfBirth rather than Age, because age changes every year but date of birth does not.",
+     "Split names into **FirstName** and **Surname** so the file can be sorted by surname.",
+     "Split addresses so a **Postcode** field can be searched.",
+     "Use **codes** (e.g. M for male, Y/N) to save storage and allow lookup checks.",
+     "Think about who will **search** the file and which field they will search on."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Age field",
+      "p": "Storing Age is a common mistake. It goes out of date. Store DateOfBirth and calculate age when needed."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Using several files in one application",
+    "p": "Larger applications use more than one file, each holding one kind of record. The files are linked by a shared key field so that data is not repeated.",
+    "bullets": [
+     "A library might use a **Members** file, a **Books** file and a **Loans** file.",
+     "A Loans record holds **MemberID** and **BookID**, linking to the other two files.",
+     "Storing member details only once **avoids data redundancy** (repeated data).",
+     "Less repeated data means **less storage** and fewer **inconsistencies** when details change.",
+     "If a member moves house, the address is changed in **one place only**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Records as a data structure in programs",
+    "p": "When a program processes a file it reads each record into a **record** data structure in memory. A record structure groups fields of **different data types** under one name, which is why it suits file data better than an array.",
+    "bullets": [
+     "An array holds items of the **same data type**; a record can hold **different data types**.",
+     "A program reads a file **one record at a time**, processes it, then moves to the next.",
+     "Records are often stored in an **array of records** while a program is running.",
+     "Fields in a record are usually accessed by name, e.g. member.Surname."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why records?",
+      "p": "Records keep all the data about one item together, even when the fields have different data types."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating a file design",
+    "p": "Six mark questions may ask you to evaluate or improve a design. Judge it against how well it supports the application.",
+    "bullets": [
+     "Is there a **unique key field**?",
+     "Is each **data type** suitable for how the data is used?",
+     "Are **field lengths** big enough without wasting space?",
+     "Is there **validation** on important fields?",
+     "Is any data **repeated** or **derived** and so unnecessary?",
+     "Will the design let users **search and sort** in the ways they need?"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify",
+      "p": "For every change you suggest, say why it helps, e.g. 'use a string for phone number so the leading zero is kept'."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A filing cabinet of index cards",
+   "p": "The whole drawer is the **file**, each index card is a **record** and each labelled box printed on the card is a **field**. Every card is printed with the same boxes, so you always know where to look for a surname. The number in the top corner of each card is the **key field**, unique to that card. The analogy breaks down because a computer can search and sort thousands of records almost instantly and can automatically reject bad data with validation, which a paper card cannot do."
+  },
+  "terms": [
+   {
+    "t": "File",
+    "d": "A collection of related records stored together, usually on backing storage."
+   },
+   {
+    "t": "Record",
+    "d": "A collection of related fields about one item, person or event."
+   },
+   {
+    "t": "Field",
+    "d": "A single item of data within a record."
+   },
+   {
+    "t": "Field name",
+    "d": "A meaningful label identifying a field, e.g. Surname."
+   },
+   {
+    "t": "Data type",
+    "d": "The kind of data a field holds, e.g. integer, real, string, Boolean, date."
+   },
+   {
+    "t": "Field length",
+    "d": "The maximum number of characters or bytes a field can hold."
+   },
+   {
+    "t": "Key field",
+    "d": "A field whose value is unique for every record, used to identify each record."
+   },
+   {
+    "t": "Fixed length record",
+    "d": "A record where every field has a set size so every record is the same size."
+   },
+   {
+    "t": "Variable length record",
+    "d": "A record where fields only take up the space their data needs."
+   },
+   {
+    "t": "Validation",
+    "d": "An automatic check that data entered is sensible and reasonable."
+   },
+   {
+    "t": "Verification",
+    "d": "A check that data has been entered or copied accurately, e.g. double entry."
+   },
+   {
+    "t": "Data redundancy",
+    "d": "The same data being stored more than once unnecessarily."
+   },
+   {
+    "t": "Record structure",
+    "d": "A design listing each field of a record with its name, data type, length and validation."
+   },
+   {
+    "t": "Derived data",
+    "d": "Data that can be calculated from other stored data, such as age from date of birth."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A record is one item of data.",
+    "r": "A record is a collection of related fields; one item of data is a field."
+   },
+   {
+    "w": "Store a phone number as an integer.",
+    "r": "Use a string, because phone numbers start with 0, may contain spaces and are not used in calculations."
+   },
+   {
+    "w": "Use Surname as the key field.",
+    "r": "A key field must be unique; use an ID such as CustomerID because names can repeat."
+   },
+   {
+    "w": "Store the customer's age.",
+    "r": "Store DateOfBirth, because age changes and would need updating."
+   },
+   {
+    "w": "Validation makes sure the data is correct.",
+    "r": "Validation only checks data is reasonable or sensible; it cannot guarantee it is correct."
+   },
+   {
+    "w": "Data type: 'number' or 'text'.",
+    "r": "Use precise data types such as integer, real, string, character, Boolean or date."
+   },
+   {
+    "w": "File size = record size + number of records.",
+    "r": "File size = record size x number of records."
+   },
+   {
+    "w": "Fixed length records save space.",
+    "r": "Variable length records save space; fixed length records are quicker and easier to process."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a record.",
+    "marks": 1,
+    "model": [
+     "A collection of related fields about one item or person."
+    ],
+    "tip": "Use the word 'fields' in your answer."
+   },
+   {
+    "q": "Explain why a key field is needed in a customer file.",
+    "marks": 2,
+    "model": [
+     "Each record needs to be identified uniquely.",
+     "Two customers could share the same name, so a unique ID is needed to find the correct record."
+    ],
+    "tip": "Say 'unique' and give a reason why names will not work."
+   },
+   {
+    "q": "State the most suitable data type for each field: (a) Quantity in stock (b) Product price (c) Telephone number (d) On special offer.",
+    "marks": 4,
+    "model": [
+     "(a) Integer",
+     "(b) Real",
+     "(c) String",
+     "(d) Boolean"
+    ],
+    "tip": "Phone numbers are always strings."
+   },
+   {
+    "q": "Give two validation checks that could be used on a StudentID field such as AB123, and explain each.",
+    "marks": 4,
+    "model": [
+     "Length check: ID must be exactly 5 characters.",
+     "Format check: two letters followed by three digits.",
+     "Presence check: the ID cannot be left blank.",
+     "Each check explained with how it applies to this ID."
+    ],
+    "tip": "Link each check to the actual field, not just a general definition."
+   },
+   {
+    "q": "Explain one advantage and one disadvantage of fixed length records.",
+    "marks": 2,
+    "model": [
+     "Advantage: every record is the same size, so records are easy and fast to locate and process.",
+     "Disadvantage: space is wasted when data is shorter than the field, or data is cut off if too long."
+    ],
+    "tip": "Give a reason with each point."
+   },
+   {
+    "q": "A record has fields of 6, 20, 20, 8, 4 and 1 bytes. There are 2000 records. Calculate the file size in kilobytes (1 KB = 1000 bytes).",
+    "marks": 3,
+    "model": [
+     "Record size = 6 + 20 + 20 + 8 + 4 + 1 = 59 bytes.",
+     "File size = 59 x 2000 = 118000 bytes.",
+     "118000 / 1000 = 118 KB."
+    ],
+    "tip": "Show the record size before multiplying."
+   },
+   {
+    "q": "Explain why DateOfBirth should be stored instead of Age.",
+    "marks": 2,
+    "model": [
+     "Age changes every year so the stored value would become out of date.",
+     "Date of birth does not change, and age can be calculated from it when needed."
+    ],
+    "tip": "Mention that age is derived data."
+   },
+   {
+    "q": "A gym wants a file to store member details. Design a suitable record structure, giving field name, data type and a validation check for four fields.",
+    "marks": 6,
+    "model": [
+     "MemberID, String, length or format check.",
+     "Surname, String, presence check.",
+     "DateOfBirth, Date, type or range check.",
+     "MonthlyFee, Real, range check (e.g. 0 to 100).",
+     "Junior or Paid flag, Boolean, lookup check.",
+     "MemberID identified as the key field because it is unique."
+    ],
+    "tip": "Lay it out as a table and identify the key field."
+   },
+   {
+    "q": "Explain why a library should use separate Members, Books and Loans files rather than one large file.",
+    "marks": 4,
+    "model": [
+     "Member and book details are stored only once.",
+     "This avoids data redundancy and saves storage.",
+     "Updating details happens in one place, so data stays consistent.",
+     "Files are linked using key fields such as MemberID and BookID."
+    ],
+    "tip": "Use the terms redundancy, consistency and key field."
+   },
+   {
+    "q": "Evaluate this design: Name (String 10), Phone (Integer), Age (Integer), no key field.",
+    "marks": 6,
+    "model": [
+     "No key field, so records cannot be identified uniquely; add CustomerID.",
+     "Name length 10 is too short and may truncate names; increase it and split into FirstName and Surname.",
+     "Phone as integer loses the leading zero; use a string.",
+     "Age goes out of date; store DateOfBirth instead.",
+     "No validation is shown; add presence and format checks.",
+     "Overall judgement that the design needs these changes to be fit for purpose."
+    ],
+    "tip": "Point out each problem, give the fix and say why."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Design a record for a cinema booking system that stores each booking.",
+    "steps": [
+     "List the data needed: booking reference, customer name, film, date, seat, price, paid or not.",
+     "BookingRef: String, length 8, e.g. BK000123, format check. This is the key field because each booking has a unique reference.",
+     "CustomerSurname: String, length 20, presence check.",
+     "FilmCode: String, length 5, lookup check against the list of films.",
+     "ShowDate: Date, type check and must not be in the past.",
+     "Seat: String, length 3, e.g. F12, format check.",
+     "Price: Real, range check 0 to 20.",
+     "Paid: Boolean, True or False."
+    ],
+    "ans": "A seven field record with BookingRef as the unique key field, each field having a suitable data type, length and validation check."
+   },
+   {
+    "q": "A shop stores 5000 product records. Each record has ProductCode (String 6), Description (String 30), Price (Real, 4 bytes), Quantity (Integer, 2 bytes) and InStock (Boolean, 1 byte). Allow 10% for overheads. Find the file size in KB (1 KB = 1000 bytes).",
+    "steps": [
+     "Record size = 6 + 30 + 4 + 2 + 1 = 43 bytes.",
+     "File size = 43 x 5000 = 215000 bytes.",
+     "Add 10% overheads: 215000 x 1.1 = 236500 bytes.",
+     "Convert: 236500 / 1000 = 236.5 KB."
+    ],
+    "ans": "About 236.5 KB."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "The hierarchy of data: a file contains many records, and each record contains several fields. Each field holds one item of data.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='130' y='15' width='140' height='36' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='200' y='38' font-size='13' text-anchor='middle' fill='#1b2540'>File: Members</text><line x1='170' y1='51' x2='90' y2='95' stroke='#1b2540'/><line x1='230' y1='51' x2='310' y2='95' stroke='#1b2540'/><rect x='30' y='95' width='120' height='34' rx='6' fill='#fde68a' stroke='#92400e'/><text x='90' y='117' font-size='12' text-anchor='middle' fill='#1b2540'>Record: M1042</text><rect x='250' y='95' width='120' height='34' rx='6' fill='#fde68a' stroke='#92400e'/><text x='310' y='117' font-size='12' text-anchor='middle' fill='#1b2540'>Record: M1043</text><line x1='60' y1='129' x2='40' y2='170' stroke='#1b2540'/><line x1='90' y1='129' x2='120' y2='170' stroke='#1b2540'/><line x1='120' y1='129' x2='200' y2='170' stroke='#1b2540'/><rect x='5' y='170' width='72' height='30' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='41' y='190' font-size='11' text-anchor='middle' fill='#1b2540'>MemberID</text><rect x='85' y='170' width='72' height='30' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='121' y='190' font-size='11' text-anchor='middle' fill='#1b2540'>Surname</text><rect x='165' y='170' width='72' height='30' rx='5' fill='#bbf7d0' stroke='#166534'/><text x='201' y='190' font-size='11' text-anchor='middle' fill='#1b2540'>Fines</text><text x='300' y='190' font-size='12' text-anchor='middle' fill='#166534'>Fields</text><text x='300' y='225' font-size='11' text-anchor='middle' fill='#1b2540'>One item each</text></svg>"
+   },
+   {
+    "cap": "A file drawn as a table. Each row is a record, each column is a field, and the MemberID column is the key field because every value is unique.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='40' width='120' height='30' fill='#fecaca' stroke='#991b1b'/><rect x='140' y='40' width='120' height='30' fill='#dbeafe' stroke='#1b2540'/><rect x='260' y='40' width='120' height='30' fill='#dbeafe' stroke='#1b2540'/><text x='80' y='60' font-size='12' text-anchor='middle' fill='#1b2540'>MemberID</text><text x='200' y='60' font-size='12' text-anchor='middle' fill='#1b2540'>Surname</text><text x='320' y='60' font-size='12' text-anchor='middle' fill='#1b2540'>Fines</text><rect x='20' y='70' width='360' height='30' fill='#fde68a' stroke='#92400e'/><text x='80' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>M1042</text><text x='200' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>Jones</text><text x='320' y='90' font-size='12' text-anchor='middle' fill='#1b2540'>2.50</text><rect x='20' y='100' width='360' height='30' fill='#ffffff' stroke='#92400e'/><text x='80' y='120' font-size='12' text-anchor='middle' fill='#1b2540'>M1043</text><text x='200' y='120' font-size='12' text-anchor='middle' fill='#1b2540'>Patel</text><text x='320' y='120' font-size='12' text-anchor='middle' fill='#1b2540'>0.00</text><rect x='20' y='130' width='360' height='30' fill='#ffffff' stroke='#92400e'/><text x='80' y='150' font-size='12' text-anchor='middle' fill='#1b2540'>M1044</text><text x='200' y='150' font-size='12' text-anchor='middle' fill='#1b2540'>Jones</text><text x='320' y='150' font-size='12' text-anchor='middle' fill='#1b2540'>1.00</text><text x='80' y='25' font-size='12' text-anchor='middle' fill='#991b1b'>Key field</text><text x='300' y='25' font-size='12' text-anchor='middle' fill='#1b2540'>Field names</text><text x='200' y='190' font-size='12' text-anchor='middle' fill='#92400e'>Each row is one record</text><text x='200' y='215' font-size='11' text-anchor='middle' fill='#1b2540'>Names repeat, IDs do not</text></svg>"
+   },
+   {
+    "cap": "Working out file size: add the field sizes to get the record size, multiply by the number of records, then add any overhead and convert units.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='20' y='30' width='160' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='100' y='55' font-size='12' text-anchor='middle' fill='#1b2540'>Add field sizes</text><rect x='220' y='30' width='160' height='40' rx='6' fill='#fde68a' stroke='#92400e'/><text x='300' y='55' font-size='12' text-anchor='middle' fill='#1b2540'>Record size</text><line x1='180' y1='50' x2='216' y2='50' stroke='#1b2540' marker-end='url(#a)'/><line x1='300' y1='70' x2='300' y2='106' stroke='#1b2540' marker-end='url(#a)'/><rect x='220' y='110' width='160' height='40' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='300' y='135' font-size='12' text-anchor='middle' fill='#1b2540'>x number of records</text><line x1='220' y1='130' x2='184' y2='130' stroke='#1b2540' marker-end='url(#a)'/><rect x='20' y='110' width='160' height='40' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='100' y='135' font-size='12' text-anchor='middle' fill='#1b2540'>Add overheads</text><line x1='100' y1='150' x2='100' y2='186' stroke='#1b2540' marker-end='url(#a)'/><rect x='20' y='190' width='160' height='40' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='100' y='215' font-size='12' text-anchor='middle' fill='#1b2540'>Convert to KB or MB</text><text x='300' y='215' font-size='11' text-anchor='middle' fill='#1b2540'>1 KB = 1000 bytes</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.4.1",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:29.989Z"
+ }
+}

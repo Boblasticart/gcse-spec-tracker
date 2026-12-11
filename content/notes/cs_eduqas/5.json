@@ -1,0 +1,1583 @@
+{
+ "cs_eduqas.5.0": {
+  "summary": "An **operating system (OS)** is the system software that controls the hardware and provides a platform for applications to run on. One of its main jobs is **managing the CPU**: deciding which process gets processor time and for how long, which is called **scheduling**. This allows **multi-tasking**, where many programs appear to run at the same time because the CPU switches between them very quickly. **Interrupts** are signals that tell the CPU something needs attention now, and the OS handles them using interrupt service routines and priorities.",
+  "core": [
+   {
+    "h": "What an operating system is",
+    "p": "An operating system is a collection of programs that sits between the user, the application software and the hardware. Without it every program would have to control the hardware directly, which would be slow to write and unsafe.",
+    "bullets": [
+     "The OS is **system software**, not application software.",
+     "It **manages hardware resources**: the CPU, memory, backing store and peripherals.",
+     "It provides a **platform** so that applications can run without knowing the details of the hardware.",
+     "It provides a **user interface** so people can control the computer.",
+     "Examples: Windows, macOS, Linux, Android, iOS.",
+     "The OS is loaded when the computer starts and stays in memory while it runs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Operating system",
+      "p": "System software that manages the computer's hardware and resources and provides a platform on which application software can run."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why the CPU needs managing",
+    "p": "A single CPU core can only carry out **one instruction at a time**. But a computer usually has many programs and background tasks wanting to run. The OS must share out the processor time fairly and efficiently so that everything gets done and the computer stays responsive.",
+    "bullets": [
+     "A program that is running is called a **process** (or task).",
+     "Many processes compete for the CPU at the same time.",
+     "The OS decides **which process runs next** and **for how long**.",
+     "This decision making is called **scheduling**, done by a part of the OS called the **scheduler**.",
+     "Good scheduling keeps the CPU **busy** and avoids it sitting **idle**.",
+     "It also stops one process **hogging** the CPU."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "One at a time",
+      "p": "A single core processes one instruction at a time. Multi-tasking is an illusion created by fast switching."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Scheduling and time slices",
+    "p": "The OS gives each process a short amount of CPU time called a **time slice**. When the slice ends, the process is paused and the next one runs. Because slices are tiny fractions of a second, the user sees all programs as running at once.",
+    "bullets": [
+     "Processes waiting for the CPU are held in a **queue**.",
+     "Each process is given a **time slice** and then moved to the back of the queue if not finished (this is called **round robin**).",
+     "Processes can be given a **priority**: important tasks get the CPU sooner or more often.",
+     "A process waiting for input or output (e.g. for a key press) is **blocked** so the CPU can work on others.",
+     "When a process is paused its **state** (register values) is saved so it can carry on later exactly where it left off."
+    ],
+    "table": {
+     "head": [
+      "Process state",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Running",
+       "Currently using the CPU"
+      ],
+      [
+       "Ready",
+       "Waiting in the queue for the CPU"
+      ],
+      [
+       "Blocked",
+       "Waiting for an event such as input"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Time slice",
+      "p": "A small, fixed amount of CPU time given to a process before the CPU is switched to another process."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Multi-tasking",
+    "p": "**Multi-tasking** means running more than one program at the same time. The OS does this by rapidly switching the CPU between processes and by keeping each process separate in memory.",
+    "bullets": [
+     "Example: playing music, downloading a file and typing an essay at the same time.",
+     "The CPU switches between processes so quickly that they **appear to run simultaneously**.",
+     "The OS must keep each program's data in a **separate area of memory** so they do not interfere with each other.",
+     "On a **multi-core** CPU, different processes can genuinely run at the same time on different cores, but the OS still schedules them.",
+     "More programs open means each gets a **smaller share** of CPU time, so the computer may slow down."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Multi-tasking",
+      "p": "The ability of an operating system to run more than one program at the same time by sharing processor time between them."
+     },
+     {
+      "k": "warn",
+      "t": "Not truly at once",
+      "p": "On a single core, programs do not run at exactly the same instant. Say they appear to run at the same time."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What an interrupt is",
+    "p": "An **interrupt** is a signal sent to the CPU telling it that an event needs attention. Instead of the CPU constantly checking every device, devices and programs send an interrupt when they need something.",
+    "bullets": [
+     "Interrupts let the CPU respond quickly to **urgent events**.",
+     "They mean the CPU does not waste time **repeatedly checking** devices that have nothing to report.",
+     "The CPU pauses its current task, deals with the interrupt, then **returns** to what it was doing.",
+     "Interrupts are the reason a computer can react instantly to a mouse click while running other programs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interrupt",
+      "p": "A signal sent to the processor to indicate that an event needs immediate attention."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Sources of interrupts",
+    "p": "Interrupts can come from hardware, from software or from a timer. Knowing examples of each is a common exam question.",
+    "bullets": [
+     "**Hardware interrupts**: a key is pressed, the mouse is moved, a printer runs out of paper, a disk finishes reading data.",
+     "**Software interrupts**: a program tries to divide by zero, a program requests a service from the OS, an error occurs.",
+     "**Timer interrupts**: the system clock signals that a process's **time slice** is over, so the scheduler can switch process.",
+     "**Power failure** or a hardware fault creates a very high priority interrupt."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Hardware",
+       "Printer out of paper"
+      ],
+      [
+       "Software",
+       "Divide by zero error"
+      ],
+      [
+       "Timer",
+       "Time slice has ended"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "How an interrupt is handled",
+    "p": "The CPU checks for interrupts at the **end of each fetch-decode-execute cycle**. If an interrupt is waiting and it is more important than the current task, the CPU deals with it using an **interrupt service routine (ISR)**.",
+    "bullets": [
+     "1. A device or program sends an interrupt signal.",
+     "2. At the end of the current fetch-decode-execute cycle the CPU **checks for interrupts**.",
+     "3. If the interrupt has a **higher priority** than the current task, the current task is paused.",
+     "4. The contents of the registers (including the **program counter**) are **saved onto the stack** so the task can be resumed.",
+     "5. The address of the correct **interrupt service routine** is loaded into the program counter.",
+     "6. The ISR runs and deals with the event.",
+     "7. The saved register values are **restored from the stack**.",
+     "8. The original task **continues** from where it stopped."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interrupt service routine (ISR)",
+      "p": "A short program that is run to deal with a particular interrupt."
+     },
+     {
+      "k": "tip",
+      "t": "Order matters",
+      "p": "In a 4 to 6 mark answer, give the steps in order: check at end of cycle, compare priority, save registers to stack, run ISR, restore, resume."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interrupt priorities",
+    "p": "Not all interrupts are equally urgent. Each is given a **priority**, so the CPU deals with the most important event first.",
+    "bullets": [
+     "A higher priority interrupt can **interrupt the ISR** of a lower priority one.",
+     "A lower priority interrupt must **wait** until higher priority work is finished; it is held in a queue.",
+     "**Power failure** and hardware faults usually have the highest priority because data could be lost.",
+     "Timer interrupts are high priority because the scheduler depends on them.",
+     "Keyboard and printer interrupts are usually **lower** priority."
+    ],
+    "table": {
+     "head": [
+      "Interrupt",
+      "Typical priority"
+     ],
+     "rows": [
+      [
+       "Power failure",
+       "Highest"
+      ],
+      [
+       "Hardware fault",
+       "High"
+      ],
+      [
+       "Timer",
+       "High"
+      ],
+      [
+       "Keyboard or mouse",
+       "Medium"
+      ],
+      [
+       "Printer out of paper",
+       "Low"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Why interrupts are better than constant checking",
+    "p": "Without interrupts the CPU would have to keep asking each device whether it needed anything. That would waste lots of processor time.",
+    "bullets": [
+     "With interrupts the CPU can **get on with other processing** until a device needs it.",
+     "This makes the system much **more efficient**.",
+     "The system is **more responsive** because urgent events are handled straight away.",
+     "Interrupts are needed for **multi-tasking**, as timer interrupts tell the OS when to switch between processes."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Link the ideas",
+      "p": "Timer interrupts end time slices, so interrupts are how the OS carries out scheduling and multi-tasking."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Putting it together: one second in the life of a CPU",
+    "p": "A typical moment shows how CPU management, multi-tasking and interrupts work together.",
+    "bullets": [
+     "The word processor is running in its time slice.",
+     "A **timer interrupt** arrives: the OS saves the word processor's state and gives the CPU to the music player.",
+     "The user presses a key: a **hardware interrupt** is raised.",
+     "The keyboard ISR runs, puts the character in a buffer, then the music player resumes.",
+     "Later the word processor gets another time slice and displays the character.",
+     "All this happens thousands of times a second, so the user notices no delay."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A teacher in a busy classroom",
+   "p": "The teacher (the **CPU**) can only help one student at a time. The timetable for who gets help next is the **scheduler**, and spending two minutes with each student before moving on is a **time slice**, so everyone seems to be helped at once (**multi-tasking**). A hand going up is an **interrupt**: the teacher finishes the current sentence (the current cycle), notes where they were (saves registers to the stack), helps the student (runs the ISR), then goes back. A fire alarm is the highest priority interrupt. It breaks down because a real teacher cannot switch thousands of times a second or remember every student's progress perfectly."
+  },
+  "terms": [
+   {
+    "t": "Operating system",
+    "d": "System software that manages hardware and resources and provides a platform for applications."
+   },
+   {
+    "t": "Process",
+    "d": "A program that is currently being run."
+   },
+   {
+    "t": "Scheduling",
+    "d": "The OS deciding which process gets to use the CPU and for how long."
+   },
+   {
+    "t": "Scheduler",
+    "d": "The part of the OS that carries out scheduling."
+   },
+   {
+    "t": "Time slice",
+    "d": "A small, fixed amount of CPU time given to a process before switching."
+   },
+   {
+    "t": "Round robin",
+    "d": "Scheduling where each process gets a time slice in turn, going to the back of the queue if not finished."
+   },
+   {
+    "t": "Multi-tasking",
+    "d": "Running more than one program at the same time by sharing CPU time between them."
+   },
+   {
+    "t": "Interrupt",
+    "d": "A signal to the processor that an event needs immediate attention."
+   },
+   {
+    "t": "Interrupt service routine",
+    "d": "A program that runs to deal with a specific interrupt."
+   },
+   {
+    "t": "Priority",
+    "d": "A rank showing how urgent a process or interrupt is."
+   },
+   {
+    "t": "Stack",
+    "d": "An area of memory used to save register contents when an interrupt is handled."
+   },
+   {
+    "t": "Program counter",
+    "d": "The register holding the address of the next instruction; saved so the task can resume."
+   },
+   {
+    "t": "Hardware interrupt",
+    "d": "An interrupt from a device, e.g. a key press or printer out of paper."
+   },
+   {
+    "t": "Software interrupt",
+    "d": "An interrupt from a program, e.g. a divide by zero error."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Multi-tasking means the CPU does all programs at exactly the same time.",
+    "r": "On a single core the CPU switches very quickly between processes so they appear to run at the same time."
+   },
+   {
+    "w": "An interrupt stops the program completely.",
+    "r": "The current task is paused, its state saved to the stack, and it resumes after the ISR has run."
+   },
+   {
+    "w": "The CPU deals with an interrupt immediately, mid instruction.",
+    "r": "The CPU checks for interrupts at the end of each fetch-decode-execute cycle."
+   },
+   {
+    "w": "All interrupts are dealt with in the order they arrive.",
+    "r": "Interrupts are dealt with in order of priority."
+   },
+   {
+    "w": "The registers are saved to the hard disk.",
+    "r": "The register contents are saved onto the stack in memory."
+   },
+   {
+    "w": "Interrupts only come from hardware.",
+    "r": "Interrupts can come from hardware, software (e.g. divide by zero) or the timer."
+   },
+   {
+    "w": "The operating system is an application.",
+    "r": "It is system software that manages the hardware and runs applications."
+   },
+   {
+    "w": "The OS makes the CPU faster.",
+    "r": "The OS manages and shares CPU time efficiently; it does not change the clock speed."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by an interrupt.",
+    "marks": 1,
+    "model": [
+     "A signal to the processor that an event needs immediate attention."
+    ],
+    "tip": "Include 'signal' and 'attention'."
+   },
+   {
+    "q": "Give two examples of events that cause an interrupt.",
+    "marks": 2,
+    "model": [
+     "Printer out of paper (hardware).",
+     "Key pressed on keyboard (hardware).",
+     "Divide by zero error (software).",
+     "Time slice has ended (timer)."
+    ],
+    "tip": "Give specific events, not just 'hardware'."
+   },
+   {
+    "q": "Explain what is meant by multi-tasking.",
+    "marks": 2,
+    "model": [
+     "Running more than one program at the same time.",
+     "The OS shares CPU time between programs by switching quickly, so they appear to run simultaneously."
+    ],
+    "tip": "Explain how it is achieved, not just what it is."
+   },
+   {
+    "q": "Explain why the operating system needs to manage the CPU.",
+    "marks": 2,
+    "model": [
+     "Many processes need the CPU but a core can only process one instruction at a time.",
+     "The OS schedules which process runs and for how long so CPU time is shared fairly and efficiently."
+    ],
+    "tip": "Mention scheduling."
+   },
+   {
+    "q": "Describe how the CPU handles an interrupt.",
+    "marks": 6,
+    "model": [
+     "The CPU checks for interrupts at the end of each fetch-decode-execute cycle.",
+     "It compares the interrupt's priority with the current task.",
+     "If higher, the current register contents including the program counter are saved to the stack.",
+     "The address of the interrupt service routine is loaded into the program counter.",
+     "The ISR runs to deal with the interrupt.",
+     "Register contents are restored from the stack and the original task resumes."
+    ],
+    "tip": "Give the steps in the correct order with key words stack, ISR, priority."
+   },
+   {
+    "q": "Explain why interrupts are given priorities.",
+    "marks": 2,
+    "model": [
+     "Some events are more urgent than others, e.g. power failure.",
+     "Priorities make sure the most important interrupt is handled first; lower ones wait."
+    ],
+    "tip": "Give an example of a high priority interrupt."
+   },
+   {
+    "q": "Explain why the contents of the registers are saved when an interrupt occurs.",
+    "marks": 2,
+    "model": [
+     "So the interrupted task can be resumed later.",
+     "From exactly the point at which it was stopped, with its data unchanged."
+    ],
+    "tip": "Mention the program counter or 'where it left off'."
+   },
+   {
+    "q": "State what is meant by a time slice.",
+    "marks": 1,
+    "model": [
+     "A small fixed amount of CPU time given to a process before switching to another."
+    ],
+    "tip": "Keep it short and precise."
+   },
+   {
+    "q": "Explain the advantage of using interrupts rather than the CPU repeatedly checking each device.",
+    "marks": 4,
+    "model": [
+     "Without interrupts the CPU wastes time checking devices that do not need attention.",
+     "With interrupts the CPU can carry on processing other tasks.",
+     "Devices signal only when they need attention.",
+     "So the system is more efficient and more responsive to urgent events."
+    ],
+    "tip": "Make both sides of the comparison clear."
+   },
+   {
+    "q": "A user is streaming music, downloading a file and writing an essay. Discuss how the operating system manages the CPU so this is possible.",
+    "marks": 6,
+    "model": [
+     "Each program is a process waiting in a queue for the CPU.",
+     "The scheduler gives each process a time slice in turn.",
+     "Switching is so fast that all appear to run at once (multi-tasking).",
+     "Timer interrupts signal when a time slice ends.",
+     "A process waiting for data, such as the download, can be blocked so others use the CPU.",
+     "Priorities can be used so the music does not stutter; state saved and restored on each switch."
+    ],
+    "tip": "Link scheduling, time slices, interrupts and priorities to the scenario."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A printer runs out of paper while a user is editing a spreadsheet. Describe what happens.",
+    "steps": [
+     "The printer sends a hardware interrupt to the CPU.",
+     "The CPU finishes its current fetch-decode-execute cycle and checks for interrupts.",
+     "The printer interrupt is higher priority than the spreadsheet, so the spreadsheet is paused.",
+     "The register contents, including the program counter, are saved onto the stack.",
+     "The printer interrupt service routine runs and displays an 'out of paper' message.",
+     "The registers are restored from the stack and the spreadsheet continues where it left off."
+    ],
+    "ans": "The interrupt is detected at the end of a cycle, the current task's state is saved, the ISR runs, then the task resumes."
+   },
+   {
+    "q": "Three processes A, B and C are in a round robin queue. Each time slice is 10 ms. A needs 20 ms, B needs 10 ms, C needs 30 ms. In what order do they finish?",
+    "steps": [
+     "0 to 10 ms: A runs (10 ms left) then goes to the back.",
+     "10 to 20 ms: B runs and finishes.",
+     "20 to 30 ms: C runs (20 ms left).",
+     "30 to 40 ms: A runs and finishes.",
+     "40 to 50 ms: C runs (10 ms left).",
+     "50 to 60 ms: C runs and finishes."
+    ],
+    "ans": "B finishes at 20 ms, A at 40 ms and C at 60 ms."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Round robin scheduling: processes wait in a queue, the CPU runs one for a time slice, then an unfinished process goes back to the end of the queue.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><text x='110' y='40' font-size='12' text-anchor='middle' fill='#1b2540'>Ready queue</text><rect x='20' y='60' width='55' height='40' rx='5' fill='#dbeafe' stroke='#1b2540'/><text x='47' y='85' font-size='12' text-anchor='middle' fill='#1b2540'>C</text><rect x='82' y='60' width='55' height='40' rx='5' fill='#dbeafe' stroke='#1b2540'/><text x='110' y='85' font-size='12' text-anchor='middle' fill='#1b2540'>B</text><rect x='144' y='60' width='55' height='40' rx='5' fill='#dbeafe' stroke='#1b2540'/><text x='172' y='85' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><line x1='200' y1='80' x2='256' y2='80' stroke='#1b2540' marker-end='url(#a)'/><rect x='260' y='50' width='120' height='60' rx='8' fill='#fde68a' stroke='#92400e'/><text x='320' y='78' font-size='13' text-anchor='middle' fill='#1b2540'>CPU</text><text x='320' y='96' font-size='11' text-anchor='middle' fill='#1b2540'>one time slice</text><polyline points='320,110 320,180 47,180 47,104' fill='none' stroke='#991b1b' marker-end='url(#a)'/><text x='185' y='170' font-size='11' text-anchor='middle' fill='#991b1b'>Not finished: back of queue</text><line x1='380' y1='80' x2='395' y2='80' stroke='#166534'/><text x='320' y='215' font-size='11' text-anchor='middle' fill='#166534'>Finished: leaves</text></svg>"
+   },
+   {
+    "cap": "Handling an interrupt: the CPU checks at the end of each cycle, saves registers to the stack, runs the interrupt service routine, restores the registers and resumes the original task.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='20' y='15' width='160' height='36' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='100' y='38' font-size='12' text-anchor='middle' fill='#1b2540'>Interrupt signal</text><rect x='220' y='15' width='160' height='36' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='300' y='38' font-size='12' text-anchor='middle' fill='#1b2540'>Check at end of cycle</text><rect x='220' y='80' width='160' height='36' rx='6' fill='#fde68a' stroke='#92400e'/><text x='300' y='103' font-size='12' text-anchor='middle' fill='#1b2540'>Higher priority?</text><rect x='220' y='145' width='160' height='36' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='300' y='168' font-size='12' text-anchor='middle' fill='#1b2540'>Save registers to stack</text><rect x='20' y='145' width='160' height='36' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='100' y='168' font-size='12' text-anchor='middle' fill='#1b2540'>Run ISR</text><rect x='20' y='80' width='160' height='36' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='100' y='103' font-size='12' text-anchor='middle' fill='#1b2540'>Restore and resume</text><line x1='180' y1='33' x2='216' y2='33' stroke='#1b2540' marker-end='url(#a)'/><line x1='300' y1='51' x2='300' y2='76' stroke='#1b2540' marker-end='url(#a)'/><line x1='300' y1='116' x2='300' y2='141' stroke='#1b2540' marker-end='url(#a)'/><line x1='220' y1='163' x2='184' y2='163' stroke='#1b2540' marker-end='url(#a)'/><line x1='100' y1='145' x2='100' y2='120' stroke='#1b2540' marker-end='url(#a)'/><text x='325' y='134' font-size='11' fill='#1b2540'>Yes</text><text x='200' y='220' font-size='11' text-anchor='middle' fill='#1b2540'>If no: interrupt waits</text></svg>"
+   },
+   {
+    "cap": "Multi-tasking over time on one core: the CPU switches between three programs in short time slices, so each appears to run continuously.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='45' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>Music</text><text x='45' y='115' font-size='12' text-anchor='middle' fill='#1b2540'>Download</text><text x='45' y='165' font-size='12' text-anchor='middle' fill='#1b2540'>Essay</text><rect x='90' y='45' width='45' height='30' fill='#bbf7d0' stroke='#166534'/><rect x='225' y='45' width='45' height='30' fill='#bbf7d0' stroke='#166534'/><rect x='135' y='95' width='45' height='30' fill='#dbeafe' stroke='#1b2540'/><rect x='270' y='95' width='45' height='30' fill='#dbeafe' stroke='#1b2540'/><rect x='180' y='145' width='45' height='30' fill='#fde68a' stroke='#92400e'/><rect x='315' y='145' width='45' height='30' fill='#fde68a' stroke='#92400e'/><line x1='90' y1='195' x2='380' y2='195' stroke='#1b2540'/><text x='235' y='215' font-size='12' text-anchor='middle' fill='#1b2540'>Time</text><text x='235' y='25' font-size='12' text-anchor='middle' fill='#1b2540'>Each block is one time slice</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.5.0",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.009Z"
+ },
+ "cs_eduqas.5.1": {
+  "summary": "As well as managing the CPU, the **operating system** manages the computer's other resources. It shares out **main memory (RAM)** between programs and uses **virtual memory** when RAM runs out, organises files on **backing store**, controls **peripherals** using **device drivers** and **buffers**, provides a **user interface** such as a GUI or command line, and keeps the system **secure** with user accounts, passwords and access rights. Each job exists so that users and applications can use the hardware safely and efficiently without needing to know how it works.",
+  "core": [
+   {
+    "h": "The OS as a resource manager",
+    "p": "The OS controls every resource in the computer so that programs can share them without clashing. Each resource has its own management job.",
+    "bullets": [
+     "**Memory management**: deciding where programs and data go in RAM.",
+     "**Backing store (file) management**: organising, saving and finding files.",
+     "**Peripheral management**: communicating with input and output devices.",
+     "**Interface**: letting the user communicate with the computer.",
+     "**Security**: protecting data and controlling who can use the computer.",
+     "Each job hides complicated hardware details from users and applications."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why one manager?",
+      "p": "If each program controlled hardware itself, programs would overwrite each other's memory and fight over devices. The OS acts as a single referee."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Memory management",
+    "p": "Programs and their data must be in **main memory (RAM)** while they run. The OS decides which part of memory each program uses and keeps programs apart.",
+    "bullets": [
+     "The OS **allocates** memory to a program when it starts and **frees** it when the program closes.",
+     "It keeps track of **which memory locations are in use** and which are free.",
+     "It keeps each program in its **own area**, so one program cannot overwrite another's data or the OS itself.",
+     "It **moves data between RAM and backing store** when needed.",
+     "This is what makes **multi-tasking** possible: several programs can be in memory at the same time.",
+     "Memory may be split into fixed size blocks called **pages** to make allocation easier."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Memory management",
+      "p": "The OS allocating areas of main memory to programs and data, tracking what is in use and protecting each program's area."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Virtual memory",
+    "p": "When RAM is full, the OS can use part of the **backing store** as if it were extra RAM. This is called **virtual memory**. It lets more programs be open than would fit in RAM alone.",
+    "bullets": [
+     "Data that is **not currently needed** is moved from RAM to virtual memory on the disk.",
+     "When that data is needed again it is **moved back into RAM**, and something else is moved out.",
+     "Moving data back and forth like this is called **swapping** (or paging).",
+     "Backing store is **much slower** than RAM, so heavy use of virtual memory makes the computer **slow down**.",
+     "Constant swapping is called **disk thrashing**.",
+     "Adding **more RAM** reduces the need for virtual memory and improves performance."
+    ],
+    "table": {
+     "head": [
+      "",
+      "RAM",
+      "Virtual memory"
+     ],
+     "rows": [
+      [
+       "Location",
+       "Main memory chips",
+       "Backing store"
+      ],
+      [
+       "Speed",
+       "Fast",
+       "Much slower"
+      ],
+      [
+       "Use",
+       "Running programs",
+       "Overflow when RAM full"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Virtual memory",
+      "p": "An area of backing store used as extra memory when main memory is full."
+     },
+     {
+      "k": "warn",
+      "t": "Not faster",
+      "p": "Virtual memory lets more programs run, but it does not make the computer faster. It is slower than RAM."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Backing store management",
+    "p": "The OS manages files on secondary storage such as hard disks and SSDs. It provides a **file system** so that users can save, find and organise their work.",
+    "bullets": [
+     "Organises files into a **hierarchy of folders (directories)**.",
+     "Lets users **create, name, save, open, copy, move, rename and delete** files.",
+     "Keeps a record of **where each file is stored** on the disk and which space is free.",
+     "Allocates space when a file is saved and frees it when a file is deleted.",
+     "Stores **file attributes** such as name, size, type, date modified and permissions.",
+     "Uses **file extensions** (e.g. .docx, .png) to link files to the application that opens them.",
+     "Controls **access rights** to files, such as read only."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "File management",
+      "p": "The OS organising files on backing store, tracking where they are saved and allowing users to create, open, save, move and delete them."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Peripheral management and device drivers",
+    "p": "Peripherals are devices connected to the computer, such as keyboards, printers and monitors. Each one works differently, so the OS uses **device drivers** to communicate with them.",
+    "bullets": [
+     "A **device driver** is software that translates general OS instructions into the specific commands a device understands.",
+     "Drivers let the OS work with **many different makes and models** of device.",
+     "Applications send output to the OS, not directly to the hardware, so they do not need to know which printer is attached.",
+     "New devices need the correct driver installed; **plug and play** lets the OS find and install drivers automatically.",
+     "Without the right driver a device may **not work at all** or may lose features."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Device driver",
+      "p": "A program that allows the operating system to communicate with and control a specific hardware device."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Buffers and spooling",
+    "p": "Peripherals are much **slower** than the CPU. The OS uses **buffers** so the CPU does not have to wait for them.",
+    "bullets": [
+     "A **buffer** is an area of memory that holds data temporarily while it is being transferred between devices.",
+     "Example: data for a printer is put in a buffer and sent at the speed the printer can handle, while the CPU carries on with other tasks.",
+     "Keyboard presses are stored in a **keyboard buffer** until the program is ready for them.",
+     "**Spooling**: print jobs are saved to a queue on backing store and printed one at a time, so many users can share one printer.",
+     "Buffers and interrupts together let slow devices and a fast CPU work efficiently."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Buffer",
+      "p": "A temporary storage area in memory used to hold data while it is moved between devices that work at different speeds."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The user interface",
+    "p": "The OS provides a **user interface** so people can give commands and see results. Different interfaces suit different users and tasks.",
+    "bullets": [
+     "**Graphical user interface (GUI)**: uses windows, icons, menus and a pointer (WIMP).",
+     "**Command line interface (CLI)**: the user types text commands.",
+     "**Menu driven interface**: the user picks from a list of options, e.g. a cash machine.",
+     "**Natural language or voice interface**: the user speaks commands, e.g. a smart speaker.",
+     "**Touch screen interface**: the user taps and swipes, e.g. a phone.",
+     "The interface hides the complexity of the hardware from the user."
+    ],
+    "table": {
+     "head": [
+      "Interface",
+      "Advantage",
+      "Disadvantage"
+     ],
+     "rows": [
+      [
+       "GUI",
+       "Easy for beginners",
+       "Needs more memory and CPU"
+      ],
+      [
+       "CLI",
+       "Fast for experts, few resources",
+       "Commands must be learned"
+      ],
+      [
+       "Menu",
+       "Simple, few errors",
+       "Limited options"
+      ],
+      [
+       "Voice",
+       "Hands free",
+       "Can misunderstand speech"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Match the user",
+      "p": "In scenario questions, choose the interface for the user: a CLI for a network technician, a GUI or touch for a young child, a menu for a public kiosk."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Security management",
+    "p": "The OS protects the computer and its data from unauthorised access, both by people and by other programs.",
+    "bullets": [
+     "**User accounts**: each user has their own login and their own files and settings.",
+     "**Usernames and passwords** (or PINs and biometrics) check who the user is: this is **authentication**.",
+     "**Access rights (permissions)**: control which users can read, write, change or delete particular files and folders.",
+     "An **administrator** account can install software and change settings; standard users cannot.",
+     "**Memory protection** stops one program reading or changing another program's memory.",
+     "The OS may include a **firewall** to control network traffic, and installs **security updates** to fix weaknesses.",
+     "Accounts can be **locked** after several failed login attempts to stop people guessing passwords."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Access rights",
+      "p": "Permissions set by the OS that control what each user can do with files and resources, such as read only or read and write."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How these jobs work together",
+    "p": "Opening and printing a document uses nearly every OS function at once. This shows why the OS is needed.",
+    "bullets": [
+     "The user double clicks an icon in the **GUI**.",
+     "**Security** checks the user has permission to open the file.",
+     "**File management** finds where the file is on backing store.",
+     "**Memory management** allocates RAM to the program and loads the file.",
+     "On print, the **device driver** turns the document into printer commands.",
+     "Data goes into a **buffer** or print **spool** so the user can keep working."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Evaluating OS management",
+    "p": "Longer questions may ask why a particular management task matters in a scenario. Always link the function to the benefit.",
+    "bullets": [
+     "Memory management: lets programs run **at the same time** without corrupting each other.",
+     "Virtual memory: lets more programs open but at the cost of **speed**.",
+     "File management: users can **find and organise** files easily.",
+     "Drivers: the same OS works with **thousands of devices**.",
+     "Security: protects **personal data** and stops users damaging the system.",
+     "Interface: makes the computer **usable** by people with different skills."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Function plus why",
+      "p": "For each mark, state what the OS does and why it helps. 'It allocates memory' plus 'so programs do not overwrite each other'."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A hotel manager",
+   "p": "The OS is like a hotel manager. **Memory management** is allocating rooms so guests do not end up in each other's rooms; **virtual memory** is putting extra guests in an annexe down the road, which works but is slow to walk to. **File management** is the luggage store with a labelled ticket for every bag. **Device drivers** are interpreters who talk to suppliers in their own language. The reception desk is the **interface**, and key cards that only open your own room are **security and access rights**. It breaks down because a hotel deals with guests over days, while the OS makes these decisions millions of times a second."
+  },
+  "terms": [
+   {
+    "t": "Memory management",
+    "d": "The OS allocating RAM to programs and data, tracking free space and protecting each program's area."
+   },
+   {
+    "t": "Virtual memory",
+    "d": "Part of backing store used as extra memory when RAM is full."
+   },
+   {
+    "t": "Swapping",
+    "d": "Moving data between RAM and virtual memory."
+   },
+   {
+    "t": "Disk thrashing",
+    "d": "Constant swapping between RAM and virtual memory that makes the computer very slow."
+   },
+   {
+    "t": "Backing store",
+    "d": "Non-volatile secondary storage such as a hard disk or SSD."
+   },
+   {
+    "t": "File management",
+    "d": "The OS organising, saving, locating and controlling access to files."
+   },
+   {
+    "t": "Directory",
+    "d": "A folder used to organise files into a hierarchy."
+   },
+   {
+    "t": "Peripheral",
+    "d": "An input, output or storage device connected to the computer."
+   },
+   {
+    "t": "Device driver",
+    "d": "Software that lets the OS communicate with a specific hardware device."
+   },
+   {
+    "t": "Buffer",
+    "d": "A temporary memory area holding data being transferred between devices of different speeds."
+   },
+   {
+    "t": "Spooling",
+    "d": "Storing output such as print jobs in a queue on backing store until the device is ready."
+   },
+   {
+    "t": "GUI",
+    "d": "Graphical user interface using windows, icons, menus and pointers."
+   },
+   {
+    "t": "Command line interface",
+    "d": "An interface where the user types text commands."
+   },
+   {
+    "t": "Authentication",
+    "d": "Checking a user is who they claim to be, e.g. with a password."
+   },
+   {
+    "t": "Access rights",
+    "d": "Permissions controlling what each user can do with files and resources."
+   },
+   {
+    "t": "User account",
+    "d": "A login for one user, with their own files, settings and permissions."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Virtual memory makes the computer faster.",
+    "r": "Virtual memory lets more programs run when RAM is full, but it is slower than RAM and can slow the computer down."
+   },
+   {
+    "w": "Virtual memory is stored in the cache or ROM.",
+    "r": "Virtual memory is an area of backing store, such as a hard disk."
+   },
+   {
+    "w": "A device driver is the hardware that connects the device.",
+    "r": "A device driver is software that lets the OS communicate with the device."
+   },
+   {
+    "w": "Memory management means deleting files to free space.",
+    "r": "Memory management allocates and frees RAM for running programs; files are handled by file management."
+   },
+   {
+    "w": "A GUI is always better.",
+    "r": "A GUI is easier for beginners but uses more resources; a CLI is faster for expert users and uses fewer resources."
+   },
+   {
+    "w": "The OS protects the computer from viruses.",
+    "r": "The OS provides user accounts, passwords and access rights; anti-virus is separate utility software."
+   },
+   {
+    "w": "A buffer speeds up the printer.",
+    "r": "A buffer holds data so the CPU can carry on with other tasks while the slower printer works."
+   },
+   {
+    "w": "Access rights stop hackers getting in.",
+    "r": "Access rights control what an authorised user can do with files; passwords authenticate users at login."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by virtual memory.",
+    "marks": 1,
+    "model": [
+     "An area of backing store used as extra memory when RAM is full."
+    ],
+    "tip": "Say 'backing store' and 'when RAM is full'."
+   },
+   {
+    "q": "Explain why a computer may run slowly when virtual memory is used a lot.",
+    "marks": 2,
+    "model": [
+     "Data has to be swapped between RAM and backing store.",
+     "Backing store is much slower to access than RAM, so the CPU waits for data."
+    ],
+    "tip": "Compare the speeds."
+   },
+   {
+    "q": "Describe two ways the operating system manages memory.",
+    "marks": 4,
+    "model": [
+     "Allocates memory to programs when they start and frees it when they close.",
+     "Keeps track of which areas of memory are free and in use.",
+     "Keeps programs in separate areas so they cannot overwrite each other.",
+     "Moves data to virtual memory when RAM is full."
+    ],
+    "tip": "Give a reason or effect with each method."
+   },
+   {
+    "q": "Explain the purpose of a device driver.",
+    "marks": 2,
+    "model": [
+     "Software that allows the OS to communicate with a hardware device.",
+     "It translates OS instructions into commands the specific device understands."
+    ],
+    "tip": "Say it is software."
+   },
+   {
+    "q": "Give two functions of file management.",
+    "marks": 2,
+    "model": [
+     "Organises files into folders or directories.",
+     "Allows files to be saved, opened, moved, renamed or deleted.",
+     "Keeps track of where files are stored on backing store.",
+     "Controls access rights to files."
+    ],
+    "tip": "Name actual functions, not just 'manages files'."
+   },
+   {
+    "q": "Explain why a buffer is used when sending a document to a printer.",
+    "marks": 2,
+    "model": [
+     "The printer is much slower than the CPU.",
+     "Data is stored in the buffer so the CPU can carry on with other tasks while it prints."
+    ],
+    "tip": "Mention the speed difference."
+   },
+   {
+    "q": "A network technician uses a command line interface. Give one advantage and one disadvantage of this for the technician.",
+    "marks": 2,
+    "model": [
+     "Advantage: faster for experienced users and uses fewer system resources; can run scripts.",
+     "Disadvantage: commands must be learned and remembered; easy to make typing errors."
+    ],
+    "tip": "Link to the user in the question."
+   },
+   {
+    "q": "Describe how the operating system provides security.",
+    "marks": 4,
+    "model": [
+     "User accounts so each user has their own files and settings.",
+     "Usernames and passwords to authenticate users.",
+     "Access rights control which files each user can read or change.",
+     "Administrator rights needed to install software or change settings.",
+     "Account lock after several failed attempts."
+    ],
+    "tip": "Each point needs a feature and what it protects."
+   },
+   {
+    "q": "Identify one peripheral and explain how the OS manages it.",
+    "marks": 2,
+    "model": [
+     "Example: printer.",
+     "OS uses a device driver to communicate with it and a buffer or spool queue to hold print jobs."
+    ],
+    "tip": "Name a real device."
+   },
+   {
+    "q": "A school's computers run many programs at once and are shared by hundreds of students. Discuss how the operating system manages memory, files, peripherals, the interface and security for these computers.",
+    "marks": 6,
+    "model": [
+     "Memory: allocates and protects RAM for each program; virtual memory if RAM is full, though this slows things down.",
+     "Files: each student's work is organised in folders and saved to backing store, with the OS tracking locations.",
+     "Peripherals: device drivers let the shared printers work; print jobs are spooled so all students can print.",
+     "Interface: a GUI is suitable because students of all abilities can use it easily.",
+     "Security: each student has a user account and password; access rights stop students changing others' files or system settings.",
+     "Overall: these functions let many users share the hardware safely and efficiently."
+    ],
+    "tip": "Cover all five areas and apply each to the school."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A laptop has 4 GB of RAM. The user opens a web browser, a video editor and a game, which together need 6 GB. Explain what the OS does.",
+    "steps": [
+     "The OS allocates RAM to each program as it opens.",
+     "When RAM is full, the OS moves pages of data that are not currently in use to virtual memory on backing store.",
+     "When the user switches to a program whose data was moved, that data is swapped back into RAM and other data is moved out.",
+     "Because backing store is much slower than RAM, the laptop slows down while swapping.",
+     "If swapping happens constantly, disk thrashing occurs.",
+     "Fitting more RAM would reduce the use of virtual memory."
+    ],
+    "ans": "The OS uses virtual memory to let all three programs run, but performance drops because of swapping between RAM and slower backing store."
+   },
+   {
+    "q": "A user plugs a new printer into a computer and prints a 50 page report. Describe the OS functions involved.",
+    "steps": [
+     "Peripheral management detects the new device (plug and play).",
+     "The correct device driver is installed so the OS can communicate with that model of printer.",
+     "File management locates the report on backing store.",
+     "The print job is placed in a buffer or spool queue.",
+     "The printer takes data from the buffer at its own speed.",
+     "Meanwhile the CPU is free and the user can carry on working."
+    ],
+    "ans": "The OS uses a device driver to control the printer and a buffer or spool so the CPU and user are not held up by the slow printer."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Virtual memory: when RAM is full, data not currently needed is swapped out to an area of backing store, and swapped back in when it is needed again.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><text x='90' y='25' font-size='13' text-anchor='middle' fill='#1b2540'>RAM (fast)</text><rect x='30' y='40' width='120' height='35' fill='#bbf7d0' stroke='#166534'/><text x='90' y='62' font-size='12' text-anchor='middle' fill='#1b2540'>Operating system</text><rect x='30' y='75' width='120' height='35' fill='#dbeafe' stroke='#1b2540'/><text x='90' y='97' font-size='12' text-anchor='middle' fill='#1b2540'>Browser</text><rect x='30' y='110' width='120' height='35' fill='#fde68a' stroke='#92400e'/><text x='90' y='132' font-size='12' text-anchor='middle' fill='#1b2540'>Game</text><text x='310' y='25' font-size='13' text-anchor='middle' fill='#1b2540'>Backing store</text><rect x='250' y='75' width='120' height='70' fill='#e9d5ff' stroke='#6b21a8'/><text x='310' y='105' font-size='12' text-anchor='middle' fill='#1b2540'>Virtual memory</text><text x='310' y='125' font-size='11' text-anchor='middle' fill='#1b2540'>Video editor</text><line x1='152' y1='90' x2='246' y2='90' stroke='#991b1b' marker-end='url(#a)'/><text x='200' y='80' font-size='11' text-anchor='middle' fill='#991b1b'>Swap out</text><line x1='246' y1='130' x2='154' y2='130' stroke='#166534' marker-end='url(#a)'/><text x='200' y='150' font-size='11' text-anchor='middle' fill='#166534'>Swap in</text><text x='200' y='200' font-size='12' text-anchor='middle' fill='#1b2540'>Backing store is much slower</text></svg>"
+   },
+   {
+    "cap": "Peripheral management: the application sends output to the OS, the device driver converts it into commands for that printer, and a buffer holds the data so the CPU does not have to wait.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='10' y='90' width='80' height='50' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='50' y='119' font-size='12' text-anchor='middle' fill='#1b2540'>Application</text><rect x='110' y='90' width='70' height='50' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='145' y='119' font-size='12' text-anchor='middle' fill='#1b2540'>OS</text><rect x='200' y='90' width='80' height='50' rx='6' fill='#fde68a' stroke='#92400e'/><text x='240' y='119' font-size='12' text-anchor='middle' fill='#1b2540'>Driver</text><rect x='300' y='90' width='90' height='50' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='345' y='119' font-size='12' text-anchor='middle' fill='#1b2540'>Printer</text><line x1='90' y1='115' x2='106' y2='115' stroke='#1b2540' marker-end='url(#a)'/><line x1='180' y1='115' x2='196' y2='115' stroke='#1b2540' marker-end='url(#a)'/><line x1='280' y1='115' x2='296' y2='115' stroke='#1b2540' marker-end='url(#a)'/><rect x='200' y='175' width='80' height='35' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='240' y='197' font-size='12' text-anchor='middle' fill='#1b2540'>Buffer</text><line x1='240' y1='140' x2='240' y2='171' stroke='#6b21a8' marker-end='url(#a)'/><text x='145' y='55' font-size='12' text-anchor='middle' fill='#1b2540'>General command</text><text x='300' y='55' font-size='12' text-anchor='middle' fill='#1b2540'>Device commands</text></svg>"
+   },
+   {
+    "cap": "Security layers in the OS: a user must pass authentication at login, then access rights decide which files and settings that account can use.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><circle cx='45' cy='120' r='28' fill='#dbeafe' stroke='#1b2540'/><text x='45' y='124' font-size='12' text-anchor='middle' fill='#1b2540'>User</text><rect x='100' y='95' width='110' height='50' rx='6' fill='#fde68a' stroke='#92400e'/><text x='155' y='116' font-size='12' text-anchor='middle' fill='#1b2540'>Login</text><text x='155' y='132' font-size='11' text-anchor='middle' fill='#1b2540'>username, password</text><line x1='73' y1='120' x2='96' y2='120' stroke='#1b2540' marker-end='url(#a)'/><line x1='210' y1='120' x2='236' y2='120' stroke='#1b2540' marker-end='url(#a)'/><rect x='240' y='95' width='100' height='50' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='290' y='124' font-size='12' text-anchor='middle' fill='#1b2540'>Access rights</text><rect x='250' y='20' width='130' height='34' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='315' y='42' font-size='12' text-anchor='middle' fill='#1b2540'>Own files: read, write</text><rect x='250' y='185' width='130' height='34' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='315' y='207' font-size='12' text-anchor='middle' fill='#1b2540'>System: no access</text><line x1='300' y1='95' x2='310' y2='58' stroke='#166534' marker-end='url(#a)'/><line x1='300' y1='145' x2='310' y2='181' stroke='#991b1b' marker-end='url(#a)'/><text x='155' y='180' font-size='11' text-anchor='middle' fill='#1b2540'>Authentication</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.5.1",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.018Z"
+ },
+ "cs_eduqas.5.2": {
+  "summary": "**Utility software** is system software that helps to **maintain, protect and optimise** a computer, rather than doing a user task like writing an essay. The utilities you must know are **anti-virus**, **backup**, **disk checkers**, **defragmenters**, **formatters** and **compression**, plus others such as **firewalls**, **encryption** and **disk clean-up**. For each one you must be able to say what it does, how it does it and why it helps, and apply it to a scenario.",
+  "core": [
+   {
+    "h": "What utility software is",
+    "p": "Utility software is a type of **system software**. It does housekeeping jobs that keep the computer running **safely, reliably and efficiently**. Some utilities come with the operating system and others are installed separately.",
+    "bullets": [
+     "Utilities **support the operating system** rather than carrying out a user's own task.",
+     "They fall into three groups: **security** (anti-virus, firewall, encryption), **disk organisation** (defragmenter, disk checker, formatter, clean-up) and **data management** (backup, compression).",
+     "Many run automatically in the **background** or on a **schedule**.",
+     "Application software (e.g. a word processor) is **not** utility software."
+    ],
+    "table": {
+     "head": [
+      "Group",
+      "Utilities"
+     ],
+     "rows": [
+      [
+       "Security",
+       "Anti-virus, firewall, encryption"
+      ],
+      [
+       "Disk organisation",
+       "Defragmenter, disk checker, formatter"
+      ],
+      [
+       "Data management",
+       "Backup, compression"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Utility software",
+      "p": "System software designed to help maintain, protect, analyse or optimise a computer system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Anti-virus software",
+    "p": "Anti-virus software protects a computer from **malware** such as viruses, worms and trojans. Malware could delete files, steal data or slow the computer down.",
+    "bullets": [
+     "**Scans** files, emails and downloads looking for malware.",
+     "Compares files against a database of known **virus signatures** (patterns of code).",
+     "Uses **heuristic** checking to spot suspicious **behaviour** of new, unknown malware.",
+     "Infected files are **quarantined** (isolated so they cannot run) or **deleted**.",
+     "Can provide **real time protection**, checking files as they are opened or downloaded.",
+     "The signature database must be **updated regularly**, otherwise new viruses will not be detected."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Updates matter",
+      "p": "Anti-virus can only recognise viruses in its signature database. Out of date software misses new threats."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Backup software",
+    "p": "A **backup** is a copy of data stored separately so it can be **restored** if the original is lost, damaged, deleted or encrypted by ransomware. Backup utilities make this automatic.",
+    "bullets": [
+     "**Full backup**: copies all chosen files every time. Simple to restore, but slow and uses lots of storage.",
+     "**Incremental backup**: copies only files that have **changed since the last backup**. Quick and uses less storage, but restoring needs the last full backup plus every incremental one.",
+     "Backups can be **scheduled** automatically, e.g. every night, so people do not forget.",
+     "Backups should be stored **off site** or in the **cloud**, so a fire or theft does not destroy them as well.",
+     "**Restoring** means copying the backup back to replace lost data.",
+     "Backups can be **verified** to check that they were copied correctly."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Full backup",
+      "Incremental backup"
+     ],
+     "rows": [
+      [
+       "What is copied",
+       "All files",
+       "Only changed files"
+      ],
+      [
+       "Time to back up",
+       "Long",
+       "Short"
+      ],
+      [
+       "Storage needed",
+       "Large",
+       "Small"
+      ],
+      [
+       "Restoring",
+       "Fast, one backup",
+       "Slower, several backups"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Backup",
+      "p": "A copy of data kept separately so that it can be restored if the original data is lost or damaged."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Disk checkers",
+    "p": "A disk checker scans a storage device for **problems** that could cause data loss or errors.",
+    "bullets": [
+     "Scans the disk surface for **bad sectors**: physically damaged areas that cannot store data reliably.",
+     "Marks bad sectors so that the OS **will not use them** again.",
+     "Tries to **recover data** from damaged sectors and move it to good ones.",
+     "Checks the **file system** for errors, such as files that are recorded in the wrong place or lost fragments.",
+     "Running it regularly can give **early warning** that a disk is failing, so data can be backed up before it is lost."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Purpose",
+      "p": "A disk checker finds and fixes errors and bad sectors to stop data being lost or corrupted."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Defragmentation",
+    "p": "On a **hard disk drive**, files are saved wherever there is free space. Over time, as files are saved, edited and deleted, parts of one file become scattered across the disk. This is **fragmentation**.",
+    "bullets": [
+     "Fragmented files are **slower to read**, because the read/write head must move to many places on the platter.",
+     "A **defragmenter** rearranges the disk so that the parts of each file are stored **together (contiguously)**.",
+     "It also groups the **free space** together, so new files are less likely to be fragmented.",
+     "Result: files load **faster** and the drive does less mechanical work.",
+     "Defragmentation is **not needed on SSDs**: they have no moving parts, so access time is the same wherever data is stored, and extra writes would shorten their life."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Defragmentation",
+      "p": "Reorganising a hard disk so that the parts of each file are stored next to each other and free space is grouped together."
+     },
+     {
+      "k": "warn",
+      "t": "Not more space",
+      "p": "Defragmenting does not create more storage space. It makes reading files faster."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Formatters",
+    "p": "A formatter prepares a storage device so that it can be used to store files.",
+    "bullets": [
+     "Sets up a **file system** (e.g. NTFS, FAT32) so the OS knows how to organise data on the device.",
+     "Divides the storage into areas that the OS can use and track.",
+     "A **quick format** removes the record of where files are so space can be reused.",
+     "A **full format** also **checks for bad sectors**.",
+     "Formatting **removes access to all existing data**, so data must be backed up first.",
+     "Used when setting up a **new drive**, reusing a drive, or changing the file system so it works with another device."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Data may be recoverable",
+      "p": "A quick format does not always destroy the data itself, so special tools may recover it. Secure erasing software overwrites it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Compression",
+    "p": "A compression utility **reduces the size of files**. Smaller files use less storage space and are **quicker to transmit** over a network or attach to an email.",
+    "bullets": [
+     "**Lossless compression**: no data is lost, the original file can be rebuilt exactly. Needed for text, program files and spreadsheets.",
+     "**Lossy compression**: some data is permanently removed, usually detail people barely notice. Used for photos, music and video (e.g. JPEG, MP3).",
+     "Lossy gives **much smaller** files than lossless.",
+     "Compression utilities can combine several files into one archive (e.g. **ZIP**).",
+     "Compressed files must be **decompressed** before use, which takes processing time."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Lossless",
+      "Lossy"
+     ],
+     "rows": [
+      [
+       "Data lost?",
+       "No",
+       "Yes, permanently"
+      ],
+      [
+       "File size",
+       "Smaller",
+       "Much smaller"
+      ],
+      [
+       "Good for",
+       "Text, programs",
+       "Images, sound, video"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify the choice",
+      "p": "A program file must use lossless compression, because losing even one bit would stop it working."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Other utilities",
+    "p": "The spec also expects you to know about other utilities. These include security tools and tools that tidy up the system.",
+    "bullets": [
+     "**Firewall**: monitors network traffic in and out of the computer and **blocks** traffic that breaks set rules, helping stop hackers.",
+     "**Encryption software**: scrambles data using a **key** so it cannot be understood if it is stolen; only someone with the key can decrypt it.",
+     "**Disk clean-up**: deletes temporary and unwanted files to **free up space**.",
+     "**File managers**: let users view, copy, move and delete files.",
+     "**System monitors**: show how much CPU, memory and disk is being used, to find problems.",
+     "**Anti-spyware**: detects and removes software that secretly records user activity."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Choosing the right utility",
+    "p": "Exam scenarios describe a problem and ask which utility would help. Match the symptom to the tool and explain why.",
+    "bullets": [
+     "Files are **slow to open** on an old HDD: defragmenter.",
+     "Worried about **losing work**: backup.",
+     "Disk is making **errors** or files are corrupt: disk checker.",
+     "**New drive** or changing file system: formatter.",
+     "Email attachment **too large**: compression.",
+     "Computer behaving oddly, pop ups, files changing: **anti-virus**.",
+     "Laptop with personal data might be **stolen**: encryption."
+    ],
+    "table": {
+     "head": [
+      "Problem",
+      "Utility"
+     ],
+     "rows": [
+      [
+       "Slow HDD file access",
+       "Defragmenter"
+      ],
+      [
+       "Data could be lost",
+       "Backup"
+      ],
+      [
+       "Bad sectors",
+       "Disk checker"
+      ],
+      [
+       "File too big to send",
+       "Compression"
+      ],
+      [
+       "Malware",
+       "Anti-virus"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Why utilities matter",
+    "p": "Without utilities a computer becomes slower, less reliable and less secure over time. Longer answers should link each utility to these three benefits.",
+    "bullets": [
+     "**Security**: anti-virus, firewalls and encryption protect data from threats.",
+     "**Reliability**: backups and disk checkers protect against data loss.",
+     "**Performance**: defragmenting and clean-up keep the system fast.",
+     "**Efficiency of storage and transmission**: compression saves space and bandwidth.",
+     "Scheduling utilities to run automatically means users do not have to remember."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Three benefits",
+      "p": "Utilities keep a computer secure, reliable and fast."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Looking after a house",
+   "p": "Utilities are the jobs that keep a house in good order. **Anti-virus** is a security guard checking visitors against a list of known burglars. **Backup** is keeping copies of important documents at a friend's house. A **disk checker** is a surveyor finding damp patches you should not store things on. **Defragmenting** is tidying so each set of belongings is in one cupboard instead of spread across five rooms. **Formatting** is clearing a new room and putting up labelled shelves. **Compression** is vacuum packing clothes to fit more in a suitcase. It breaks down because lossy compression actually throws some data away, which vacuum packing does not do to clothes."
+  },
+  "terms": [
+   {
+    "t": "Utility software",
+    "d": "System software that helps maintain, protect or optimise a computer."
+   },
+   {
+    "t": "Malware",
+    "d": "Malicious software designed to damage, disrupt or gain unauthorised access to a computer."
+   },
+   {
+    "t": "Anti-virus software",
+    "d": "A utility that detects, quarantines and removes malware."
+   },
+   {
+    "t": "Virus signature",
+    "d": "A known pattern of code used by anti-virus software to identify a virus."
+   },
+   {
+    "t": "Quarantine",
+    "d": "Isolating an infected file so it cannot run or spread."
+   },
+   {
+    "t": "Full backup",
+    "d": "A copy of all selected data."
+   },
+   {
+    "t": "Incremental backup",
+    "d": "A copy of only the data that has changed since the last backup."
+   },
+   {
+    "t": "Restore",
+    "d": "Copying backed up data back to replace lost or damaged data."
+   },
+   {
+    "t": "Bad sector",
+    "d": "A damaged area of a disk that cannot reliably store data."
+   },
+   {
+    "t": "Disk checker",
+    "d": "A utility that scans a disk for bad sectors and file system errors and tries to fix them."
+   },
+   {
+    "t": "Fragmentation",
+    "d": "When parts of a file are stored in different places on a hard disk."
+   },
+   {
+    "t": "Defragmenter",
+    "d": "A utility that reorganises a hard disk so each file's parts are stored together and free space is grouped."
+   },
+   {
+    "t": "Formatter",
+    "d": "A utility that prepares a storage device for use by setting up a file system."
+   },
+   {
+    "t": "Lossless compression",
+    "d": "Reducing file size without losing any data, so the original can be rebuilt exactly."
+   },
+   {
+    "t": "Lossy compression",
+    "d": "Reducing file size by permanently removing some data."
+   },
+   {
+    "t": "Firewall",
+    "d": "Software or hardware that monitors network traffic and blocks traffic that breaks set rules."
+   },
+   {
+    "t": "Encryption",
+    "d": "Scrambling data with a key so it cannot be understood without the key."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Defragmenting frees up space on the disk.",
+    "r": "Defragmenting puts the parts of each file together so files are read faster; it does not create more space."
+   },
+   {
+    "w": "You should defragment an SSD.",
+    "r": "SSDs have no moving parts, so fragmentation does not slow them, and extra writes shorten their life."
+   },
+   {
+    "w": "Anti-virus stops all viruses.",
+    "r": "It detects known viruses using signatures and suspicious behaviour, so it must be updated regularly to catch new ones."
+   },
+   {
+    "w": "A backup is stored on the same hard drive.",
+    "r": "A backup should be stored separately, e.g. off site or in the cloud, so it survives if the original is lost."
+   },
+   {
+    "w": "Incremental backup copies everything that has changed since the full backup.",
+    "r": "Incremental backup copies only files changed since the last backup of any kind."
+   },
+   {
+    "w": "Lossy compression is fine for any file.",
+    "r": "Lossy compression permanently removes data; text and program files need lossless compression."
+   },
+   {
+    "w": "Formatting fixes a slow computer.",
+    "r": "Formatting prepares a drive with a file system and removes access to existing data."
+   },
+   {
+    "w": "A firewall removes viruses.",
+    "r": "A firewall controls network traffic; anti-virus software detects and removes malware."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by utility software.",
+    "marks": 1,
+    "model": [
+     "System software that helps maintain, protect or optimise the computer."
+    ],
+    "tip": "Say 'system software' and give its purpose."
+   },
+   {
+    "q": "Describe how anti-virus software works.",
+    "marks": 4,
+    "model": [
+     "Scans files, downloads and emails.",
+     "Compares them with a database of known virus signatures.",
+     "Uses heuristics to detect suspicious behaviour of unknown malware.",
+     "Quarantines or deletes infected files.",
+     "Database must be updated regularly."
+    ],
+    "tip": "Include signatures and quarantine."
+   },
+   {
+    "q": "Explain why defragmentation can make a hard disk drive faster.",
+    "marks": 2,
+    "model": [
+     "After defragmentation the parts of each file are stored together.",
+     "So the read/write head moves less and the file is read more quickly."
+    ],
+    "tip": "Mention the read/write head."
+   },
+   {
+    "q": "Explain why an SSD should not be defragmented.",
+    "marks": 2,
+    "model": [
+     "An SSD has no moving parts, so access time is the same wherever data is stored and there is no speed gain.",
+     "Defragmenting causes many extra writes, which reduces the lifespan of the SSD."
+    ],
+    "tip": "Give two separate reasons."
+   },
+   {
+    "q": "Compare full and incremental backups.",
+    "marks": 4,
+    "model": [
+     "Full backup copies all data; incremental copies only changes since the last backup.",
+     "Full backups take longer and use more storage.",
+     "Incremental backups are quicker and use less storage.",
+     "Restoring from incremental needs the full backup plus every incremental, so it is slower."
+    ],
+    "tip": "Compare, do not just describe each separately."
+   },
+   {
+    "q": "State two purposes of a disk checker.",
+    "marks": 2,
+    "model": [
+     "Find bad sectors and mark them so they are not used.",
+     "Check and repair file system errors.",
+     "Recover data from damaged areas."
+    ],
+    "tip": "Be specific."
+   },
+   {
+    "q": "Explain what happens when a storage device is formatted.",
+    "marks": 2,
+    "model": [
+     "A file system is set up on the device so it can store files.",
+     "Access to existing data is removed (a full format also checks for bad sectors)."
+    ],
+    "tip": "Mention the file system."
+   },
+   {
+    "q": "A student wants to email a large program file to a friend. Explain which type of compression should be used.",
+    "marks": 2,
+    "model": [
+     "Lossless compression.",
+     "Because no data can be lost or the program would not run correctly."
+    ],
+    "tip": "Always justify the type."
+   },
+   {
+    "q": "Identify the most suitable utility for each problem: (a) files take a long time to open on an old HDD (b) a teacher is worried about losing coursework (c) a laptop holding pupil data might be stolen (d) a photo is too big to upload.",
+    "marks": 4,
+    "model": [
+     "(a) Defragmenter",
+     "(b) Backup",
+     "(c) Encryption",
+     "(d) Compression"
+    ],
+    "tip": "Match symptom to tool."
+   },
+   {
+    "q": "A small business has ten computers with hard disk drives storing customer records. Discuss the utility software the business should use and why.",
+    "marks": 6,
+    "model": [
+     "Anti-virus to detect and remove malware, kept up to date, protecting customer data.",
+     "Firewall to block unauthorised network access.",
+     "Scheduled backups, e.g. nightly incremental and weekly full, stored off site or in the cloud.",
+     "Encryption to protect customer data if a computer is stolen.",
+     "Disk checker and defragmenter to keep the hard disks reliable and fast.",
+     "Compression to reduce the size of files sent to customers or archived; overall the utilities keep the system secure, reliable and efficient."
+    ],
+    "tip": "Cover security, reliability and performance, and apply each to the business."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A business does a full backup on Sunday and incremental backups Monday to Friday. The hard disk fails on Saturday morning. How is the data restored?",
+    "steps": [
+     "Restore the full backup from Sunday first, as it holds all the files.",
+     "Restore Monday's incremental backup, which holds files changed on Monday.",
+     "Restore Tuesday, Wednesday, Thursday and Friday incremental backups in order.",
+     "Each step replaces older versions of files with newer ones.",
+     "Any work done on Saturday before the failure is lost because it was not yet backed up."
+    ],
+    "ans": "Restore Sunday's full backup, then all five incremental backups in date order; only Saturday's work is lost."
+   },
+   {
+    "q": "A file is stored in four parts in blocks 3, 9, 15 and 22 of a hard disk. Explain what the defragmenter does and the effect.",
+    "steps": [
+     "The file is fragmented: its four parts are in separate places on the disk.",
+     "To read it, the read/write head has to move to four different areas, which takes time.",
+     "The defragmenter moves the parts so they are stored next to each other, e.g. blocks 3, 4, 5 and 6.",
+     "It also groups free space together at the end.",
+     "Now the head can read the whole file in one continuous movement."
+    ],
+    "ans": "The file's parts become contiguous, so the file is read faster and new files are less likely to be fragmented."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Defragmentation on a hard disk: before, the parts of files A and B are scattered between gaps; after, each file's parts are together and the free space is grouped at the end.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='25' font-size='13' text-anchor='middle' fill='#1b2540'>Before</text><rect x='40' y='40' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='80' y='40' width='40' height='40' fill='#fde68a' stroke='#92400e'/><rect x='120' y='40' width='40' height='40' fill='#ffffff' stroke='#1b2540'/><rect x='160' y='40' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='200' y='40' width='40' height='40' fill='#ffffff' stroke='#1b2540'/><rect x='240' y='40' width='40' height='40' fill='#fde68a' stroke='#92400e'/><rect x='280' y='40' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='320' y='40' width='40' height='40' fill='#ffffff' stroke='#1b2540'/><text x='60' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='100' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>B</text><text x='180' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='260' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>B</text><text x='300' y='65' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='200' y='130' font-size='13' text-anchor='middle' fill='#1b2540'>After</text><rect x='40' y='145' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='80' y='145' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='120' y='145' width='40' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='160' y='145' width='40' height='40' fill='#fde68a' stroke='#92400e'/><rect x='200' y='145' width='40' height='40' fill='#fde68a' stroke='#92400e'/><rect x='240' y='145' width='120' height='40' fill='#bbf7d0' stroke='#166534'/><text x='60' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='100' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='140' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>A</text><text x='180' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>B</text><text x='220' y='170' font-size='12' text-anchor='middle' fill='#1b2540'>B</text><text x='300' y='170' font-size='12' text-anchor='middle' fill='#166534'>Free space</text><text x='200' y='220' font-size='11' text-anchor='middle' fill='#1b2540'>White blocks are free space</text></svg>"
+   },
+   {
+    "cap": "Full versus incremental backup across a week: Sunday's full backup copies everything, and each weekday incremental copies only the files changed since the previous backup.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='200' x2='390' y2='200' stroke='#1b2540'/><rect x='25' y='40' width='45' height='160' fill='#fecaca' stroke='#991b1b'/><rect x='85' y='160' width='45' height='40' fill='#dbeafe' stroke='#1b2540'/><rect x='145' y='140' width='45' height='60' fill='#dbeafe' stroke='#1b2540'/><rect x='205' y='170' width='45' height='30' fill='#dbeafe' stroke='#1b2540'/><rect x='265' y='150' width='45' height='50' fill='#dbeafe' stroke='#1b2540'/><rect x='325' y='165' width='45' height='35' fill='#dbeafe' stroke='#1b2540'/><text x='47' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Sun</text><text x='107' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Mon</text><text x='167' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Tue</text><text x='227' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Wed</text><text x='287' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Thu</text><text x='347' y='218' font-size='11' text-anchor='middle' fill='#1b2540'>Fri</text><text x='47' y='30' font-size='12' text-anchor='middle' fill='#991b1b'>Full</text><text x='230' y='60' font-size='12' text-anchor='middle' fill='#1b2540'>Incremental: changes only</text><text x='230' y='85' font-size='11' text-anchor='middle' fill='#1b2540'>Bar height = data copied</text></svg>"
+   },
+   {
+    "cap": "How anti-virus software deals with a file: it scans the file, compares it with known virus signatures and checks for suspicious behaviour, then either allows it or quarantines it.",
+    "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#1b2540'/></marker></defs><rect x='15' y='100' width='80' height='40' rx='6' fill='#dbeafe' stroke='#1b2540'/><text x='55' y='124' font-size='12' text-anchor='middle' fill='#1b2540'>New file</text><rect x='120' y='100' width='90' height='40' rx='6' fill='#fde68a' stroke='#92400e'/><text x='165' y='124' font-size='12' text-anchor='middle' fill='#1b2540'>Scan</text><rect x='130' y='20' width='130' height='36' rx='6' fill='#e9d5ff' stroke='#6b21a8'/><text x='195' y='42' font-size='12' text-anchor='middle' fill='#1b2540'>Signature database</text><line x1='95' y1='120' x2='116' y2='120' stroke='#1b2540' marker-end='url(#a)'/><line x1='175' y1='56' x2='170' y2='96' stroke='#6b21a8' marker-end='url(#a)'/><rect x='260' y='60' width='120' height='40' rx='6' fill='#bbf7d0' stroke='#166534'/><text x='320' y='84' font-size='12' text-anchor='middle' fill='#1b2540'>Clean: allow</text><rect x='260' y='150' width='120' height='40' rx='6' fill='#fecaca' stroke='#991b1b'/><text x='320' y='174' font-size='12' text-anchor='middle' fill='#1b2540'>Match: quarantine</text><line x1='210' y1='112' x2='256' y2='84' stroke='#166534' marker-end='url(#a)'/><line x1='210' y1='128' x2='256' y2='166' stroke='#991b1b' marker-end='url(#a)'/><text x='165' y='210' font-size='11' text-anchor='middle' fill='#1b2540'>Also checks behaviour</text></svg>"
+   }
+  ],
+  "pid": "cs_eduqas.5.2",
+  "sid": "cs_eduqas",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:29:30.027Z"
+ }
+}
