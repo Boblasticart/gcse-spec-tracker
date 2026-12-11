@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-10 00:50 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-11 03:15 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**3419 of 5168 done** (66%). This run: 127 saved, 173 failed the checks.
+**3722 of 5168 done** (72%). This run: 143 saved, 157 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -34,14 +34,19 @@ Last run finished: 2026-12-10 00:50 UTC. This file is written by the pipeline af
 | hist_edx (finished) | 233 | 233 |
 | hist_ocra (finished) | 136 | 136 |
 | hist_ocrb (finished) | 158 | 158 |
-| geo_eduqasa | 65 | 67 |
+| geo_eduqasa | 66 | 67 |
 | geo_eduqasb | 58 | 59 |
-| geo_edxa | 64 | 81 |
-| geo_edxb | 43 | 73 |
-| geo_ocra | 33 | 56 |
-| geo_ocrb | 34 | 78 |
-| rs_aqaa | 97 | 162 |
-| pe_aqa | 26 | 48 |
+| geo_edxa | 76 | 81 |
+| geo_edxb | 59 | 73 |
+| geo_ocra | 39 | 56 |
+| geo_ocrb | 44 | 78 |
+| rs_aqaa | 130 | 162 |
+| rs_aqab | 62 | 115 |
+| rs_eduqas | 3 | 112 |
+| cs_aqa | 11 | 59 |
+| cs_eduqas (finished) | 61 | 61 |
+| cs_edx (finished) | 66 | 66 |
+| pe_aqa (finished) | 48 | 48 |
 | pe_eduqas (finished) | 37 | 37 |
 | pe_edx (finished) | 57 | 57 |
 | pe_ocr (finished) | 32 | 32 |
@@ -49,31 +54,36 @@ Last run finished: 2026-12-10 00:50 UTC. This file is written by the pipeline af
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 12 specs. Waiting for another try: 173 items.
+Not started yet: 7 specs. Waiting for another try: 155 items.
+
+**Stuck (failed 6 runs, needs a person to look): 2**
+
+- geo_eduqasa.4.6: figure 1: figure is not a usable SVG
+- geo_eduqasb.1.11: groq/openai/gpt-oss-120b failed: The reply stopped early (length) after 23113 characters.
 
 ## AI providers
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 241 |
-| groq | 45 |
+| gemini | 334 |
+| groq | 44 |
 | openrouter | 45 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 403 | 1415 |  |
-| groq/openai/gpt-oss-120b | 192 | 84 |  |
-| groq/openai/gpt-oss-20b | 163 | 194 |  |
-| gemini/gemini-3.6-flash | 50 | 61 |  |
-| gemini/gemini-3-flash-preview | 48 | 100 |  |
-| gemini/gemini-3.8-flash | 40 | 15 |  |
+| gemini/gemini-flash-lite-latest | 98 | 91 |  |
+| gemini/gemini-3.8-flash | 52 | 25 |  |
 | openrouter/particle-ai/particle-1:free | 31 | 100 |  |
-| openrouter/baidu/ernie-5.5-flash-preview:free | 12 | 7 |  |
-| gemini/gemini-flash-latest | 12 | 4 |  |
-| gemini/gemini-3.5-flash | 4 | 5 |  |
-| gemini/gemini-3.5-flash-lite | 3 | 18 | skipped for now |
-| groq/qwen/qwen3.8-27b | 2 | 9 |  |
-| gemini/gemini-3.7-flash | 1 | 1 |  |
+| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 14 | 21 |  |
+| gemini/gemini-flash-latest | 12 | 5 |  |
+| groq/openai/gpt-oss-120b | 8 | 21 |  |
+| gemini/gemini-3.6-flash | 5 | 17 |  |
+| gemini/gemini-3.7-flash | 3 | 2 |  |
+| gemini/gemini-3-flash-preview | 2 | 15 | skipped for now |
+| gemini/gemini-3.5-flash-lite | 1 | 10 | skipped for now |
+| groq/openai/gpt-oss-20b | 1 | 9 | skipped for now |
+| openrouter/meta/muse-ember-1.1:free | 0 | 11 | skipped for now |
+| gemini/gemini-3.5-flash | 0 | 3 |  |
 | gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
 | gemini/gemini-3.1-flash-lite-preview | 0 | 13 | skipped for now |
-| openrouter/meta/muse-ember-1.1:free | 0 | 11 | skipped for now |
+| groq/qwen/qwen3.8-27b | 0 | 2 |  |
