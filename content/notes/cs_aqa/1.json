@@ -1,0 +1,2825 @@
+{
+ "cs_aqa.1.0": {
+  "summary": "Every value a program stores has a **data type**, which tells the computer what kind of data it is, how much memory it needs and which operations can be carried out on it. AQA requires five data types: **integer** (whole numbers), **real** (numbers with a fractional part), **Boolean** (True or False), **character** (a single symbol) and **string** (a sequence of characters). The key exam skill is choosing the most appropriate data type for a given piece of data and justifying the choice.",
+  "core": [
+   {
+    "h": "What is a data type?",
+    "p": "A data type defines what kind of value a variable or constant holds. The computer stores all data as binary, so it needs to know how to interpret those bits: as a whole number, a decimal number, a true or false value, or text. The data type also decides which operations make sense; you can multiply two numbers but not two names.",
+    "bullets": [
+     "A **data type** tells the computer what **kind** of data a value is.",
+     "It decides **which operations** can be performed on the value (e.g. arithmetic on numbers, joining on strings).",
+     "It decides how the value is **stored** in memory and how much memory is allocated.",
+     "It helps catch **errors**, such as trying to divide a name by a number.",
+     "Every **variable** and **constant** in a program has a data type.",
+     "AQA's five data types: **integer, real, Boolean, character, string**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Data type",
+      "p": "A classification of data that determines the values it can take, the operations that can be performed on it and how it is stored."
+     },
+     {
+      "k": "key",
+      "t": "Spec statement",
+      "p": "Understand the concept of a data type. Understand and use the following appropriately: integer, real, Boolean, character and string."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The five data types at a glance",
+    "p": "Learn these five with an example of each. Exam questions often give a list of data items and ask for the most suitable type for each.",
+    "bullets": [
+     "**Integer**: a whole number, positive, negative or zero.",
+     "**Real**: a number that can have a fractional (decimal) part.",
+     "**Boolean**: one of only two values, True or False.",
+     "**Character**: a single letter, digit, symbol or space.",
+     "**String**: a sequence of characters, such as a word, a sentence or a postcode."
+    ],
+    "table": {
+     "head": [
+      "Data type",
+      "What it stores",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Integer",
+       "Whole numbers",
+       "42, -7, 0, 2026"
+      ],
+      [
+       "Real",
+       "Numbers with a fractional part",
+       "3.14, -0.5, 19.99"
+      ],
+      [
+       "Boolean",
+       "True or False",
+       "True, False"
+      ],
+      [
+       "Character",
+       "A single character",
+       "'A', '7', '?', ' '"
+      ],
+      [
+       "String",
+       "Zero or more characters",
+       "\"Hello\", \"SW1A 1AA\", \"\""
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The five AQA data types, each with typical example values. Note that '7' as a character and \"07700 900123\" as a string are text, not numbers.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"12\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"75\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Integer</text><line x1=\"135\" y1=\"28\" x2=\"170\" y2=\"28\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"175\" y=\"12\" width=\"210\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"280\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">42   -7   0</text><rect x=\"15\" y=\"57\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"75\" y=\"77\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Real</text><line x1=\"135\" y1=\"73\" x2=\"170\" y2=\"73\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"175\" y=\"57\" width=\"210\" height=\"32\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"280\" y=\"77\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3.14   -0.5   2.0</text><rect x=\"15\" y=\"102\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"75\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Boolean</text><line x1=\"135\" y1=\"118\" x2=\"170\" y2=\"118\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"175\" y=\"102\" width=\"210\" height=\"32\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"280\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">True or False</text><rect x=\"15\" y=\"147\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"75\" y=\"167\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Character</text><line x1=\"135\" y1=\"163\" x2=\"170\" y2=\"163\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"175\" y=\"147\" width=\"210\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"280\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">'A'   '7'   '?'</text><rect x=\"15\" y=\"192\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"75\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">String</text><line x1=\"135\" y1=\"208\" x2=\"170\" y2=\"208\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"175\" y=\"192\" width=\"210\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"280\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">\"Hello\"   \"07700 900123\"</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Integer",
+    "p": "An integer is a whole number with no fractional part. Integers can be positive, negative or zero. They are used for counting and for any value that can only ever be a whole number.",
+    "bullets": [
+     "Examples: 0, 15, -3, 1000000.",
+     "Use for: **ages in years**, **number of items** in stock, **scores**, **number of lives** in a game, loop counters.",
+     "Arithmetic can be carried out: +, -, *, and integer division (DIV) and remainder (MOD).",
+     "Integers are stored **exactly**, so counting with them never builds up rounding errors.",
+     "Choose integer when the value is a count and **can never be fractional**: you cannot have 2.5 people in a queue."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Integer",
+      "p": "A whole number, which can be positive, negative or zero, with no fractional part."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Real",
+    "p": "A real number can have a fractional part (digits after the decimal point). Many programming languages call this type float. Use real whenever a value is a measurement or might not be whole.",
+    "bullets": [
+     "Examples: 3.14, -0.25, 1.75, 19.99.",
+     "Use for: **prices** (e.g. 4.99), **height** in metres, **temperature**, **average** scores, distances.",
+     "A whole number can be stored as a real (e.g. 2.0), but if it will always be whole, integer is more appropriate.",
+     "Dividing two integers with / can give a real result, e.g. 7 / 2 = 3.5.",
+     "AQA uses the word **real**; you may also see **float** in Python."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Real",
+      "p": "A number that can have a fractional part, for example 2.75 or -0.5."
+     },
+     {
+      "k": "tip",
+      "t": "Averages are real",
+      "p": "Even if all the scores are integers, their average (mean) can have a fractional part, so store it as a real."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Boolean",
+    "p": "A Boolean value can only be True or False. Booleans are used for anything that is a yes or no, on or off, has or has not happened. Conditions in IF statements and WHILE loops evaluate to Boolean values.",
+    "bullets": [
+     "Only two possible values: **True** and **False**.",
+     "Use for: **isLoggedIn**, **hasPaid**, **gameOver**, **found** (in a search), whether a light is on.",
+     "Results of comparisons are Boolean: 5 > 3 gives True, 2 = 7 gives False.",
+     "Used as **flags** to control loops, e.g. WHILE found = False.",
+     "Do not store yes or no answers as the strings \"Yes\" and \"No\" if a Boolean will do: a Boolean can only hold valid values and uses less memory."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Boolean",
+      "p": "A data type that can hold only one of two values: True or False."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Character",
+    "p": "A character is a single letter, digit, punctuation mark, symbol or space. Exactly one, no more and no less. Characters are often shown in single quotes.",
+    "bullets": [
+     "Examples: 'A', 'z', '7', '#', ' ' (a space).",
+     "Use for: a **grade** like 'B', a single-letter **menu choice** like 'Q' for quit, a **gender code** or a **yes/no initial** 'Y'.",
+     "A digit stored as a character, such as '7', is **text**, not the number 7, so you cannot do arithmetic with it directly.",
+     "A string is made up of characters."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Character",
+      "p": "A single letter, digit, symbol, punctuation mark or space."
+     },
+     {
+      "k": "warn",
+      "t": "One character only",
+      "p": "'AB' is not a character, it is a string. If the data could ever be more than one symbol, use a string."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "String",
+    "p": "A string is a sequence of characters. It can contain letters, digits, spaces and symbols, and can be any length, including zero (the empty string). Strings are usually shown in double quotes.",
+    "bullets": [
+     "Examples: \"Hello\", \"Sam Smith\", \"CB2 1TN\", \"07700 900123\", \"\" (empty string).",
+     "Use for: **names**, **addresses**, **postcodes**, **email addresses**, **passwords**, **phone numbers**.",
+     "Joining strings is called **concatenation**: \"Bat\" + \"man\" gives \"Batman\".",
+     "Digits in a string are just characters: \"12\" + \"3\" gives \"123\", not 15.",
+     "String handling operations such as length and substring are covered in 3.2.8."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "String",
+      "p": "A sequence of characters, such as letters, digits, spaces and symbols."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why some numbers are stored as strings",
+    "p": "This is a favourite exam question. Some data looks like a number but should be stored as a string because it is an identifier, not a quantity: you never do maths with it.",
+    "bullets": [
+     "**Telephone numbers**: start with 0 (which would be lost as an integer), may contain spaces or a + sign, and are never added or multiplied.",
+     "**Postcodes**: contain letters and spaces.",
+     "**Credit card or account numbers**: may start with 0 and are not used in calculations.",
+     "**ID codes** like \"0045\": as an integer the leading zeros would disappear, giving 45.",
+     "Rule: if you would never do arithmetic on it, and it might have leading zeros, spaces or symbols, use a **string**."
+    ],
+    "table": {
+     "head": [
+      "Data",
+      "Best type",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Phone number 01632 960001",
+       "String",
+       "Leading zero, space, no arithmetic"
+      ],
+      [
+       "Number of siblings",
+       "Integer",
+       "Always a whole number count"
+      ],
+      [
+       "House number 12",
+       "Integer (or String if it could be 12A)",
+       "Usually whole, but 12A would need a string"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Leading zeros",
+      "p": "Storing 01632960001 as an integer gives 1632960001: the leading zero is lost. This is why phone numbers are strings."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The data type changes what operations do",
+    "p": "The same symbol can do different things depending on the data type. In many languages, including Python, + adds numbers but concatenates (joins) strings. This is why choosing the correct type matters.",
+    "bullets": [
+     "Integer: 7 + 3 gives **10** (arithmetic addition).",
+     "String: \"7\" + \"3\" gives **\"73\"** (concatenation).",
+     "Mixing types, e.g. \"Age: \" + 15, causes an error in many languages unless the integer is converted to a string first.",
+     "Input from the keyboard is usually received as a **string**, so it must be converted before arithmetic (conversions are covered in 3.2.8).",
+     "Comparisons also differ: as strings, \"10\" < \"9\" is True because '1' comes before '9'."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Type decides behaviour",
+      "p": "Choosing the wrong data type can make a program give wrong answers or crash, even if the code looks correct."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The same characters behave differently depending on the data type. With integers, + performs addition and gives 10. With strings, + joins (concatenates) the text and gives \"73\".",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"12\" width=\"175\" height=\"216\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"210\" y=\"12\" width=\"175\" height=\"216\" rx=\"10\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"102\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Integers</text><text x=\"102\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">7 + 3</text><text x=\"102\" y=\"144\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">= 10</text><text x=\"102\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Arithmetic</text><text x=\"297\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Strings</text><text x=\"297\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">\"7\" + \"3\"</text><text x=\"297\" y=\"144\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">= \"73\"</text><text x=\"297\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Concatenation</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Choosing the most appropriate data type",
+    "p": "In the exam you will be given a piece of data and asked for the most suitable data type. Think about what values it could ever take and what you will do with it.",
+    "bullets": [
+     "Could it only be **True or False**? Use **Boolean**.",
+     "Is it a **whole number** used in calculations or counting? Use **integer**.",
+     "Is it a number that could have a **fractional part**? Use **real**.",
+     "Is it exactly **one** symbol? Use **character**.",
+     "Otherwise (text, or numbers you never calculate with), use **string**.",
+     "Always pick the **most appropriate**, not just one that would work: a price could be a string, but you need real to do calculations."
+    ],
+    "table": {
+     "head": [
+      "Data item",
+      "Data type",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Number of goals scored",
+       "Integer",
+       "Whole number count"
+      ],
+      [
+       "Price of a coffee",
+       "Real",
+       "Has pence, e.g. 2.45"
+      ],
+      [
+       "Whether a member has paid",
+       "Boolean",
+       "Only yes or no"
+      ],
+      [
+       "Exam grade A to E",
+       "Character",
+       "Exactly one letter"
+      ],
+      [
+       "Customer's surname",
+       "String",
+       "Sequence of letters"
+      ],
+      [
+       "Height in metres",
+       "Real",
+       "Fractional part, e.g. 1.68"
+      ],
+      [
+       "Mobile number",
+       "String",
+       "Leading zero, no arithmetic"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify in the context",
+      "p": "When asked to justify, refer to the data: 'Real, because the price includes pence and so has a fractional part.'"
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A decision chain for choosing a data type. Work down the questions; follow the arrow right when the answer is Yes, and down to the next question when it is No. If every answer is No, use a string.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"15\" y=\"14\" width=\"215\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#1b2540\"/><text x=\"122.5\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Only True or False?</text><line x1=\"230\" y1=\"29\" x2=\"283\" y2=\"29\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"256\" y=\"23\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Yes</text><rect x=\"290\" y=\"14\" width=\"95\" height=\"30\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"337.5\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Boolean</text><line x1=\"122\" y1=\"44\" x2=\"122\" y2=\"59\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"15\" y=\"62\" width=\"215\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#1b2540\"/><text x=\"122.5\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Whole number for maths?</text><line x1=\"230\" y1=\"77\" x2=\"283\" y2=\"77\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"256\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Yes</text><rect x=\"290\" y=\"62\" width=\"95\" height=\"30\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"337.5\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Integer</text><line x1=\"122\" y1=\"92\" x2=\"122\" y2=\"107\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"15\" y=\"110\" width=\"215\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#1b2540\"/><text x=\"122.5\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Decimal number for maths?</text><line x1=\"230\" y1=\"125\" x2=\"283\" y2=\"125\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"256\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Yes</text><rect x=\"290\" y=\"110\" width=\"95\" height=\"30\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"337.5\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Real</text><line x1=\"122\" y1=\"140\" x2=\"122\" y2=\"155\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"15\" y=\"158\" width=\"215\" height=\"30\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#1b2540\"/><text x=\"122.5\" y=\"177\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Exactly one character?</text><line x1=\"230\" y1=\"173\" x2=\"283\" y2=\"173\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"256\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Yes</text><rect x=\"290\" y=\"158\" width=\"95\" height=\"30\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"337.5\" y=\"177\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Character</text><line x1=\"122\" y1=\"188\" x2=\"122\" y2=\"203\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><rect x=\"65\" y=\"206\" width=\"115\" height=\"28\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"122.5\" y=\"224\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">String</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why choosing correctly matters",
+    "p": "Picking appropriate data types makes programs correct, efficient and robust. Grade 9 answers explain these benefits, not just the definitions.",
+    "bullets": [
+     "**Correct operations**: numbers stored as integers or reals can be used in arithmetic; numbers stored as strings cannot without conversion.",
+     "**Validation**: a Boolean can only be True or False, so invalid values such as \"Maybe\" cannot be stored.",
+     "**Memory**: different types need different amounts of storage; a Boolean needs far less than a string.",
+     "**Preserving data**: strings keep leading zeros and spaces that numeric types would lose.",
+     "**Accuracy**: integers are exact for counting; reals are needed for fractional values.",
+     "**Readability**: a well-chosen type makes the purpose of a variable clear to other programmers."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Data types in AQA pseudo-code and real languages",
+    "p": "AQA pseudo-code does not always declare types, but you are expected to know which type a value has from how it is written and used. Programming languages use slightly different names for the same ideas.",
+    "bullets": [
+     "Integer: written as a plain whole number, e.g. score ← 0.",
+     "Real: written with a decimal point, e.g. price ← 4.99.",
+     "Boolean: written True or False, e.g. found ← False.",
+     "Character and string: written in quotes, e.g. grade ← 'A', name ← \"Ali\".",
+     "In Python: int, float, bool and str (Python has no separate character type; a character is a string of length 1).",
+     "In C#, VB.NET and many others: int/Integer, double/Double, bool/Boolean, char/Char, string/String."
+    ],
+    "table": {
+     "head": [
+      "AQA name",
+      "Python",
+      "C#"
+     ],
+     "rows": [
+      [
+       "Integer",
+       "int",
+       "int"
+      ],
+      [
+       "Real",
+       "float",
+       "double"
+      ],
+      [
+       "Boolean",
+       "bool",
+       "bool"
+      ],
+      [
+       "Character",
+       "str of length 1",
+       "char"
+      ],
+      [
+       "String",
+       "str",
+       "string"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use AQA's names in the exam",
+      "p": "Write integer, real, Boolean, character or string. 'Float' is usually accepted for real, but 'number' or 'text' are not specific enough."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Containers in a kitchen",
+   "p": "Data types are like different containers in a kitchen. An egg box (integer) holds whole eggs only: you count them and never have 2.7 eggs. A measuring jug (real) holds any amount, like 1.25 litres. A light switch (Boolean) is either on or off. A single spice jar label (character) holds one letter, and a recipe card (string) holds a whole line of text, including numbers like '200 g' that you read rather than calculate with. Using the right container makes the job easy; pouring soup into an egg box goes badly, just like doing maths on a string. Where it breaks down: in a computer everything is stored as binary in the same memory, so the 'container' is really an instruction about how to interpret and treat the bits, not a different physical box."
+  },
+  "terms": [
+   {
+    "t": "Data type",
+    "d": "A classification of data that determines the values it can hold, the operations that can be performed on it and how it is stored."
+   },
+   {
+    "t": "Integer",
+    "d": "A whole number, positive, negative or zero, with no fractional part."
+   },
+   {
+    "t": "Real",
+    "d": "A number that can have a fractional (decimal) part, such as 3.75; called float in some languages."
+   },
+   {
+    "t": "Float",
+    "d": "The name used in languages such as Python for the real data type."
+   },
+   {
+    "t": "Boolean",
+    "d": "A data type with only two possible values, True and False."
+   },
+   {
+    "t": "Character",
+    "d": "A single letter, digit, symbol, punctuation mark or space."
+   },
+   {
+    "t": "String",
+    "d": "A sequence of characters, such as a word, sentence or code."
+   },
+   {
+    "t": "Empty string",
+    "d": "A string that contains no characters, written \"\"."
+   },
+   {
+    "t": "Concatenation",
+    "d": "Joining two or more strings together end to end, e.g. \"Ice\" + \"cream\" gives \"Icecream\"."
+   },
+   {
+    "t": "Variable",
+    "d": "A named location in memory whose value can change while the program runs; it has a data type."
+   },
+   {
+    "t": "Constant",
+    "d": "A named value that does not change while the program runs; it also has a data type."
+   },
+   {
+    "t": "Flag",
+    "d": "A Boolean variable used to record whether something has happened, e.g. found ← True."
+   },
+   {
+    "t": "Leading zero",
+    "d": "A zero at the start of a number, e.g. 07700; it is lost if the value is stored as an integer."
+   },
+   {
+    "t": "Fractional part",
+    "d": "The part of a number after the decimal point, e.g. the .99 in 4.99."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A phone number should be stored as an integer because it is made of numbers.",
+    "r": "String: a phone number may start with 0 (which an integer would lose), may contain spaces or +, and is not used in calculations."
+   },
+   {
+    "w": "Data type: number.",
+    "r": "Name the specific type: integer if whole, real if it can have a fractional part."
+   },
+   {
+    "w": "Data type: text.",
+    "r": "Use the correct term: string (or character if exactly one symbol)."
+   },
+   {
+    "w": "Price should be an integer.",
+    "r": "Real, because a price can include pence and so has a fractional part (unless stored in whole pence)."
+   },
+   {
+    "w": "Yes or No answers should be stored as a string.",
+    "r": "Boolean is most appropriate because there are only two possible values (True/False)."
+   },
+   {
+    "w": "A character can hold a short word.",
+    "r": "A character holds exactly one symbol; anything longer is a string."
+   },
+   {
+    "w": "'5' + '5' = 10.",
+    "r": "If '5' is a character or string, + concatenates to give \"55\"; only numeric types are added arithmetically."
+   },
+   {
+    "w": "Boolean values are 'Yes' and 'No'.",
+    "r": "Boolean values are True and False."
+   },
+   {
+    "w": "An average of integers is an integer.",
+    "r": "An average can have a fractional part, so it should be a real."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the most appropriate data type to store the number of students in a class.",
+    "marks": 1,
+    "model": [
+     "Integer."
+    ],
+    "tip": "Counts of things are integers."
+   },
+   {
+    "q": "State the most appropriate data type to store whether a student has handed in their homework.",
+    "marks": 1,
+    "model": [
+     "Boolean."
+    ],
+    "tip": "Two possible values means Boolean."
+   },
+   {
+    "q": "A program stores a customer's mobile phone number, such as 07700 900123. State the most appropriate data type and give a reason.",
+    "marks": 2,
+    "model": [
+     "String.",
+     "Because it begins with 0 / contains a space / is not used in calculations (an integer would lose the leading zero)."
+    ],
+    "tip": "The reason must be about this data, not a definition of string."
+   },
+   {
+    "q": "Explain what is meant by a data type.",
+    "marks": 2,
+    "model": [
+     "It determines the kind of value that can be stored (e.g. whole number, text).",
+     "It determines what operations can be carried out on the data / how it is stored."
+    ],
+    "tip": "Two separate points: what values, and what operations."
+   },
+   {
+    "q": "Describe the difference between the integer and real data types.",
+    "marks": 2,
+    "model": [
+     "Integer stores whole numbers only.",
+     "Real stores numbers that can have a fractional / decimal part."
+    ],
+    "tip": "Give an example of each for safety, e.g. 7 and 7.5."
+   },
+   {
+    "q": "Describe the difference between the character and string data types.",
+    "marks": 2,
+    "model": [
+     "A character holds a single letter / digit / symbol.",
+     "A string holds a sequence of (zero or more) characters."
+    ],
+    "tip": "Key word: single versus sequence."
+   },
+   {
+    "q": "For each item, state the most appropriate data type: (a) height of a person in metres, (b) a single letter grade, (c) a username, (d) number of pets owned.",
+    "marks": 4,
+    "model": [
+     "(a) Real.",
+     "(b) Character.",
+     "(c) String.",
+     "(d) Integer."
+    ],
+    "tip": "One mark each; think about what values each could take."
+   },
+   {
+    "q": "A programmer stores ages as strings. Explain one problem this might cause.",
+    "marks": 2,
+    "model": [
+     "Arithmetic cannot be carried out directly on strings (e.g. calculating an average age).",
+     "Operations may give unexpected results, e.g. \"15\" + \"1\" gives \"151\" rather than 16 / comparisons are done alphabetically."
+    ],
+    "tip": "Link the problem to what you would want to do with ages."
+   },
+   {
+    "q": "Explain why a Boolean is more appropriate than a string for storing whether a light is on.",
+    "marks": 2,
+    "model": [
+     "A Boolean can only hold True or False, so invalid values (e.g. \"Maybe\" or spelling variations) cannot be stored.",
+     "It uses less memory than a string / makes conditions simpler."
+    ],
+    "tip": "Talk about validity of values and efficiency."
+   },
+   {
+    "q": "A sports club app stores the following for each member: membership ID (e.g. 00731), full name, age, membership fee (e.g. 12.50), whether fees are paid, and membership category (B, S or G). Choose a data type for each item and justify each choice.",
+    "marks": 6,
+    "model": [
+     "Membership ID: string, because it has leading zeros that would be lost as an integer and no arithmetic is needed.",
+     "Full name: string, because it is a sequence of letters and spaces.",
+     "Age: integer, because age in years is a whole number that may be used in calculations.",
+     "Membership fee: real, because it has a fractional part (pence).",
+     "Fees paid: Boolean, because there are only two possible values, True or False.",
+     "Category: character, because it is always exactly one letter."
+    ],
+    "tip": "One mark per correctly justified choice; the justification must refer to the data."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Choose and justify data types for a game: playerName, lives, speed (e.g. 2.5), isPaused, difficulty ('E', 'M' or 'H').",
+    "steps": [
+     "playerName: a sequence of letters, possibly with spaces or digits, so **string**.",
+     "lives: always a whole number count (3, 2, 1, 0), so **integer**.",
+     "speed: can have a fractional part like 2.5, so **real**.",
+     "isPaused: the game is either paused or not, so **Boolean**.",
+     "difficulty: always exactly one letter, so **character**."
+    ],
+    "ans": "playerName string, lives integer, speed real, isPaused Boolean, difficulty character."
+   },
+   {
+    "q": "Predict the output of: a ← 4, b ← 6, OUTPUT a + b; then c ← \"4\", d ← \"6\", OUTPUT c + d.",
+    "steps": [
+     "a and b are integers, so + performs arithmetic addition.",
+     "4 + 6 = 10, so the first output is 10.",
+     "c and d are strings (they are in quotes), so + concatenates them.",
+     "\"4\" joined to \"6\" gives \"46\".",
+     "The data type, not the digits, decides what + does."
+    ],
+    "ans": "First output: 10. Second output: 46."
+   },
+   {
+    "q": "Model answer: 'A student says a house number should always be stored as an integer. Evaluate this.' (3 marks)",
+    "steps": [
+     "Point 1: Most house numbers are whole numbers, so integer can store them.",
+     "Point 2: But some house numbers include letters, such as 12A, which an integer cannot hold.",
+     "Point 3: House numbers are not used in calculations, so storing them as a string loses nothing and handles every case."
+    ],
+    "ans": "Integer works for simple house numbers, but string is more appropriate because it can store values like 12A and no arithmetic is needed."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.1.0",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.273Z"
+ },
+ "cs_aqa.1.1": {
+  "summary": "Every program is built from a small set of **programming concepts**: **variables** and **constants** store data, **assignment** puts a value into a variable, and the three combining principles of **sequence**, **selection** and **iteration** control the order in which instructions run. **Subroutines** let you name a block of code and call it whenever it is needed. AQA expects you to recognise, use and explain each of these in AQA pseudocode or a high-level language, and to explain why a programmer would choose a constant or a subroutine.",
+  "core": [
+   {
+    "h": "What a variable is",
+    "p": "A **variable** is a **named location in memory** that holds a value which **can change while the program is running**. The name (identifier) lets the programmer refer to the data without knowing its memory address. Each variable holds one value at a time: putting a new value in replaces the old one.",
+    "bullets": [
+     "A variable has an **identifier** (its name), a **value** and a **data type** (for example integer or string).",
+     "The value can be **read** (used in an expression or output) or **overwritten** (by assignment).",
+     "When a new value is assigned, the **old value is lost** unless it was copied somewhere else first.",
+     "Variables are used for anything that changes: a score, a running total, a user's input, a loop counter.",
+     "In AQA pseudocode you do not have to declare a variable before using it; in some languages (such as C#) you must declare its type first."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Variable",
+      "p": "A named location in memory used to store a value that can change while the program is running."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A variable and a constant are both named memory locations. The variable score can be given a new value (for example score ← score + 5), but the constant VAT_RATE keeps the value it was given when it was declared for the whole time the program runs.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Variable vs constant</text><text x=\"100\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Variable: score</text><rect x=\"30\" y=\"62\" width=\"140\" height=\"64\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><text x=\"100\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e3a8a\">10</text><text x=\"100\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Value can change</text><text x=\"100\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">score ← score + 5</text><text x=\"300\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Constant: VAT_RATE</text><rect x=\"230\" y=\"62\" width=\"140\" height=\"64\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"300\" y=\"99\" font-size=\"13\" text-anchor=\"middle\" fill=\"#92400e\">0.2</text><text x=\"300\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Fixed while running</text><text x=\"300\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Set once when declared</text><text x=\"200\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Both name a memory location</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "What a constant is",
+    "p": "A **constant** is also a **named location in memory**, but its value is **set once and cannot change while the program is running**. If the program tries to assign a new value to a constant, the language will normally report an error. In AQA pseudocode a constant is written with the keyword **constant**, for example constant PI ← 3.142.",
+    "bullets": [
+     "Constants hold values that should never change during a run: VAT rate, maximum number of players, pi, the number of days in a week.",
+     "By convention constant names are often written in **CAPITALS** (for example MAX_SCORE) so they stand out.",
+     "The value can still be changed by the **programmer editing the source code**, but not by the program while it runs.",
+     "Python has no true constants; programmers just use capital names and agree not to change them."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Constant",
+      "p": "A named location in memory used to store a value that cannot change while the program is running."
+     },
+     {
+      "k": "warn",
+      "t": "Not the same as a literal",
+      "p": "The number 0.2 typed straight into a calculation is a literal value, not a constant. A constant must have a name."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why use a constant instead of typing the value",
+    "p": "Exam questions often ask for **advantages of using a constant**. The reasoning is about maintenance and avoiding mistakes. If the VAT rate appears in 40 places in a program and the government changes it, a programmer using a constant changes **one line**; a programmer who typed 0.2 forty times has to find every one, and might miss one.",
+    "bullets": [
+     "**Easier to update**: the value only has to be changed in one place, where the constant is declared.",
+     "**Fewer errors**: every part of the program uses exactly the same value, so you cannot mistype it in one place (for example 0.02 instead of 0.2).",
+     "**More readable**: a name such as VAT_RATE explains what the number means, whereas 0.2 on its own does not.",
+     "**Safer**: the value cannot be changed accidentally by another part of the program while it is running."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Variable",
+      "Constant"
+     ],
+     "rows": [
+      [
+       "Named memory location?",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Can change while running?",
+       "Yes",
+       "No"
+      ],
+      [
+       "Typical use",
+       "Score, total, input, counter",
+       "Tax rate, pi, maximum size"
+      ],
+      [
+       "AQA pseudocode",
+       "score ← 0",
+       "constant MAX ← 10"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Two-mark answer",
+      "p": "Give two different reasons, for example: the value only needs changing in one place, and the program is easier to read because the name describes the value."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Assignment",
+    "p": "**Assignment** is the operation that **gives a variable a value**. In AQA pseudocode it uses a left-pointing arrow: total ← 0 means 'put 0 into total'. In Python, C# and VB.NET the symbol is = . The expression on the **right is worked out first**, then the result is stored in the variable on the **left**.",
+    "bullets": [
+     "score ← 10 stores 10 in score, replacing whatever was there.",
+     "score ← score + 1 reads the current value of score, adds 1, then stores the answer back in score. This is called **incrementing**.",
+     "total ← total + price is a **running total**: each time it runs, price is added on.",
+     "Assignment is **not** the same as equality in maths: x ← x + 1 is impossible as an equation but perfectly sensible as an instruction.",
+     "The left side must be a single variable; you cannot write 5 ← x.",
+     "A variable must be given a value (initialised) before it is read, otherwise the program has no value to use."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Assignment",
+      "p": "Giving a value to a variable (or constant), for example count ← 0."
+     },
+     {
+      "k": "warn",
+      "t": "Direction matters",
+      "p": "a ← b copies the value of b into a. It does not change b, and it is not the same as b ← a."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Sequence: the default order",
+    "p": "Before selection and iteration, remember that a program's statements normally run in **sequence**: one after another, top to bottom, in the order they are written. Changing the order of two statements can change the result, which is why tracing code line by line matters.",
+    "bullets": [
+     "Sequence, selection and iteration are the three building blocks of every algorithm.",
+     "Example: a ← 5 then b ← a * 2 gives b = 10, but swapping the lines would use a before it has been set.",
+     "Many logic errors are simply statements in the wrong order, such as outputting a total before it has been calculated."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The three combining principles. Sequence runs steps in order. Selection tests a condition and follows only one path. Iteration repeats the loop body, checks whether it is done, and loops back if not.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"70\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Sequence</text><rect x=\"30\" y=\"50\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Step 1</text><line x1=\"70\" y1=\"78\" x2=\"70\" y2=\"98\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><rect x=\"30\" y=\"100\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Step 2</text><line x1=\"70\" y1=\"128\" x2=\"70\" y2=\"148\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><rect x=\"30\" y=\"150\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Step 3</text><text x=\"200\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Selection</text><polygon points=\"200,50 245,80 200,110 155,80\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">x &gt; 5?</text><line x1=\"178\" y1=\"96\" x2=\"165\" y2=\"148\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><line x1=\"222\" y1=\"96\" x2=\"235\" y2=\"148\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><text x=\"150\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">True</text><text x=\"252\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">False</text><rect x=\"138\" y=\"150\" width=\"52\" height=\"28\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"164\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Path A</text><rect x=\"210\" y=\"150\" width=\"52\" height=\"28\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"236\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Path B</text><text x=\"335\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Iteration</text><rect x=\"295\" y=\"50\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"335\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Loop body</text><line x1=\"335\" y1=\"78\" x2=\"335\" y2=\"100\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><polygon points=\"335,102 372,128 335,154 298,128\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"335\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Done?</text><polyline points=\"298,128 282,128 282,64 293,64\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><text x=\"280\" y=\"100\" font-size=\"11\" text-anchor=\"end\" fill=\"#991b1b\">No</text><line x1=\"335\" y1=\"154\" x2=\"335\" y2=\"186\" stroke=\"#1b2540\" marker-end=\"url(#ar)\"/><text x=\"342\" y=\"175\" font-size=\"11\" text-anchor=\"start\" fill=\"#166534\">Yes</text><text x=\"335\" y=\"204\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Exit loop</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Selection",
+    "p": "**Selection** means the program **chooses which statements to run** depending on whether a **condition** is True or False. The condition is a Boolean expression such as age >= 18. Only one branch runs; the other is skipped.",
+    "bullets": [
+     "AQA pseudocode: IF condition THEN ... ELSE ... ENDIF.",
+     "An IF with no ELSE simply does nothing extra when the condition is False.",
+     "ELSE IF lets you test several conditions in turn; the **first** True condition wins and the rest are skipped.",
+     "Example: IF mark >= 50 THEN OUTPUT 'Pass' ELSE OUTPUT 'Fail' ENDIF.",
+     "Without selection, a program would do exactly the same thing every time, whatever the input."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Selection",
+      "p": "Choosing which statements to execute next, based on whether a condition is true or false."
+     },
+     {
+      "k": "tip",
+      "t": "Order of ELSE IF tests",
+      "p": "Test the most restrictive condition first. If you test mark >= 40 before mark >= 70, a mark of 85 matches the first test and the grade A branch is never reached."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Iteration",
+    "p": "**Iteration** means **repeating a block of statements**. Instead of writing the same line ten times, you put it in a loop. Loops either repeat a **set number of times** (a FOR loop) or **until a condition changes** (WHILE and REPEAT UNTIL loops). The details of definite and indefinite iteration are covered in the next spec point; here you need to know what iteration is and why it is used.",
+    "bullets": [
+     "FOR i ← 1 TO 5 ... ENDFOR repeats the body 5 times, with i taking the values 1, 2, 3, 4, 5.",
+     "WHILE condition ... ENDWHILE checks the condition **before** each pass, so the body may run zero times.",
+     "REPEAT ... UNTIL condition checks **after** each pass, so the body always runs at least once.",
+     "Iteration makes code **shorter**, **easier to change** (alter one number to repeat more times) and able to handle an amount of data not known in advance.",
+     "Every pass through the loop body is called one **iteration**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Iteration",
+      "p": "Repeating a set of instructions, either a fixed number of times or until a condition is met."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Subroutines",
+    "p": "A **subroutine** is a **named, self-contained block of code that performs a specific task** and can be **called** from elsewhere in the program. When it is called, the program jumps to the subroutine, runs it, then returns to the line after the call. AQA pseudocode writes SUBROUTINE Name(parameters) ... ENDSUBROUTINE.",
+    "bullets": [
+     "**Calling** a subroutine means running it by using its name, for example DisplayMenu() or total ← Add(3, 4).",
+     "A subroutine can be called **many times**, so code is written once but used repeatedly.",
+     "Data can be passed in through **parameters** (the names in the brackets), and a result can be sent back with **RETURN**.",
+     "A subroutine that returns a value is often called a **function**; one that does not is often called a **procedure**. AQA uses the general word subroutine for both.",
+     "Built-in subroutines such as LEN() or a random number generator are subroutines someone else has written for you."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Subroutine",
+      "p": "A named, out-of-line block of code that performs a specific task and can be called (executed) from another part of the program."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Calling a subroutine. The main program calls Add with the arguments 3 and 4. Control jumps to the subroutine, which works out a + b and returns 7. Control then comes back to the main program, where 7 is assigned to total.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><rect x=\"15\" y=\"36\" width=\"155\" height=\"172\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"92\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#166534\">Main program</text><text x=\"92\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">total ← 0</text><text x=\"92\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">total ← Add(3, 4)</text><text x=\"92\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT total</text><text x=\"92\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Displays 7</text><rect x=\"230\" y=\"36\" width=\"160\" height=\"172\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"310\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">SUBROUTINE Add(a, b)</text><text x=\"310\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">result ← a + b</text><text x=\"310\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">RETURN result</text><text x=\"310\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">ENDSUBROUTINE</text><line x1=\"172\" y1=\"112\" x2=\"228\" y2=\"86\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar2)\"/><text x=\"200\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">call</text><line x1=\"228\" y1=\"128\" x2=\"172\" y2=\"138\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar2)\"/><text x=\"200\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7 is returned to total</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why programmers use subroutines",
+    "p": "Subroutines are a key part of the **structured approach** to programming (covered in more depth in 3.2.10). At this level you should be able to give clear reasons for using them, because 'why use a subroutine?' is a very common 2 to 4 mark question.",
+    "bullets": [
+     "**Avoids repeating code**: write the code once and call it many times, so the program is shorter.",
+     "**Easier to maintain**: a fix or change is made in one place and every call benefits.",
+     "**Easier to test and debug**: each subroutine can be tested on its own.",
+     "**Easier to read**: a well-named call such as CalculateTax() tells the reader what happens without showing every detail.",
+     "**Team work**: different programmers can write different subroutines at the same time.",
+     "**Reuse**: a tested subroutine can be copied into, or called from, other programs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Decomposition link",
+      "p": "Subroutines are how decomposition appears in real code: a big problem is broken into smaller tasks and each task becomes a subroutine."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Putting the concepts together",
+    "p": "Real programs combine every concept on this page. Being able to spot each one in a short program is a common 1 or 2 mark question: 'Give the line number where selection is used' or 'Identify a variable'.",
+    "bullets": [
+     "constant PASS_MARK ← 50  (constant + assignment)",
+     "total ← 0  (variable + assignment, initialising a running total)",
+     "FOR i ← 1 TO 5 ... ENDFOR  (iteration)",
+     "mark ← USERINPUT inside the loop, then total ← total + mark",
+     "IF total / 5 >= PASS_MARK THEN OUTPUT 'Pass' ENDIF  (selection using a constant)",
+     "All of this could be wrapped in SUBROUTINE AverageResult() so it can be reused."
+    ],
+    "table": {
+     "head": [
+      "Concept",
+      "AQA pseudocode",
+      "Python"
+     ],
+     "rows": [
+      [
+       "Assignment",
+       "x ← 5",
+       "x = 5"
+      ],
+      [
+       "Constant",
+       "constant MAX ← 10",
+       "MAX = 10 (by convention)"
+      ],
+      [
+       "Selection",
+       "IF x > 3 THEN ... ENDIF",
+       "if x > 3:"
+      ],
+      [
+       "Definite iteration",
+       "FOR i ← 1 TO 5",
+       "for i in range(1, 6):"
+      ],
+      [
+       "Indefinite iteration",
+       "WHILE x < 10 ... ENDWHILE",
+       "while x < 10:"
+      ],
+      [
+       "Subroutine",
+       "SUBROUTINE f(a) ... ENDSUBROUTINE",
+       "def f(a):"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Python range",
+      "p": "range(1, 6) gives 1 to 5; the end number is not included. AQA's FOR i ← 1 TO 5 does include 5."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing code with a trace table",
+    "p": "Because variables change as a program runs, examiners test understanding with **trace tables**: one column per variable (and one for output), and a new row each time a value changes. Tracing forces you to follow sequence, selection and iteration exactly as the computer would.",
+    "bullets": [
+     "Start with the **initial values** from the first assignments.",
+     "Work **one line at a time**; do not jump ahead to what you think the answer is.",
+     "Only write a value in a row when it **changes**.",
+     "For a loop, check the condition each time round, including the final check that ends the loop.",
+     "Remember that x ← x + 1 uses the **old** value of x on the right."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Neat columns",
+      "p": "Mark schemes usually award marks for each correct column, so a mistake in one column does not lose all the marks. Keep going even if you are unsure of one value."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A kitchen with labelled jars and a recipe book",
+   "p": "A **variable** is like a labelled jar on a shelf: the label (identifier) stays the same, but you can tip out the contents and refill it with something else (assignment). A **constant** is a jar with the lid glued on: you can read what is inside but cannot change it while cooking. The recipe steps run in order (**sequence**), 'if the sauce is too thick, add water' is **selection**, 'stir until smooth' is **iteration**, and 'make the basic sauce (see page 12)' is a **subroutine**: a named mini-recipe you can use in many dishes. Where it breaks down: a real jar can hold several things at once, but a variable holds exactly one value, and assigning a new value completely replaces the old one rather than mixing with it."
+  },
+  "terms": [
+   {
+    "t": "Variable",
+    "d": "A named location in memory that stores a value which can change while the program is running."
+   },
+   {
+    "t": "Constant",
+    "d": "A named location in memory that stores a value which cannot change while the program is running."
+   },
+   {
+    "t": "Identifier",
+    "d": "The name given to a variable, constant or subroutine so it can be referred to in the program."
+   },
+   {
+    "t": "Assignment",
+    "d": "Giving a value to a variable or constant; in AQA pseudocode written with ←."
+   },
+   {
+    "t": "Initialisation",
+    "d": "Assigning a starting value to a variable before it is used, for example total ← 0."
+   },
+   {
+    "t": "Increment",
+    "d": "Increasing a variable's value, usually by 1, for example count ← count + 1."
+   },
+   {
+    "t": "Sequence",
+    "d": "Executing statements one after another in the order they are written."
+   },
+   {
+    "t": "Selection",
+    "d": "Choosing which statements to execute based on whether a condition is true or false."
+   },
+   {
+    "t": "Iteration",
+    "d": "Repeating a set of statements, either a set number of times or until a condition is met."
+   },
+   {
+    "t": "Condition",
+    "d": "A Boolean expression that evaluates to True or False, used to control selection and iteration."
+   },
+   {
+    "t": "Subroutine",
+    "d": "A named, out-of-line block of code that performs a specific task and can be called from elsewhere in the program."
+   },
+   {
+    "t": "Call",
+    "d": "Running a subroutine by using its name; control passes to the subroutine and then returns."
+   },
+   {
+    "t": "Parameter",
+    "d": "A variable named in a subroutine's definition that receives a value passed in when it is called."
+   },
+   {
+    "t": "Return value",
+    "d": "A value sent back from a subroutine to the place where it was called."
+   },
+   {
+    "t": "Function",
+    "d": "A subroutine that returns a value."
+   },
+   {
+    "t": "Procedure",
+    "d": "A subroutine that carries out a task but does not return a value."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A constant is a value that never changes.",
+    "r": "A constant is a named memory location whose value cannot change while the program is running (the programmer can still edit it in the source code)."
+   },
+   {
+    "w": "A variable is a letter like x that stands for a number.",
+    "r": "A variable is a named location in memory that stores a value which can change during execution; it can hold any data type, not just numbers."
+   },
+   {
+    "w": "Using a constant makes the program run faster.",
+    "r": "The marks are for: the value only needs to be changed in one place, it reduces the chance of typing errors, and the name makes the code easier to read."
+   },
+   {
+    "w": "x ← x + 1 is wrong because x cannot equal x + 1.",
+    "r": "← is assignment, not equality: the right side is evaluated using the current value of x, then the result is stored back in x."
+   },
+   {
+    "w": "Subroutines make the program run faster.",
+    "r": "Subroutines avoid repeated code, make programs easier to read, test, debug and maintain, and allow code reuse."
+   },
+   {
+    "w": "Selection is when the program repeats code.",
+    "r": "Selection chooses between paths using a condition; repetition is iteration."
+   },
+   {
+    "w": "A WHILE loop always runs at least once.",
+    "r": "A WHILE loop checks its condition first, so it may run zero times; REPEAT ... UNTIL always runs at least once."
+   },
+   {
+    "w": "Identifying '5' as the constant in total ← total + 5.",
+    "r": "5 is a literal value; a constant must be a named identifier, for example constant BONUS ← 5."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a variable.",
+    "marks": 1,
+    "model": [
+     "A named location in memory that stores a value that can change while the program is running."
+    ],
+    "tip": "Include both 'named memory location' and 'can change during execution'."
+   },
+   {
+    "q": "Explain the difference between a variable and a constant.",
+    "marks": 2,
+    "model": [
+     "A variable's value can change while the program is running.",
+     "A constant's value cannot change while the program is running (both are named memory locations)."
+    ],
+    "tip": "Say what each one does; 'a constant does not change' on its own describes only one side."
+   },
+   {
+    "q": "A program calculates prices including VAT at 20% in many places. Explain two reasons why the programmer should store the VAT rate as a constant.",
+    "marks": 4,
+    "model": [
+     "If the VAT rate changes, it only needs to be updated in one place (the declaration).",
+     "So every calculation is updated and none can be missed.",
+     "The value cannot be accidentally changed by the program while it is running.",
+     "Using a meaningful name such as VAT_RATE makes the code easier to understand than the number 0.2."
+    ],
+    "tip": "For 'explain two reasons' give the reason and then why it helps, for each one."
+   },
+   {
+    "q": "Look at: score ← score + 10. State the name of this type of operation and describe what happens.",
+    "marks": 2,
+    "model": [
+     "Assignment.",
+     "The current value of score has 10 added to it and the result is stored back in score (replacing the old value)."
+    ],
+    "tip": "Mention that the right side is evaluated first."
+   },
+   {
+    "q": "Define the term selection.",
+    "marks": 1,
+    "model": [
+     "Choosing which statement(s) to execute next depending on whether a condition is true or false."
+    ],
+    "tip": "The word 'condition' is usually needed."
+   },
+   {
+    "q": "Define the term iteration.",
+    "marks": 1,
+    "model": [
+     "Repeating a section of code / a set of instructions (a set number of times or until a condition is met)."
+    ],
+    "tip": "Do not confuse with sequence or selection."
+   },
+   {
+    "q": "Describe what happens when a subroutine is called.",
+    "marks": 2,
+    "model": [
+     "Control passes / the program jumps to the subroutine and its code is executed (using any values passed as parameters).",
+     "When it finishes, control returns to the point just after the call (with any return value)."
+    ],
+    "tip": "Two stages: jump in, come back."
+   },
+   {
+    "q": "Give two advantages of using subroutines when writing a program.",
+    "marks": 2,
+    "model": [
+     "Code can be reused / called many times without being rewritten, so the program is shorter.",
+     "Each subroutine can be tested and debugged independently.",
+     "Changes only need to be made in one place.",
+     "The program is easier to read and understand / different programmers can work on different subroutines."
+    ],
+    "tip": "Any two distinct points; avoid 'makes it faster'."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that asks the user for 5 numbers and outputs their total. Your algorithm should use a variable, assignment and iteration.",
+    "marks": 4,
+    "model": [
+     "Initialises a total variable to 0 before the loop.",
+     "Uses a FOR loop (or equivalent) that repeats exactly 5 times.",
+     "Inside the loop gets a number from the user and adds it to the total (total ← total + num).",
+     "Outputs the total after the loop has finished."
+    ],
+    "tip": "Check the output is outside the loop, or it will show five running totals."
+   },
+   {
+    "q": "A cinema charges 8 pounds for adults and 5 pounds for children (under 14). Write a subroutine in AQA pseudocode called TicketPrice that takes an age as a parameter and returns the correct price. Then show how the main program would use it to display the price for a user-entered age. Use a constant for each price.",
+    "marks": 6,
+    "model": [
+     "Declares constants for the adult price (8) and child price (5).",
+     "Defines SUBROUTINE TicketPrice(age) ... ENDSUBROUTINE with a parameter.",
+     "Uses selection to test whether age < 14.",
+     "Returns the child constant if the condition is true, otherwise the adult constant.",
+     "Main program gets an age from the user and calls TicketPrice(age).",
+     "Outputs the value returned by the subroutine."
+    ],
+    "tip": "Make sure the subroutine RETURNS the price rather than outputting it, as the question asks."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Trace this algorithm and state the final output. x ← 3; y ← 0; FOR i ← 1 TO 3: y ← y + x; x ← x - 1; ENDFOR; OUTPUT y",
+    "steps": [
+     "Start: x = 3, y = 0.",
+     "i = 1: y ← 0 + 3 = 3, then x ← 3 - 1 = 2.",
+     "i = 2: y ← 3 + 2 = 5, then x ← 2 - 1 = 1.",
+     "i = 3: y ← 5 + 1 = 6, then x ← 1 - 1 = 0.",
+     "The loop has run 3 times so it ends; OUTPUT y."
+    ],
+    "ans": "The output is 6 (final values x = 0, y = 6)."
+   },
+   {
+    "q": "Identify one example each of a constant, a variable, assignment, selection, iteration and a subroutine call in: constant LIMIT ← 100; total ← 0; WHILE total < LIMIT: total ← total + GetScore(); ENDWHILE; IF total > 150 THEN OUTPUT 'Bonus' ENDIF",
+    "steps": [
+     "Constant: LIMIT (declared with the keyword constant and never changed).",
+     "Variable: total (its value changes each time round the loop).",
+     "Assignment: total ← 0 (or total ← total + GetScore()).",
+     "Iteration: the WHILE total < LIMIT ... ENDWHILE loop.",
+     "Selection: IF total > 150 THEN ... ENDIF.",
+     "Subroutine call: GetScore(), which returns a value that is added to total."
+    ],
+    "ans": "LIMIT is a constant, total is a variable, total ← 0 is assignment, the WHILE loop is iteration, the IF is selection and GetScore() is a subroutine call."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.1.1",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.281Z"
+ },
+ "cs_aqa.1.2": {
+  "summary": "Iteration comes in two kinds: **definite (count-controlled)** iteration repeats a number of times that is known before the loop starts, while **indefinite (condition-controlled)** iteration keeps going until a condition changes, with the condition checked either at the **start** (WHILE) or the **end** (REPEAT ... UNTIL) of the loop. Loops and IF statements can be placed inside one another, which is called **nesting**, letting programs handle grids, tables and multi-step decisions. All of this is only maintainable if variables and subroutines have **meaningful identifier names** that explain what they hold or do.",
+  "core": [
+   {
+    "h": "Definite iteration (count-controlled)",
+    "p": "**Definite iteration** repeats a block of code a **set number of times that is known before the loop begins**. A counter variable keeps track of which pass you are on. In AQA pseudocode this is the FOR loop: FOR i ← 1 TO 5 ... ENDFOR runs the body exactly 5 times, with i equal to 1, 2, 3, 4 and then 5.",
+    "bullets": [
+     "Also called a **count-controlled** loop.",
+     "The start and end values can be variables, for example FOR i ← 1 TO numStudents, but they are fixed once the loop starts.",
+     "The counter is updated **automatically** each pass; you should not change it yourself inside the loop.",
+     "The counter can be used inside the body, for example OUTPUT i * 3 prints the 3 times table.",
+     "Use it when you know in advance how many times: 10 questions in a quiz, every item in a list of known length, a 12 times table.",
+     "Python: for i in range(1, 6): gives 1 to 5 because the end value is not included."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Definite iteration",
+      "p": "Iteration where the number of repetitions is known before the loop starts (count-controlled)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Indefinite iteration (condition-controlled)",
+    "p": "**Indefinite iteration** repeats code **until a condition is met**, so the number of repetitions is **not known in advance**. It depends on what happens while the program runs, for example what the user types. AQA expects you to know that the condition can be tested **at the start** or **at the end** of the loop.",
+    "bullets": [
+     "Also called a **condition-controlled** loop.",
+     "WHILE condition ... ENDWHILE: condition tested at the **start**; keeps going **while** the condition is True.",
+     "REPEAT ... UNTIL condition: condition tested at the **end**; keeps going **until** the condition becomes True.",
+     "Typical uses: keep asking for a password until it is correct; keep a game running until lives = 0; read input until the user types 'stop'.",
+     "Something inside the loop must be able to change the condition, otherwise it never ends."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Indefinite iteration",
+      "p": "Iteration where the number of repetitions is not known before the loop starts; it continues until a condition is met (condition-controlled)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Condition at the start vs at the end",
+    "p": "Where the condition is checked changes how the loop behaves. A WHILE loop checks **before** running the body, so if the condition is already False the body is **skipped completely (zero times)**. A REPEAT ... UNTIL loop runs the body **first** and checks afterwards, so the body always runs **at least once**.",
+    "bullets": [
+     "WHILE: 'while it is raining, stay inside' — if it is not raining you never stay in.",
+     "REPEAT ... UNTIL: 'repeat asking for a PIN until it is correct' — you must ask at least once.",
+     "WHILE stops when its condition becomes **False**; UNTIL stops when its condition becomes **True**. The conditions are opposites.",
+     "So WHILE answer ≠ 'yes' does the same job as UNTIL answer = 'yes'.",
+     "Python has no REPEAT UNTIL; programmers use while True: with a break, or set up the condition so a while loop runs once."
+    ],
+    "table": {
+     "head": [
+      "Loop",
+      "Type",
+      "Condition checked",
+      "Minimum passes",
+      "Stops when"
+     ],
+     "rows": [
+      [
+       "FOR",
+       "Definite",
+       "Counter compared each pass",
+       "Set by the range",
+       "Counter passes end value"
+      ],
+      [
+       "WHILE",
+       "Indefinite",
+       "At the start",
+       "0",
+       "Condition is False"
+      ],
+      [
+       "REPEAT ... UNTIL",
+       "Indefinite",
+       "At the end",
+       "1",
+       "Condition is True"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "WHILE may run zero times; REPEAT ... UNTIL always runs at least once."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Left: a WHILE loop tests the condition first, so if it starts False the loop body is never run. Right: a REPEAT ... UNTIL loop runs the body first and tests afterwards, so the body always runs at least once; it loops back while the UNTIL condition is still False.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"100\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e3a8a\">WHILE: test first</text><polygon points=\"100,40 148,68 100,96 52,68\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"100\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Condition?</text><line x1=\"100\" y1=\"96\" x2=\"100\" y2=\"128\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><text x=\"108\" y=\"116\" font-size=\"11\" text-anchor=\"start\" fill=\"#166534\">True</text><rect x=\"60\" y=\"130\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"100\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Loop body</text><polyline points=\"60,144 30,144 30,68 50,68\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><polyline points=\"148,68 172,68 172,186\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><text x=\"160\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">False</text><text x=\"172\" y=\"204\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Exit</text><text x=\"90\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e3a8a\">May run 0 times</text><text x=\"300\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#6b21a8\">REPEAT: test last</text><rect x=\"260\" y=\"40\" width=\"80\" height=\"28\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"300\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Loop body</text><line x1=\"300\" y1=\"68\" x2=\"300\" y2=\"98\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><polygon points=\"300,100 348,128 300,156 252,128\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"300\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Condition?</text><polyline points=\"252,128 228,128 228,54 258,54\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><text x=\"224\" y=\"96\" font-size=\"11\" text-anchor=\"end\" fill=\"#991b1b\">False</text><line x1=\"300\" y1=\"156\" x2=\"300\" y2=\"186\" stroke=\"#1b2540\" marker-end=\"url(#a1)\"/><text x=\"308\" y=\"176\" font-size=\"11\" text-anchor=\"start\" fill=\"#166534\">True</text><text x=\"300\" y=\"204\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Exit</text><text x=\"300\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">Runs at least once</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Choosing the right loop",
+    "p": "Exam questions often ask which kind of iteration suits a task, or why a particular loop was used. Ask yourself one question: **do I know how many times before the loop starts?** If yes, use definite iteration. If no, use indefinite iteration, then decide whether the body must run at least once.",
+    "bullets": [
+     "Print the 7 times table up to 12 x 7: **FOR** (12 repetitions known).",
+     "Add up the marks for a class of 30: **FOR**.",
+     "Keep asking for a number between 1 and 10 until it is valid: **REPEAT ... UNTIL** (must ask at least once).",
+     "Keep reading sensor values while the temperature is below 30: **WHILE** (might already be 30 or above).",
+     "Guess-the-number game that ends when the guess is correct: indefinite, usually REPEAT ... UNTIL.",
+     "A FOR loop can always be rewritten as a WHILE loop with a manual counter, but not the other way round in general."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify your choice",
+      "p": "In a 'why is this loop used' question, mention the deciding fact: 'the number of attempts is not known in advance, so indefinite iteration is needed'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Writing a WHILE loop as a counter",
+    "p": "An indefinite loop can mimic a definite one if you manage the counter yourself. This is a common exam task because it shows you understand initialising, testing and updating a variable. It also shows exactly where students make off-by-one errors.",
+    "bullets": [
+     "count ← 1",
+     "WHILE count ≤ 5",
+     "   OUTPUT count",
+     "   count ← count + 1",
+     "ENDWHILE",
+     "Three parts are needed: **initialise** the counter, **test** it in the condition, **update** it inside the body.",
+     "Forgetting count ← count + 1 makes the condition stay True forever."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Off-by-one errors",
+      "p": "WHILE count < 5 starting at 1 runs only 4 times. Always trace the first and last pass to check the number of repetitions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Infinite loops",
+    "p": "An **infinite loop** is a loop whose condition **never** becomes the value that stops it, so the program never leaves the loop. In indefinite iteration this usually happens because nothing inside the loop changes the variable used in the condition, or because it is changed in the wrong direction.",
+    "bullets": [
+     "x ← 1; WHILE x > 0: x ← x + 1 never ends because x only gets bigger.",
+     "Forgetting to get new user input inside a validation loop repeats the error message forever.",
+     "Using the wrong comparison, such as WHILE x ≠ 10 while adding 3 each time starting from 0 (x jumps over 10).",
+     "Sometimes infinite loops are deliberate, for example the main loop of a game or an embedded system that runs until switched off."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Input must be inside the loop",
+      "p": "In a validation loop the USERINPUT line must appear inside the loop body, or the user never gets a chance to fix the value."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Nested iteration",
+    "p": "**Nested iteration** means placing one loop **inside** another. For **every single pass** of the outer loop, the inner loop runs **all the way through**. So if the outer loop runs 3 times and the inner loop runs 4 times, the inner body runs 3 x 4 = 12 times in total.",
+    "bullets": [
+     "FOR i ← 1 TO 3",
+     "   FOR j ← 1 TO 4",
+     "      OUTPUT i * j",
+     "   ENDFOR",
+     "ENDFOR",
+     "The inner counter j **resets** to its start value each time the outer loop goes round.",
+     "Used for 2D structures: rows and columns of a 2D array, a times-table grid, seats in a cinema, pixels in an image.",
+     "Indentation shows which loop each line belongs to; the inner ENDFOR closes the inner loop first."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Counting passes",
+      "p": "Total inner passes = outer repetitions x inner repetitions (when both are definite and the inner range does not depend on the outer counter)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Nested FOR loops: the outer counter i runs 1 to 3 and, for each value of i, the inner counter j runs 1 to 4. The numbers show the order in which the inner body runs: all of row i = 1 first, then row i = 2, then row i = 3, giving 12 passes.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Outer loop i, inner loop j</text><text x=\"150\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">j = 1</text><text x=\"200\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">j = 2</text><text x=\"250\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">j = 3</text><text x=\"300\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">j = 4</text><text x=\"112\" y=\"82\" font-size=\"12\" text-anchor=\"end\" fill=\"#1e3a8a\">i = 1</text><text x=\"112\" y=\"122\" font-size=\"12\" text-anchor=\"end\" fill=\"#1e3a8a\">i = 2</text><text x=\"112\" y=\"162\" font-size=\"12\" text-anchor=\"end\" fill=\"#1e3a8a\">i = 3</text><rect x=\"130\" y=\"64\" width=\"40\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"180\" y=\"64\" width=\"40\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"230\" y=\"64\" width=\"40\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"280\" y=\"64\" width=\"40\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"130\" y=\"104\" width=\"40\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#166534\"/><rect x=\"180\" y=\"104\" width=\"40\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#166534\"/><rect x=\"230\" y=\"104\" width=\"40\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#166534\"/><rect x=\"280\" y=\"104\" width=\"40\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#166534\"/><rect x=\"130\" y=\"144\" width=\"40\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"180\" y=\"144\" width=\"40\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"230\" y=\"144\" width=\"40\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"280\" y=\"144\" width=\"40\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"150\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"200\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"250\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"300\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"150\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><text x=\"200\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><text x=\"250\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><text x=\"300\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">8</text><text x=\"150\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">9</text><text x=\"200\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">10</text><text x=\"250\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">11</text><text x=\"300\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">12</text><text x=\"200\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3 x 4 = 12 inner passes</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Nested selection",
+    "p": "**Nested selection** means placing an IF statement **inside** another IF (or inside its ELSE). The inner test is only reached if the outer test sends the program down that branch. This lets a program make a decision that depends on an earlier decision.",
+    "bullets": [
+     "IF age ≥ 18 THEN",
+     "   IF member = True THEN price ← 6 ELSE price ← 10 ENDIF",
+     "ELSE",
+     "   price ← 4",
+     "ENDIF",
+     "The membership check only happens for adults, because children all pay the same price.",
+     "Nested IFs can often be rewritten using AND (IF age ≥ 18 AND member = True) or ELSE IF, but nesting is clearer when the inner test only makes sense after the outer one.",
+     "Every IF needs its own ENDIF; matching them up is easiest with consistent indentation."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Trace both levels",
+      "p": "When tracing nested selection, write down the result of the outer condition first, then only look at the branch it chooses."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Nested selection for a ticket price. The outer IF tests age. Only if age is 18 or over does the inner IF test membership, choosing between the member price and the adult price. Under-18s go straight to the child price.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a3\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"200,20 262,50 200,80 138,50\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">age ≥ 18?</text><polyline points=\"138,50 100,50 100,104\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#a3)\"/><text x=\"116\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">False</text><rect x=\"50\" y=\"106\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"100\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Child price</text><polyline points=\"262,50 300,50 300,90\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#a3)\"/><text x=\"284\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">True</text><polygon points=\"300,92 350,120 300,148 250,120\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"300\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Member?</text><line x1=\"275\" y1=\"134\" x2=\"245\" y2=\"176\" stroke=\"#1b2540\" marker-end=\"url(#a3)\"/><text x=\"252\" y=\"156\" font-size=\"11\" text-anchor=\"end\" fill=\"#991b1b\">No</text><line x1=\"325\" y1=\"134\" x2=\"345\" y2=\"176\" stroke=\"#1b2540\" marker-end=\"url(#a3)\"/><text x=\"344\" y=\"156\" font-size=\"11\" text-anchor=\"start\" fill=\"#166534\">Yes</text><rect x=\"190\" y=\"178\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Adult price</text><rect x=\"300\" y=\"178\" width=\"94\" height=\"28\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"347\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Member price</text><text x=\"110\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Inner IF only if outer True</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Mixing selection and iteration",
+    "p": "Selection and iteration can be nested inside each other in any combination: an IF inside a loop, a loop inside an IF, or a loop inside a loop inside an IF. Most real exam algorithms combine them, for example a loop that checks each item and counts the ones that match.",
+    "bullets": [
+     "count ← 0",
+     "FOR i ← 1 TO 10",
+     "   num ← USERINPUT",
+     "   IF num MOD 2 = 0 THEN count ← count + 1 ENDIF",
+     "ENDFOR",
+     "OUTPUT count   (how many of the 10 numbers were even)",
+     "An IF inside a loop is tested **once per pass**, so it can be True on some passes and False on others.",
+     "A validation loop (REPEAT ... UNTIL valid) often contains an IF that displays an error message."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Output in the wrong place",
+      "p": "Putting OUTPUT count inside the loop prints a value on every pass. The question usually wants one answer after the loop ends."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Meaningful identifier names",
+    "p": "An **identifier** is the name you give a variable, constant, subroutine or data structure. A **meaningful identifier** describes **what the item stores or does**, such as totalScore or CalculateAverage, rather than x or thing. AQA requires you to use them in your own code and to explain why they matter.",
+    "bullets": [
+     "**Easier to read and understand**: the name tells you the purpose without having to work it out from the code.",
+     "**Easier to maintain and debug**: you, or someone else, can find and fix problems more quickly months later.",
+     "**Helps team work**: other programmers can understand and use your variables and subroutines.",
+     "**Fewer mistakes**: you are less likely to use the wrong variable when names are clearly different, for example studentCount and classCount instead of c1 and c2.",
+     "Short names such as i and j are generally accepted for **loop counters**, because their purpose is obvious from the FOR line."
+    ],
+    "table": {
+     "head": [
+      "Poor identifier",
+      "Meaningful identifier",
+      "Why better"
+     ],
+     "rows": [
+      [
+       "x",
+       "totalCost",
+       "Says what is stored"
+      ],
+      [
+       "n",
+       "numberOfPlayers",
+       "Explains what is being counted"
+      ],
+      [
+       "flag",
+       "isLoggedIn",
+       "Shows it is a True/False value about logging in"
+      ],
+      [
+       "doIt()",
+       "CalculateVAT()",
+       "Says what the subroutine does"
+      ],
+      [
+       "a2",
+       "MAX_ATTEMPTS",
+       "Capitals show a constant; name gives its purpose"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Exam phrase",
+      "p": "Meaningful identifier names make the code easier to read, understand and maintain, by the programmer and by others."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Identifier rules and conventions",
+    "p": "As well as being meaningful, identifiers must follow the language's **rules**, or the program will not run (a syntax error). Programmers also follow **conventions** so names are consistent across a program.",
+    "bullets": [
+     "Rules in most languages: **no spaces**, must **not start with a digit**, only letters, digits and underscores, and must **not be a reserved word** such as IF or WHILE.",
+     "Many languages are **case sensitive**, so Score and score are different variables.",
+     "**camelCase**: first word lower case, later words capitalised: highScore, numberOfLives.",
+     "**snake_case**: words joined with underscores: high_score (common in Python).",
+     "**UPPER_CASE** is usually used for constants: MAX_SIZE.",
+     "Pick one style and use it consistently through the program."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Meaningful but too long",
+      "p": "theTotalNumberOfPointsTheUserHasScoredSoFar is meaningful but tiresome and easy to mistype. Aim for clear and concise, such as totalPoints."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Laps on a running track",
+   "p": "**Definite iteration** is a coach saying 'run 4 laps': you know the number before you start and count each lap. **Indefinite iteration** is 'keep running until the whistle': you do not know how many laps it will be. A WHILE loop is 'if the track is open, run, and check again before every lap' — if it is closed you never run. A REPEAT ... UNTIL loop is 'run a lap, then check whether the whistle has gone' — you always run at least one lap. **Nesting** is 'run 3 sets of 4 laps': for every set, you do all 4 laps. **Meaningful identifiers** are like labelling the stopwatches 'lapTime' and 'restTime' instead of 'A' and 'B'. Where it breaks down: a runner gets tired and slows, but a computer runs the thousandth pass of a loop exactly like the first, and it will happily run forever if the stopping condition is never met."
+  },
+  "terms": [
+   {
+    "t": "Iteration",
+    "d": "Repeating a section of code."
+   },
+   {
+    "t": "Definite iteration",
+    "d": "Iteration where the number of repetitions is known before the loop starts; count-controlled, such as a FOR loop."
+   },
+   {
+    "t": "Indefinite iteration",
+    "d": "Iteration where the number of repetitions is not known in advance; it repeats until a condition is met, such as WHILE or REPEAT ... UNTIL."
+   },
+   {
+    "t": "Count-controlled loop",
+    "d": "Another name for definite iteration, using a counter that runs between a start and an end value."
+   },
+   {
+    "t": "Condition-controlled loop",
+    "d": "Another name for indefinite iteration, controlled by a Boolean condition."
+   },
+   {
+    "t": "WHILE loop",
+    "d": "An indefinite loop with the condition tested at the start; it repeats while the condition is True and may run zero times."
+   },
+   {
+    "t": "REPEAT ... UNTIL loop",
+    "d": "An indefinite loop with the condition tested at the end; it repeats until the condition is True and always runs at least once."
+   },
+   {
+    "t": "Loop counter",
+    "d": "A variable that keeps track of how many times a loop has repeated."
+   },
+   {
+    "t": "Infinite loop",
+    "d": "A loop whose stopping condition is never met, so it never ends."
+   },
+   {
+    "t": "Nested iteration",
+    "d": "A loop placed inside another loop; the inner loop completes all its passes for each pass of the outer loop."
+   },
+   {
+    "t": "Nested selection",
+    "d": "A selection statement placed inside another selection statement, so the inner condition is only checked if the outer branch is taken."
+   },
+   {
+    "t": "Nesting",
+    "d": "Placing one programming construct inside another of the same or a different type."
+   },
+   {
+    "t": "Identifier",
+    "d": "The name given to a variable, constant, subroutine or data structure."
+   },
+   {
+    "t": "Meaningful identifier name",
+    "d": "An identifier that clearly describes the purpose of the item it names, making the code easier to read and maintain."
+   },
+   {
+    "t": "Reserved word",
+    "d": "A word that has a special meaning in a language (such as IF or WHILE) and cannot be used as an identifier."
+   },
+   {
+    "t": "camelCase",
+    "d": "A naming convention where words are joined and every word after the first starts with a capital letter, for example totalScore."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A WHILE loop always runs at least once.",
+    "r": "A WHILE loop tests its condition at the start, so it may run zero times; REPEAT ... UNTIL always runs at least once because it tests at the end."
+   },
+   {
+    "w": "Definite iteration means the loop definitely ends.",
+    "r": "Definite iteration means the number of repetitions is known before the loop starts (count-controlled)."
+   },
+   {
+    "w": "Indefinite iteration means the loop goes on forever.",
+    "r": "Indefinite iteration repeats until a condition is met, so the number of repetitions is not known in advance; it should still end."
+   },
+   {
+    "w": "Meaningful names make the program run faster or use less memory.",
+    "r": "Meaningful identifiers make code easier to read, understand, debug and maintain, especially by other programmers."
+   },
+   {
+    "w": "In a nested loop with outer 1 TO 3 and inner 1 TO 4 the inner body runs 7 times.",
+    "r": "The inner loop completes fully for each outer pass, so it runs 3 x 4 = 12 times."
+   },
+   {
+    "w": "REPEAT ... UNTIL x = 5 keeps going while x = 5.",
+    "r": "UNTIL stops when the condition becomes True, so it keeps going while x is not 5."
+   },
+   {
+    "w": "Using a FOR loop for a password check that allows unlimited attempts.",
+    "r": "The number of attempts is not known in advance, so indefinite (condition-controlled) iteration is needed."
+   },
+   {
+    "w": "Putting the USERINPUT before a validation loop only.",
+    "r": "The input must also be repeated inside the loop, or the condition can never change and the loop is infinite."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by definite iteration.",
+    "marks": 1,
+    "model": [
+     "Iteration where the number of repetitions is known before the loop starts / count-controlled."
+    ],
+    "tip": "'Known before the loop starts' is the key idea."
+   },
+   {
+    "q": "Explain the difference between definite and indefinite iteration.",
+    "marks": 2,
+    "model": [
+     "Definite iteration repeats a fixed number of times that is known in advance (count-controlled).",
+     "Indefinite iteration repeats until a condition is met, so the number of repetitions is not known in advance (condition-controlled)."
+    ],
+    "tip": "Describe both types, not just one."
+   },
+   {
+    "q": "Describe the difference between a WHILE loop and a REPEAT ... UNTIL loop.",
+    "marks": 2,
+    "model": [
+     "A WHILE loop tests the condition at the start, so the body may not run at all.",
+     "A REPEAT ... UNTIL loop tests the condition at the end, so the body always runs at least once."
+    ],
+    "tip": "Link where the test is to the minimum number of passes."
+   },
+   {
+    "q": "A program must keep asking the user to enter a number until they enter a number between 1 and 10. State which type of iteration should be used and justify your answer.",
+    "marks": 2,
+    "model": [
+     "Indefinite (condition-controlled) iteration, such as REPEAT ... UNTIL.",
+     "Because the number of times the user will enter an invalid number is not known in advance."
+    ],
+    "tip": "Mark 2 is for the justification, so do not just name the loop."
+   },
+   {
+    "q": "Give two reasons why programmers should use meaningful identifier names.",
+    "marks": 2,
+    "model": [
+     "Makes the code easier to read / understand.",
+     "Makes the code easier to maintain / debug / update later.",
+     "Other programmers in a team can understand the code more easily."
+    ],
+    "tip": "Any two different reasons."
+   },
+   {
+    "q": "Look at: FOR i ← 1 TO 4: FOR j ← 1 TO 3: OUTPUT '*' ENDFOR ENDFOR. State how many times '*' is output.",
+    "marks": 1,
+    "model": [
+     "12"
+    ],
+    "tip": "Multiply outer repetitions by inner repetitions."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that uses a WHILE loop (not a FOR loop) to output the even numbers 2, 4, 6, 8 and 10.",
+    "marks": 4,
+    "model": [
+     "Initialises a counter to 2 before the loop (k ← 2).",
+     "Uses WHILE with a correct condition (k ≤ 10).",
+     "Outputs k inside the loop.",
+     "Increases k by 2 inside the loop, after the output (k ← k + 2), and ends the loop with ENDWHILE."
+    ],
+    "tip": "Check the first and last values output by tracing."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that repeatedly asks the user to enter a password until it matches the stored password 'Tiger7', then outputs 'Access granted'.",
+    "marks": 4,
+    "model": [
+     "Uses indefinite iteration (REPEAT ... UNTIL or WHILE).",
+     "Gets the password from the user inside the loop.",
+     "Loop condition compares the input with 'Tiger7' and stops when they are equal.",
+     "Outputs 'Access granted' after the loop ends."
+    ],
+    "tip": "A WHILE version needs the first input before the loop as well as inside it."
+   },
+   {
+    "q": "Explain what is meant by nested selection, using an example.",
+    "marks": 2,
+    "model": [
+     "A selection statement (IF) placed inside another selection statement.",
+     "Example: inside IF age ≥ 18 there is a second IF member = True, so membership is only checked for adults."
+    ],
+    "tip": "An example in pseudocode or words earns the second mark."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that outputs a times-table grid for the numbers 1 to 5 (every product from 1 x 1 to 5 x 5). Then explain how your algorithm uses nested iteration and why definite iteration is appropriate. Use meaningful identifier names.",
+    "marks": 6,
+    "model": [
+     "Outer FOR loop with a sensibly named counter from 1 TO 5 (for example row).",
+     "Inner FOR loop inside it from 1 TO 5 (for example column).",
+     "Outputs row * column inside the inner loop.",
+     "Both loops correctly closed with ENDFOR in the right order.",
+     "Explains that the inner loop runs completely for each pass of the outer loop, giving 25 products.",
+     "Explains definite iteration is appropriate because the number of repetitions (5 and 5) is known before the loops start."
+    ],
+    "tip": "Six-mark questions often reward code and explanation together; do both parts."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Trace this algorithm and state its output. total ← 0; n ← 1; WHILE total < 10: total ← total + n; n ← n + 2; ENDWHILE; OUTPUT n",
+    "steps": [
+     "Start: total = 0, n = 1. Is 0 < 10? Yes, so enter the loop.",
+     "Pass 1: total ← 0 + 1 = 1; n ← 1 + 2 = 3. Is 1 < 10? Yes.",
+     "Pass 2: total ← 1 + 3 = 4; n ← 3 + 2 = 5. Is 4 < 10? Yes.",
+     "Pass 3: total ← 4 + 5 = 9; n ← 5 + 2 = 7. Is 9 < 10? Yes.",
+     "Pass 4: total ← 9 + 7 = 16; n ← 7 + 2 = 9. Is 16 < 10? No, so leave the loop.",
+     "OUTPUT n."
+    ],
+    "ans": "The output is 9. The loop ran 4 times, which was not known in advance: this is indefinite iteration."
+   },
+   {
+    "q": "A student writes: c ← 0; REPEAT x ← USERINPUT; IF x > 0 THEN c ← c + 1 ENDIF UNTIL x = 0; OUTPUT c. Explain what the algorithm does and suggest better identifier names.",
+    "steps": [
+     "The REPEAT ... UNTIL loop keeps reading numbers and stops when 0 is entered; it always reads at least one number.",
+     "Inside the loop, nested selection checks whether the number is greater than 0 and, if so, adds 1 to c.",
+     "So c counts how many positive numbers were entered before the 0.",
+     "Better names: c could be positiveCount, x could be number (or userNumber).",
+     "These names say what each variable stores, so another programmer can understand the algorithm without tracing it."
+    ],
+    "ans": "It counts and outputs how many positive numbers are entered before the user types 0; rename c to positiveCount and x to userNumber."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.1.2",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.294Z"
+ },
+ "cs_aqa.1.3": {
+  "summary": "Programs do arithmetic with six operations that AQA names: **addition**, **subtraction**, **multiplication**, **real division**, **integer division** and the **remainder** from integer division. Real division (/) gives the exact answer including any fraction, whereas integer division (DIV) gives only the whole number of times one number goes into another, and MOD gives what is left over. DIV and MOD are surprisingly powerful: they test for even numbers, split numbers into digits, convert seconds into minutes and seconds, and work out change, so they appear in many exam algorithms and trace tables.",
+  "core": [
+   {
+    "h": "The arithmetic operators",
+    "p": "AQA expects you to know and use these operations in AQA pseudocode and in your chosen high-level language. The symbols for the basic four are the same in almost every language; integer division and remainder have special names or symbols.",
+    "bullets": [
+     "**Addition**: + , for example 7 + 2 = 9.",
+     "**Subtraction**: - , for example 7 - 2 = 5.",
+     "**Multiplication**: * (not x), for example 7 * 2 = 14.",
+     "**Real division**: / , for example 7 / 2 = 3.5.",
+     "**Integer division**: DIV in AQA pseudocode, for example 7 DIV 2 = 3.",
+     "**Remainder (modulus)**: MOD in AQA pseudocode, for example 7 MOD 2 = 1.",
+     "The result is usually stored with assignment, for example average ← total / count."
+    ],
+    "table": {
+     "head": [
+      "Operation",
+      "AQA pseudocode",
+      "Python",
+      "Example",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Addition",
+       "+",
+       "+",
+       "12 + 5",
+       "17"
+      ],
+      [
+       "Subtraction",
+       "-",
+       "-",
+       "12 - 5",
+       "7"
+      ],
+      [
+       "Multiplication",
+       "*",
+       "*",
+       "12 * 5",
+       "60"
+      ],
+      [
+       "Real division",
+       "/",
+       "/",
+       "12 / 5",
+       "2.4"
+      ],
+      [
+       "Integer division",
+       "DIV",
+       "//",
+       "12 DIV 5",
+       "2"
+      ],
+      [
+       "Remainder",
+       "MOD",
+       "%",
+       "12 MOD 5",
+       "2"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Learn the symbols",
+      "p": "DIV and MOD are the AQA pseudocode words. In Python they are // and %. In C# and VB.NET integer division and remainder use other symbols, so check the language you are using."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Real division",
+    "p": "**Real division** gives the **exact answer, including any fractional (decimal) part**. The result is a **real** (float) number. Use it whenever the fractional part matters, such as an average, a price, or a measurement.",
+    "bullets": [
+     "7 / 2 = 3.5",
+     "10 / 4 = 2.5",
+     "9 / 3 = 3.0 in Python: the result is still a real number even when the answer is whole.",
+     "average ← total / numberOfScores gives the true mean, not a rounded-down one.",
+     "Dividing by zero causes a run-time error, so check the divisor first when it comes from user input."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Real division",
+      "p": "Division that returns the full result including the fractional part, for example 7 / 2 = 3.5."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Integer division (DIV)",
+    "p": "**Integer division** gives the **whole number of times** the second number goes into the first and **discards the remainder**. Think of it as 'how many complete groups can I make?'. For positive numbers it is the same as doing the real division and then throwing away everything after the decimal point.",
+    "bullets": [
+     "7 DIV 2 = 3 (2 goes into 7 three whole times).",
+     "17 DIV 5 = 3.",
+     "20 DIV 5 = 4 (no remainder).",
+     "4 DIV 9 = 0 (9 does not go into 4 at all).",
+     "The result is an **integer**.",
+     "It does **not round**: 19 DIV 10 = 1, not 2."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Integer division",
+      "p": "Division that returns only the whole number part of the result, discarding any remainder, for example 7 DIV 2 = 3."
+     },
+     {
+      "k": "warn",
+      "t": "Not rounding",
+      "p": "Integer division always drops the fraction. 9 DIV 2 = 4, even though 4.5 would round to 5."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Seventeen items shared into groups of five. There are 3 complete groups, so 17 DIV 5 = 3, and 2 items are left over that cannot make a full group, so 17 MOD 5 = 2. Check: 3 x 5 + 2 = 17.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">17 items in groups of 5</text><rect x=\"40\" y=\"44\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"40\" y=\"84\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"40\" y=\"124\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"40\" y=\"168\" width=\"70\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><circle cx=\"60\" cy=\"60\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"90\" cy=\"60\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"120\" cy=\"60\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"150\" cy=\"60\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"180\" cy=\"60\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"90\" cy=\"100\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"120\" cy=\"100\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"150\" cy=\"100\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"180\" cy=\"100\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"60\" cy=\"140\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"90\" cy=\"140\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"120\" cy=\"140\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"150\" cy=\"140\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"180\" cy=\"140\" r=\"9\" fill=\"#60a5fa\" stroke=\"#1e3a8a\"/><circle cx=\"60\" cy=\"184\" r=\"9\" fill=\"#f87171\" stroke=\"#991b1b\"/><circle cx=\"90\" cy=\"184\" r=\"9\" fill=\"#f87171\" stroke=\"#991b1b\"/><text x=\"230\" y=\"88\" font-size=\"13\" text-anchor=\"start\" fill=\"#1e3a8a\">17 DIV 5 = 3</text><text x=\"230\" y=\"108\" font-size=\"12\" text-anchor=\"start\" fill=\"#1b2540\">3 full groups</text><text x=\"230\" y=\"182\" font-size=\"13\" text-anchor=\"start\" fill=\"#991b1b\">17 MOD 5 = 2</text><text x=\"230\" y=\"202\" font-size=\"12\" text-anchor=\"start\" fill=\"#1b2540\">2 left over</text><text x=\"200\" y=\"228\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Check: 3 x 5 + 2 = 17</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Remainder (MOD)",
+    "p": "**MOD** (short for modulus or modulo) gives the **remainder left over after integer division**. It answers 'after making as many complete groups as possible, how many are left?'. The result is always smaller than the number you divide by (for positive numbers), so x MOD 5 can only be 0, 1, 2, 3 or 4.",
+    "bullets": [
+     "7 MOD 2 = 1",
+     "17 MOD 5 = 2",
+     "20 MOD 5 = 0 (divides exactly, nothing left).",
+     "4 MOD 9 = 4 (9 goes in 0 times, so all 4 are left over).",
+     "**Link between DIV and MOD**: (a DIV b) * b + (a MOD b) = a. For 17 and 5: 3 * 5 + 2 = 17.",
+     "A result of 0 means the first number is **exactly divisible** by the second."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Remainder (MOD)",
+      "p": "The amount left over after integer division, for example 7 MOD 2 = 1."
+     },
+     {
+      "k": "tip",
+      "t": "Check your answer",
+      "p": "Multiply the DIV answer by the divisor and add the MOD answer. If you do not get back to the original number, one of them is wrong."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing real division, DIV and MOD",
+    "p": "The same pair of numbers gives three different answers depending on the operator. Exam questions often give a table of expressions to evaluate, so practise doing all three quickly. A number line shows why DIV is 'the real answer with the fraction chopped off'.",
+    "bullets": [
+     "Real division keeps the fraction: 7 / 2 = 3.5.",
+     "Integer division keeps only the whole number part: 7 DIV 2 = 3.",
+     "MOD keeps only the remainder: 7 MOD 2 = 1.",
+     "The remainder 1 is not the same as the fraction 0.5: 0.5 is the remainder divided by the divisor (1 / 2).",
+     "Careful with negative numbers: different languages give different DIV and MOD answers, so GCSE questions use positive numbers."
+    ],
+    "table": {
+     "head": [
+      "Expression",
+      "/",
+      "DIV",
+      "MOD"
+     ],
+     "rows": [
+      [
+       "7 and 2",
+       "3.5",
+       "3",
+       "1"
+      ],
+      [
+       "17 and 5",
+       "3.4",
+       "3",
+       "2"
+      ],
+      [
+       "20 and 4",
+       "5.0",
+       "5",
+       "0"
+      ],
+      [
+       "3 and 8",
+       "0.375",
+       "0",
+       "3"
+      ],
+      [
+       "100 and 7",
+       "14.2857...",
+       "14",
+       "2"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "On a number line, real division 7 / 2 lands at 3.5. Integer division 7 DIV 2 drops the fractional part, giving 3. It never rounds up, even when the fractional part is 0.5 or more.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"m1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Real division vs integer division</text><line x1=\"40\" y1=\"140\" x2=\"370\" y2=\"140\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"40\" y1=\"132\" x2=\"40\" y2=\"148\" stroke=\"#1b2540\"/><line x1=\"120\" y1=\"132\" x2=\"120\" y2=\"148\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"132\" x2=\"200\" y2=\"148\" stroke=\"#1b2540\"/><line x1=\"280\" y1=\"132\" x2=\"280\" y2=\"148\" stroke=\"#1b2540\"/><line x1=\"360\" y1=\"132\" x2=\"360\" y2=\"148\" stroke=\"#1b2540\"/><text x=\"40\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">0</text><text x=\"120\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"200\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"280\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"360\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><circle cx=\"320\" cy=\"140\" r=\"7\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><line x1=\"320\" y1=\"100\" x2=\"320\" y2=\"130\" stroke=\"#92400e\" marker-end=\"url(#m1)\"/><text x=\"320\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#92400e\">7 / 2 = 3.5</text><circle cx=\"280\" cy=\"140\" r=\"7\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"250\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">7 DIV 2 = 3</text><path d=\"M318,112 Q300,104 286,128\" fill=\"none\" stroke=\"#166534\" marker-end=\"url(#m1)\"/><text x=\"200\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">DIV drops the fraction part</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Using MOD to test odd, even and divisibility",
+    "p": "Because MOD gives 0 when a number divides exactly, it is the standard way to test divisibility. This turns up constantly in exam algorithms, often combined with selection inside a loop.",
+    "bullets": [
+     "**Even**: IF num MOD 2 = 0 THEN OUTPUT 'Even'.",
+     "**Odd**: num MOD 2 = 1 (for positive whole numbers).",
+     "**Multiple of 3**: num MOD 3 = 0.",
+     "**FizzBuzz**: test MOD 15 = 0 (or MOD 3 = 0 AND MOD 5 = 0) first, then MOD 3, then MOD 5.",
+     "**Leap year (simple rule)**: year MOD 4 = 0 is the first test in the full leap-year rule.",
+     "**Every nth item**: IF i MOD 10 = 0 THEN OUTPUT 'Progress' prints a message every 10 passes of a loop."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Order of tests",
+      "p": "When several divisibility tests overlap (like FizzBuzz), test the most specific one first, or the general test will catch it before the specific one is reached."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Using DIV and MOD to split numbers into parts",
+    "p": "DIV and MOD together let a program break a quantity into units. This is how programs convert seconds into minutes, pence into pounds, or a number into its individual digits.",
+    "bullets": [
+     "**Time**: minutes ← totalSeconds DIV 60 and seconds ← totalSeconds MOD 60. 200 seconds gives 3 minutes 20 seconds.",
+     "**Hours and minutes**: 135 minutes gives 135 DIV 60 = 2 hours and 135 MOD 60 = 15 minutes.",
+     "**Money**: pounds ← pence DIV 100 and penceLeft ← pence MOD 100. 457p gives 4 pounds and 57p.",
+     "**Last digit**: num MOD 10 gives the units digit; 472 MOD 10 = 2.",
+     "**Remove last digit**: num DIV 10; 472 DIV 10 = 47.",
+     "Repeating MOD 10 and DIV 10 in a loop extracts every digit, for example to add up the digits of a number."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Pattern to remember",
+      "p": "Big unit = total DIV size; leftover small units = total MOD size."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Splitting 472 into digits with MOD 10 and DIV 10. MOD 10 picks off the last digit; DIV 10 removes it, so repeating the pair works along the number from right to left.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"m2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Splitting 472 into digits</text><rect x=\"40\" y=\"44\" width=\"150\" height=\"28\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"115\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">472 MOD 10 = 2</text><rect x=\"40\" y=\"88\" width=\"150\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"115\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">472 DIV 10 = 47</text><rect x=\"40\" y=\"132\" width=\"150\" height=\"28\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"115\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">47 MOD 10 = 7</text><rect x=\"40\" y=\"176\" width=\"150\" height=\"28\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"115\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">47 DIV 10 = 4</text><line x1=\"192\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#1b2540\" marker-end=\"url(#m2)\"/><line x1=\"192\" y1=\"102\" x2=\"238\" y2=\"102\" stroke=\"#1b2540\" marker-end=\"url(#m2)\"/><line x1=\"192\" y1=\"146\" x2=\"238\" y2=\"146\" stroke=\"#1b2540\" marker-end=\"url(#m2)\"/><line x1=\"192\" y1=\"190\" x2=\"238\" y2=\"190\" stroke=\"#1b2540\" marker-end=\"url(#m2)\"/><text x=\"246\" y=\"62\" font-size=\"12\" text-anchor=\"start\" fill=\"#991b1b\">Units digit: 2</text><text x=\"246\" y=\"106\" font-size=\"12\" text-anchor=\"start\" fill=\"#1e3a8a\">Last digit removed</text><text x=\"246\" y=\"150\" font-size=\"12\" text-anchor=\"start\" fill=\"#991b1b\">Tens digit: 7</text><text x=\"246\" y=\"194\" font-size=\"12\" text-anchor=\"start\" fill=\"#1e3a8a\">Hundreds digit: 4</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Wrap-around counting with MOD",
+    "p": "Because x MOD n always lands between 0 and n - 1, MOD makes values **wrap around** like a clock. This is useful for cycling through positions, days of the week or players taking turns.",
+    "bullets": [
+     "Clock: (hour + 5) MOD 24 gives the hour 5 hours later; 22 + 5 = 27, 27 MOD 24 = 3.",
+     "Turns: player ← (player + 1) MOD 4 cycles 0, 1, 2, 3, 0, 1, ...",
+     "Days: (dayNumber + 10) MOD 7 gives the day of the week 10 days later.",
+     "Caesar cipher: shifting a letter position and taking MOD 26 wraps Z back round to A."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Order of operations",
+    "p": "When an expression contains several operators, the computer follows the same precedence rules as maths (BIDMAS): **brackets first**, then multiplication and division, then addition and subtraction. Operators of equal precedence are worked out left to right. In Python, // and % have the same precedence as * and /.",
+    "bullets": [
+     "2 + 3 * 4 = 14, not 20, because * is done before +.",
+     "(2 + 3) * 4 = 20.",
+     "total / count + 1 divides first, then adds 1.",
+     "An average of three numbers needs brackets: (a + b + c) / 3. Writing a + b + c / 3 only divides c.",
+     "When unsure, **use brackets**: they make the order clear to the computer and to the reader."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Missing brackets",
+      "p": "average ← a + b / 2 is a classic logic error. It runs without crashing but gives the wrong answer."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Data types of results",
+    "p": "The operator affects the **data type** of the result, which matters when you store or output it. This links to the data types point (3.2.1).",
+    "bullets": [
+     "Integer + - * integer gives an **integer**.",
+     "Real division / gives a **real**, even when both inputs are integers.",
+     "DIV and MOD on integers give **integers**.",
+     "Mixing a real into + - * usually gives a real: 2 * 1.5 = 3.0.",
+     "Use DIV when you need a whole number for counting, array positions or loop limits, because a real such as 3.0 may not be accepted as an index."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Choose the right division",
+      "p": "Asked how many full boxes of 12 can be filled from 100 eggs? That is 100 DIV 12 = 8, not 100 / 12 = 8.33."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Arithmetic in algorithms",
+    "p": "Most exam algorithms combine arithmetic with variables, loops and selection. Being able to read an expression and work out its value step by step is essential for trace tables.",
+    "bullets": [
+     "Running total: total ← total + price.",
+     "Counting: count ← count + 1.",
+     "Average after a loop: average ← total / count (check count is not 0).",
+     "Swap using a temporary variable: temp ← a; a ← b; b ← temp.",
+     "Area: area ← length * width; perimeter ← 2 * (length + width).",
+     "Number of pages needed for 53 items at 10 per page: 53 DIV 10 = 5, and since 53 MOD 10 > 0, add one more page to get 6."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Trace one operator at a time",
+      "p": "Write each intermediate value down. Most trace table errors come from doing two operations at once in your head."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Packing eggs into boxes",
+   "p": "You have 17 eggs and boxes that hold 5. **Real division** (17 / 5 = 3.4) says how many boxes' worth of eggs you have, including part of a box. **Integer division** (17 DIV 5 = 3) is the number of boxes you can fill completely and close. **MOD** (17 MOD 5 = 2) is the eggs left loose on the table that do not make a full box. Addition, subtraction and multiplication are buying more eggs, using some, and buying whole boxes. Where it breaks down: in the kitchen you would probably buy a fourth box for the loose eggs, but DIV never rounds up; if you need a box for the leftovers, your program has to add that extra step itself."
+  },
+  "terms": [
+   {
+    "t": "Arithmetic operator",
+    "d": "A symbol or keyword that performs a mathematical calculation, such as +, -, *, /, DIV or MOD."
+   },
+   {
+    "t": "Operand",
+    "d": "A value that an operator works on; in 7 DIV 2 the operands are 7 and 2."
+   },
+   {
+    "t": "Addition",
+    "d": "Adding two values together using +."
+   },
+   {
+    "t": "Subtraction",
+    "d": "Taking one value away from another using -."
+   },
+   {
+    "t": "Multiplication",
+    "d": "Multiplying two values using *."
+   },
+   {
+    "t": "Real division",
+    "d": "Division that gives the full result including any fractional part, using /; for example 7 / 2 = 3.5."
+   },
+   {
+    "t": "Integer division",
+    "d": "Division that gives only the whole number part of the result and discards the remainder, written DIV in AQA pseudocode; for example 7 DIV 2 = 3."
+   },
+   {
+    "t": "Remainder / modulus",
+    "d": "The amount left over after integer division, written MOD in AQA pseudocode; for example 7 MOD 2 = 1."
+   },
+   {
+    "t": "DIV",
+    "d": "AQA pseudocode keyword for integer division (// in Python)."
+   },
+   {
+    "t": "MOD",
+    "d": "AQA pseudocode keyword for the remainder after integer division (% in Python)."
+   },
+   {
+    "t": "Divisor",
+    "d": "The number you are dividing by; in 17 MOD 5 the divisor is 5."
+   },
+   {
+    "t": "Exactly divisible",
+    "d": "When one number divides another with no remainder, so a MOD b = 0."
+   },
+   {
+    "t": "Operator precedence",
+    "d": "The order in which operators are evaluated: brackets, then multiplication and division, then addition and subtraction."
+   },
+   {
+    "t": "Expression",
+    "d": "A combination of values, variables and operators that is evaluated to give a single value."
+   },
+   {
+    "t": "Run-time error",
+    "d": "An error that happens while the program is running, such as dividing by zero."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "17 DIV 5 = 3.4",
+    "r": "17 DIV 5 = 3: integer division gives only the whole number part; 3.4 is real division."
+   },
+   {
+    "w": "9 DIV 2 = 5 because 4.5 rounds up.",
+    "r": "9 DIV 2 = 4: integer division discards the fraction, it never rounds."
+   },
+   {
+    "w": "17 MOD 5 = 0.4",
+    "r": "17 MOD 5 = 2: MOD gives the whole number left over after integer division, not the decimal part."
+   },
+   {
+    "w": "4 MOD 9 = 0",
+    "r": "4 MOD 9 = 4: 9 goes into 4 zero times, so all 4 are left over."
+   },
+   {
+    "w": "IF num MOD 2 = 0 tests whether a number is odd.",
+    "r": "num MOD 2 = 0 means the number divides exactly by 2, so it is even."
+   },
+   {
+    "w": "MOD gives the answer to the division.",
+    "r": "MOD gives the remainder; DIV gives the whole-number quotient."
+   },
+   {
+    "w": "Writing a + b + c / 3 for the mean of three numbers.",
+    "r": "(a + b + c) / 3: brackets are needed because division is done before addition."
+   },
+   {
+    "w": "Using x for multiplication, for example 3 x 4.",
+    "r": "Use * for multiplication in code and pseudocode: 3 * 4."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the result of 23 DIV 4.",
+    "marks": 1,
+    "model": [
+     "5"
+    ],
+    "tip": "4 goes into 23 five whole times (20), the rest is ignored."
+   },
+   {
+    "q": "State the result of 23 MOD 4.",
+    "marks": 1,
+    "model": [
+     "3"
+    ],
+    "tip": "23 - 5 * 4 = 3."
+   },
+   {
+    "q": "Explain the difference between real division and integer division, using 14 and 4 as an example.",
+    "marks": 2,
+    "model": [
+     "Real division gives the full answer including the fractional part: 14 / 4 = 3.5.",
+     "Integer division gives only the whole number part / discards the remainder: 14 DIV 4 = 3."
+    ],
+    "tip": "Use the numbers given; the example often carries a mark."
+   },
+   {
+    "q": "Complete the values: (a) 30 MOD 7 (b) 30 DIV 7 (c) 30 / 4.",
+    "marks": 3,
+    "model": [
+     "(a) 2",
+     "(b) 4",
+     "(c) 7.5"
+    ],
+    "tip": "Check DIV and MOD together: 4 * 7 + 2 = 30."
+   },
+   {
+    "q": "Describe how the MOD operator can be used to check whether a number is even.",
+    "marks": 2,
+    "model": [
+     "Calculate the number MOD 2.",
+     "If the result is 0 the number is even (otherwise it is odd)."
+    ],
+    "tip": "Say what the result must equal, not just which operator to use."
+   },
+   {
+    "q": "A program stores a time as a number of seconds in totalSeconds. Write AQA pseudocode to output the time as minutes and seconds, for example 200 is output as 3 minutes 20 seconds.",
+    "marks": 3,
+    "model": [
+     "minutes ← totalSeconds DIV 60",
+     "seconds ← totalSeconds MOD 60",
+     "Outputs minutes and seconds with suitable text."
+    ],
+    "tip": "DIV for the bigger unit, MOD for what is left."
+   },
+   {
+    "q": "Explain why average ← a + b + c / 3 gives the wrong answer, and correct it.",
+    "marks": 2,
+    "model": [
+     "Division has higher precedence than addition, so only c is divided by 3.",
+     "Correct version: average ← (a + b + c) / 3."
+    ],
+    "tip": "Name the reason (order of operations) as well as giving the fix."
+   },
+   {
+    "q": "A factory packs bottles into crates of 24. Write an algorithm in AQA pseudocode that takes the number of bottles as input and outputs how many full crates can be filled and how many bottles are left over.",
+    "marks": 4,
+    "model": [
+     "Gets the number of bottles from the user.",
+     "Calculates full crates using bottles DIV 24.",
+     "Calculates left-over bottles using bottles MOD 24.",
+     "Outputs both values."
+    ],
+    "tip": "Using a constant such as CRATE_SIZE ← 24 shows good practice."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that takes a positive whole number as input and outputs the sum of its digits (for example 472 gives 13). Explain how DIV and MOD are used.",
+    "marks": 6,
+    "model": [
+     "Gets a positive whole number from the user and sets a total to 0.",
+     "Uses a loop that continues while the number is greater than 0.",
+     "Inside the loop uses number MOD 10 to get the last digit.",
+     "Adds this digit to the total.",
+     "Uses number ← number DIV 10 to remove the last digit.",
+     "Outputs the total after the loop; explanation states MOD 10 gives the units digit and DIV 10 removes it."
+    ],
+    "tip": "Indefinite iteration is needed because the number of digits is not known in advance."
+   },
+   {
+    "q": "Give the result of 5 + 12 DIV 5 * 2.",
+    "marks": 1,
+    "model": [
+     "9 (12 DIV 5 = 2, 2 * 2 = 4, 5 + 4 = 9)."
+    ],
+    "tip": "DIV and * have equal precedence, so work left to right before the addition."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A shop gives change using only 20p, 5p and 1p coins. Use DIV and MOD to find the fewest coins for 68p.",
+    "steps": [
+     "Start with change = 68.",
+     "twenties ← 68 DIV 20 = 3; change ← 68 MOD 20 = 8.",
+     "fives ← 8 DIV 5 = 1; change ← 8 MOD 5 = 3.",
+     "ones ← 3 DIV 1 = 3; change ← 3 MOD 1 = 0.",
+     "Check: 3 * 20 + 1 * 5 + 3 * 1 = 60 + 5 + 3 = 68."
+    ],
+    "ans": "3 x 20p, 1 x 5p and 3 x 1p (7 coins)."
+   },
+   {
+    "q": "Trace this algorithm for num = 3407 and state the output. total ← 0; WHILE num > 0: total ← total + num MOD 10; num ← num DIV 10; ENDWHILE; OUTPUT total",
+    "steps": [
+     "Start: num = 3407, total = 0.",
+     "Pass 1: 3407 MOD 10 = 7, total = 7; num ← 3407 DIV 10 = 340.",
+     "Pass 2: 340 MOD 10 = 0, total = 7; num ← 34.",
+     "Pass 3: 34 MOD 10 = 4, total = 11; num ← 3.",
+     "Pass 4: 3 MOD 10 = 3, total = 14; num ← 3 DIV 10 = 0.",
+     "num > 0 is now False, so the loop ends and total is output."
+    ],
+    "ans": "The output is 14, the sum of the digits 3 + 4 + 0 + 7."
+   },
+   {
+    "q": "An event needs minibuses that each seat 16 people. How many minibuses are needed for 75 people, and how would a program work this out?",
+    "steps": [
+     "Full minibuses: 75 DIV 16 = 4 (64 people).",
+     "People left over: 75 MOD 16 = 11.",
+     "Because 11 > 0, one extra minibus is needed for the remaining people.",
+     "In pseudocode: buses ← people DIV 16; IF people MOD 16 > 0 THEN buses ← buses + 1 ENDIF."
+    ],
+    "ans": "5 minibuses: 4 full ones from 75 DIV 16, plus 1 more because 75 MOD 16 = 11 is not 0."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.1.3",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.306Z"
+ },
+ "cs_aqa.1.4": {
+  "summary": "**Relational operators** compare two values and always produce a **Boolean** result: True or False. AQA requires six of them: **equal to, not equal to, less than, greater than, less than or equal to, and greater than or equal to**. Every IF statement, WHILE loop and REPEAT ... UNTIL condition depends on them, so choosing the right one (especially < versus ≤ at a boundary) decides whether a program behaves correctly. You need to recognise the AQA pseudocode symbols, the equivalents in your programming language, and how comparisons work with numbers and strings.",
+  "core": [
+   {
+    "h": "What a relational operation is",
+    "p": "A **relational operation** compares two values (operands) and asks a yes/no question about how they relate: are they the same, or is one bigger? The answer is always a **Boolean value, True or False**. Because the result is Boolean, a relational expression can be used directly as the **condition** in selection and iteration, or stored in a Boolean variable.",
+    "bullets": [
+     "5 > 3 evaluates to True.",
+     "5 < 3 evaluates to False.",
+     "age ≥ 18 is True or False depending on the value stored in age when the line runs.",
+     "The operands can be literals, variables, or whole arithmetic expressions such as total / count > 50.",
+     "Arithmetic is worked out first, then the comparison: 2 + 3 > 4 means 5 > 4, which is True.",
+     "A relational expression on its own does nothing until it is used: in an IF, a loop, an assignment or an OUTPUT."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Relational operator",
+      "p": "An operator that compares two values and returns a Boolean result (True or False)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A relational operator turns two values into a single Boolean. With score = 72 the condition score ≥ 50 is True; with score = 45 the same condition is False. The program then uses that True or False to decide what to do next.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"r1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">A comparison gives a Boolean</text><rect x=\"20\" y=\"56\" width=\"100\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">score = 72</text><line x1=\"122\" y1=\"71\" x2=\"143\" y2=\"71\" stroke=\"#1b2540\" marker-end=\"url(#r1)\"/><polygon points=\"200,44 256,71 200,98 144,71\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">score ≥ 50</text><line x1=\"256\" y1=\"71\" x2=\"288\" y2=\"71\" stroke=\"#1b2540\" marker-end=\"url(#r1)\"/><rect x=\"290\" y=\"56\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"335\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#166534\">True</text><rect x=\"20\" y=\"146\" width=\"100\" height=\"30\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">score = 45</text><line x1=\"122\" y1=\"161\" x2=\"143\" y2=\"161\" stroke=\"#1b2540\" marker-end=\"url(#r1)\"/><polygon points=\"200,134 256,161 200,188 144,161\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">score ≥ 50</text><line x1=\"256\" y1=\"161\" x2=\"288\" y2=\"161\" stroke=\"#1b2540\" marker-end=\"url(#r1)\"/><rect x=\"290\" y=\"146\" width=\"90\" height=\"30\" rx=\"5\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"335\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"#991b1b\">False</text><text x=\"200\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Result is only True or False</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "The six relational operators",
+    "p": "AQA names six relational operations. Learn the AQA pseudocode symbol, the meaning, and the symbol in the language you program in. In Python the symbols are typed using ordinary keyboard characters, because ≠, ≤ and ≥ are not on a keyboard.",
+    "bullets": [
+     "**Equal to**: = in AQA pseudocode, == in Python.",
+     "**Not equal to**: ≠ in AQA pseudocode, != in Python.",
+     "**Less than**: < in both.",
+     "**Greater than**: > in both.",
+     "**Less than or equal to**: ≤ in AQA pseudocode, <= in Python.",
+     "**Greater than or equal to**: ≥ in AQA pseudocode, >= in Python."
+    ],
+    "table": {
+     "head": [
+      "Operation",
+      "AQA pseudocode",
+      "Python",
+      "Example",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Equal to",
+       "=",
+       "==",
+       "7 = 7",
+       "True"
+      ],
+      [
+       "Not equal to",
+       "≠",
+       "!=",
+       "7 ≠ 7",
+       "False"
+      ],
+      [
+       "Less than",
+       "<",
+       "<",
+       "3 < 8",
+       "True"
+      ],
+      [
+       "Greater than",
+       ">",
+       ">",
+       "3 > 8",
+       "False"
+      ],
+      [
+       "Less than or equal to",
+       "≤",
+       "<=",
+       "8 ≤ 8",
+       "True"
+      ],
+      [
+       "Greater than or equal to",
+       "≥",
+       ">=",
+       "5 ≥ 9",
+       "False"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "There are exactly six relational operators on the AQA specification: =, ≠, <, >, ≤, ≥."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The six AQA relational operators, each with its meaning and the symbol you would type in Python. ≠, ≤ and ≥ are written with two keyboard characters in most programming languages.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><rect x=\"12\" y=\"20\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><rect x=\"140\" y=\"20\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#fecaca\" stroke=\"#991b1b\"/><rect x=\"268\" y=\"20\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\"/><rect x=\"12\" y=\"130\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"140\" y=\"130\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><rect x=\"268\" y=\"130\" width=\"120\" height=\"96\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"72\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">=</text><text x=\"72\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Equal to</text><text x=\"72\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">Python ==</text><text x=\"200\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">≠</text><text x=\"200\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Not equal to</text><text x=\"200\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">Python !=</text><text x=\"328\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">&lt;</text><text x=\"328\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Less than</text><text x=\"328\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Python &lt;</text><text x=\"72\" y=\"156\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">&gt;</text><text x=\"72\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Greater than</text><text x=\"72\" y=\"214\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">Python &gt;</text><text x=\"200\" y=\"156\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">≤</text><text x=\"200\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Less than</text><text x=\"200\" y=\"192\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">or equal to</text><text x=\"200\" y=\"214\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b21a8\">Python &lt;=</text><text x=\"328\" y=\"156\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">≥</text><text x=\"328\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Greater than</text><text x=\"328\" y=\"192\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">or equal to</text><text x=\"328\" y=\"214\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">Python &gt;=</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Comparison versus assignment",
+    "p": "In AQA pseudocode the **equals sign = means comparison** and the **arrow ← means assignment**, so they can never be confused. Many real languages, including Python and C#, use = for assignment and **==** for comparison. Mixing these up is one of the most common errors in student code.",
+    "bullets": [
+     "AQA: x ← 5 stores 5 in x; IF x = 5 THEN asks whether x holds 5.",
+     "Python: x = 5 stores 5; if x == 5: compares.",
+     "In Python, writing if x = 5: is a **syntax error**.",
+     "A comparison does **not change** either value; it only reports True or False.",
+     "VB.NET uses = for both and works out which is meant from where it appears."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "= is not ←",
+      "p": "In an AQA exam answer, use ← for assignment and = only for comparison. Using = to assign in pseudocode can cost marks if the meaning becomes unclear."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Boundaries: < versus ≤",
+    "p": "The difference between 'less than' and 'less than or equal to' is **whether the boundary value itself counts**. Choosing the wrong one produces an **off-by-one** logic error: the program runs, but gives the wrong result at exactly the boundary. That is why boundary test data (covered in 3.2.11) is chosen right at these edges.",
+    "bullets": [
+     "x < 5 is True for 4, but **False for 5**.",
+     "x ≤ 5 is True for 4 and **True for 5**.",
+     "'You must be at least 18' means age ≥ 18, not age > 18.",
+     "'Fewer than 3 attempts' means attempts < 3.",
+     "x > 10 is the same test as NOT (x ≤ 10); x ≥ 10 is the same as NOT (x < 10).",
+     "For whole numbers, x < 6 and x ≤ 5 select the same values; for real numbers they do not (5.5 passes one and fails the other)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Read the wording",
+      "p": "Key words: 'at least' / 'minimum' means ≥; 'at most' / 'maximum' / 'up to and including' means ≤; 'more than' / 'over' means >; 'less than' / 'under' means <."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "On the top line, x < 5 includes every value below 5 but not 5 itself (open circle). On the bottom line, x ≤ 5 includes 5 as well (filled circle). The only difference between them is the boundary value.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"240\" fill=\"#ffffff\"/><text x=\"200\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1e3a8a\">x &lt; 5: 5 not included</text><line x1=\"40\" y1=\"70\" x2=\"370\" y2=\"70\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"70\" x2=\"203\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"6\"/><circle cx=\"210\" cy=\"70\" r=\"7\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"260\" y1=\"62\" x2=\"260\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"310\" y1=\"62\" x2=\"310\" y2=\"78\" stroke=\"#1b2540\"/><line x1=\"360\" y1=\"62\" x2=\"360\" y2=\"78\" stroke=\"#1b2540\"/><text x=\"60\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"110\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"160\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"210\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><text x=\"260\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><text x=\"310\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><text x=\"360\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">8</text><text x=\"200\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"#166534\">x ≤ 5: 5 included</text><line x1=\"40\" y1=\"170\" x2=\"370\" y2=\"170\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"170\" x2=\"210\" y2=\"170\" stroke=\"#16a34a\" stroke-width=\"6\"/><circle cx=\"210\" cy=\"170\" r=\"7\" fill=\"#16a34a\" stroke=\"#166534\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"162\" x2=\"60\" y2=\"178\" stroke=\"#1b2540\"/><line x1=\"110\" y1=\"162\" x2=\"110\" y2=\"178\" stroke=\"#1b2540\"/><line x1=\"160\" y1=\"162\" x2=\"160\" y2=\"178\" stroke=\"#1b2540\"/><line x1=\"260\" y1=\"162\" x2=\"260\" y2=\"178\" stroke=\"#1b2540\"/><line x1=\"310\" y1=\"162\" x2=\"310\" y2=\"178\" stroke=\"#1b2540\"/><line x1=\"360\" y1=\"162\" x2=\"360\" y2=\"178\" stroke=\"#1b2540\"/><text x=\"60\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"110\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"160\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"210\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><text x=\"260\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><text x=\"310\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><text x=\"360\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">8</text><text x=\"200\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">The boundary value decides</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Relational operators in selection",
+    "p": "In an IF statement, the relational expression is evaluated, and the True or False result picks which branch runs. With ELSE IF chains, the order of comparisons matters because the **first** True condition wins.",
+    "bullets": [
+     "IF temperature > 30 THEN OUTPUT 'Hot' ENDIF",
+     "IF password ≠ storedPassword THEN OUTPUT 'Access denied' ENDIF",
+     "Grade boundaries: IF mark ≥ 70 THEN 'A' ELSE IF mark ≥ 50 THEN 'B' ELSE 'C'.",
+     "Testing mark ≥ 50 before mark ≥ 70 would give every A-grade student a B, because 85 ≥ 50 is True first.",
+     "When testing from the top down use ≥; when testing from the bottom up use < or ≤ and check the lowest band first."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam technique",
+      "p": "After writing an ELSE IF chain, test it with a value in each band and a value exactly on each boundary."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Relational operators in iteration",
+    "p": "Indefinite loops are controlled by relational expressions. In a WHILE loop the loop continues **while** the comparison is True; in a REPEAT ... UNTIL loop it stops **when** the comparison becomes True.",
+    "bullets": [
+     "WHILE lives > 0 ... ENDWHILE keeps the game going while lives remain.",
+     "REPEAT ... UNTIL guess = secret stops as soon as the guess is correct.",
+     "WHILE guess ≠ secret does the same job as UNTIL guess = secret, but with the test at the start.",
+     "Validation: REPEAT num ← USERINPUT UNTIL num ≥ 1 AND num ≤ 10 (combining two comparisons with AND).",
+     "Using ≠ with a value that can jump past the target (WHILE x ≠ 10 with x ← x + 3 from 0) creates an infinite loop; WHILE x < 10 is safer."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Prefer < and > for counters",
+      "p": "If a counter might skip over the target, a ≠ test never becomes False. A < or > test still stops the loop."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing strings and characters",
+    "p": "Relational operators also work on **strings** and **characters**. Equality is straightforward: two strings are equal only if they contain **exactly the same characters in the same order**, including case and spaces. Less than and greater than compare strings **character by character using their character codes** (such as ASCII or Unicode).",
+    "bullets": [
+     "'cat' = 'cat' is True; 'Cat' = 'cat' is **False**, because 'C' and 'c' have different codes.",
+     "'cat ' (with a trailing space) = 'cat' is False.",
+     "'apple' < 'banana' is True, because 'a' has a lower code than 'b'.",
+     "'Zebra' < 'apple' is True, because all upper-case letters have lower codes than lower-case letters in ASCII.",
+     "'10' < '9' is True for strings, because '1' comes before '9'; convert to integers first if you want a numeric comparison.",
+     "To compare without worrying about case, convert both strings to the same case first."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Numbers stored as strings",
+      "p": "User input is often a string. Comparing '10' > '9' as strings gives False. Convert with STRING_TO_INT (or int() in Python) before comparing numbers."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing real numbers",
+    "p": "Real numbers can be compared with all six operators, but **testing two reals for exact equality** is risky. Many decimal values cannot be stored exactly in binary, so a calculation that should give 0.3 may give a value extremely close to 0.3 instead, and = then returns False.",
+    "bullets": [
+     "In Python, 0.1 + 0.2 == 0.3 evaluates to False.",
+     "Comparisons such as ≥ and < are usually safe for reals: price ≥ 10.0.",
+     "Money is often stored as a whole number of pence (an integer) to avoid this problem.",
+     "Integers can always be compared exactly."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Storing and outputting Boolean results",
+    "p": "Because a relational expression evaluates to a Boolean, its result can be **assigned to a Boolean variable** and reused, or output directly. This can make code easier to read, because a well-named Boolean says what has been checked.",
+    "bullets": [
+     "isAdult ← age ≥ 18 stores True or False in isAdult.",
+     "IF isAdult THEN ... ENDIF uses the stored result.",
+     "passed ← mark ≥ PASS_MARK combines a relational operator with a constant.",
+     "OUTPUT 7 > 3 would display True.",
+     "Relational results can be combined with the Boolean operators NOT, AND and OR (3.2.5) to build more complex conditions."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "No need for = True",
+      "p": "IF isAdult = True THEN works, but IF isAdult THEN means exactly the same thing because isAdult is already True or False."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Order of evaluation",
+    "p": "In an expression that mixes arithmetic and relational operators, the **arithmetic is evaluated first**, then the comparison. Relational operators are evaluated before Boolean operators such as AND and OR. Brackets can always be used to make the order clear.",
+    "bullets": [
+     "total / 4 ≥ 50 divides first, then compares.",
+     "x + 1 = y * 2 works out both sides, then compares them.",
+     "a > b AND b > c does both comparisons first, then combines them with AND.",
+     "Writing (a > b) AND (b > c) with brackets is clearer and is always accepted."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Rule of thumb",
+      "p": "Arithmetic, then relational, then Boolean."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating relational expressions in exams",
+    "p": "A common exam task gives variable values and asks whether several expressions are True or False. Substitute the values, do any arithmetic, then apply the operator carefully, paying close attention to boundaries.",
+    "bullets": [
+     "Write the values in: if a = 6 and b = 4, then a ≥ b + 2 becomes 6 ≥ 6.",
+     "6 ≥ 6 is True (equal counts for ≥).",
+     "a ≠ b * 1.5 becomes 6 ≠ 6.0, which is False because the values are equal.",
+     "a MOD b < 2 becomes 2 < 2, which is False.",
+     "Answer exactly True or False, not Yes or No, unless the question asks otherwise."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Boundary check",
+      "p": "Whenever the two sides come out equal, stop and check the operator: = ≤ ≥ give True; ≠ < > give False."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A height check at a theme park ride",
+   "p": "The sign says 'You must be at least 120 cm'. The attendant holds a measuring bar against each child and gives a **yes or no** answer: that is a relational operation producing True or False. 'At least 120' is height ≥ 120; a child who is exactly 120 cm gets on. If the attendant wrongly used height > 120, the 120 cm child would be turned away: that is the classic boundary error. A different ride might say 'under 100 cm only' (height < 100), or check a wristband colour is not red (band ≠ 'red'). Where it breaks down: a real attendant might wave through someone who is 119.9 cm, but a computer applies the comparison exactly, and when comparing words it compares character codes, so 'Smith' and 'smith' are not equal even though a person would treat them as the same name."
+  },
+  "terms": [
+   {
+    "t": "Relational operator",
+    "d": "An operator that compares two values and returns a Boolean result."
+   },
+   {
+    "t": "Relational operation",
+    "d": "A comparison between two values using a relational operator, such as age ≥ 18."
+   },
+   {
+    "t": "Boolean",
+    "d": "A data type with only two possible values, True and False."
+   },
+   {
+    "t": "Equal to (=)",
+    "d": "True when both values are the same; written == in Python."
+   },
+   {
+    "t": "Not equal to (≠)",
+    "d": "True when the values are different; written != in Python."
+   },
+   {
+    "t": "Less than (<)",
+    "d": "True when the left value is smaller than the right value."
+   },
+   {
+    "t": "Greater than (>)",
+    "d": "True when the left value is larger than the right value."
+   },
+   {
+    "t": "Less than or equal to (≤)",
+    "d": "True when the left value is smaller than or the same as the right value; written <= in Python."
+   },
+   {
+    "t": "Greater than or equal to (≥)",
+    "d": "True when the left value is larger than or the same as the right value; written >= in Python."
+   },
+   {
+    "t": "Condition",
+    "d": "A Boolean expression, often built from relational operators, that controls selection or iteration."
+   },
+   {
+    "t": "Operand",
+    "d": "A value or expression on either side of an operator."
+   },
+   {
+    "t": "Boundary value",
+    "d": "A value at the edge of a range, where the choice between < and ≤ (or > and ≥) changes the result."
+   },
+   {
+    "t": "Off-by-one error",
+    "d": "A logic error where a condition is wrong by one at a boundary, for example using < instead of ≤."
+   },
+   {
+    "t": "Character code",
+    "d": "The number used to represent a character (for example in ASCII); string comparisons use these codes."
+   },
+   {
+    "t": "Assignment",
+    "d": "Storing a value in a variable, written ← in AQA pseudocode; not the same as the comparison =."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Using = to mean assignment in pseudocode, for example IF x = 5 THEN x = 0.",
+    "r": "Use ← for assignment and = for comparison in AQA pseudocode: IF x = 5 THEN x ← 0 ENDIF."
+   },
+   {
+    "w": "Writing if x = 5: in Python.",
+    "r": "Python comparison uses ==: if x == 5:. A single = is assignment and causes a syntax error here."
+   },
+   {
+    "w": "Using age > 18 for 'aged 18 or over'.",
+    "r": "'18 or over' includes 18, so the condition is age ≥ 18."
+   },
+   {
+    "w": "Saying a relational operator returns a number.",
+    "r": "A relational operator always returns a Boolean value: True or False."
+   },
+   {
+    "w": "Stating 'Hello' = 'hello' is True.",
+    "r": "It is False: string comparison is case sensitive, because upper- and lower-case letters have different character codes."
+   },
+   {
+    "w": "Treating ≥ as 'greater than' only, so 7 ≥ 7 is False.",
+    "r": "7 ≥ 7 is True: ≥ means greater than OR equal to."
+   },
+   {
+    "w": "Listing AND, OR or NOT as relational operators.",
+    "r": "AND, OR and NOT are Boolean (logical) operators; the relational operators are =, ≠, <, >, ≤ and ≥."
+   },
+   {
+    "w": "Comparing two numeric strings, such as '25' < '3', and expecting False.",
+    "r": "As strings, '25' < '3' is True because '2' comes before '3'; convert to integers for a numeric comparison."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a relational operator.",
+    "marks": 1,
+    "model": [
+     "An operator that compares two values / operands and returns a Boolean (True or False) result."
+    ],
+    "tip": "Mention both 'compares' and 'True/False'."
+   },
+   {
+    "q": "Give the AQA pseudocode symbol for 'not equal to'.",
+    "marks": 1,
+    "model": [
+     "≠"
+    ],
+    "tip": "In Python it would be != but the question asks for AQA pseudocode."
+   },
+   {
+    "q": "Given a = 8 and b = 3, state whether each expression is True or False: (a) a > b (b) a ≤ b + 5 (c) a ≠ b * 2 + 2 (d) a MOD b = 3",
+    "marks": 4,
+    "model": [
+     "(a) True (8 > 3)",
+     "(b) True (8 ≤ 8)",
+     "(c) False (b * 2 + 2 = 8, so 8 ≠ 8 is False)",
+     "(d) False (8 MOD 3 = 2)"
+    ],
+    "tip": "Do the arithmetic first and watch for values that come out equal."
+   },
+   {
+    "q": "A cinema allows entry to a film only if the customer is 15 or over. Write the condition that should be used in AQA pseudocode, using the variable age.",
+    "marks": 1,
+    "model": [
+     "age ≥ 15"
+    ],
+    "tip": "'15 or over' includes 15."
+   },
+   {
+    "q": "Explain the difference between x < 10 and x ≤ 10, using an example value.",
+    "marks": 2,
+    "model": [
+     "x < 10 is False when x is 10 / does not include 10.",
+     "x ≤ 10 is True when x is 10 / includes 10 (both are True for 9 and False for 11)."
+    ],
+    "tip": "Use the boundary value itself as your example."
+   },
+   {
+    "q": "A student writes IF score > 100 THEN OUTPUT 'Maximum reached' for a game where 100 is the maximum score. Explain the error and correct it.",
+    "marks": 2,
+    "model": [
+     "A score of exactly 100 would not trigger the message because 100 > 100 is False.",
+     "Correct to score ≥ 100 (or score = 100)."
+    ],
+    "tip": "This is an off-by-one / boundary error, a type of logic error."
+   },
+   {
+    "q": "Explain why the expression 'Smith' = 'smith' evaluates to False.",
+    "marks": 2,
+    "model": [
+     "Strings are compared character by character using their character codes.",
+     "Upper-case 'S' and lower-case 's' have different codes, so the strings are not equal."
+    ],
+    "tip": "Character codes are the reason; 'case sensitive' alone may only get one mark."
+   },
+   {
+    "q": "Write an algorithm in AQA pseudocode that asks the user for two numbers and outputs which is larger, or 'Equal' if they are the same.",
+    "marks": 4,
+    "model": [
+     "Gets two numbers from the user (converting to numbers if needed).",
+     "Uses a relational operator to test whether the first is greater than the second and outputs a suitable message.",
+     "Tests whether the second is greater than the first (or uses ELSE IF / ELSE) and outputs a suitable message.",
+     "Outputs 'Equal' when the numbers are the same (for example using = or a final ELSE)."
+    ],
+    "tip": "Make sure all three outcomes are covered and only one is ever output."
+   },
+   {
+    "q": "A grading program gives grade A for 70 or more, B for 50 to 69 and C for below 50. Write the selection in AQA pseudocode, and explain why the order of the conditions matters and how you would test the boundaries.",
+    "marks": 6,
+    "model": [
+     "Tests mark ≥ 70 first and assigns or outputs 'A'.",
+     "ELSE IF mark ≥ 50 assigns or outputs 'B'.",
+     "ELSE assigns or outputs 'C', with correct ENDIF.",
+     "Explains that the first True condition is the one used, so the highest band must be tested first.",
+     "Explains that testing mark ≥ 50 first would give marks of 70 or more a B.",
+     "Boundary testing uses values such as 49, 50, 69 and 70 to check the correct operator (≥ not >) has been used."
+    ],
+    "tip": "Six-mark answers need both working pseudocode and a clear explanation."
+   },
+   {
+    "q": "State the output of OUTPUT 5 + 2 ≥ 7.",
+    "marks": 1,
+    "model": [
+     "True (5 + 2 = 7, and 7 ≥ 7 is True)."
+    ],
+    "tip": "Arithmetic is evaluated before the comparison."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Given x = 12, y = 5 and name = 'Sam', evaluate: (a) x ≥ y * 2 (b) x DIV y ≠ 2 (c) name = 'sam' (d) x - y < 7",
+    "steps": [
+     "(a) y * 2 = 10, so the expression is 12 ≥ 10, which is True.",
+     "(b) 12 DIV 5 = 2, so the expression is 2 ≠ 2, which is False.",
+     "(c) 'Sam' and 'sam' differ in the first character's case, so they are not equal: False.",
+     "(d) 12 - 5 = 7, so the expression is 7 < 7, which is False because 7 is not less than itself."
+    ],
+    "ans": "(a) True (b) False (c) False (d) False"
+   },
+   {
+    "q": "A theme park ride requires a height of at least 120 cm and allows a maximum of 6 riders per car. Write suitable conditions and say which test values check the boundaries.",
+    "steps": [
+     "'At least 120 cm' includes 120, so the height condition is height ≥ 120.",
+     "'Maximum of 6' includes 6, so the rider condition is riders ≤ 6.",
+     "Boundary tests for height: 119 (should fail), 120 (should pass).",
+     "Boundary tests for riders: 6 (should pass), 7 (should fail).",
+     "If a programmer wrongly wrote height > 120, the 120 test would fail and reveal the error."
+    ],
+    "ans": "height ≥ 120 and riders ≤ 6; test with 119 and 120 for height, and 6 and 7 for riders."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.1.4",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.313Z"
+ }
+}

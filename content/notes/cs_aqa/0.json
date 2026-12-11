@@ -1,0 +1,3390 @@
+{
+ "cs_aqa.0.0": {
+  "summary": "An **algorithm** is a sequence of steps that can be followed to complete a task; a computer program is an **implementation** of an algorithm, not the algorithm itself. Two thinking tools help us design algorithms for big problems: **decomposition**, which breaks a problem into smaller sub-problems that each do an identifiable task, and **abstraction**, which removes unnecessary detail so we focus only on what matters. Together they make complex problems manageable, easier to share between programmers, and easier to test.",
+  "core": [
+   {
+    "h": "What an algorithm is",
+    "p": "AQA defines an algorithm as **a sequence of steps that can be followed to complete a task**. The key words are **sequence** (the order matters), **steps** (each one is a clear, single instruction) and **complete a task** (it finishes and achieves a goal). Algorithms exist everywhere, not just in computers: a recipe, directions to school and the method for long division are all algorithms.",
+    "bullets": [
+     "Steps must be in the **correct order**: putting the cake in the oven before mixing it fails.",
+     "Each step must be **precise and unambiguous**, so anyone (or any computer) following it gets the same result.",
+     "An algorithm must **finish** after a finite number of steps.",
+     "It takes some **input**, does some **processing** and gives an **output**.",
+     "The same task can often be solved by **different algorithms**, some more efficient than others."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Algorithm (AQA)",
+      "p": "A sequence of steps that can be followed to complete a task."
+     },
+     {
+      "k": "tip",
+      "t": "Exam wording",
+      "p": "For a 1 mark definition, 'a sequence of steps that can be followed to complete a task' is the safest answer. 'Instructions' instead of 'steps' is usually accepted, but keep 'sequence' and 'task'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "An algorithm is not a computer program",
+    "p": "The AQA specification says you must be aware that **a computer program is an implementation of an algorithm** and that **an algorithm is not a computer program**. The algorithm is the idea, the method or plan; the program is that method written in a particular programming language so a computer can run it.",
+    "bullets": [
+     "An algorithm is **language independent**: it can be written in English, pseudo-code or a flowchart.",
+     "A program is written in a specific **programming language** such as Python, C# or VB.Net.",
+     "One algorithm can be **implemented** as many different programs in different languages.",
+     "A program has to follow the strict **syntax** of its language; an algorithm does not.",
+     "A computer can **execute** a program, but it cannot run an algorithm written in plain English."
+    ],
+    "table": {
+     "head": [
+      "Algorithm",
+      "Computer program"
+     ],
+     "rows": [
+      [
+       "The method or plan for solving a task",
+       "An implementation of the algorithm"
+      ],
+      [
+       "Language independent",
+       "Written in a specific programming language"
+      ],
+      [
+       "Pseudo-code, flowchart or written steps",
+       "Source code that obeys strict syntax"
+      ],
+      [
+       "Followed by a person or translated into code",
+       "Translated and executed by a computer"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Implementation",
+      "p": "A program is an implementation of an algorithm: the algorithm comes first, then it is coded."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The same algorithm (left) is written as a Python program (right). The algorithm is the language-independent plan; the program is one implementation of it that a computer can run.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"b1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"160\" height=\"140\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"90\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Algorithm</text><text x=\"90\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">1. Get two numbers</text><text x=\"90\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">2. Add them together</text><text x=\"90\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">3. Show the result</text><rect x=\"230\" y=\"40\" width=\"160\" height=\"140\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"310\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Program (Python)</text><text x=\"310\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">a = int(input())</text><text x=\"310\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">b = int(input())</text><text x=\"310\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">print(a + b)</text><line x1=\"172\" y1=\"125\" x2=\"226\" y2=\"125\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#b1)\"/><text x=\"200\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">coded as</text><text x=\"90\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e3a8a\">Language independent</text><text x=\"310\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">Runs on a computer</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Properties of a good algorithm",
+    "p": "Not every list of steps is a good algorithm. A good algorithm is clear enough to follow without guessing, always finishes, and gives the correct output for every valid input. These properties are what make it possible to turn the algorithm into a working program.",
+    "bullets": [
+     "**Unambiguous:** every step has exactly one meaning ('add some sugar' is ambiguous; 'add 50 g sugar' is not).",
+     "**Finite:** it stops after a limited number of steps rather than looping forever.",
+     "**Correct:** it solves the task for all valid inputs, including boundary cases.",
+     "**Ordered:** steps are in a logical sequence, with decisions and repetition where needed.",
+     "**Efficient:** it does not waste steps (time efficiency is covered in 3.1.2)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Vague steps",
+      "p": "An instruction like 'sort the list' is not detailed enough if the question asks you to write the algorithm: you must give the actual steps."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Everyday algorithms",
+    "p": "Recognising algorithms in daily life helps you understand the idea before you write code. Each everyday example has the same structure as a computer algorithm: inputs, a fixed sequence of steps, decisions, repetition and an output.",
+    "bullets": [
+     "**Recipe:** ingredients (inputs), method steps (processing), finished dish (output).",
+     "**Directions:** 'turn left at the lights, then take the second right' is a sequence of steps.",
+     "**Making a cup of tea:** includes a decision (sugar?) and repetition (stir until dissolved).",
+     "**Washing machine cycle:** a fixed sequence controlled by timers and sensors.",
+     "These show **sequence**, **selection** (decisions) and **iteration** (repeating), the building blocks of all algorithms."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "What decomposition is",
+    "p": "AQA defines decomposition as **breaking a problem into a number of sub-problems, so that each sub-problem accomplishes an identifiable task, which might itself be further subdivided**. Instead of facing one huge problem, you solve lots of small, simple problems and then combine the solutions.",
+    "bullets": [
+     "Start with the **whole problem** at the top.",
+     "Split it into **sub-problems**, each doing one clear, **identifiable task**.",
+     "Keep splitting any sub-problem that is still too big, until each part is simple to solve.",
+     "This is often drawn as a **structure diagram** (a hierarchy chart).",
+     "In code, each small sub-problem often becomes its own **subroutine**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Decomposition (AQA)",
+      "p": "Breaking a problem into a number of sub-problems, so that each sub-problem accomplishes an identifiable task, which might itself be further subdivided."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Decomposition of a quiz game. The whole problem is split into three sub-problems, each an identifiable task, and each of those is subdivided again into smaller tasks that are easy to program.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"140\" y=\"10\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#581c87\"/><text x=\"200\" y=\"29\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Quiz game</text><line x1=\"200\" y1=\"38\" x2=\"200\" y2=\"60\" stroke=\"#1b2540\"/><line x1=\"70\" y1=\"60\" x2=\"330\" y2=\"60\" stroke=\"#1b2540\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"80\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"80\" stroke=\"#1b2540\"/><line x1=\"330\" y1=\"60\" x2=\"330\" y2=\"80\" stroke=\"#1b2540\"/><rect x=\"15\" y=\"80\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"70\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Ask questions</text><rect x=\"145\" y=\"80\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"200\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Check answers</text><rect x=\"275\" y=\"80\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"330\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Keep score</text><line x1=\"70\" y1=\"108\" x2=\"70\" y2=\"150\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"108\" x2=\"200\" y2=\"150\" stroke=\"#1b2540\"/><line x1=\"330\" y1=\"108\" x2=\"330\" y2=\"150\" stroke=\"#1b2540\"/><line x1=\"70\" y1=\"178\" x2=\"70\" y2=\"190\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"178\" x2=\"200\" y2=\"190\" stroke=\"#1b2540\"/><line x1=\"330\" y1=\"178\" x2=\"330\" y2=\"190\" stroke=\"#1b2540\"/><rect x=\"15\" y=\"150\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"70\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Load questions</text><rect x=\"15\" y=\"190\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"70\" y=\"209\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Show question</text><rect x=\"145\" y=\"150\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Get answer</text><rect x=\"145\" y=\"190\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"200\" y=\"209\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Compare to key</text><rect x=\"275\" y=\"150\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"330\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Add points</text><rect x=\"275\" y=\"190\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"330\" y=\"209\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Show total</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Why decomposition helps",
+    "p": "Decomposition is used because small problems are much easier to understand, solve and check than one large one. It also allows work to be shared and reused, which is how real software teams build big systems.",
+    "bullets": [
+     "Each sub-problem is **simpler**, so it is easier to design and less likely to contain errors.",
+     "Different sub-problems can be given to **different programmers** to work on at the same time.",
+     "Each part can be **tested separately**, so errors are easier to locate.",
+     "Solutions to sub-problems can be **reused** in other programs (for example a 'validate date' subroutine).",
+     "The finished program is **easier to maintain**: a change affects one sub-problem, not the whole program.",
+     "It makes it clear **what** must be done before thinking about **how** to code it."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Advantages questions",
+      "p": "Each advantage needs a reason: 'easier to test because each sub-problem can be tested on its own' scores; 'easier' alone does not."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What abstraction is",
+    "p": "AQA defines abstraction as **removing unnecessary detail from a problem**. You keep only the details needed to solve the problem and ignore the rest. This makes the problem simpler to think about and to model in a program.",
+    "bullets": [
+     "Ask: **'Which details affect the answer?'** Keep those and remove everything else.",
+     "The detail removed depends on the **purpose**: a map for walkers keeps footpaths, a map for drivers keeps roads.",
+     "Abstraction produces a **model** of a real situation that is simple enough to program.",
+     "Removing detail means less data to store and process, so the solution is simpler.",
+     "Too much abstraction is a problem: removing a detail that actually matters gives wrong results."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Abstraction (AQA)",
+      "p": "Removing unnecessary detail from a problem."
+     },
+     {
+      "k": "warn",
+      "t": "Not the same as decomposition",
+      "p": "Decomposition splits a problem up into parts; abstraction removes detail. Mixing these up is one of the most common lost marks."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Abstraction: the real journey (left) has houses, trees and winding streets. The abstracted map (right) keeps only stops and the links between them, which is all that is needed to plan a route.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><text x=\"100\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Real streets</text><text x=\"300\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Abstracted map</text><rect x=\"10\" y=\"30\" width=\"180\" height=\"170\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><path d=\"M25,190 C60,150 30,120 80,110 C130,100 100,60 175,45\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"6\"/><rect x=\"30\" y=\"45\" width=\"18\" height=\"14\" fill=\"#fecaca\" stroke=\"#991b1b\"/><rect x=\"120\" y=\"140\" width=\"18\" height=\"14\" fill=\"#fecaca\" stroke=\"#991b1b\"/><rect x=\"150\" y=\"100\" width=\"18\" height=\"14\" fill=\"#fecaca\" stroke=\"#991b1b\"/><rect x=\"60\" y=\"160\" width=\"18\" height=\"14\" fill=\"#fecaca\" stroke=\"#991b1b\"/><circle cx=\"100\" cy=\"55\" r=\"9\" fill=\"#166534\" stroke=\"#14532d\"/><circle cx=\"40\" cy=\"100\" r=\"9\" fill=\"#166534\" stroke=\"#14532d\"/><circle cx=\"160\" cy=\"175\" r=\"9\" fill=\"#166534\" stroke=\"#14532d\"/><circle cx=\"130\" cy=\"75\" r=\"7\" fill=\"#166534\" stroke=\"#14532d\"/><rect x=\"210\" y=\"30\" width=\"180\" height=\"170\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><line x1=\"240\" y1=\"170\" x2=\"290\" y2=\"115\" stroke=\"#1b2540\" stroke-width=\"3\"/><line x1=\"290\" y1=\"115\" x2=\"360\" y2=\"60\" stroke=\"#1b2540\" stroke-width=\"3\"/><line x1=\"290\" y1=\"115\" x2=\"355\" y2=\"165\" stroke=\"#1b2540\" stroke-width=\"3\"/><circle cx=\"240\" cy=\"170\" r=\"13\" fill=\"#fde68a\" stroke=\"#92400e\"/><circle cx=\"290\" cy=\"115\" r=\"13\" fill=\"#fde68a\" stroke=\"#92400e\"/><circle cx=\"360\" cy=\"60\" r=\"13\" fill=\"#fde68a\" stroke=\"#92400e\"/><circle cx=\"355\" cy=\"165\" r=\"13\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"240\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">A</text><text x=\"290\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">B</text><text x=\"360\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">C</text><text x=\"355\" y=\"169\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">D</text><text x=\"100\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">Lots of detail</text><text x=\"300\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e3a8a\">Only stops and links</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Classic examples of abstraction",
+    "p": "Exam questions often ask you to identify what has been abstracted away in a familiar situation. Practise saying what is **kept** and what is **removed**, and why the removed detail does not affect the purpose.",
+    "bullets": [
+     "**London Underground map:** keeps stations, lines and connections; removes real distances, exact positions and streets.",
+     "**A computer game car:** keeps speed, position and steering; removes engine internals, real fuel chemistry.",
+     "**Weather app:** shows temperature, rain chance and wind; removes raw pressure readings and satellite data.",
+     "**Programming:** calling print() lets you display text without knowing how the screen draws pixels.",
+     "**Variables:** a name like score hides the actual memory address where the value is stored."
+    ],
+    "table": {
+     "head": [
+      "Situation",
+      "Detail kept",
+      "Detail removed"
+     ],
+     "rows": [
+      [
+       "Tube map",
+       "Stations, lines, interchanges",
+       "Exact distances, streets, bends"
+      ],
+      [
+       "Card game program",
+       "Suit, value of each card",
+       "Card material, size, artwork"
+      ],
+      [
+       "Sat nav route",
+       "Roads, junctions, speed limits",
+       "Buildings, trees, house colours"
+      ],
+      [
+       "Student database",
+       "Name, form, grades",
+       "Hair colour, favourite food"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Why abstraction helps",
+    "p": "Abstraction lets programmers focus on what is important, so solutions are simpler, quicker to build and easier to understand. It also lets programmers use tools and subroutines without knowing every detail of how they work inside.",
+    "bullets": [
+     "Reduces **complexity**, so the problem is easier to understand and solve.",
+     "Less data needs to be **stored and processed**, so the program can be simpler and faster.",
+     "Makes it possible to **model** real-world systems that would otherwise be far too complicated.",
+     "Lets programmers **use subroutines** by knowing only their inputs and outputs, not their internal code.",
+     "Produces solutions that can be **generalised** and reused for similar problems."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Purpose decides the detail",
+      "p": "Whether a detail is 'unnecessary' depends on what the solution is for. Always link your answer to the purpose given in the question."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Decomposition and abstraction working together",
+    "p": "In practice the two techniques are used together when designing an algorithm. Decomposition breaks the problem into manageable sub-problems; abstraction is then applied to each one to strip away irrelevant details. The result is a set of small, focused tasks that can each be written as an algorithm and then as a subroutine.",
+    "bullets": [
+     "Step 1: **abstract** the overall problem: decide what really matters.",
+     "Step 2: **decompose** it into sub-problems, each with one identifiable task.",
+     "Step 3: apply abstraction to each sub-problem so only relevant inputs and outputs remain.",
+     "Step 4: write an **algorithm** for each sub-problem (pseudo-code or flowchart).",
+     "Step 5: **implement** each algorithm as a subroutine and combine them into the full program."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Decomposition",
+      "Abstraction"
+     ],
+     "rows": [
+      [
+       "What it does",
+       "Breaks a problem into sub-problems",
+       "Removes unnecessary detail"
+      ],
+      [
+       "Result",
+       "Smaller identifiable tasks",
+       "A simpler model of the problem"
+      ],
+      [
+       "Main benefit",
+       "Parts solved, tested and shared separately",
+       "Focus on what matters, less complexity"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Answering exam questions on this point",
+    "p": "Questions on this point are usually short: definitions, identifying a technique from a description, or applying decomposition and abstraction to a given scenario. Precise language wins marks.",
+    "bullets": [
+     "Learn the three AQA definitions **word for word**: algorithm, decomposition, abstraction.",
+     "When asked to decompose a scenario, give sub-problems that are **distinct, identifiable tasks**, not one-word vague labels.",
+     "When asked about abstraction, state **specific details removed** and why they are not needed.",
+     "When asked to explain 'algorithm vs program', use the word **implementation**.",
+     "Use the scenario's own context; generic answers often only get partial credit."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Lozenge questions",
+      "p": "Multiple choice items often describe a technique; 'removing details' = abstraction, 'breaking down' = decomposition."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Planning a school trip",
+   "p": "Organising a school trip is like designing an algorithm. **Decomposition** is splitting the job into sub-tasks: book the coach, get permission slips, plan the timetable, arrange lunch, each given to a different teacher. **Abstraction** is the coach driver only needing the pick-up time, address and number of pupils, not the pupils' names or the lesson plan. The written plan for the day is the **algorithm**; actually running the trip is like **executing a program**. The analogy breaks down because people can cope with vague instructions and improvise, whereas a computer program must have every step stated precisely and cannot guess what was meant."
+  },
+  "terms": [
+   {
+    "t": "Algorithm",
+    "d": "A sequence of steps that can be followed to complete a task."
+   },
+   {
+    "t": "Computer program",
+    "d": "An implementation of an algorithm written in a programming language so a computer can execute it."
+   },
+   {
+    "t": "Implementation",
+    "d": "Turning an algorithm into working program code in a particular language."
+   },
+   {
+    "t": "Decomposition",
+    "d": "Breaking a problem into a number of sub-problems, each accomplishing an identifiable task, which may be further subdivided."
+   },
+   {
+    "t": "Sub-problem",
+    "d": "A smaller part of a larger problem that performs one identifiable task."
+   },
+   {
+    "t": "Abstraction",
+    "d": "Removing unnecessary detail from a problem."
+   },
+   {
+    "t": "Model",
+    "d": "A simplified representation of a real-world situation, produced using abstraction."
+   },
+   {
+    "t": "Structure diagram",
+    "d": "A hierarchy chart showing a problem broken down into sub-problems by decomposition."
+   },
+   {
+    "t": "Subroutine",
+    "d": "A named block of code that performs a specific task and can be called from elsewhere; often used to code one sub-problem."
+   },
+   {
+    "t": "Unambiguous",
+    "d": "Having only one possible meaning, so every person or computer follows the step the same way."
+   },
+   {
+    "t": "Language independent",
+    "d": "Not tied to any particular programming language, as algorithms written in pseudo-code or flowcharts are."
+   },
+   {
+    "t": "Sequence",
+    "d": "Steps carried out one after another in a set order."
+   },
+   {
+    "t": "Computational thinking",
+    "d": "Using techniques such as decomposition and abstraction to solve problems in a way a computer can carry out."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An algorithm is a computer program.",
+    "r": "An algorithm is a sequence of steps to complete a task; a program is an implementation of an algorithm."
+   },
+   {
+    "w": "Abstraction is breaking a problem into smaller parts.",
+    "r": "That is decomposition. Abstraction is removing unnecessary detail from a problem."
+   },
+   {
+    "w": "Decomposition is removing the parts you don't need.",
+    "r": "Decomposition breaks the problem into sub-problems that each accomplish an identifiable task."
+   },
+   {
+    "w": "An algorithm is a list of instructions.",
+    "r": "Include that it is a sequence (order matters) of steps followed to complete a task."
+   },
+   {
+    "w": "Abstraction makes the program faster.",
+    "r": "Abstraction reduces complexity by removing unnecessary detail, making the problem easier to understand and solve; any speed gain is a side effect."
+   },
+   {
+    "w": "Decomposition makes it easier.",
+    "r": "Say why: each sub-problem can be solved/tested separately, or shared between programmers."
+   },
+   {
+    "w": "Algorithms can only be written in programming languages.",
+    "r": "Algorithms are language independent and can be written in pseudo-code, flowcharts or plain English."
+   },
+   {
+    "w": "The tube map is an example of decomposition.",
+    "r": "It is abstraction: real distances and streets are removed, keeping only stations and connections."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term algorithm.",
+    "marks": 1,
+    "model": [
+     "A sequence of steps that can be followed to complete a task."
+    ],
+    "tip": "Learn the AQA wording exactly."
+   },
+   {
+    "q": "Define the term abstraction.",
+    "marks": 1,
+    "model": [
+     "Removing unnecessary detail from a problem."
+    ],
+    "tip": "Do not confuse with decomposition."
+   },
+   {
+    "q": "Explain what is meant by decomposition.",
+    "marks": 2,
+    "model": [
+     "Breaking a problem into a number of sub-problems.",
+     "So that each sub-problem accomplishes an identifiable task (which may itself be further subdivided)."
+    ],
+    "tip": "Two marks means two ideas: breaking down AND identifiable task."
+   },
+   {
+    "q": "Explain the difference between an algorithm and a computer program.",
+    "marks": 2,
+    "model": [
+     "An algorithm is a sequence of steps to complete a task / a plan, independent of any language.",
+     "A program is an implementation of an algorithm in a programming language that a computer can execute."
+    ],
+    "tip": "Use the word implementation."
+   },
+   {
+    "q": "Give two advantages of decomposing a problem.",
+    "marks": 2,
+    "model": [
+     "Each sub-problem is simpler so easier to solve / code.",
+     "Sub-problems can be tested separately / shared between programmers / reused."
+    ],
+    "tip": "Each advantage needs a reason."
+   },
+   {
+    "q": "A map of a bus network shows only stops and the routes between them. Identify the technique used and explain one detail that has been removed and why.",
+    "marks": 2,
+    "model": [
+     "Abstraction.",
+     "E.g. exact road layout / buildings removed because passengers only need to know the order of stops and connections."
+    ],
+    "tip": "Name the technique, then link the removed detail to the purpose."
+   },
+   {
+    "q": "A program is needed to run an online shop. Decompose this problem into four sub-problems.",
+    "marks": 4,
+    "model": [
+     "Manage user accounts / log in.",
+     "Display and search products.",
+     "Manage the shopping basket.",
+     "Take payment / process the order.",
+     "Send confirmation / update stock (any four distinct identifiable tasks)."
+    ],
+    "tip": "Each sub-problem must be a distinct task, not a repeat in different words."
+   },
+   {
+    "q": "A game simulates a football match. Explain how abstraction could be used and why it is useful.",
+    "marks": 4,
+    "model": [
+     "Keep relevant details such as player positions, ball position, score and time.",
+     "Remove unnecessary details such as crowd faces, weather details or grass blades.",
+     "This reduces the complexity of the problem / amount of data to process.",
+     "So the game is easier to design and program while still meeting its purpose."
+    ],
+    "tip": "Give specific kept and removed details from the scenario."
+   },
+   {
+    "q": "A school wants a system to record student attendance. Explain how decomposition and abstraction would help a team of programmers develop this system.",
+    "marks": 6,
+    "model": [
+     "Decomposition: break into sub-problems such as register input, store records, produce reports, alert parents.",
+     "Each sub-problem is an identifiable task that can be further subdivided, e.g. reports into daily and weekly.",
+     "Programmers can work on different sub-problems at the same time, speeding up development.",
+     "Sub-problems can be tested separately, so errors are easier to find; solutions can become reusable subroutines.",
+     "Abstraction: keep only needed data such as name, form, date, present/absent.",
+     "Remove unnecessary detail such as student hobbies or appearance, reducing complexity and data stored."
+    ],
+    "tip": "Cover both techniques with context; a one-sided answer is capped."
+   },
+   {
+    "q": "Which of these describes abstraction? A: breaking a problem into smaller parts. B: removing unnecessary detail. C: writing code in Python. D: repeating steps.",
+    "marks": 1,
+    "model": [
+     "B"
+    ],
+    "tip": "A is decomposition, C is implementation, D is iteration."
+   },
+   {
+    "q": "State two properties that a set of steps must have to be a good algorithm.",
+    "marks": 2,
+    "model": [
+     "Unambiguous / precise steps.",
+     "Finite: it must finish / correct order / gives the correct result."
+    ],
+    "tip": "Avoid one-word answers without explanation if the question says explain."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Decompose the problem 'create a program that works out a student's final grade from three test marks'.",
+    "steps": [
+     "Whole problem: calculate a final grade.",
+     "Sub-problem 1: get the three test marks from the user.",
+     "Sub-problem 2: validate each mark (between 0 and 100).",
+     "Sub-problem 3: calculate the total (or average) of the marks.",
+     "Sub-problem 4: convert the total into a grade using the grade boundaries.",
+     "Sub-problem 5: output the grade.",
+     "Sub-problem 2 could be subdivided further into a type check and a range check."
+    ],
+    "ans": "Five identifiable sub-problems: input marks, validate, calculate total, convert to grade, output; each can become a subroutine and be tested separately."
+   },
+   {
+    "q": "A sat nav needs to plan the fastest car route. Apply abstraction: list what to keep and what to remove.",
+    "steps": [
+     "Purpose: find the fastest car route between two places.",
+     "Keep: roads, junctions, one-way rules, speed limits, distances.",
+     "Keep: live traffic delays, because they change journey time.",
+     "Remove: building colours, shop names (except destinations), trees, footpaths.",
+     "Remove: footpaths and cycle lanes, because cars cannot use them.",
+     "Check: no removed detail changes the fastest route, so the abstraction is valid."
+    ],
+    "ans": "Keep roads, junctions, speed limits, distances and traffic; remove scenery, buildings and footpaths because they do not affect a car's journey time."
+   },
+   {
+    "q": "Explain, using an example, why 'an algorithm is not a computer program'.",
+    "steps": [
+     "Algorithm example: 1 get a number, 2 multiply it by 2, 3 output the answer.",
+     "This can be written in English, pseudo-code or a flowchart: it is language independent.",
+     "Python implementation: n = int(input()) then print(n * 2).",
+     "The same algorithm could also be implemented in C# or VB.Net with different syntax.",
+     "So the program is one implementation of the algorithm, not the algorithm itself."
+    ],
+    "ans": "An algorithm is the language-independent sequence of steps; a program is an implementation of it in a specific language, and one algorithm can have many implementations."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.0",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:33.770Z"
+ },
+ "cs_aqa.0.1": {
+  "summary": "Algorithms can be represented in three ways: **pseudo-code** (structured, language-independent text), **program code** (a real language such as Python) and **flowcharts** (diagrams built from standard symbols). Whichever form is used, every algorithm can be explained in terms of its **inputs** (data it receives), **processing** (what it does to that data) and **outputs** (the results it produces). AQA exams present algorithms in AQA-style pseudo-code and flowcharts, so you must be able to read, write and convert between all three forms.",
+  "core": [
+   {
+    "h": "Three ways to represent an algorithm",
+    "p": "The same algorithm can be written down in different ways depending on who will read it and what it is for. **Pseudo-code** and **flowcharts** are used to design and communicate algorithms; **program code** is the implementation a computer actually runs.",
+    "bullets": [
+     "**Pseudo-code:** structured English-like statements; not tied to one language, so it focuses on logic rather than syntax.",
+     "**Program code:** written in a high-level language such as Python, C# or VB.Net and must follow its exact syntax.",
+     "**Flowchart:** a diagram of standard shapes joined by arrows that shows the flow of control visually.",
+     "All three show the same building blocks: **sequence**, **selection** and **iteration**.",
+     "You need to be able to **read** all three and **write** algorithms using pseudo-code, program code or flowcharts."
+    ],
+    "table": {
+     "head": [
+      "Form",
+      "Strengths",
+      "Weaknesses"
+     ],
+     "rows": [
+      [
+       "Pseudo-code",
+       "Quick to write, language independent, close to code",
+       "No single strict standard, cannot be run"
+      ],
+      [
+       "Program code",
+       "Can be executed and tested",
+       "Must obey strict syntax; tied to one language"
+      ],
+      [
+       "Flowchart",
+       "Very visual, easy to follow decisions and loops",
+       "Large and hard to edit for long algorithms"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Same logic, different form",
+      "p": "Converting between forms must not change the logic: the same inputs must give the same outputs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What pseudo-code is",
+    "p": "Pseudo-code is a way of writing an algorithm using **structured statements** that look like code but do not follow the strict syntax of any real language. AQA exam papers use a standard **AQA pseudo-code**, but in your answers any clear, unambiguous pseudo-code is accepted unless a question asks for a specific language.",
+    "bullets": [
+     "Used to **plan** an algorithm before coding it.",
+     "Easy to **convert** into any programming language.",
+     "Lets the writer concentrate on **logic** instead of syntax errors such as a missing colon.",
+     "Must still be **precise**: every step, condition and loop end must be clear.",
+     "Indent the contents of IF statements and loops so the structure is obvious."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Pseudo-code",
+      "p": "A structured, language-independent way of describing an algorithm using statements that resemble program code."
+     },
+     {
+      "k": "tip",
+      "t": "You do not need perfect AQA syntax",
+      "p": "Examiners accept any clear pseudo-code or program code, but using AQA keywords such as ← and ENDWHILE makes your logic unambiguous."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Key AQA pseudo-code statements",
+    "p": "You must be able to read the AQA pseudo-code used in exam questions. The arrow **←** means assignment: the value on the right is stored in the variable on the left. Blocks are closed with matching END keywords so you can see exactly where they finish.",
+    "bullets": [
+     "**Assignment:** total ← 0 (store 0 in total).",
+     "**Input:** name ← USERINPUT.",
+     "**Output:** OUTPUT 'Hello ' + name.",
+     "**Selection:** IF x > 10 THEN ... ELSE IF x > 5 THEN ... ELSE ... ENDIF.",
+     "**Count-controlled loop:** FOR i ← 1 TO 5 ... ENDFOR (runs with i = 1, 2, 3, 4, 5).",
+     "**Condition-controlled loops:** WHILE x < 10 ... ENDWHILE (checked at the start) and REPEAT ... UNTIL x = 10 (checked at the end).",
+     "**Arithmetic:** +, -, *, /, DIV (integer division) and MOD (remainder).",
+     "**Subroutines:** SUBROUTINE name(parameters) ... ENDSUBROUTINE, with RETURN for a value."
+    ],
+    "table": {
+     "head": [
+      "AQA pseudo-code",
+      "Python equivalent"
+     ],
+     "rows": [
+      [
+       "x ← 5",
+       "x = 5"
+      ],
+      [
+       "name ← USERINPUT",
+       "name = input()"
+      ],
+      [
+       "OUTPUT x",
+       "print(x)"
+      ],
+      [
+       "FOR i ← 1 TO 5 ... ENDFOR",
+       "for i in range(1, 6):"
+      ],
+      [
+       "WHILE x < 10 ... ENDWHILE",
+       "while x < 10:"
+      ],
+      [
+       "IF a = b THEN ... ENDIF",
+       "if a == b:"
+      ],
+      [
+       "17 MOD 5 gives 2; 17 DIV 5 gives 3",
+       "17 % 5 gives 2; 17 // 5 gives 3"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "FOR loop ranges",
+      "p": "In AQA pseudo-code FOR i ← 1 TO 5 includes 5, but Python's range(1, 5) stops at 4. Use range(1, 6) for the same loop."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Program code",
+    "p": "Program code is the **implementation** of the algorithm in a real high-level language. Unlike pseudo-code, it must follow the language's **syntax** exactly, because a translator must convert it into machine code. In exam answers you may use the language you have studied when a question allows program code.",
+    "bullets": [
+     "Code can be **run and tested**, which pseudo-code and flowcharts cannot.",
+     "Syntax errors stop the code from being translated, so precision matters.",
+     "Python uses **indentation** to show blocks; other languages use keywords or braces.",
+     "Use **meaningful variable names** and comments so the logic is readable.",
+     "Questions may ask you to write code 'using the programming language you have studied'."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Flowchart symbols",
+    "p": "A flowchart uses **standard symbols** so that anyone can read it. Each shape has one specific meaning, and **flow lines** with arrows show the order in which steps are carried out. Using the wrong symbol is a common way to lose marks.",
+    "bullets": [
+     "**Terminal** (rounded rectangle): Start and Stop/End.",
+     "**Input/output** (parallelogram): getting data from the user or displaying output.",
+     "**Process** (rectangle): a calculation or assignment, e.g. total = total + mark.",
+     "**Decision** (diamond): a yes/no or true/false question with two exits labelled Yes and No.",
+     "**Subroutine** (rectangle with double vertical sides): calls a separately defined subroutine.",
+     "**Flow line** (arrow): shows the direction of flow between symbols."
+    ],
+    "table": {
+     "head": [
+      "Symbol",
+      "Shape",
+      "Used for"
+     ],
+     "rows": [
+      [
+       "Terminal",
+       "Rounded rectangle",
+       "Start / Stop"
+      ],
+      [
+       "Input / output",
+       "Parallelogram",
+       "USERINPUT, OUTPUT"
+      ],
+      [
+       "Process",
+       "Rectangle",
+       "Calculations, assignments"
+      ],
+      [
+       "Decision",
+       "Diamond",
+       "Yes/No question (selection or loop)"
+      ],
+      [
+       "Subroutine",
+       "Rectangle with double sides",
+       "Calling a subroutine"
+      ],
+      [
+       "Line",
+       "Arrow",
+       "Direction of flow"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Label the decision",
+      "p": "Every decision diamond needs exactly two exits clearly labelled Yes and No (or True and False)."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The standard flowchart symbols: terminal for start and stop, parallelogram for input and output, rectangle for processes, diamond for decisions and a double-sided rectangle for a subroutine call. Arrows (flow lines) join them.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"30\" width=\"100\" height=\"40\" rx=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Start / Stop</text><polygon points=\"160,30 265,30 245,70 140,70\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><text x=\"202\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Input / Output</text><rect x=\"285\" y=\"30\" width=\"100\" height=\"40\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"335\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Process</text><text x=\"70\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Terminal</text><text x=\"202\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">Parallelogram</text><text x=\"335\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">Rectangle</text><polygon points=\"110,115 170,150 110,185 50,150\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"110\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">x &gt; 5?</text><rect x=\"230\" y=\"130\" width=\"120\" height=\"40\" fill=\"#e9d5ff\" stroke=\"#581c87\" stroke-width=\"2\"/><line x1=\"242\" y1=\"130\" x2=\"242\" y2=\"170\" stroke=\"#581c87\" stroke-width=\"2\"/><line x1=\"338\" y1=\"130\" x2=\"338\" y2=\"170\" stroke=\"#581c87\" stroke-width=\"2\"/><text x=\"290\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Subroutine</text><text x=\"110\" y=\"205\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">Decision (diamond)</text><text x=\"290\" y=\"205\" font-size=\"11\" text-anchor=\"middle\" fill=\"#581c87\">Subroutine call</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Showing sequence, selection and iteration in flowcharts",
+    "p": "The three programming constructs each have a recognisable shape in a flowchart. **Sequence** is a straight run of boxes. **Selection** is a decision diamond whose two branches later rejoin. **Iteration** is a decision whose arrow loops back up to an earlier step.",
+    "bullets": [
+     "**Sequence:** symbols one after another joined by downward arrows.",
+     "**Selection:** a diamond splits the path into Yes and No branches, which then **rejoin**.",
+     "**Iteration:** an arrow goes **back** to an earlier point, so steps repeat until the condition changes.",
+     "A WHILE loop has its decision **before** the repeated steps; a REPEAT UNTIL loop has it **after**.",
+     "A count-controlled FOR loop is drawn with a counter set before, a decision to test it, and an increment process."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "A flowchart using sequence and selection: the age is input, a decision tests whether it is at least 18, and each branch outputs a different message before the paths rejoin at Stop.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"c1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"160\" y=\"6\" width=\"80\" height=\"26\" rx=\"13\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"200\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Start</text><line x1=\"200\" y1=\"32\" x2=\"200\" y2=\"46\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><polygon points=\"145,48 265,48 255,74 135,74\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"200\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">INPUT age</text><line x1=\"200\" y1=\"74\" x2=\"200\" y2=\"86\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><polygon points=\"200,88 262,122 200,156 138,122\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"200\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">age &gt;= 18?</text><line x1=\"262\" y1=\"122\" x2=\"290\" y2=\"122\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><text x=\"276\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">Yes</text><line x1=\"138\" y1=\"122\" x2=\"110\" y2=\"122\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><text x=\"124\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\">No</text><polygon points=\"302,107 396,107 386,137 292,137\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"344\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT Adult</text><polygon points=\"14,107 108,107 98,137 4,137\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"56\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT Child</text><polyline points=\"56,137 56,212 158,212\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><polyline points=\"344,137 344,212 242,212\" fill=\"none\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><rect x=\"160\" y=\"200\" width=\"80\" height=\"26\" rx=\"13\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"200\" y=\"218\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Stop</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Inputs, processing and outputs",
+    "p": "Every algorithm can be described by its **inputs**, **processing** and **outputs** (IPO). Identifying these before you write the algorithm makes the design much clearer, and exam questions often ask you to state them for a given algorithm or scenario.",
+    "bullets": [
+     "**Input:** data the algorithm receives, e.g. from the user (USERINPUT), a file or a sensor.",
+     "**Processing:** the operations carried out on the data: calculations, comparisons, decisions, loops.",
+     "**Output:** the results produced, e.g. displayed on screen (OUTPUT), saved to a file or sent to a device.",
+     "An input is **not** the same as a variable set inside the algorithm: total ← 0 is processing, not input.",
+     "Outputs should come from the processing, not simply repeat the input unchanged (unless that is the purpose)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Input, processing, output",
+      "p": "Input: data entered into the algorithm. Processing: the steps that act on the data. Output: the result the algorithm produces."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Input, processing and output for an algorithm that finds the area of a rectangle: two values are input, multiplied in the processing stage, and the area is output.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"c2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"15\" y=\"40\" width=\"110\" height=\"50\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><text x=\"70\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">INPUT</text><rect x=\"145\" y=\"40\" width=\"110\" height=\"50\" rx=\"8\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"200\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">PROCESS</text><rect x=\"275\" y=\"40\" width=\"110\" height=\"50\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"330\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT</text><line x1=\"125\" y1=\"65\" x2=\"143\" y2=\"65\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c2)\"/><line x1=\"255\" y1=\"65\" x2=\"273\" y2=\"65\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#c2)\"/><text x=\"70\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">length</text><text x=\"70\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e3a8a\">width</text><text x=\"200\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">area ← l × w</text><text x=\"330\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\">OUTPUT area</text><text x=\"200\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Area of a rectangle</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Writing an algorithm from a description",
+    "p": "Many exam questions give a scenario and ask you to write an algorithm in pseudo-code or program code. A reliable method is to identify the IPO first, then pick the constructs needed, then write the steps in order.",
+    "bullets": [
+     "**1.** List the inputs and outputs from the question.",
+     "**2.** Decide what processing is needed: calculations, decisions (IF) or repetition (FOR, WHILE, REPEAT).",
+     "**3.** Initialise variables such as totals and counters before any loop.",
+     "**4.** Write the steps in the correct **sequence**, indenting inside IF and loops.",
+     "**5.** Close every block (ENDIF, ENDWHILE, ENDFOR).",
+     "**6.** Dry run it with a simple value to check it gives the expected output."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Marks are for logic",
+      "p": "Mark schemes award a mark per logical step, e.g. 'loop runs correct number of times', 'total initialised', 'correct output'. Make each step visible."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Converting between representations",
+    "p": "You may be asked to turn a flowchart into pseudo-code, or pseudo-code into a flowchart or program code. The logic must stay identical; only the notation changes.",
+    "bullets": [
+     "Each **parallelogram** becomes USERINPUT or OUTPUT.",
+     "Each **rectangle** becomes an assignment or calculation.",
+     "A **diamond** whose branches rejoin becomes IF ... ELSE ... ENDIF.",
+     "A **diamond** with an arrow looping back becomes WHILE (test first) or REPEAT ... UNTIL (test last).",
+     "Check the **condition direction**: a 'Yes' branch that loops back may need the opposite condition in UNTIL.",
+     "Converting to Python: ← becomes =, = in comparisons becomes ==, and blocks become indented with colons."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "WHILE vs UNTIL",
+      "p": "WHILE repeats while the condition is true; REPEAT UNTIL repeats until it becomes true, so the conditions are opposites."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing a representation",
+    "p": "Each representation suits a different purpose. A top answer explains the choice in terms of the audience and the job, not just personal preference.",
+    "bullets": [
+     "**Flowcharts** suit explaining logic to non-programmers or showing decisions and loops visually.",
+     "**Pseudo-code** suits planning detailed logic quickly before coding in any language.",
+     "**Program code** is needed when the algorithm must actually be executed and tested.",
+     "For long or complex algorithms, pseudo-code is usually more compact than a flowchart.",
+     "In teams using different languages, pseudo-code lets everyone understand the same design."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Common exam tasks on this point",
+    "p": "AQA questions on this point usually ask you to complete, write or interpret algorithms, and to identify inputs, processing and outputs. Practise each type so you recognise them under time pressure.",
+    "bullets": [
+     "Complete a partly drawn **flowchart** by filling in missing symbols or labels.",
+     "Write an algorithm in **pseudo-code or program code** from a scenario.",
+     "State the **inputs and outputs** of a given algorithm.",
+     "Identify the **flowchart symbol** for a given purpose.",
+     "Rewrite an algorithm using a **different loop type** (e.g. FOR to WHILE) with the same result.",
+     "Identify which line in an algorithm contains a specific **construct** (selection, iteration)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Read the given pseudo-code style",
+      "p": "Copy the style of the question's pseudo-code (← and END keywords) in your answer so the examiner can follow your logic easily."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "One recipe, three formats",
+   "p": "Think of a cake recipe. Written in a recipe book as numbered steps, it is like **pseudo-code**: clear, but not tied to any particular kitchen. Drawn as a picture chart with arrows and 'Is it golden? Yes/No' boxes, it is a **flowchart**. Programmed into a bread machine that actually bakes it, it is **program code**. The ingredients are the **inputs**, mixing and baking are the **processing**, and the cake is the **output**. The analogy breaks down because a human cook can fill in missing steps sensibly, but a computer running program code needs every step and condition written exactly, with correct syntax."
+  },
+  "terms": [
+   {
+    "t": "Pseudo-code",
+    "d": "A structured, language-independent way of writing an algorithm using statements that resemble program code."
+   },
+   {
+    "t": "Program code",
+    "d": "Instructions written in a specific programming language that follow its syntax and can be executed."
+   },
+   {
+    "t": "Flowchart",
+    "d": "A diagram that represents an algorithm using standard symbols joined by flow lines."
+   },
+   {
+    "t": "Terminal symbol",
+    "d": "Rounded rectangle used to show the start or end of a flowchart."
+   },
+   {
+    "t": "Input/output symbol",
+    "d": "Parallelogram used when data is input or output."
+   },
+   {
+    "t": "Process symbol",
+    "d": "Rectangle used for a calculation or assignment."
+   },
+   {
+    "t": "Decision symbol",
+    "d": "Diamond containing a yes/no question, with two labelled exits."
+   },
+   {
+    "t": "Subroutine symbol",
+    "d": "Rectangle with double vertical sides showing a call to a subroutine."
+   },
+   {
+    "t": "Input",
+    "d": "Data that an algorithm receives, for example from the user or a file."
+   },
+   {
+    "t": "Processing",
+    "d": "The operations performed on input data, such as calculations and decisions."
+   },
+   {
+    "t": "Output",
+    "d": "The result produced by an algorithm, for example displayed on screen."
+   },
+   {
+    "t": "Assignment",
+    "d": "Storing a value in a variable, shown by ← in AQA pseudo-code."
+   },
+   {
+    "t": "Selection",
+    "d": "Choosing which steps to run based on a condition, e.g. IF ... THEN ... ELSE."
+   },
+   {
+    "t": "Iteration",
+    "d": "Repeating steps, using a count-controlled (FOR) or condition-controlled (WHILE, REPEAT) loop."
+   },
+   {
+    "t": "Syntax",
+    "d": "The rules for how statements must be written in a particular programming language."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Using a rectangle for an input or output in a flowchart.",
+    "r": "Inputs and outputs use a parallelogram; rectangles are for processes."
+   },
+   {
+    "w": "Decision diamond with unlabelled exits.",
+    "r": "Label the two exits Yes/No (or True/False)."
+   },
+   {
+    "w": "Pseudo-code must follow exact AQA syntax to get marks.",
+    "r": "Any clear, unambiguous pseudo-code is accepted; marks are for correct logic."
+   },
+   {
+    "w": "total ← 0 is an input.",
+    "r": "It is an assignment (processing); inputs come from outside the algorithm, e.g. USERINPUT."
+   },
+   {
+    "w": "FOR i ← 1 TO 5 runs 4 times.",
+    "r": "AQA FOR loops are inclusive, so it runs 5 times (i = 1 to 5)."
+   },
+   {
+    "w": "Using = for assignment in Python comparisons, e.g. if x = 5:",
+    "r": "Python uses == for comparison and = for assignment."
+   },
+   {
+    "w": "A flowchart loop with no arrow going back.",
+    "r": "Iteration needs a flow line returning to an earlier step."
+   },
+   {
+    "w": "Forgetting to close blocks (missing ENDIF / ENDWHILE).",
+    "r": "Close every block so it is clear which statements are inside it."
+   },
+   {
+    "w": "Using WHILE and UNTIL with the same condition for the same loop.",
+    "r": "WHILE repeats while true; UNTIL repeats until true, so the conditions are opposites."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the name of the flowchart symbol used for a decision.",
+    "marks": 1,
+    "model": [
+     "Diamond (decision symbol)."
+    ],
+    "tip": "Naming the shape is enough for 1 mark."
+   },
+   {
+    "q": "Draw or name the flowchart symbol used to show that data is output.",
+    "marks": 1,
+    "model": [
+     "Parallelogram (input/output symbol)."
+    ],
+    "tip": "The same symbol is used for both input and output."
+   },
+   {
+    "q": "Give one advantage of pseudo-code over program code for designing an algorithm.",
+    "marks": 1,
+    "model": [
+     "Not tied to a particular language / no strict syntax so the focus is on logic / quicker to write."
+    ],
+    "tip": "One clear reason is enough."
+   },
+   {
+    "q": "State the inputs and outputs of an algorithm that asks the user for the price of three items and displays the total cost.",
+    "marks": 2,
+    "model": [
+     "Inputs: the three prices.",
+     "Output: the total cost."
+    ],
+    "tip": "Do not list the calculation as an output."
+   },
+   {
+    "q": "Give two advantages of using a flowchart to represent an algorithm.",
+    "marks": 2,
+    "model": [
+     "Visual, so easy for non-programmers to follow.",
+     "Shows the flow of decisions and loops clearly / language independent."
+    ],
+    "tip": "Two different advantages."
+   },
+   {
+    "q": "Write an algorithm in pseudo-code or program code that asks the user for a number and outputs whether it is positive, negative or zero.",
+    "marks": 4,
+    "model": [
+     "Get a number from the user (USERINPUT).",
+     "IF number > 0 THEN OUTPUT 'positive'.",
+     "ELSE IF number < 0 THEN OUTPUT 'negative'.",
+     "ELSE OUTPUT 'zero', with the block correctly closed."
+    ],
+    "tip": "Three outcomes need IF, ELSE IF and ELSE."
+   },
+   {
+    "q": "Write an algorithm that asks the user to enter 5 numbers and outputs their total.",
+    "marks": 4,
+    "model": [
+     "total initialised to 0 before the loop.",
+     "Loop that runs exactly 5 times (e.g. FOR i ← 1 TO 5).",
+     "Inside the loop: get a number and add it to total.",
+     "After the loop: OUTPUT total."
+    ],
+    "tip": "Output after the loop, not inside it, or it shows a running total."
+   },
+   {
+    "q": "Explain the difference between a WHILE loop and a REPEAT ... UNTIL loop.",
+    "marks": 2,
+    "model": [
+     "WHILE checks the condition at the start, so its body may run zero times.",
+     "REPEAT UNTIL checks at the end, so its body always runs at least once."
+    ],
+    "tip": "Mention where the test is and the consequence."
+   },
+   {
+    "q": "Write an algorithm that keeps asking the user to enter a password until they enter 'letmein', then outputs 'Access granted'. Use a condition-controlled loop.",
+    "marks": 4,
+    "model": [
+     "Get password from user.",
+     "Loop condition compares password with 'letmein' (e.g. WHILE password ≠ 'letmein').",
+     "Inside the loop ask for the password again (or use REPEAT ... UNTIL password = 'letmein').",
+     "OUTPUT 'Access granted' after the loop."
+    ],
+    "tip": "Make sure the input is inside the loop or the loop never ends."
+   },
+   {
+    "q": "Describe how the following would be shown in a flowchart: (a) a calculation, (b) asking the user for a value, (c) a loop that repeats while a counter is less than 10.",
+    "marks": 6,
+    "model": [
+     "(a) Calculation in a rectangle (process symbol).",
+     "(a) e.g. counter ← counter + 1 written inside.",
+     "(b) Parallelogram (input/output symbol).",
+     "(b) containing e.g. INPUT value / value ← USERINPUT.",
+     "(c) A diamond containing counter < 10 with Yes and No exits.",
+     "(c) The Yes path leads to the loop body and a flow line returns to the diamond; the No path exits the loop."
+    ],
+    "tip": "Name the symbol and give the content for each part."
+   },
+   {
+    "q": "Convert this to Python: FOR i ← 1 TO 3 OUTPUT i * 2 ENDFOR. State the outputs.",
+    "marks": 2,
+    "model": [
+     "for i in range(1, 4): print(i * 2)",
+     "Outputs 2, 4, 6."
+    ],
+    "tip": "Remember Python ranges stop one before the end value."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Write AQA-style pseudo-code for: input a test mark out of 100 and output 'Pass' if it is 50 or more, otherwise 'Fail'. Give the IPO.",
+    "steps": [
+     "Input: mark. Processing: compare mark with 50. Output: 'Pass' or 'Fail'.",
+     "mark ← USERINPUT",
+     "IF mark ≥ 50 THEN",
+     "OUTPUT 'Pass'",
+     "ELSE",
+     "OUTPUT 'Fail'",
+     "ENDIF",
+     "Test: 50 gives Pass (boundary), 49 gives Fail, 73 gives Pass."
+    ],
+    "ans": "A single IF ... ELSE with ≥ 50, input mark, output Pass/Fail."
+   },
+   {
+    "q": "Write pseudo-code that inputs 4 temperatures and outputs the average. If the inputs are 12, 15, 9 and 20, what is output?",
+    "steps": [
+     "total ← 0",
+     "FOR i ← 1 TO 4",
+     "temp ← USERINPUT",
+     "total ← total + temp",
+     "ENDFOR",
+     "average ← total / 4",
+     "OUTPUT average",
+     "Total = 12 + 15 + 9 + 20 = 56.",
+     "Average = 56 / 4 = 14."
+    ],
+    "ans": "The algorithm outputs 14."
+   },
+   {
+    "q": "Convert this flowchart description into pseudo-code: Start; set count to 1; decision 'count ≤ 3?'; Yes: output count, add 1 to count, return to the decision; No: Stop. State the outputs.",
+    "steps": [
+     "count ← 1 is a process (rectangle).",
+     "The decision with an arrow returning to it is a loop tested at the start, so use WHILE.",
+     "WHILE count ≤ 3",
+     "OUTPUT count",
+     "count ← count + 1",
+     "ENDWHILE",
+     "count 1: output 1; count 2: output 2; count 3: output 3; count 4: condition false, stop."
+    ],
+    "ans": "WHILE count ≤ 3 loop; outputs 1, 2, 3."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.1",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.177Z"
+ },
+ "cs_aqa.0.2": {
+  "summary": "To find out what a simple algorithm does, you can use a **trace table**, which records how the values of variables (and any outputs) change as each line is carried out, or **visual inspection**, which means reading the code and recognising familiar patterns such as totals, counters and comparisons. Tracing reveals the exact outputs for given inputs, and spotting patterns tells you the algorithm's overall **purpose**, for example 'finds the largest number' or 'reverses the digits'. Both skills are tested every year in AQA Paper 1 and also help you find logic errors.",
+  "core": [
+   {
+    "h": "Determining the purpose of an algorithm",
+    "p": "The **purpose** of an algorithm is what it achieves overall, described in general terms, such as 'calculates the average of the numbers entered'. AQA expects you to determine this using **trace tables** and **visual inspection**. A description of each line ('adds 1 to i') is not the purpose: you must say what the whole algorithm is for.",
+    "bullets": [
+     "**Trace table:** follow the algorithm step by step with test values, recording every change.",
+     "**Visual inspection:** read the algorithm and recognise standard patterns without tracing every step.",
+     "Use both together: inspect to form an idea, then trace to confirm it.",
+     "Purpose answers should be **general**: 'outputs the largest value in the array', not 'outputs 12'.",
+     "Meaningful variable names are often removed in exam questions to force you to work it out."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Trace table",
+      "p": "A table used to record the values of variables, conditions and outputs at each step as an algorithm is followed by hand."
+     },
+     {
+      "k": "def",
+      "t": "Visual inspection",
+      "p": "Determining what an algorithm does by reading it and recognising familiar structures and patterns, without executing it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How a trace table is laid out",
+    "p": "A trace table has **one column for each variable**, often one for important **conditions**, and one for **output**. Each time a variable changes, its new value is written in the next row down. Reading down a column shows the history of that variable.",
+    "bullets": [
+     "Column headings: the variable names in the order they appear, then Output.",
+     "Write the **initial values** in the first row.",
+     "Only write a value when it **changes** (some teachers fill every cell; both are acceptable if clear).",
+     "A new row usually starts each time the loop goes round.",
+     "Outputs are written in the Output column at the moment they happen.",
+     "The **final** value in each column is the value at the end of the algorithm."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Follow the given table",
+      "p": "In the exam a blank trace table is usually printed. Use its columns and rows exactly; you may not need every row."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A completed trace table for: total ← 0, then FOR i ← 1 TO 4, total ← total + i, ENDFOR, then OUTPUT total. Each row records a change; the output 10 appears only once, after the loop ends.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"60\" y=\"20\" width=\"100\" height=\"26\" fill=\"#1e3a8a\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"20\" width=\"100\" height=\"26\" fill=\"#1e3a8a\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"20\" width=\"100\" height=\"26\" fill=\"#1e3a8a\" stroke=\"#1b2540\"/><text x=\"110\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\">i</text><text x=\"210\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\">total</text><text x=\"310\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\">Output</text><rect x=\"60\" y=\"46\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"46\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"46\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"60\" y=\"72\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"72\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"72\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"60\" y=\"98\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"98\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"98\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"60\" y=\"124\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"124\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"124\" width=\"100\" height=\"26\" fill=\"#ffffff\" stroke=\"#1b2540\"/><rect x=\"60\" y=\"150\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"160\" y=\"150\" width=\"100\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\"/><rect x=\"260\" y=\"150\" width=\"100\" height=\"26\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/><text x=\"210\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">0</text><text x=\"110\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"210\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"110\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"210\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"110\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"210\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><text x=\"110\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"210\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">10</text><text x=\"310\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">10</text><text x=\"200\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">One row per change</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Method for completing a trace table",
+    "p": "Tracing is about being **systematic**: you act exactly like the computer, one line at a time, never skipping ahead or assuming what will happen. Most lost marks come from rushing a loop or misreading a condition.",
+    "bullets": [
+     "**1.** Write the starting values of the variables from the initial assignments.",
+     "**2.** Go to the next line; if it is an assignment, work out the right-hand side using the **current** values, then record the new value.",
+     "**3.** At an IF or loop condition, evaluate it as **true or false** using current values.",
+     "**4.** At the end of a loop body, go back to the loop condition and check it again.",
+     "**5.** Record every OUTPUT in the Output column at the point it happens.",
+     "**6.** Stop when the algorithm ends, then read the final values and outputs."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Use current values",
+      "p": "In total ← total + i, use the value of total from the previous row, not the starting value."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing FOR loops",
+    "p": "A FOR loop in AQA pseudo-code such as FOR i ← 1 TO 4 runs once for each value from the start to the end **inclusive**. The loop variable changes automatically at the start of each pass, so it gets a new value in each row.",
+    "bullets": [
+     "FOR i ← 1 TO 4 runs **4 times** with i = 1, 2, 3, 4.",
+     "FOR i ← 0 TO LEN(arr) - 1 visits every index of an array (AQA arrays start at index 0).",
+     "Statements **after** ENDFOR run only once, when the loop has finished.",
+     "An OUTPUT **inside** the loop produces several outputs; an OUTPUT after the loop produces one.",
+     "Watch for loops that count down, for example FOR i ← 5 TO 1 STEP -1."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Count the passes",
+      "p": "Before tracing, work out how many times the loop runs. If your trace table has a different number of loop rows, check again."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing WHILE and REPEAT loops",
+    "p": "Condition-controlled loops are trickier because you do not know in advance how many times they run. Check the condition at the right moment: **WHILE** tests at the start of each pass, **REPEAT ... UNTIL** tests at the end, so a REPEAT loop always runs at least once.",
+    "bullets": [
+     "WHILE x < 20: check x < 20 **before** each pass; when it is false, jump to after ENDWHILE.",
+     "REPEAT ... UNTIL x ≥ 20: do the body, **then** check; stop when the condition becomes true.",
+     "Record the condition result (True/False) in its own column if the table has one.",
+     "The final value of the loop variable is usually the one that made the condition fail.",
+     "A WHILE loop whose condition is false at the start runs **zero** times."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Tracing x ← 1, WHILE x < 20, x ← x × 2, ENDWHILE, OUTPUT x. The loop keeps doubling while x is below 20; when x reaches 32 the condition is false, so the loop ends and 32 is output.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"d1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"200\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">x doubles while x &lt; 20</text><circle cx=\"40\" cy=\"110\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"110\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"110\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"110\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"296\" cy=\"110\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"110\" r=\"20\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"40\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><text x=\"104\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><text x=\"168\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"232\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">8</text><text x=\"296\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">16</text><text x=\"360\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">32</text><line x1=\"60\" y1=\"110\" x2=\"82\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#d1)\"/><line x1=\"124\" y1=\"110\" x2=\"146\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#d1)\"/><line x1=\"188\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#d1)\"/><line x1=\"252\" y1=\"110\" x2=\"274\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#d1)\"/><line x1=\"316\" y1=\"110\" x2=\"338\" y2=\"110\" stroke=\"#1b2540\" marker-end=\"url(#d1)\"/><text x=\"72\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">×2</text><text x=\"136\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">×2</text><text x=\"200\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">×2</text><text x=\"264\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">×2</text><text x=\"328\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"#92400e\">×2</text><text x=\"168\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">x &lt; 20 true: loop again</text><text x=\"350\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">false: stop</text><text x=\"200\" y=\"220\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">OUTPUT 32</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Tracing selection and arrays",
+    "p": "When an algorithm contains IF statements, evaluate each condition carefully with the current values; only the matching branch runs. When it uses an array, keep track of which **index** you are looking at and what value is stored there.",
+    "bullets": [
+     "Write arr[i] values out above the trace table so you can read them quickly.",
+     "Remember AQA arrays are **zero-indexed**: arr[0] is the first element.",
+     "LEN(arr) gives the number of elements, so the last index is LEN(arr) - 1.",
+     "For IF ... ELSE IF ... ELSE, only the **first** true branch runs.",
+     "Check comparison operators carefully: > and ≥ differ exactly at boundary values.",
+     "Watch for MOD (remainder) and DIV (whole-number division): 17 MOD 5 = 2 and 17 DIV 5 = 3."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Off by one",
+      "p": "Many questions hinge on whether a loop runs to LEN(arr) or LEN(arr) - 1. Trying to access arr[LEN(arr)] would be out of range."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Visual inspection: recognising patterns",
+    "p": "With practice you can recognise what code does just by looking at it, because the same small patterns appear again and again. Each pattern is a clue to the algorithm's purpose. Visual inspection is fast, but always confirm with a quick trace if you are unsure.",
+    "bullets": [
+     "**Running total (accumulator):** total ← total + x inside a loop: adds values up.",
+     "**Counter:** count ← count + 1 inside a loop or IF: counts how many items or matches.",
+     "**Finding a maximum/minimum:** IF x > max THEN max ← x: keeps the largest (or smallest with <).",
+     "**Average:** a total divided by a count after the loop.",
+     "**Searching:** compare each item to a target and set found ← True.",
+     "**Digit handling:** n MOD 10 gets the last digit, n DIV 10 removes it.",
+     "**Validation loop:** WHILE input is out of range, ask again."
+    ],
+    "table": {
+     "head": [
+      "Pattern in code",
+      "Likely purpose"
+     ],
+     "rows": [
+      [
+       "total ← total + x",
+       "Sum of values"
+      ],
+      [
+       "count ← count + 1",
+       "Counts items or matches"
+      ],
+      [
+       "IF arr[i] > max THEN max ← arr[i]",
+       "Finds the largest value"
+      ],
+      [
+       "total / count",
+       "Calculates the mean"
+      ],
+      [
+       "IF arr[i] = target THEN found ← True",
+       "Linear search"
+      ],
+      [
+       "n MOD 2 = 0",
+       "Tests whether n is even"
+      ],
+      [
+       "n MOD 10 and n DIV 10 in a loop",
+       "Works through the digits"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Visual inspection: common lines of code and the purpose they usually reveal. Spotting these patterns lets you state an algorithm's purpose quickly before confirming with a trace.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"d2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"105\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Code pattern</text><text x=\"305\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">What it shows</text><rect x=\"20\" y=\"40\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"105\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">total ← total + x</text><rect x=\"230\" y=\"40\" width=\"150\" height=\"30\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"305\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">running total (sum)</text><rect x=\"20\" y=\"85\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"105\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">IF x &gt; max THEN</text><rect x=\"230\" y=\"85\" width=\"150\" height=\"30\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"305\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">finds the largest</text><rect x=\"20\" y=\"130\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"105\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">count ← count + 1</text><rect x=\"230\" y=\"130\" width=\"150\" height=\"30\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"305\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">counts items</text><rect x=\"20\" y=\"175\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"105\" y=\"195\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">n MOD 10</text><rect x=\"230\" y=\"175\" width=\"150\" height=\"30\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"305\" y=\"195\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">gets the last digit</text><line x1=\"190\" y1=\"55\" x2=\"227\" y2=\"55\" stroke=\"#1b2540\" marker-end=\"url(#d2)\"/><line x1=\"190\" y1=\"100\" x2=\"227\" y2=\"100\" stroke=\"#1b2540\" marker-end=\"url(#d2)\"/><line x1=\"190\" y1=\"145\" x2=\"227\" y2=\"145\" stroke=\"#1b2540\" marker-end=\"url(#d2)\"/><line x1=\"190\" y1=\"190\" x2=\"227\" y2=\"190\" stroke=\"#1b2540\" marker-end=\"url(#d2)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Writing a good purpose statement",
+    "p": "Once you have traced or inspected an algorithm, you must describe its purpose in one clear sentence. Examiners want the **overall effect**, linked to the inputs and outputs, not a line-by-line description.",
+    "bullets": [
+     "Start with a verb: 'Calculates...', 'Finds...', 'Counts...', 'Checks whether...'.",
+     "Mention **what data** it works on: 'the numbers in the array', 'the digits of the number entered'.",
+     "Mention **what is output**: 'and outputs the result'.",
+     "Avoid answers that only give the output for one test, e.g. 'it outputs 10'.",
+     "Avoid answers that just repeat the code in words, e.g. 'it adds i to total four times'."
+    ],
+    "table": {
+     "head": [
+      "Weak answer",
+      "Strong answer"
+     ],
+     "rows": [
+      [
+       "It outputs 10",
+       "It calculates the sum of the whole numbers from 1 to 4 and outputs it"
+      ],
+      [
+       "It loops through the array",
+       "It finds and outputs the largest value in the array"
+      ],
+      [
+       "It does MOD 10 and DIV 10",
+       "It reverses the digits of the number entered"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Test with simple values",
+      "p": "If the purpose is not obvious, trace with easy inputs such as 1, 2, 3 or 123 and look at the pattern in the outputs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why trace tables are useful",
+    "p": "Trace tables are not just an exam exercise: programmers use **dry runs** to check algorithms before and after coding. Following the logic by hand shows exactly where a variable takes an unexpected value, which pinpoints a logic error.",
+    "bullets": [
+     "Find **logic errors**: the line where a value first goes wrong shows where the bug is.",
+     "Check a design **before** it is coded, saving time.",
+     "Understand **unfamiliar code** written by someone else.",
+     "Check behaviour at **boundary values**, such as an empty list or the last array index.",
+     "A trace (dry run) needs no computer, so it can be done on paper in an exam."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Dry run",
+      "p": "Working through an algorithm by hand, step by step, usually recording values in a trace table."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Common traps when tracing",
+    "p": "Exam algorithms are designed to catch careless tracing. Knowing the usual traps lets you slow down at exactly the right places.",
+    "bullets": [
+     "Forgetting that a WHILE loop checks the condition **before** each pass, including the first.",
+     "Running a FOR loop one time too few or too many.",
+     "Using an **old value** of a variable after it has been updated.",
+     "Writing an output in the wrong place: inside the loop versus after it.",
+     "Confusing = (comparison in AQA pseudo-code) with ← (assignment).",
+     "Mixing up DIV and MOD, or doing / when DIV was used.",
+     "Forgetting that string concatenation joins text: '3' + '4' gives '34', not 7."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not skip rows",
+      "p": "Even if you can see the pattern, fill in each row; marks are often given per correct column or row."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A detective's notebook",
+   "p": "Tracing an algorithm is like a detective replaying CCTV footage frame by frame and writing down where each suspect is at each moment. Each suspect is a **variable**, each frame is a **row** of the trace table, and the notebook lets the detective work out what really happened (the algorithm's **purpose**). **Visual inspection** is like an experienced detective recognising a familiar crime pattern straight away, then checking the footage to be sure. The analogy breaks down because CCTV only records what happened, while a trace table predicts exactly what will happen, and a computer always follows the code literally, with no hidden motives."
+  },
+  "terms": [
+   {
+    "t": "Trace table",
+    "d": "A table recording the values of variables, conditions and outputs at each step of an algorithm."
+   },
+   {
+    "t": "Visual inspection",
+    "d": "Working out what an algorithm does by reading it and recognising familiar patterns, without running it."
+   },
+   {
+    "t": "Dry run",
+    "d": "Working through an algorithm by hand, step by step, to see what it does."
+   },
+   {
+    "t": "Purpose",
+    "d": "The overall task an algorithm achieves, described in general terms."
+   },
+   {
+    "t": "Variable",
+    "d": "A named storage location whose value can change while the algorithm runs."
+   },
+   {
+    "t": "Initialisation",
+    "d": "Giving a variable its starting value before it is used, e.g. total ← 0."
+   },
+   {
+    "t": "Accumulator",
+    "d": "A variable that builds up a running total, e.g. total ← total + x."
+   },
+   {
+    "t": "Counter",
+    "d": "A variable that is increased by a fixed amount, usually 1, to count events."
+   },
+   {
+    "t": "Loop variable",
+    "d": "The variable controlling a FOR loop, which changes on each pass."
+   },
+   {
+    "t": "Condition",
+    "d": "An expression that evaluates to true or false, used in IF statements and loops."
+   },
+   {
+    "t": "MOD",
+    "d": "Gives the remainder after integer division, e.g. 17 MOD 5 = 2."
+   },
+   {
+    "t": "DIV",
+    "d": "Gives the whole-number result of division, e.g. 17 DIV 5 = 3."
+   },
+   {
+    "t": "Logic error",
+    "d": "An error that lets an algorithm run but produce an incorrect result; trace tables help locate it."
+   },
+   {
+    "t": "Zero-indexed",
+    "d": "Numbering array positions starting from 0, so the first element is arr[0]."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Purpose: 'it outputs 10'.",
+    "r": "Give the general purpose, e.g. 'calculates and outputs the sum of the numbers 1 to n'."
+   },
+   {
+    "w": "Describing each line in turn as the purpose.",
+    "r": "Summarise the overall effect of the algorithm in one statement."
+   },
+   {
+    "w": "Running FOR i ← 1 TO 4 only three times.",
+    "r": "AQA FOR loops include the end value, so it runs with i = 1, 2, 3 and 4."
+   },
+   {
+    "w": "Writing the output inside every loop row when OUTPUT is after ENDFOR.",
+    "r": "An OUTPUT after the loop happens once, with the final value."
+   },
+   {
+    "w": "Using the starting value of total in every row.",
+    "r": "Use the most recent value of each variable when evaluating an expression."
+   },
+   {
+    "w": "Assuming the WHILE loop body runs at least once.",
+    "r": "A WHILE loop tests first, so it can run zero times; only REPEAT UNTIL always runs at least once."
+   },
+   {
+    "w": "17 MOD 5 = 3.",
+    "r": "17 MOD 5 = 2 (the remainder); 17 DIV 5 = 3 (the whole-number quotient)."
+   },
+   {
+    "w": "Treating the first array element as arr[1].",
+    "r": "AQA arrays are zero-indexed: the first element is arr[0]."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a trace table.",
+    "marks": 1,
+    "model": [
+     "A table used to record the values of variables (and outputs) as an algorithm is followed step by step."
+    ],
+    "tip": "Mention variables changing step by step."
+   },
+   {
+    "q": "What is the value of 23 MOD 4 and 23 DIV 4?",
+    "marks": 2,
+    "model": [
+     "23 MOD 4 = 3.",
+     "23 DIV 4 = 5."
+    ],
+    "tip": "MOD is the remainder, DIV the whole-number quotient."
+   },
+   {
+    "q": "x ← 1, WHILE x < 20, x ← x * 2, ENDWHILE, OUTPUT x. State the output.",
+    "marks": 1,
+    "model": [
+     "32"
+    ],
+    "tip": "x takes 1, 2, 4, 8, 16, 32; 32 fails the condition."
+   },
+   {
+    "q": "Complete a trace table for: a ← 3, b ← 5, a ← a + b, b ← a - b, a ← a - b, OUTPUT a, b.",
+    "marks": 4,
+    "model": [
+     "a = 3, b = 5 initially.",
+     "a becomes 8.",
+     "b becomes 3.",
+     "a becomes 5; outputs 5 and 3."
+    ],
+    "tip": "Each step uses the latest values."
+   },
+   {
+    "q": "State the purpose of the algorithm in the previous question.",
+    "marks": 1,
+    "model": [
+     "It swaps the values of a and b (without using a temporary variable)."
+    ],
+    "tip": "Look at start versus end values."
+   },
+   {
+    "q": "Give two reasons why a programmer might use a trace table.",
+    "marks": 2,
+    "model": [
+     "To find logic errors / see where a value goes wrong.",
+     "To work out the purpose of an unfamiliar algorithm / check an algorithm works before coding."
+    ],
+    "tip": "Two distinct uses."
+   },
+   {
+    "q": "arr ← [5, 12, 3, 9]; m ← arr[0]; FOR i ← 1 TO 3, IF arr[i] > m THEN m ← arr[i] ENDIF, ENDFOR; OUTPUT m. Complete a trace table and state the purpose.",
+    "marks": 4,
+    "model": [
+     "m starts at 5; i = 1: 12 > 5 so m = 12.",
+     "i = 2: 3 > 12 false, m stays 12.",
+     "i = 3: 9 > 12 false; output 12.",
+     "Purpose: finds and outputs the largest value in the array."
+    ],
+    "tip": "Record the comparison result to make your reasoning clear."
+   },
+   {
+    "q": "num ← 123, rev ← 0, WHILE num > 0, rev ← rev * 10 + num MOD 10, num ← num DIV 10, ENDWHILE, OUTPUT rev. Complete a trace table, state the output and the purpose.",
+    "marks": 6,
+    "model": [
+     "Initial: num = 123, rev = 0.",
+     "Pass 1: rev = 0 * 10 + 3 = 3, num = 12.",
+     "Pass 2: rev = 3 * 10 + 2 = 32, num = 1.",
+     "Pass 3: rev = 32 * 10 + 1 = 321, num = 0.",
+     "num > 0 is now false, so the loop ends; output 321.",
+     "Purpose: reverses the digits of the number."
+    ],
+    "tip": "Evaluate num MOD 10 using the current num before it is divided."
+   },
+   {
+    "q": "count ← 0, FOR i ← 1 TO 10, IF i MOD 3 = 0 THEN count ← count + 1 ENDIF, ENDFOR, OUTPUT count. State the output and the purpose.",
+    "marks": 2,
+    "model": [
+     "Output 3 (i = 3, 6, 9).",
+     "Purpose: counts how many numbers from 1 to 10 are multiples of 3 (divisible by 3)."
+    ],
+    "tip": "Visual inspection: a counter inside an IF with MOD means 'count multiples'."
+   },
+   {
+    "q": "Explain the difference between using a trace table and visual inspection to determine the purpose of an algorithm.",
+    "marks": 2,
+    "model": [
+     "A trace table follows the algorithm step by step recording each variable value with specific inputs.",
+     "Visual inspection reads the code and recognises patterns to infer its purpose without stepping through it."
+    ],
+    "tip": "Describe both methods."
+   },
+   {
+    "q": "total ← 0, n ← USERINPUT, FOR i ← 1 TO n, total ← total + i, ENDFOR, OUTPUT total / n. With n = 4, state the output and the purpose.",
+    "marks": 2,
+    "model": [
+     "total = 10, output 10 / 4 = 2.5.",
+     "Purpose: calculates the mean (average) of the whole numbers from 1 to n."
+    ],
+    "tip": "Accumulator then divide by count means average."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Trace: total ← 0; FOR i ← 1 TO 4; total ← total + i; ENDFOR; OUTPUT total. Give the output and purpose.",
+    "steps": [
+     "Columns: i, total, Output. Start: total = 0.",
+     "i = 1: total = 0 + 1 = 1.",
+     "i = 2: total = 1 + 2 = 3.",
+     "i = 3: total = 3 + 3 = 6.",
+     "i = 4: total = 6 + 4 = 10.",
+     "Loop ends; OUTPUT 10 is recorded once."
+    ],
+    "ans": "Output 10; purpose: calculates the sum of the whole numbers from 1 to 4."
+   },
+   {
+    "q": "Trace with arr ← [4, 7, 2, 7, 1] and target ← 7: count ← 0; FOR i ← 0 TO LEN(arr) - 1; IF arr[i] = target THEN count ← count + 1 ENDIF; ENDFOR; OUTPUT count.",
+    "steps": [
+     "LEN(arr) = 5, so i runs 0, 1, 2, 3, 4.",
+     "i = 0: arr[0] = 4, not 7, count = 0.",
+     "i = 1: arr[1] = 7, match, count = 1.",
+     "i = 2: arr[2] = 2, count stays 1.",
+     "i = 3: arr[3] = 7, match, count = 2.",
+     "i = 4: arr[4] = 1, count stays 2; output 2."
+    ],
+    "ans": "Output 2; purpose: counts how many times the target value appears in the array."
+   },
+   {
+    "q": "Trace num ← 4071; total ← 0; WHILE num > 0; total ← total + num MOD 10; num ← num DIV 10; ENDWHILE; OUTPUT total.",
+    "steps": [
+     "Start: num = 4071, total = 0.",
+     "Pass 1: 4071 MOD 10 = 1, total = 1; num = 407.",
+     "Pass 2: 407 MOD 10 = 7, total = 8; num = 40.",
+     "Pass 3: 40 MOD 10 = 0, total = 8; num = 4.",
+     "Pass 4: 4 MOD 10 = 4, total = 12; num = 0.",
+     "num > 0 false; output 12."
+    ],
+    "ans": "Output 12; purpose: calculates the sum of the digits of the number."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.2",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.198Z"
+ },
+ "cs_aqa.0.3": {
+  "summary": "Many different algorithms can solve the same problem, but they do not all take the same amount of time. **Time efficiency** is about how many steps (and so how much time) an algorithm needs to finish, and how quickly that number grows as the amount of data grows. For AQA you must be able to compare two algorithms that do the same job and explain, in words, why one is more time efficient than the other; formal notation such as Big O is not required.",
+  "core": [
+   {
+    "h": "More than one algorithm can solve the same problem",
+    "p": "An algorithm is a sequence of steps that can be followed to complete a task. For almost any task there are several different sequences of steps that all give the correct answer. AQA expects you to understand that these different algorithms can be compared, and that the best choice is often the one that finishes in the fewest steps.",
+    "bullets": [
+     "Two algorithms can produce **exactly the same output** for the same input but take very different amounts of time.",
+     "Example: to find a name in a sorted list you could check every name in turn (**linear search**) or repeatedly halve the list (**binary search**).",
+     "Example: to sort a list you could use **bubble sort** or **merge sort**; both give a sorted list.",
+     "Example: to add up the numbers 1 to n you could loop and add each number, or use the formula n * (n + 1) / 2.",
+     "Correctness comes first: an efficient algorithm that gives the wrong answer is useless.",
+     "Once two algorithms are both correct, we compare them on **efficiency**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Spec statement",
+      "p": "Understand that more than one algorithm can be used to solve the same problem."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What efficiency means",
+    "p": "Efficiency is about how well an algorithm uses resources. The two resources usually discussed are time (how long it takes) and memory (how much storage it needs while running). AQA exam questions on this point only ask about **time efficiency**.",
+    "bullets": [
+     "**Time efficiency**: how much time an algorithm takes to complete, usually judged by the number of steps or operations it carries out.",
+     "**Space (memory) efficiency** is a different idea; AQA questions in this area refer only to time efficiency.",
+     "A more time efficient algorithm completes the same task in **fewer steps**, so it takes **less time**.",
+     "We count steps rather than seconds because seconds depend on the computer being used.",
+     "Typical steps to count: comparisons, additions, swaps, or passes of a loop."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Time efficiency",
+      "p": "A measure of how much time an algorithm needs to complete its task, judged by the number of steps it carries out."
+     },
+     {
+      "k": "warn",
+      "t": "Not about the hardware",
+      "p": "Saying an algorithm is faster because it runs on a faster processor is not about algorithm efficiency. Efficiency is about the steps the algorithm itself needs."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why we count steps, not seconds",
+    "p": "If you timed two programs with a stopwatch, the result would change depending on the processor, what else the computer was doing and the programming language used. Counting the number of steps gives a fair comparison that does not depend on the machine.",
+    "bullets": [
+     "The same algorithm runs faster on a fast computer and slower on an old one, but the **number of steps is the same**.",
+     "Counting steps lets us compare algorithms **fairly** on paper, before writing any code.",
+     "The step that is repeated most (for example the comparison inside a loop) usually matters most.",
+     "More steps means more time on **any** computer, so fewer steps is always better for time efficiency."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam wording",
+      "p": "Use phrases like 'fewer comparisons', 'fewer steps', 'fewer iterations' or 'less time to complete' when explaining why one algorithm is more efficient."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How the size of the input affects time",
+    "p": "The number of steps an algorithm needs usually depends on how much data it is given. The real test of efficiency is what happens as the data gets larger. An algorithm that is only a little slower on 10 items can be massively slower on a million items.",
+    "bullets": [
+     "The **input size** is how many data items the algorithm has to deal with, often written n.",
+     "For a loop that visits every item once, doubling n roughly **doubles** the number of steps.",
+     "Some algorithms need about the same number of steps however big n gets.",
+     "Some algorithms, like binary search, only need **one extra step** each time the data doubles.",
+     "Differences between algorithms are **small for small data sets** and **huge for large data sets**.",
+     "This is why efficiency matters most for large data sets such as search engines or bank records."
+    ],
+    "table": {
+     "head": [
+      "Input size n",
+      "Steps if each item is visited once",
+      "Steps if the list is halved each time (about)"
+     ],
+     "rows": [
+      [
+       "8",
+       "8",
+       "3"
+      ],
+      [
+       "16",
+       "16",
+       "4"
+      ],
+      [
+       "1000",
+       "1000",
+       "10"
+      ],
+      [
+       "1000000",
+       "1000000",
+       "20"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Growth matters",
+      "p": "When comparing algorithms, explain how the number of steps changes as the amount of data increases, not just the steps for one tiny example."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparing two algorithms that do the same job",
+    "p": "A classic way to compare efficiency is to look at two algorithms for the same task and count their steps for the same input. The one that needs fewer steps is more time efficient.",
+    "bullets": [
+     "Task: add up all the whole numbers from 1 to n.",
+     "**Algorithm A** loops from 1 to n, adding each number to a running total: n additions.",
+     "**Algorithm B** uses the formula n * (n + 1) / 2: one addition, one multiplication and one division, whatever n is.",
+     "For n = 10, A needs 10 additions and B needs 3 operations: not a huge difference.",
+     "For n = 1000000, A needs one million additions and B still needs 3 operations.",
+     "Both give **the same answer**, but **B is far more time efficient**, especially for large n."
+    ],
+    "table": {
+     "head": [
+      "n",
+      "Algorithm A (loop) operations",
+      "Algorithm B (formula) operations"
+     ],
+     "rows": [
+      [
+       "10",
+       "10",
+       "3"
+      ],
+      [
+       "100",
+       "100",
+       "3"
+      ],
+      [
+       "1000",
+       "1000",
+       "3"
+      ],
+      [
+       "1000000",
+       "1000000",
+       "3"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Two correct algorithms for the same problem. Algorithm A loops through every number, so its steps grow with n. Algorithm B uses a formula, so it always takes the same small number of operations and is more time efficient.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"110\" y=\"12\" width=\"180\" height=\"36\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#1b2540\"/><text x=\"200\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Problem: add 1 to n</text><line x1=\"160\" y1=\"48\" x2=\"105\" y2=\"88\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar1)\"/><line x1=\"240\" y1=\"48\" x2=\"295\" y2=\"88\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar1)\"/><rect x=\"15\" y=\"92\" width=\"175\" height=\"84\" rx=\"8\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"102\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Algorithm A: loop</text><text x=\"102\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">total = total + i</text><text x=\"102\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">n additions</text><rect x=\"210\" y=\"92\" width=\"175\" height=\"84\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"297\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Algorithm B: formula</text><text x=\"297\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">n * (n + 1) / 2</text><text x=\"297\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3 operations</text><text x=\"102\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">n = 1000: 1000 steps</text><text x=\"297\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">n = 1000: 3 steps</text><text x=\"102\" y=\"224\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">Less time efficient</text><text x=\"297\" y=\"224\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">More time efficient</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Counting steps in loops",
+    "p": "Loops are where most of an algorithm's time goes, because the code inside a loop runs again and again. To estimate time efficiency, look at how many times each loop repeats.",
+    "bullets": [
+     "A single loop that runs once for each of n items does about **n** steps.",
+     "A loop that stops early (for example when an item is found) may do **fewer** steps in the best case.",
+     "A **nested loop** (a loop inside a loop), each running n times, does about **n x n** steps, which grows very quickly.",
+     "For n = 100, a single loop does about 100 steps but a nested loop does about 10000.",
+     "Removing an unnecessary loop, or stopping a loop as soon as the job is done, makes an algorithm **more time efficient**.",
+     "Code outside loops runs once, so it hardly affects efficiency for large n."
+    ],
+    "table": {
+     "head": [
+      "Structure",
+      "Steps for n = 10",
+      "Steps for n = 100"
+     ],
+     "rows": [
+      [
+       "No loop (fixed steps)",
+       "about 3",
+       "about 3"
+      ],
+      [
+       "Single loop over n items",
+       "10",
+       "100"
+      ],
+      [
+       "Loop inside a loop",
+       "100",
+       "10000"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Spot the loops",
+      "p": "In an exam algorithm, find the loops first. The algorithm with fewer repetitions, or which can stop early, is usually the more time efficient one."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Best case and worst case",
+    "p": "For many algorithms the number of steps depends not only on how much data there is but on what the data looks like. It is useful to think about the best case (fewest steps) and the worst case (most steps).",
+    "bullets": [
+     "**Best case**: the input that makes the algorithm finish in the fewest steps.",
+     "**Worst case**: the input that makes the algorithm take the most steps.",
+     "Linear search best case: the item is **first** in the list (1 comparison).",
+     "Linear search worst case: the item is **last or not there** (n comparisons).",
+     "Bubble sort with a 'no swaps' check: best case is an **already sorted** list (one pass only).",
+     "When comparing algorithms, the **worst case** is often used because it tells you the longest you might have to wait."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not compare a best case with a worst case",
+      "p": "A fair comparison compares like with like, for example the worst case of both algorithms on the same size of list."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Example: searching a sorted list",
+    "p": "Searching is the most common context for efficiency questions. Linear search and binary search solve the same problem but their step counts grow very differently.",
+    "bullets": [
+     "**Linear search** checks items one by one from the start, so its worst case needs as many comparisons as there are items.",
+     "**Binary search** (only on a **sorted** list) checks the middle item and discards half of the remaining list each time.",
+     "For 1000 sorted items: linear search worst case is 1000 comparisons, binary search worst case is about 10.",
+     "Each time the list doubles in size, linear search needs **twice** as many comparisons but binary search needs only **one more**.",
+     "So for large sorted lists, **binary search is much more time efficient**.",
+     "For very small lists the difference is tiny, and linear search works on unsorted data too."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Worst-case comparisons to search 1000 sorted items. Linear search may need to check all 1000 items, while binary search needs about 10 because it halves the list each time. The bar for binary search is so small it is almost invisible.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Worst case, 1000 sorted items</text><line x1=\"40\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"85\" y=\"48\" width=\"90\" height=\"152\" fill=\"#fecaca\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"130\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">1000 comparisons</text><rect x=\"235\" y=\"196\" width=\"90\" height=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"280\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">about 10 comparisons</text><text x=\"130\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Linear search</text><text x=\"280\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Binary search</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Example: sorting a list",
+    "p": "Sorting gives another standard comparison. Bubble sort and merge sort both produce a sorted list, but for large lists merge sort usually needs far fewer steps.",
+    "bullets": [
+     "**Bubble sort** compares neighbouring pairs and may need many passes through the list, so its comparisons grow very quickly as the list gets longer.",
+     "**Merge sort** splits the list into halves and merges them back in order, which needs far fewer comparisons on large lists.",
+     "So for large lists, **merge sort is generally more time efficient** than bubble sort.",
+     "Bubble sort can be quick on a list that is **already nearly sorted** if it stops after a pass with no swaps.",
+     "Merge sort needs extra memory for the sub-lists, but AQA efficiency questions focus on time."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Seeing efficiency as a graph",
+    "p": "Plotting the number of steps against the input size shows how an algorithm scales. A line that climbs steeply means an algorithm that slows down a lot as data grows; a flat line means the time hardly changes.",
+    "bullets": [
+     "The x-axis shows **input size** (n); the y-axis shows the **number of steps**.",
+     "A loop over every item gives a straight line going up: steps rise in proportion to n.",
+     "A fixed set of steps gives a **flat line**: the time does not depend on n.",
+     "The gap between the lines gets **wider as n grows**, which is why efficiency matters most for big data.",
+     "You do not need to name the shapes formally for AQA; describe them in words."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "How the number of steps grows as the input size grows. The loop algorithm's steps rise steadily with n, while the formula algorithm stays flat. The larger the data, the bigger the advantage of the more efficient algorithm.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#1b2540\"/></marker></defs><line x1=\"50\" y1=\"200\" x2=\"380\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar2)\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar2)\"/><text x=\"60\" y=\"28\" font-size=\"12\" fill=\"#1b2540\">Number of steps</text><text x=\"380\" y=\"224\" font-size=\"12\" text-anchor=\"end\" fill=\"#1b2540\">Input size n</text><line x1=\"50\" y1=\"195\" x2=\"360\" y2=\"50\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"50\" y1=\"186\" x2=\"360\" y2=\"186\" stroke=\"#16a34a\" stroke-width=\"3\"/><text x=\"250\" y=\"60\" font-size=\"12\" text-anchor=\"end\" fill=\"#991b1b\">Loop: grows with n</text><text x=\"360\" y=\"174\" font-size=\"12\" text-anchor=\"end\" fill=\"#166534\">Formula: stays flat</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Choosing the best algorithm",
+    "p": "The most time efficient algorithm is not automatically the right choice in every situation. A good answer weighs efficiency against the circumstances of the problem.",
+    "bullets": [
+     "For **large data sets**, the more time efficient algorithm should usually be chosen.",
+     "For **small data sets**, the difference may be too small to matter, so a **simpler** algorithm may be fine.",
+     "Some efficient algorithms have **conditions**: binary search needs the data to be **sorted first**.",
+     "If data is unsorted and only searched once, sorting it first just to use binary search may take longer overall.",
+     "How often the algorithm runs matters: a search done millions of times a day needs to be efficient.",
+     "Always justify a choice by linking it to **the number of steps** and **the size of the data**."
+    ],
+    "table": {
+     "head": [
+      "Situation",
+      "Sensible choice",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Search 10 unsorted items once",
+       "Linear search",
+       "Works on unsorted data; few items so speed hardly matters"
+      ],
+      [
+       "Search 1 million sorted items often",
+       "Binary search",
+       "Far fewer comparisons on large sorted data"
+      ],
+      [
+       "Sort a huge list",
+       "Merge sort",
+       "Far fewer comparisons than bubble sort on large lists"
+      ],
+      [
+       "Sort a short, nearly sorted list",
+       "Bubble sort",
+       "Simple, and may finish after one or two passes"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Efficiency is relative",
+      "p": "An algorithm is described as more or less efficient compared with another algorithm that solves the same problem."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How to answer comparison questions",
+    "p": "AQA questions often show two algorithms, or describe two methods, and ask which is more efficient and why. Marks come from clear reasoning about steps, not from just naming the faster one.",
+    "bullets": [
+     "State **which** algorithm is more time efficient.",
+     "Explain **why**: it carries out fewer steps, comparisons or iterations.",
+     "Link to the **data**: for example, 'it discards half of the remaining items each time'.",
+     "Mention **input size**: 'the difference becomes greater as the number of items increases'.",
+     "Where helpful, give **numbers**: '1000 items: up to 1000 comparisons compared with about 10'.",
+     "Mention any **condition** or trade-off, such as needing sorted data.",
+     "Formal comparisons (such as Big O notation) are **not required** by AQA; plain explanation earns the marks."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the word 'because'",
+      "p": "'Algorithm B is more time efficient because it uses fewer iterations of the loop, so it completes in less time, especially for large n.'"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Two routes to school",
+   "p": "Imagine two routes from home to school. Both get you there (both algorithms are correct), but one has 10 sets of traffic lights and the other has 2. The route with fewer stops is like the more time efficient algorithm: fewer steps, less time. If the school moved twice as far away, a route with lights every 100 m would gain twice as many stops, while a motorway route might add only one junction, just like linear search versus binary search. Where it breaks down: a real journey's time also depends on traffic and how fast you walk, whereas algorithm efficiency deliberately ignores the speed of the 'walker' (the computer) and counts only the steps."
+  },
+  "terms": [
+   {
+    "t": "Algorithm",
+    "d": "A sequence of steps that can be followed to complete a task."
+   },
+   {
+    "t": "Efficiency",
+    "d": "How well an algorithm uses resources such as time; a more efficient algorithm uses fewer resources to solve the same problem."
+   },
+   {
+    "t": "Time efficiency",
+    "d": "How much time an algorithm takes to complete, measured by the number of steps or operations it carries out."
+   },
+   {
+    "t": "Step / operation",
+    "d": "A single basic action carried out by an algorithm, such as one comparison, one addition or one swap."
+   },
+   {
+    "t": "Input size (n)",
+    "d": "The number of data items an algorithm has to process."
+   },
+   {
+    "t": "Comparison",
+    "d": "Checking one value against another, for example whether an item equals the target; a common step to count in searches and sorts."
+   },
+   {
+    "t": "Iteration",
+    "d": "One repetition of a loop; more iterations means more steps and more time."
+   },
+   {
+    "t": "Nested loop",
+    "d": "A loop inside another loop; the inner loop runs completely for every repetition of the outer loop, so steps multiply."
+   },
+   {
+    "t": "Best case",
+    "d": "The input that makes an algorithm finish in the fewest possible steps."
+   },
+   {
+    "t": "Worst case",
+    "d": "The input that makes an algorithm take the greatest number of steps."
+   },
+   {
+    "t": "Linear search",
+    "d": "A search that checks each item in turn from the start until the target is found or the list ends."
+   },
+   {
+    "t": "Binary search",
+    "d": "A search of a sorted list that checks the middle item and discards half of the remaining items each time."
+   },
+   {
+    "t": "Scalability",
+    "d": "How the time taken by an algorithm changes as the amount of data increases."
+   },
+   {
+    "t": "Trade-off",
+    "d": "A situation where gaining one benefit, such as speed, means accepting a cost, such as needing sorted data or more complex code."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Algorithm B is more efficient because it is shorter.",
+    "r": "Fewer lines of code does not mean fewer steps; a short loop may run millions of times. Explain efficiency in terms of the number of steps or comparisons carried out."
+   },
+   {
+    "w": "Algorithm A is faster because it runs on a faster computer.",
+    "r": "Efficiency is about the algorithm, not the hardware. A more efficient algorithm completes in fewer steps on any computer."
+   },
+   {
+    "w": "Binary search is always better than linear search.",
+    "r": "Binary search is more time efficient on large sorted lists, but it only works if the list is sorted; linear search works on unsorted data and may be fine for small lists."
+   },
+   {
+    "w": "The more efficient algorithm uses less code.",
+    "r": "The more time efficient algorithm completes the task in less time because it carries out fewer operations."
+   },
+   {
+    "w": "Both algorithms take the same time because they give the same answer.",
+    "r": "Algorithms can give the same output but use different numbers of steps, so they take different amounts of time."
+   },
+   {
+    "w": "An efficient algorithm is one that works.",
+    "r": "Working is correctness. Efficiency compares how much time correct algorithms take to solve the same problem."
+   },
+   {
+    "w": "It is more efficient (with no reason given).",
+    "r": "Marks need a reason: fewer comparisons or iterations, and ideally how this difference grows as the number of items increases."
+   },
+   {
+    "w": "Efficiency only matters for big programs.",
+    "r": "Efficiency depends on the size of the data the algorithm processes; the difference between algorithms grows as the amount of data increases."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by the time efficiency of an algorithm.",
+    "marks": 1,
+    "model": [
+     "How much time the algorithm takes to complete (measured by the number of steps / operations it carries out)."
+    ],
+    "tip": "Mention time or number of steps; do not talk about memory."
+   },
+   {
+    "q": "Explain why more than one algorithm might be written to solve the same problem.",
+    "marks": 2,
+    "model": [
+     "There are often different sequences of steps that give the correct result.",
+     "Some algorithms are more efficient (take less time) than others, so a programmer may choose the best one for the situation."
+    ],
+    "tip": "One mark for 'different methods give the same result', one for linking to efficiency."
+   },
+   {
+    "q": "Algorithm A uses a FOR loop to add every number from 1 to n. Algorithm B calculates n * (n + 1) / 2. Explain which algorithm is more time efficient.",
+    "marks": 2,
+    "model": [
+     "Algorithm B is more time efficient.",
+     "Algorithm A carries out n additions (more steps as n increases) whereas Algorithm B always carries out the same small number of operations."
+    ],
+    "tip": "Always say which, then why, in terms of steps."
+   },
+   {
+    "q": "A list contains 1024 sorted items. State the maximum number of comparisons needed by a linear search to find an item.",
+    "marks": 1,
+    "model": [
+     "1024 comparisons."
+    ],
+    "tip": "Worst case for linear search means checking every item."
+   },
+   {
+    "q": "Explain why counting the number of steps is a better way to compare two algorithms than timing them on a computer.",
+    "marks": 2,
+    "model": [
+     "Timing depends on the hardware / other programs running / programming language.",
+     "Counting steps gives a fair comparison that is independent of the computer used."
+    ],
+    "tip": "Talk about fairness and independence from hardware."
+   },
+   {
+    "q": "A program uses a loop inside another loop, each repeating n times. Another program uses a single loop repeating n times to do the same job. Explain which is more time efficient for large values of n.",
+    "marks": 2,
+    "model": [
+     "The single loop is more time efficient.",
+     "The nested loops carry out about n x n steps, which grows much faster than n steps as n increases."
+    ],
+    "tip": "Give example figures, e.g. n = 100 gives 10000 steps versus 100."
+   },
+   {
+    "q": "Describe how the number of comparisons changes for linear search and for binary search when the size of a sorted list doubles.",
+    "marks": 2,
+    "model": [
+     "Linear search: the (worst-case) number of comparisons doubles.",
+     "Binary search: the (worst-case) number of comparisons increases by only one."
+    ],
+    "tip": "This shows how each algorithm scales with input size."
+   },
+   {
+    "q": "A company stores 5 million customer records in sorted order and searches them thousands of times a day. Explain, with reference to time efficiency, which searching algorithm should be used.",
+    "marks": 4,
+    "model": [
+     "Binary search should be used.",
+     "The records are already sorted, which binary search requires.",
+     "Binary search discards half of the remaining records with each comparison so needs far fewer comparisons (about 23) than linear search (up to 5 million).",
+     "Because the searches are done very often on a large data set, the time saved is very large."
+    ],
+    "tip": "Link the choice to the data size, the sorted condition and how often the search runs."
+   },
+   {
+    "q": "Explain why the difference in time taken between two algorithms is often small for small data sets but large for big data sets.",
+    "marks": 2,
+    "model": [
+     "The number of steps for each algorithm grows at a different rate as the input size increases.",
+     "For small inputs both need few steps, but for large inputs the less efficient algorithm's steps become far greater."
+    ],
+    "tip": "Use the idea of growth with input size."
+   },
+   {
+    "q": "Compare the time efficiency of bubble sort and merge sort, and discuss when each might be chosen.",
+    "marks": 6,
+    "model": [
+     "Both algorithms sort a list into order, so they solve the same problem.",
+     "Bubble sort compares adjacent items and may need many passes, so the number of comparisons grows very quickly as the list grows.",
+     "Merge sort repeatedly splits the list in half and merges sub-lists in order, needing far fewer comparisons on large lists.",
+     "Therefore merge sort is generally more time efficient for large lists.",
+     "Bubble sort can finish after one pass if the list is already (nearly) sorted and a no-swaps check is used, so it can be efficient in that case.",
+     "For small or nearly sorted lists bubble sort may be chosen because it is simpler to write; for large lists merge sort should be chosen."
+    ],
+    "tip": "A 6-mark answer needs both sides, the reason in terms of steps, and a justified conclusion."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Algorithm A finds the total of the numbers 1 to n with a loop that adds one number per iteration. Algorithm B uses total = n * (n + 1) / 2. Count the operations each needs when n = 500 and state which is more time efficient.",
+    "steps": [
+     "Algorithm A: the loop runs once for each number from 1 to 500, doing one addition each time.",
+     "So Algorithm A carries out 500 additions.",
+     "Algorithm B: one addition (n + 1), one multiplication and one division = 3 operations.",
+     "Check both give the same answer: 500 * 501 / 2 = 125250, the same as adding 1 to 500.",
+     "Compare: 500 operations versus 3 operations.",
+     "If n became 5000, A would need 5000 additions but B would still need 3."
+    ],
+    "ans": "Algorithm A: 500 operations; Algorithm B: 3 operations. Algorithm B is more time efficient, and the advantage grows as n gets larger."
+   },
+   {
+    "q": "A sorted list of 64 names is searched. Find the worst-case number of comparisons for linear search and for binary search, then repeat for 128 names.",
+    "steps": [
+     "Linear search worst case: the name is last or missing, so every item is checked: 64 comparisons.",
+     "Binary search halves the list each time: 64, 32, 16, 8, 4, 2, 1. That is 6 halvings, so about 7 comparisons in the worst case.",
+     "For 128 names, linear search worst case: 128 comparisons (doubled).",
+     "For 128 names, binary search: one extra halving, so about 8 comparisons (only one more).",
+     "Conclusion: doubling the list doubles linear search's work but adds only one comparison to binary search."
+    ],
+    "ans": "64 names: linear 64, binary about 7. 128 names: linear 128, binary about 8. Binary search is far more time efficient on large sorted lists."
+   },
+   {
+    "q": "Model answer: 'Explain why a programmer might choose a less time efficient algorithm.' (3 marks)",
+    "steps": [
+     "Point 1: The data set may be small, so the difference in time is too small to notice.",
+     "Point 2: The less efficient algorithm may be simpler to write, understand and test, reducing errors.",
+     "Point 3: The more efficient algorithm may have a condition the data does not meet, such as binary search needing sorted data."
+    ],
+    "ans": "For small data sets the time difference is negligible, a simpler algorithm is easier to code and test, and the efficient algorithm may need conditions (such as sorted data) that are not met."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.3",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.243Z"
+ },
+ "cs_aqa.0.4": {
+  "summary": "A searching algorithm finds whether a target item is in a list and, if so, where. **Linear search** checks every item in turn from the start and works on any list, sorted or not. **Binary search** only works on a **sorted** list: it repeatedly checks the middle item and discards the half that cannot contain the target, so it needs far fewer comparisons on large lists. You must be able to explain how each works, trace them on a list, and compare their advantages and disadvantages.",
+  "core": [
+   {
+    "h": "What a searching algorithm does",
+    "p": "Computers constantly need to find things: a contact in your phone, a product in a database, a word in a document. A searching algorithm takes a list of items and a target value and reports whether the target is present, and usually its position.",
+    "bullets": [
+     "Input: a **list** of data items and a **target** (the value being searched for).",
+     "Output: whether the target was **found**, and often its **position (index)**.",
+     "If the target is not in the list, the algorithm must report **not found**.",
+     "AQA requires two searching algorithms: **linear search** and **binary search**.",
+     "Both are correct; they differ in **requirements** and **time efficiency**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Spec statements",
+      "p": "Understand and explain how the linear search algorithm works. Understand and explain how the binary search algorithm works. Compare and contrast linear and binary search algorithms."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How linear search works",
+    "p": "Linear search is the simplest possible search. It starts at the first item and compares each item with the target, one at a time, moving along the list until it either finds the target or runs out of items.",
+    "bullets": [
+     "Step 1: Start at the **first item** in the list.",
+     "Step 2: **Compare** the current item with the target.",
+     "Step 3: If they are equal, the target is **found**: stop and report its position.",
+     "Step 4: If not, move on to the **next item**.",
+     "Step 5: Repeat steps 2 to 4 until the target is found or the **end of the list** is reached.",
+     "Step 6: If the end is reached without a match, report that the item is **not in the list**.",
+     "The list does **not** need to be sorted.",
+     "Also called a **sequential search**, because items are checked in sequence."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Linear search",
+      "p": "A search that checks each item in the list in turn, starting with the first, until the target is found or the end of the list is reached."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Linear search for the value 7 in an unsorted list. Each item is compared with the target in order. The first four comparisons fail (red); the fifth finds 7 (green). The last three items (blue) are never checked.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Linear search for 7</text><rect x=\"18\" y=\"70\" width=\"40\" height=\"36\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"38\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">12</text><rect x=\"64\" y=\"70\" width=\"40\" height=\"36\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"84\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"110\" y=\"70\" width=\"40\" height=\"36\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"130\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">9</text><rect x=\"156\" y=\"70\" width=\"40\" height=\"36\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"176\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">31</text><rect x=\"202\" y=\"70\" width=\"40\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"222\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><rect x=\"248\" y=\"70\" width=\"40\" height=\"36\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"268\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">22</text><rect x=\"294\" y=\"70\" width=\"40\" height=\"36\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"314\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">18</text><rect x=\"340\" y=\"70\" width=\"40\" height=\"36\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"360\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><text x=\"38\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">1</text><text x=\"84\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">2</text><text x=\"130\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">3</text><text x=\"176\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#991b1b\">4</text><text x=\"222\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#166534\">5</text><text x=\"200\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#166534\">Found after 5 comparisons</text><text x=\"200\" y=\"204\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1e3a8a\">Last 3 items never checked</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Linear search in pseudo-code",
+    "p": "In AQA-style pseudo-code, linear search uses a loop that moves an index through the list, with a Boolean flag to record whether the target has been found so the loop can stop early.",
+    "bullets": [
+     "found ← False",
+     "i ← 0",
+     "WHILE i < LEN(items) AND found = False",
+     "    IF items[i] = target THEN found ← True",
+     "    ELSE i ← i + 1",
+     "ENDWHILE",
+     "IF found = True THEN OUTPUT i ELSE OUTPUT 'Not found'",
+     "The **condition** i < LEN(items) stops the loop going past the end of the list.",
+     "The **found flag** stops the loop as soon as the item is found, saving unnecessary comparisons."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Indexes start at 0",
+      "p": "AQA pseudo-code arrays are indexed from 0, so the first item is items[0]. Check which convention a question uses before giving a position."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How efficient is linear search?",
+    "p": "Because linear search may have to look at every item, the number of comparisons it needs grows in direct proportion to the length of the list.",
+    "bullets": [
+     "**Best case**: the target is the **first item**: 1 comparison.",
+     "**Worst case**: the target is the **last item** or **not in the list**: n comparisons for a list of n items.",
+     "On average, about **half the list** is checked if the item is present.",
+     "Doubling the size of the list **doubles** the worst-case number of comparisons.",
+     "For 1 million items, the worst case is 1 million comparisons, which is slow."
+    ],
+    "table": {
+     "head": [
+      "List size",
+      "Linear search worst case"
+     ],
+     "rows": [
+      [
+       "10",
+       "10"
+      ],
+      [
+       "100",
+       "100"
+      ],
+      [
+       "1000",
+       "1000"
+      ],
+      [
+       "1000000",
+       "1000000"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "How binary search works",
+    "p": "Binary search uses the fact that the list is sorted. By checking the middle item it can tell which half the target must be in, and throw the other half away. Each comparison halves the number of items left to search.",
+    "bullets": [
+     "Requirement: the list **must be sorted** (for example in ascending order).",
+     "Step 1: Find the **middle item** of the list (or the part still being searched).",
+     "Step 2: If the middle item **equals** the target, it is **found**: stop.",
+     "Step 3: If the target is **less than** the middle item, discard the middle item and **everything after it** (search the left half).",
+     "Step 4: If the target is **greater than** the middle item, discard the middle item and **everything before it** (search the right half).",
+     "Step 5: Repeat with the remaining half until the target is found or **no items are left** (not found).",
+     "Using indexes: mid ← (low + high) DIV 2, where low and high mark the ends of the part being searched.",
+     "If there is an even number of items there is no exact middle, so one of the two middle items is chosen (with DIV it is the lower one)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Binary search",
+      "p": "A search of a sorted list that compares the target with the middle item, then discards the half of the list that cannot contain the target, repeating until the item is found or no items remain."
+     },
+     {
+      "k": "warn",
+      "t": "Sorted data only",
+      "p": "Binary search gives wrong results on an unsorted list, because discarding a half assumes all smaller values are on one side and all larger values are on the other."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Binary search for 40 in a sorted list of 9 items. Step 1: the middle item is 25; 40 is larger, so the left half (greyed) is discarded. Step 2: the middle of the remaining four items is 40, so it is found after only 2 comparisons, compared with 7 for linear search.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Step 1: middle is 25, 40 bigger</text><rect x=\"11\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"30\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><rect x=\"53\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"72\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><rect x=\"95\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"114\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">12</text><rect x=\"137\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"156\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">18</text><rect x=\"179\" y=\"34\" width=\"38\" height=\"30\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><text x=\"198\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">25</text><rect x=\"221\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">31</text><rect x=\"263\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"282\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">40</text><rect x=\"305\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"324\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">52</text><rect x=\"347\" y=\"34\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"366\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">66</text><text x=\"200\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Step 2: middle is 40, found</text><rect x=\"11\" y=\"108\" width=\"38\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#9ca3af\"/><rect x=\"53\" y=\"108\" width=\"38\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#9ca3af\"/><rect x=\"95\" y=\"108\" width=\"38\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#9ca3af\"/><rect x=\"137\" y=\"108\" width=\"38\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#9ca3af\"/><rect x=\"179\" y=\"108\" width=\"38\" height=\"30\" fill=\"#e5e7eb\" stroke=\"#9ca3af\"/><rect x=\"221\" y=\"108\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">31</text><rect x=\"263\" y=\"108\" width=\"38\" height=\"30\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"282\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">40</text><rect x=\"305\" y=\"108\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"324\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">52</text><rect x=\"347\" y=\"108\" width=\"38\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"366\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">66</text><text x=\"95\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7280\">discarded</text><text x=\"200\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#166534\">Binary search: 2 comparisons</text><text x=\"200\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#991b1b\">Linear search: 7 comparisons</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Binary search in pseudo-code",
+    "p": "Binary search keeps two indexes, low and high, which mark the part of the list still being searched. The middle index is recalculated each time round the loop.",
+    "bullets": [
+     "low ← 0",
+     "high ← LEN(items) - 1",
+     "found ← False",
+     "WHILE low ≤ high AND found = False",
+     "    mid ← (low + high) DIV 2",
+     "    IF items[mid] = target THEN found ← True",
+     "    ELSE IF target < items[mid] THEN high ← mid - 1",
+     "    ELSE low ← mid + 1",
+     "ENDWHILE",
+     "**DIV** is integer division, so mid is always a whole number index.",
+     "Setting high ← mid - 1 or low ← mid + 1 discards the middle item too, since it has already been checked.",
+     "When low becomes greater than high, there is nothing left to search, so the item is **not in the list**."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "How efficient is binary search?",
+    "p": "Because every comparison halves the number of items left, binary search needs very few comparisons even for huge lists. Doubling the size of the list adds just one extra comparison.",
+    "bullets": [
+     "**Best case**: the target is the very first middle item: 1 comparison.",
+     "**Worst case**: the number of times the list can be halved until one item is left, plus that final check.",
+     "For 1000 items, the worst case is about **10** comparisons; for 1 million items, about **20**.",
+     "Doubling the list adds only **one** comparison to the worst case.",
+     "This makes binary search **much more time efficient** than linear search on large sorted lists."
+    ],
+    "table": {
+     "head": [
+      "List size",
+      "Linear search worst case",
+      "Binary search worst case (about)"
+     ],
+     "rows": [
+      [
+       "15",
+       "15",
+       "4"
+      ],
+      [
+       "1000",
+       "1000",
+       "10"
+      ],
+      [
+       "1000000",
+       "1000000",
+       "20"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Halving is the key",
+      "p": "Each comparison in binary search removes half of the remaining items; each comparison in linear search removes just one."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Binary search halves the number of items that could contain the target with every comparison. Starting with 16 items, only 1 item is left after 4 halvings, so very few comparisons are needed.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"312\" y=\"36\" font-size=\"12\" fill=\"#1b2540\">16 items left</text><rect x=\"20\" y=\"62\" width=\"140\" height=\"22\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"172\" y=\"78\" font-size=\"12\" fill=\"#1b2540\">8 left</text><rect x=\"20\" y=\"104\" width=\"70\" height=\"22\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"102\" y=\"120\" font-size=\"12\" fill=\"#1b2540\">4 left</text><rect x=\"20\" y=\"146\" width=\"35\" height=\"22\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"67\" y=\"162\" font-size=\"12\" fill=\"#1b2540\">2 left</text><rect x=\"20\" y=\"188\" width=\"18\" height=\"22\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"50\" y=\"204\" font-size=\"12\" fill=\"#1b2540\">1 left</text><text x=\"380\" y=\"120\" font-size=\"12\" text-anchor=\"end\" fill=\"#1b2540\">Halved each</text><text x=\"380\" y=\"136\" font-size=\"12\" text-anchor=\"end\" fill=\"#1b2540\">comparison</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Advantages and disadvantages of linear search",
+    "p": "Linear search is slow on big lists but it is simple and works in situations where binary search cannot be used.",
+    "bullets": [
+     "Advantage: works on **unsorted** lists, so no time is spent sorting first.",
+     "Advantage: **simple** to understand, write and test.",
+     "Advantage: on **small** lists it is fast enough, and can even be quicker if the item is near the start.",
+     "Advantage: new items can simply be **added to the end** of the list without keeping it in order.",
+     "Disadvantage: **slow on large lists**: worst case checks every item.",
+     "Disadvantage: the time taken grows in proportion to the size of the list."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages and disadvantages of binary search",
+    "p": "Binary search is extremely fast on large data sets, but only if the data is sorted, and it is a little harder to program correctly.",
+    "bullets": [
+     "Advantage: **far fewer comparisons** on large lists, so much more **time efficient**.",
+     "Advantage: doubling the data adds only **one** extra comparison.",
+     "Disadvantage: the list **must be sorted**; sorting takes time, and the list must stay sorted when items are added.",
+     "Disadvantage: **more complex** to code (calculating the midpoint and updating low and high), so errors are more likely.",
+     "Disadvantage: for very **small** lists the extra complexity gives little benefit."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not forget the cost of sorting",
+      "p": "If an unsorted list is only going to be searched once, sorting it just to use binary search could take longer than a single linear search."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Linear search and binary search compared",
+    "p": "Comparing and contrasting the two is a very common exam task. Learn the table, then practise turning each row into a full sentence with a reason.",
+    "bullets": [
+     "**Similarity**: both find whether a target is in a list and where it is.",
+     "**Similarity**: both compare the target with items in the list, one comparison at a time.",
+     "**Difference**: linear search checks items **in order**; binary search checks the **middle** and discards half.",
+     "**Difference**: binary search needs **sorted** data; linear search does not.",
+     "**Difference**: binary search is **more time efficient** on large lists.",
+     "**Difference**: linear search is **simpler** to code."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Linear search",
+      "Binary search"
+     ],
+     "rows": [
+      [
+       "Data must be sorted?",
+       "No",
+       "Yes"
+      ],
+      [
+       "Method",
+       "Checks each item in turn",
+       "Checks middle, discards half"
+      ],
+      [
+       "Items removed per comparison",
+       "One",
+       "Half of those remaining"
+      ],
+      [
+       "Worst case, 1000 items",
+       "1000 comparisons",
+       "About 10 comparisons"
+      ],
+      [
+       "Effect of doubling list size",
+       "Comparisons double",
+       "One extra comparison"
+      ],
+      [
+       "Ease of coding",
+       "Simple",
+       "More complex"
+      ],
+      [
+       "Best for",
+       "Small or unsorted lists",
+       "Large sorted lists"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Compare means both sides",
+      "p": "In a 'compare' question, every point should mention both algorithms, for example 'binary search needs a sorted list whereas linear search does not'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing a search",
+    "p": "Exam questions often give a list and a target and ask you to show which items are checked, or to complete a trace table of low, high and mid for binary search. Work neatly, one comparison per row.",
+    "bullets": [
+     "For linear search, list each item compared in order until the match or the end.",
+     "For binary search, write down **low**, **high** and **mid** for every step.",
+     "Always use the **same rule** for the middle (mid ← (low + high) DIV 2) throughout.",
+     "After each comparison, decide whether to go **left** (high ← mid - 1) or **right** (low ← mid + 1).",
+     "Stop when the item is found, or when **low is greater than high** (not found).",
+     "Count the comparisons if the question asks how many were needed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Middle with an even number of items",
+      "p": "With an even number of items, either middle item can be chosen as long as you are consistent; using DIV gives the lower of the two."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Finding a name in a register",
+   "p": "Linear search is like looking for your friend's name on a jumbled class list by reading every name from the top until you find it: it works on any list but could take ages for a whole school. Binary search is like finding a word in a dictionary: you open it in the middle, see whether your word comes before or after that page, and ignore the other half, repeating until you land on the right page. That only works because the dictionary is in alphabetical order, just as binary search only works on sorted data. Where it breaks down: people jump roughly to the letter they want (for 'zebra' you open near the back), whereas binary search always goes to the exact middle, whatever the target."
+  },
+  "terms": [
+   {
+    "t": "Searching algorithm",
+    "d": "An algorithm that finds whether a target item is in a data set and, if it is, its position."
+   },
+   {
+    "t": "Target",
+    "d": "The value that the search is trying to find."
+   },
+   {
+    "t": "Linear search",
+    "d": "A search that checks each item in turn from the first until the target is found or the end of the list is reached."
+   },
+   {
+    "t": "Sequential search",
+    "d": "Another name for linear search, because items are checked in sequence."
+   },
+   {
+    "t": "Binary search",
+    "d": "A search of a sorted list that compares the target with the middle item and discards the half that cannot contain it, repeating until found or no items remain."
+   },
+   {
+    "t": "Sorted list",
+    "d": "A list whose items are in order, for example ascending numerical or alphabetical order; required for binary search."
+   },
+   {
+    "t": "Midpoint (middle item)",
+    "d": "The item halfway between the low and high positions, found using mid ← (low + high) DIV 2."
+   },
+   {
+    "t": "Index",
+    "d": "The position number of an item in a list; AQA pseudo-code indexes start at 0."
+   },
+   {
+    "t": "Low and high pointers",
+    "d": "Variables holding the first and last indexes of the part of the list still being searched in a binary search."
+   },
+   {
+    "t": "DIV",
+    "d": "Integer division: divides and discards any remainder, e.g. 7 DIV 2 = 3."
+   },
+   {
+    "t": "Comparison",
+    "d": "Checking whether a list item equals, or is less than or greater than, the target."
+   },
+   {
+    "t": "Best case",
+    "d": "The situation needing the fewest comparisons, e.g. the target is the first item checked."
+   },
+   {
+    "t": "Worst case",
+    "d": "The situation needing the most comparisons, e.g. the target is not in the list."
+   },
+   {
+    "t": "Time efficiency",
+    "d": "How much time an algorithm takes, judged by the number of steps (here, comparisons) it needs."
+   },
+   {
+    "t": "Found flag",
+    "d": "A Boolean variable set to True when the target is found, used to stop the loop early."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Binary search splits the list in half and searches both halves.",
+    "r": "Binary search compares the target with the middle item and discards the half that cannot contain the target; only one half is searched next."
+   },
+   {
+    "w": "Binary search works on any list.",
+    "r": "Binary search only works if the list is sorted; linear search works on sorted or unsorted lists."
+   },
+   {
+    "w": "Linear search sorts the list first.",
+    "r": "Linear search does not need the list to be sorted; it checks each item in turn."
+   },
+   {
+    "w": "Binary search is always faster.",
+    "r": "Binary search is generally more efficient on large sorted lists, but linear search may be as quick or quicker for small lists or when the item is near the start, and needs no sorting."
+   },
+   {
+    "w": "Binary search looks at the first item, then the middle.",
+    "r": "Binary search starts by comparing the target with the middle item of the list."
+   },
+   {
+    "w": "Linear search stops when it reaches an item bigger than the target.",
+    "r": "Standard linear search checks every item in turn until the target is found or the end of the list is reached."
+   },
+   {
+    "w": "In binary search, if the target is bigger than the middle, search the left half.",
+    "r": "If the target is greater than the middle item, discard the middle and everything before it and search the right half (in an ascending list)."
+   },
+   {
+    "w": "Binary search halves the list size each time so it is half as long as linear search.",
+    "r": "Halving is repeated, so binary search needs only about 10 comparisons for 1000 items, not 500."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State one condition that must be met before a binary search can be carried out on a list.",
+    "marks": 1,
+    "model": [
+     "The list must be sorted (in order)."
+    ],
+    "tip": "One word answers such as 'sorted' usually earn the mark."
+   },
+   {
+    "q": "Describe how a linear search finds an item in a list.",
+    "marks": 3,
+    "model": [
+     "Start at the first item in the list.",
+     "Compare each item with the target in turn / move to the next item if not a match.",
+     "Stop when the item is found or the end of the list is reached (item not found)."
+    ],
+    "tip": "Cover start, repeat and both stopping conditions."
+   },
+   {
+    "q": "Describe how a binary search finds an item in a sorted list.",
+    "marks": 4,
+    "model": [
+     "Compare the target with the middle item.",
+     "If they are equal, the item is found / stop.",
+     "If the target is less than the middle item, discard the right half (middle and above); if greater, discard the left half.",
+     "Repeat with the remaining half until the item is found or no items are left."
+    ],
+    "tip": "Say what happens in all three outcomes of the comparison, then 'repeat'."
+   },
+   {
+    "q": "The list [3, 8, 11, 15, 19, 24, 30] is searched for 24 using a binary search with mid ← (low + high) DIV 2. List the items that are compared with 24, in order.",
+    "marks": 2,
+    "model": [
+     "15 then 24 (mid index 3 gives 15; low becomes 4; mid index 5 gives 24)."
+    ],
+    "tip": "Write low, high and mid each step to avoid slips."
+   },
+   {
+    "q": "A list has 1000 sorted items. State the maximum number of comparisons a linear search would need.",
+    "marks": 1,
+    "model": [
+     "1000."
+    ],
+    "tip": "Worst case: item last or not in the list."
+   },
+   {
+    "q": "Give one advantage of a linear search over a binary search.",
+    "marks": 1,
+    "model": [
+     "Works on unsorted lists / simpler to code / can be quicker for small lists or items near the start."
+    ],
+    "tip": "Any one valid advantage."
+   },
+   {
+    "q": "Explain why a binary search is usually more time efficient than a linear search on a large sorted list.",
+    "marks": 2,
+    "model": [
+     "Each comparison in binary search discards half of the remaining items, whereas linear search eliminates only one item.",
+     "So binary search needs far fewer comparisons (e.g. about 10 rather than up to 1000 for 1000 items)."
+    ],
+    "tip": "Contrast how many items each comparison removes."
+   },
+   {
+    "q": "A list of 2000 products is unsorted and is searched only once a day. Explain whether a linear or binary search should be used.",
+    "marks": 2,
+    "model": [
+     "Linear search.",
+     "The list is unsorted, so binary search would need the list sorting first, which takes time; for one search a day linear search is acceptable."
+    ],
+    "tip": "Use the context: sorted or not, how often, how large."
+   },
+   {
+    "q": "Show the stages of a binary search for 10 in [3, 7, 12, 18, 25, 31, 40, 52, 66] and state the outcome.",
+    "marks": 3,
+    "model": [
+     "Compare with 25 (index 4): 10 is less, so high becomes 3.",
+     "Compare with 7 (index 1): 10 is greater, so low becomes 2; compare with 12 (index 2): 10 is less, so high becomes 1.",
+     "low is greater than high, so 10 is not in the list."
+    ],
+    "tip": "State the not-found condition clearly."
+   },
+   {
+    "q": "Compare linear search and binary search. In your answer refer to how each algorithm works, the data each needs and their efficiency.",
+    "marks": 6,
+    "model": [
+     "Linear search checks each item in turn from the start until the item is found or the end is reached.",
+     "Binary search compares the target with the middle item and discards the half that cannot contain it, repeating on the remaining half.",
+     "Binary search requires the list to be sorted; linear search works on sorted or unsorted data.",
+     "Linear search worst case needs as many comparisons as there are items; binary search worst case needs far fewer (about 10 for 1000 items).",
+     "Doubling the list doubles linear search's comparisons but adds only one to binary search's, so binary search is more time efficient on large lists.",
+     "Linear search is simpler to code and suitable for small or unsorted lists; binary search is best for large sorted lists."
+    ],
+    "tip": "Cover method, requirement, efficiency and a justified conclusion; compare in each sentence."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Use a binary search to find 40 in [3, 7, 12, 18, 25, 31, 40, 52, 66]. Show low, high and mid at each step, and compare with a linear search.",
+    "steps": [
+     "Start: low = 0, high = 8.",
+     "Step 1: mid = (0 + 8) DIV 2 = 4. items[4] = 25. 40 > 25, so low = mid + 1 = 5.",
+     "Step 2: mid = (5 + 8) DIV 2 = 6. items[6] = 40. Match: found = True.",
+     "Binary search used 2 comparisons.",
+     "Linear search would check 3, 7, 12, 18, 25, 31, 40: 7 comparisons."
+    ],
+    "ans": "Found at index 6 after 2 comparisons with binary search, compared with 7 comparisons for linear search."
+   },
+   {
+    "q": "Use a binary search to look for 10 in [3, 7, 12, 18, 25, 31, 40, 52, 66].",
+    "steps": [
+     "Start: low = 0, high = 8.",
+     "Step 1: mid = 4, items[4] = 25. 10 < 25, so high = mid - 1 = 3.",
+     "Step 2: mid = (0 + 3) DIV 2 = 1, items[1] = 7. 10 > 7, so low = mid + 1 = 2.",
+     "Step 3: mid = (2 + 3) DIV 2 = 2, items[2] = 12. 10 < 12, so high = mid - 1 = 1.",
+     "Now low = 2 and high = 1, so low > high: no items left to search."
+    ],
+    "ans": "10 is not in the list; this was discovered after 3 comparisons (a linear search would need all 9)."
+   },
+   {
+    "q": "Use a linear search to find 'Kai' in ['Mo', 'Zara', 'Ben', 'Kai', 'Ali'].",
+    "steps": [
+     "Compare 'Mo' with 'Kai': not equal, move on.",
+     "Compare 'Zara' with 'Kai': not equal, move on.",
+     "Compare 'Ben' with 'Kai': not equal, move on.",
+     "Compare 'Kai' with 'Kai': equal, found.",
+     "Binary search could not be used here because the list is not in alphabetical order."
+    ],
+    "ans": "Found at index 3 (the fourth item) after 4 comparisons."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.4",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.252Z"
+ },
+ "cs_aqa.0.5": {
+  "summary": "A sorting algorithm puts a list of items into order, such as ascending numbers or alphabetical names. **Bubble sort** repeatedly passes through the list comparing neighbouring pairs and swapping any that are in the wrong order, until a pass makes no swaps. **Merge sort** splits the list into halves again and again until each sub-list has one item, then merges the sub-lists back together in order. You must be able to explain and trace both, and compare them: merge sort is generally much faster on large lists, while bubble sort is simpler and uses less memory.",
+  "core": [
+   {
+    "h": "Why sorting matters",
+    "p": "Sorted data is easier for people to read and much faster for computers to search, because a sorted list can be searched with a binary search. A sorting algorithm takes an unordered list and rearranges it into order.",
+    "bullets": [
+     "**Ascending** order: smallest to largest (or A to Z).",
+     "**Descending** order: largest to smallest (or Z to A).",
+     "Sorting allows **binary search** to be used on the data.",
+     "Examples: league tables, sorting emails by date, alphabetical contact lists.",
+     "AQA requires two sorting algorithms: **bubble sort** and **merge sort**.",
+     "Both produce the same sorted list, but they work differently and take different amounts of time."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Spec statements",
+      "p": "Understand and explain how the merge sort algorithm works. Understand and explain how the bubble sort algorithm works. Compare and contrast merge sort and bubble sort algorithms."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How bubble sort works",
+    "p": "Bubble sort moves through the list comparing each pair of neighbouring (adjacent) items. If a pair is in the wrong order, the two items are swapped. One full trip through the list is called a pass. Passes are repeated until a pass is completed with no swaps, which means the list is sorted.",
+    "bullets": [
+     "Step 1: Start at the **beginning** of the list.",
+     "Step 2: **Compare** the first two items (positions 0 and 1).",
+     "Step 3: If they are in the **wrong order**, **swap** them.",
+     "Step 4: Move along one place and compare the next adjacent pair (positions 1 and 2), and so on to the end of the list. This is **one pass**.",
+     "Step 5: Repeat passes through the list.",
+     "Step 6: **Stop** when a whole pass is completed with **no swaps**: the list is sorted.",
+     "After each pass, the largest unsorted value has 'bubbled' to its **correct position** at the end.",
+     "So after pass 1 the last item is in place, after pass 2 the last two items are in place, and so on."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Bubble sort",
+      "p": "A sort that repeatedly passes through a list, comparing adjacent items and swapping them if they are in the wrong order, until a pass is made with no swaps."
+     },
+     {
+      "k": "def",
+      "t": "Pass",
+      "p": "One complete trip through the list, comparing each adjacent pair once."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The first pass of a bubble sort on [5, 2, 4, 1, 3]. Each adjacent pair is compared and swapped if out of order. The 5 moves along with every swap until it reaches the end, its correct position (green). More passes are needed to sort the rest.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"18\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Bubble sort: pass 1</text><text x=\"20\" y=\"52\" font-size=\"12\" fill=\"#1b2540\">Start</text><rect x=\"120\" y=\"32\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"135\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"155\" y=\"32\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"170\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"190\" y=\"32\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"205\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"225\" y=\"32\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"260\" y=\"32\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"275\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"20\" y=\"92\" font-size=\"12\" fill=\"#1b2540\">Swap 5 and 2</text><rect x=\"120\" y=\"72\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"135\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"155\" y=\"72\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"170\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"190\" y=\"72\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"205\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"225\" y=\"72\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"260\" y=\"72\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"275\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"20\" y=\"132\" font-size=\"12\" fill=\"#1b2540\">Swap 5 and 4</text><rect x=\"120\" y=\"112\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"135\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"155\" y=\"112\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"170\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"190\" y=\"112\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"205\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"225\" y=\"112\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"240\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"260\" y=\"112\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"275\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"20\" y=\"172\" font-size=\"12\" fill=\"#1b2540\">Swap 5 and 1</text><rect x=\"120\" y=\"152\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"135\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"155\" y=\"152\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"170\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"190\" y=\"152\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"205\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"225\" y=\"152\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"240\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"260\" y=\"152\" width=\"30\" height=\"28\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"275\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><text x=\"20\" y=\"212\" font-size=\"12\" fill=\"#1b2540\">Swap 5 and 3</text><rect x=\"120\" y=\"192\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"135\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"155\" y=\"192\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"170\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"190\" y=\"192\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"205\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"225\" y=\"192\" width=\"30\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"240\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><rect x=\"260\" y=\"192\" width=\"30\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"275\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><text x=\"302\" y=\"212\" font-size=\"12\" fill=\"#166534\">5 in place</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Bubble sort in pseudo-code",
+    "p": "Bubble sort uses a loop for the passes, with a loop inside it for the comparisons along the list. A Boolean flag records whether any swap happened, so the algorithm can stop as soon as a pass makes no swaps.",
+    "bullets": [
+     "swapped ← True",
+     "WHILE swapped = True",
+     "    swapped ← False",
+     "    FOR i ← 0 TO LEN(items) - 2",
+     "        IF items[i] > items[i + 1] THEN",
+     "            temp ← items[i]",
+     "            items[i] ← items[i + 1]",
+     "            items[i + 1] ← temp",
+     "            swapped ← True",
+     "        ENDIF",
+     "    ENDFOR",
+     "ENDWHILE",
+     "A **temporary variable** (temp) is needed for a swap, otherwise one value would be overwritten and lost.",
+     "The loop goes to LEN(items) - 2 because each item is compared with the one **after** it."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Swapping needs a temp variable",
+      "p": "Writing items[i] ← items[i + 1] then items[i + 1] ← items[i] gives two copies of the same value. Store one value in temp first."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Efficiency of bubble sort",
+    "p": "Bubble sort is easy to understand but slow on large lists, because it may need many passes and each pass compares many pairs. The number of comparisons grows very quickly as the list gets longer.",
+    "bullets": [
+     "A list of n items needs n - 1 comparisons in each pass.",
+     "In the **worst case** (for example a list in reverse order), about n - 1 passes are needed.",
+     "So the comparisons grow roughly with **n x n**: doubling the list roughly **quadruples** the work.",
+     "**Best case**: the list is **already sorted**: one pass with no swaps and the algorithm stops (n - 1 comparisons).",
+     "This makes bubble sort reasonable for **small** or **nearly sorted** lists.",
+     "Bubble sort sorts **in place**: it only needs the original list plus one temporary variable, so it uses very little extra **memory**."
+    ],
+    "table": {
+     "head": [
+      "List size n",
+      "Comparisons per pass",
+      "Worst case comparisons (about)"
+     ],
+     "rows": [
+      [
+       "5",
+       "4",
+       "16"
+      ],
+      [
+       "10",
+       "9",
+       "81"
+      ],
+      [
+       "100",
+       "99",
+       "9801"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Stopping condition",
+      "p": "Bubble sort knows the list is sorted when a complete pass is made with no swaps."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How merge sort works",
+    "p": "Merge sort is a divide and conquer algorithm. It splits the list into two halves, splits those halves again, and keeps going until every sub-list has just one item. A list of one item is already sorted. It then merges pairs of sub-lists back together, putting items in order as it merges, until one sorted list remains.",
+    "bullets": [
+     "Step 1 (**divide**): Split the list into **two halves**.",
+     "Step 2: Keep splitting each sub-list in half until every sub-list contains **one item**.",
+     "Step 3 (**merge**): Merge pairs of sub-lists, comparing the first item of each and taking the smaller each time, so each merged list is **in order**.",
+     "Step 4: Keep merging pairs of sorted sub-lists until there is **one sorted list**.",
+     "A list of one item is always sorted, which is why splitting goes down to single items.",
+     "If a list has an odd number of items, one half has one item more than the other."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Merge sort",
+      "p": "A sort that repeatedly divides a list into halves until each sub-list has one item, then repeatedly merges pairs of sub-lists in order until a single sorted list remains."
+     },
+     {
+      "k": "def",
+      "t": "Divide and conquer",
+      "p": "Solving a problem by breaking it into smaller sub-problems, solving those, and combining the results."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Merge sort on [6, 3, 8, 1, 5, 2, 7, 4]. The top half (blue) shows the list being split in half repeatedly until each sub-list has one item (yellow). The bottom half (green) shows pairs of sub-lists being merged in order until one sorted list remains.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"140\" y=\"6\" width=\"120\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"200\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6 3 8 1 5 2 7 4</text><rect x=\"75\" y=\"38\" width=\"70\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"110\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6 3 8 1</text><rect x=\"255\" y=\"38\" width=\"70\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"290\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5 2 7 4</text><rect x=\"40\" y=\"70\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"60\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6 3</text><rect x=\"130\" y=\"70\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"150\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">8 1</text><rect x=\"230\" y=\"70\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"250\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5 2</text><rect x=\"320\" y=\"70\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"340\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7 4</text><rect x=\"26\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"36\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">6</text><rect x=\"74\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"84\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3</text><rect x=\"116\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"126\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">8</text><rect x=\"164\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"174\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1</text><rect x=\"216\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"226\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">5</text><rect x=\"264\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"274\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2</text><rect x=\"306\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"316\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">7</text><rect x=\"354\" y=\"102\" width=\"20\" height=\"22\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"364\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4</text><rect x=\"40\" y=\"134\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"60\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">3 6</text><rect x=\"130\" y=\"134\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"150\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1 8</text><rect x=\"230\" y=\"134\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"250\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2 5</text><rect x=\"320\" y=\"134\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"340\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">4 7</text><rect x=\"75\" y=\"166\" width=\"70\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"110\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1 3 6 8</text><rect x=\"255\" y=\"166\" width=\"70\" height=\"22\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"290\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">2 4 5 7</text><rect x=\"140\" y=\"200\" width=\"120\" height=\"22\" rx=\"4\" fill=\"#86efac\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"200\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">1 2 3 4 5 6 7 8</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "How two sorted lists are merged",
+    "p": "The merge step is where the actual sorting happens. Because both sub-lists are already in order, only the front item of each needs to be compared at any time.",
+    "bullets": [
+     "Compare the **first item** of each sub-list.",
+     "Move the **smaller** item into the new merged list.",
+     "Compare the new front items again and repeat.",
+     "When one sub-list is empty, copy all remaining items from the other sub-list to the end (they are already in order).",
+     "Example: merging [1, 3, 6, 8] and [2, 4, 5, 7]: 1 vs 2 take 1; 3 vs 2 take 2; 3 vs 4 take 3; 6 vs 4 take 4; 6 vs 5 take 5; 6 vs 7 take 6; 8 vs 7 take 7; then copy 8.",
+     "Result: [1, 2, 3, 4, 5, 6, 7, 8]."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Show every level",
+      "p": "In exam questions, show each level of splitting and each level of merging on a new line. Marks are often given per correct level."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Efficiency of merge sort",
+    "p": "Merge sort is much faster than bubble sort on large lists. The list is halved repeatedly, so there are only a small number of levels, and each level of merging needs roughly one comparison per item.",
+    "bullets": [
+     "The number of splitting levels grows very slowly: about 10 levels for 1000 items.",
+     "At each merging level, every item is placed once, so the work per level is about n.",
+     "So total work is roughly **n x number of levels**, far less than bubble sort's roughly n x n for large lists.",
+     "Merge sort takes a similar amount of time **whatever the order** of the starting data: it always splits fully.",
+     "Merge sort needs **extra memory** to hold the sub-lists while merging, so it is less memory efficient than bubble sort.",
+     "It is **more complex** to code, and is often written recursively (a subroutine that calls itself)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Large lists",
+      "p": "For large lists, merge sort is generally far more time efficient than bubble sort."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Advantages and disadvantages of bubble sort",
+    "p": "Bubble sort is a beginner's algorithm: easy to follow and to write, but slow for anything large.",
+    "bullets": [
+     "Advantage: **simple** to understand and code.",
+     "Advantage: sorts **in place**, so it needs very little extra **memory**.",
+     "Advantage: very quick on a list that is **already sorted** or **nearly sorted** (stops after a pass with no swaps).",
+     "Advantage: fine for **small** lists.",
+     "Disadvantage: **slow on large lists**, because the number of comparisons grows very quickly.",
+     "Disadvantage: may need many passes, even if only one item is out of place near the end of a reverse-ordered list."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Advantages and disadvantages of merge sort",
+    "p": "Merge sort is a powerful general-purpose algorithm that is quick even on very large lists, but it needs more memory and is harder to write.",
+    "bullets": [
+     "Advantage: much **more time efficient** on large lists.",
+     "Advantage: **consistent** running time whatever the initial order of the data.",
+     "Disadvantage: needs **extra memory** for the sub-lists created during splitting and merging.",
+     "Disadvantage: **more complex** to understand and code (often uses recursion).",
+     "Disadvantage: even if the list is already sorted, it still goes through the **whole** splitting and merging process.",
+     "Disadvantage: for very small lists the extra work may make it no faster than a simpler sort."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Merge sort does not swap neighbours",
+      "p": "Do not describe merge sort as 'swapping pairs'. It splits into single items, then merges sub-lists by comparing their front items."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Merge sort and bubble sort compared",
+    "p": "This comparison is examined frequently. Make each point a contrast that mentions both algorithms.",
+    "bullets": [
+     "**Similarity**: both put a list into order and produce the same sorted result.",
+     "**Similarity**: both work by comparing pairs of values.",
+     "**Difference**: bubble sort compares and swaps **adjacent** items in repeated passes; merge sort **splits** then **merges**.",
+     "**Difference**: merge sort is **faster on large lists**; bubble sort is slow on large lists.",
+     "**Difference**: bubble sort uses **less memory** (in place); merge sort needs **extra memory**.",
+     "**Difference**: bubble sort is **simpler** to code; merge sort is more complex.",
+     "**Difference**: bubble sort can stop early on a **sorted or nearly sorted** list; merge sort always does all its steps."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Bubble sort",
+      "Merge sort"
+     ],
+     "rows": [
+      [
+       "Method",
+       "Compare and swap adjacent pairs, repeat passes",
+       "Divide into single items, merge in order"
+      ],
+      [
+       "Speed on large lists",
+       "Slow",
+       "Fast"
+      ],
+      [
+       "Memory",
+       "Little extra (in place)",
+       "Extra memory for sub-lists"
+      ],
+      [
+       "Ease of coding",
+       "Simple",
+       "More complex (often recursive)"
+      ],
+      [
+       "Already sorted list",
+       "One pass then stops",
+       "Still splits and merges fully"
+      ],
+      [
+       "Best used for",
+       "Small or nearly sorted lists",
+       "Large lists"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "A summary of the key differences between merge sort and bubble sort. Merge sort wins on speed for large lists; bubble sort wins on memory use, simplicity and nearly sorted data.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"10\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"102.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Merge sort</text><rect x=\"210\" y=\"10\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"297.5\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Bubble sort</text><rect x=\"15\" y=\"56\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"102.5\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Fast on large lists</text><rect x=\"210\" y=\"56\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"297.5\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Slow on large lists</text><rect x=\"15\" y=\"102\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"102.5\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Needs extra memory</text><rect x=\"210\" y=\"102\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"297.5\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Sorts in place</text><rect x=\"15\" y=\"148\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"102.5\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">More complex to code</text><rect x=\"210\" y=\"148\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"297.5\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Simple to code</text><rect x=\"15\" y=\"194\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"102.5\" y=\"214\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Always splits fully</text><rect x=\"210\" y=\"194\" width=\"175\" height=\"32\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"297.5\" y=\"214\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Quick if nearly sorted</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Choosing a sorting algorithm",
+    "p": "In an exam scenario, choose the algorithm that fits the data and justify the choice with a reason about time or memory.",
+    "bullets": [
+     "A **large** list (thousands of items or more): choose **merge sort** because it needs far fewer comparisons.",
+     "A **small** list: **bubble sort** is fine and is simpler.",
+     "A **nearly sorted** list: **bubble sort** may finish in one or two passes.",
+     "Very **limited memory** (for example a small embedded device): **bubble sort** sorts in place.",
+     "Always link the choice to the **size** and **order** of the data and to **time** or **memory**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify, do not just name",
+      "p": "'Merge sort, because the list is very large and merge sort needs far fewer comparisons than bubble sort, so it will sort the data in less time.'"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Sorting a deck of cards",
+   "p": "Bubble sort is like lining up cards on a table and walking along the row, swapping any two neighbours that are the wrong way round, and walking the row again and again until you can walk the whole row without swapping. Merge sort is like splitting a big pile between friends again and again until everyone holds one card, then pairs of friends combine their cards in order, and pairs of pairs combine, until one sorted pile remains. Lots of friends merging at once is fast, but you needed all those extra hands (extra memory). Where it breaks down: friends can merge at the same time, but a simple merge sort program does its merges one after another; it is fast because it needs fewer comparisons, not because work happens at once."
+  },
+  "terms": [
+   {
+    "t": "Sorting algorithm",
+    "d": "An algorithm that arranges the items of a list into order."
+   },
+   {
+    "t": "Ascending order",
+    "d": "Smallest to largest, or alphabetical A to Z."
+   },
+   {
+    "t": "Descending order",
+    "d": "Largest to smallest, or Z to A."
+   },
+   {
+    "t": "Bubble sort",
+    "d": "A sort that repeatedly passes through a list comparing adjacent items and swapping them if they are in the wrong order, until a pass makes no swaps."
+   },
+   {
+    "t": "Pass",
+    "d": "One complete trip through the list in bubble sort, comparing each adjacent pair once."
+   },
+   {
+    "t": "Adjacent",
+    "d": "Next to each other in the list, e.g. positions 2 and 3."
+   },
+   {
+    "t": "Swap",
+    "d": "Exchanging the positions of two items, using a temporary variable so no value is lost."
+   },
+   {
+    "t": "Temporary variable",
+    "d": "A variable used to hold one value during a swap so that it is not overwritten."
+   },
+   {
+    "t": "Merge sort",
+    "d": "A sort that repeatedly splits a list in half until each sub-list has one item, then repeatedly merges sub-lists in order until one sorted list remains."
+   },
+   {
+    "t": "Sub-list",
+    "d": "A smaller part of the original list created by splitting it."
+   },
+   {
+    "t": "Merge",
+    "d": "Combining two sorted lists into one sorted list by repeatedly taking the smaller front item."
+   },
+   {
+    "t": "Divide and conquer",
+    "d": "An approach that breaks a problem into smaller sub-problems, solves them, and combines the results."
+   },
+   {
+    "t": "In place",
+    "d": "Sorting within the original list without needing a significant amount of extra memory."
+   },
+   {
+    "t": "Recursion",
+    "d": "When a subroutine calls itself; often used to write merge sort."
+   },
+   {
+    "t": "Time efficiency",
+    "d": "How much time an algorithm needs, judged by the number of steps such as comparisons."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Bubble sort stops after one pass.",
+    "r": "Bubble sort repeats passes until a complete pass is made with no swaps."
+   },
+   {
+    "w": "Bubble sort compares the first item with every other item.",
+    "r": "Bubble sort compares adjacent (neighbouring) pairs of items and swaps them if they are in the wrong order."
+   },
+   {
+    "w": "Merge sort splits the list in half once and sorts each half.",
+    "r": "Merge sort keeps splitting until each sub-list contains a single item, then merges sub-lists in order."
+   },
+   {
+    "w": "Merge sort uses less memory than bubble sort.",
+    "r": "Merge sort needs extra memory to hold the sub-lists; bubble sort sorts in place."
+   },
+   {
+    "w": "Bubble sort is always slower than merge sort.",
+    "r": "Merge sort is generally faster on large lists, but bubble sort can be very quick on an already sorted or nearly sorted list as it stops after one pass with no swaps."
+   },
+   {
+    "w": "Merge sort is better because it is easier.",
+    "r": "Merge sort is more complex to code; its advantage is that it is more time efficient on large lists."
+   },
+   {
+    "w": "In merge sort, the items are swapped and then joined.",
+    "r": "Merging compares the first items of two sorted sub-lists and moves the smaller into the new list each time."
+   },
+   {
+    "w": "A swap is items[i] ← items[i + 1], items[i + 1] ← items[i].",
+    "r": "A temporary variable is needed: temp ← items[i]; items[i] ← items[i + 1]; items[i + 1] ← temp."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State how a bubble sort knows that a list is sorted.",
+    "marks": 1,
+    "model": [
+     "A complete pass is made with no swaps."
+    ],
+    "tip": "Not 'when it gets to the end'."
+   },
+   {
+    "q": "Describe how a bubble sort sorts a list into ascending order.",
+    "marks": 4,
+    "model": [
+     "Compare the first two (adjacent) items.",
+     "If they are in the wrong order, swap them.",
+     "Move on to compare the next adjacent pair, until the end of the list (one pass).",
+     "Repeat passes until a pass is made with no swaps."
+    ],
+    "tip": "Use the words 'adjacent', 'swap', 'pass' and 'no swaps'."
+   },
+   {
+    "q": "Show the result of the first pass of a bubble sort on [7, 3, 9, 2, 5] (ascending).",
+    "marks": 2,
+    "model": [
+     "[3, 7, 2, 5, 9].",
+     "Shows 7 and 3 swapped, 7 and 9 not swapped, 9 and 2 swapped, 9 and 5 swapped."
+    ],
+    "tip": "Write out the list after each comparison to avoid slips."
+   },
+   {
+    "q": "Describe how a merge sort sorts a list.",
+    "marks": 4,
+    "model": [
+     "Divide the list into two halves.",
+     "Keep dividing until each sub-list contains one item.",
+     "Merge pairs of sub-lists, placing items in order (comparing the first item of each).",
+     "Repeat merging until there is one sorted list."
+    ],
+    "tip": "Split until single items, then merge in order."
+   },
+   {
+    "q": "Show how a merge sort would sort [9, 4, 7, 1].",
+    "marks": 3,
+    "model": [
+     "Split: [9, 4] and [7, 1], then [9] [4] [7] [1].",
+     "Merge: [4, 9] and [1, 7].",
+     "Merge: [1, 4, 7, 9]."
+    ],
+    "tip": "Show splitting and merging levels separately."
+   },
+   {
+    "q": "Give one advantage of bubble sort compared with merge sort.",
+    "marks": 1,
+    "model": [
+     "Uses less memory / sorts in place, or simpler to code, or quick on an already/nearly sorted list."
+    ],
+    "tip": "Any one valid advantage."
+   },
+   {
+    "q": "Give one advantage of merge sort compared with bubble sort.",
+    "marks": 1,
+    "model": [
+     "Faster / more time efficient on large lists."
+    ],
+    "tip": "Add 'on large lists' for safety."
+   },
+   {
+    "q": "Explain why a swap in bubble sort needs a temporary variable.",
+    "marks": 2,
+    "model": [
+     "When the first value is overwritten by the second, the first value would be lost.",
+     "The temporary variable stores the first value so it can be copied into the second position."
+    ],
+    "tip": "Explain what goes wrong without it."
+   },
+   {
+    "q": "A school database holds 50000 exam results which need sorting. The server has plenty of memory. Explain which sorting algorithm should be used.",
+    "marks": 2,
+    "model": [
+     "Merge sort.",
+     "The list is large, and merge sort needs far fewer comparisons than bubble sort on large lists; the extra memory it uses is available."
+    ],
+    "tip": "Use the context: size and memory."
+   },
+   {
+    "q": "Compare the merge sort and bubble sort algorithms.",
+    "marks": 6,
+    "model": [
+     "Bubble sort repeatedly passes through the list, comparing adjacent items and swapping them if out of order, until a pass with no swaps.",
+     "Merge sort divides the list into halves until each sub-list has one item, then merges sub-lists in order until one list remains.",
+     "Merge sort is generally much more time efficient on large lists because it needs far fewer comparisons.",
+     "Bubble sort can be quick on a list that is already sorted or nearly sorted, as it can stop after one pass.",
+     "Merge sort needs extra memory for the sub-lists, while bubble sort sorts in place.",
+     "Bubble sort is simpler to code; merge sort is more complex (often recursive). So bubble sort suits small or nearly sorted lists and merge sort suits large lists."
+    ],
+    "tip": "Cover method, time, memory and complexity, then conclude."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Use a bubble sort to sort [5, 2, 4, 1, 3] into ascending order. Show the list after each pass.",
+    "steps": [
+     "Pass 1: 5>2 swap [2,5,4,1,3]; 5>4 swap [2,4,5,1,3]; 5>1 swap [2,4,1,5,3]; 5>3 swap [2,4,1,3,5]. 4 swaps.",
+     "Pass 2: 2<4 no swap; 4>1 swap [2,1,4,3,5]; 4>3 swap [2,1,3,4,5]; 4<5 no swap. 2 swaps.",
+     "Pass 3: 2>1 swap [1,2,3,4,5]; then 2<3, 3<4, 4<5 no swaps. 1 swap.",
+     "Pass 4: no swaps at all, so the algorithm stops.",
+     "Total: 4 passes, 16 comparisons, 7 swaps."
+    ],
+    "ans": "[1, 2, 3, 4, 5], confirmed sorted after pass 4 made no swaps."
+   },
+   {
+    "q": "Use a merge sort to sort [6, 3, 8, 1, 5, 2, 7, 4].",
+    "steps": [
+     "Split into halves: [6, 3, 8, 1] and [5, 2, 7, 4].",
+     "Split again: [6, 3] [8, 1] [5, 2] [7, 4].",
+     "Split into single items: [6] [3] [8] [1] [5] [2] [7] [4].",
+     "Merge pairs in order: [3, 6] [1, 8] [2, 5] [4, 7].",
+     "Merge pairs again: [1, 3, 6, 8] and [2, 4, 5, 7].",
+     "Final merge, comparing front items each time: [1, 2, 3, 4, 5, 6, 7, 8]."
+    ],
+    "ans": "[1, 2, 3, 4, 5, 6, 7, 8]."
+   },
+   {
+    "q": "Bubble sort is used on the already sorted list [1, 2, 3, 4, 5, 6]. How many passes and comparisons does it need, and what does this show?",
+    "steps": [
+     "Pass 1 compares each adjacent pair: (1,2) (2,3) (3,4) (4,5) (5,6), which is 5 comparisons.",
+     "No pair is out of order, so no swaps are made.",
+     "A pass with no swaps means the list is sorted, so the algorithm stops.",
+     "Merge sort would still split the list into single items and merge them all back."
+    ],
+    "ans": "1 pass and 5 comparisons. Bubble sort is very efficient on already sorted (or nearly sorted) data."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.0.5",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-11T01:38:34.260Z"
+ }
+}
