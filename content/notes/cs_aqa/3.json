@@ -4224,5 +4224,2380 @@
   "src": "pre",
   "by": "claude/claude-opus-5-5",
   "ts": "2026-12-12T01:23:09.013Z"
+ },
+ "cs_aqa.3.10": {
+  "summary": "An **embedded system** is a computer system built into a larger device to perform a **dedicated function**, such as controlling a washing machine, a car's engine or a smart thermostat. A **non-embedded** (general-purpose) computer, such as a laptop or desktop PC, can run many different programs chosen by the user. AQA expects you to define an embedded system, give examples, and explain how embedded systems differ from non-embedded systems in purpose, hardware, software, user interface, cost and power use.",
+  "core": [
+   {
+    "h": "What is an embedded system?",
+    "p": "An **embedded system** is a computer system with a **dedicated function within a larger mechanical or electrical system**. It is usually built into the device it controls, so the user often does not think of it as a computer at all. It has a processor, memory and input/output, just like any computer, but it is designed to do one job (or a small set of related jobs) very well.",
+    "bullets": [
+     "**Dedicated function**: performs one specific task or a limited set of tasks",
+     "**Part of a larger device**: built into the product it controls",
+     "Has a processor (often a microcontroller), memory and inputs/outputs",
+     "Program usually fixed, stored in ROM or flash memory as firmware",
+     "Often has little or no traditional user interface",
+     "User cannot normally install new programs on it"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Embedded system",
+      "p": "A computer system with a dedicated function within a larger mechanical or electrical system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What is a non-embedded system?",
+    "p": "A **non-embedded system** is a **general-purpose** computer that can carry out a wide range of tasks. The user can install, run and remove many different applications, and the hardware is designed to be flexible. Desktop PCs, laptops and servers are typical non-embedded systems.",
+    "bullets": [
+     "**General purpose**: can perform many different tasks",
+     "User can install and run a variety of software",
+     "Runs a full operating system (e.g. Windows, macOS, Linux)",
+     "More powerful processor, more RAM and large secondary storage",
+     "Full user interface: keyboard, mouse, monitor, touchscreen",
+     "Higher cost and higher power consumption"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Non-embedded system",
+      "p": "A general-purpose computer system that can run a wide variety of programs chosen by the user."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Examples of embedded systems",
+    "p": "Embedded systems are everywhere. Being able to name and explain examples is essential, especially explaining what the embedded system actually controls in each device.",
+    "bullets": [
+     "**Washing machine**: controls water intake, temperature, drum speed and timing",
+     "**Microwave oven**: controls power level and cooking time",
+     "**Car engine management system**: controls fuel injection and ignition timing",
+     "**Anti-lock braking system (ABS)**: monitors wheel speed and adjusts braking",
+     "**Central heating thermostat**: turns boiler on/off to keep a set temperature",
+     "**Digital camera**: controls focus, exposure and image storage",
+     "**Traffic lights**, burglar alarms, pacemakers, fitness trackers, smart TVs, set-top boxes, MP3 players"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Specific examples",
+      "p": "Write 'the system controlling a washing machine' or 'a washing machine' rather than vague answers like 'electronics'."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Everyday devices containing embedded systems, each controlling one dedicated function inside a larger product.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"150\" y=\"95\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"200\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Embedded</text><text x=\"200\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">systems</text><rect x=\"15\" y=\"20\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"72\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Washing machine</text><rect x=\"270\" y=\"20\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"327\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Microwave</text><rect x=\"15\" y=\"102\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"72\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Car ABS</text><rect x=\"270\" y=\"102\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"327\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Thermostat</text><rect x=\"15\" y=\"184\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"72\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Traffic lights</text><rect x=\"270\" y=\"184\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"327\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Pacemaker</text><line x1=\"130\" y1=\"50\" x2=\"160\" y2=\"95\" stroke=\"#1b2540\"/><line x1=\"270\" y1=\"50\" x2=\"240\" y2=\"95\" stroke=\"#1b2540\"/><line x1=\"130\" y1=\"120\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"270\" y1=\"120\" x2=\"250\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"130\" y1=\"190\" x2=\"160\" y2=\"145\" stroke=\"#1b2540\"/><line x1=\"270\" y1=\"190\" x2=\"240\" y2=\"145\" stroke=\"#1b2540\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Examples of non-embedded systems",
+    "p": "Non-embedded systems are recognisable as computers in their own right and are used for many purposes by their users.",
+    "bullets": [
+     "Desktop PC: office work, gaming, programming, web browsing",
+     "Laptop: same flexibility, portable",
+     "Servers: run many services such as web hosting and file storage",
+     "General-purpose tablets and smartphones are usually treated as non-embedded because users install many apps",
+     "Key test: can the user choose and install different programs for different tasks?"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Smartphones",
+      "p": "A smartphone is general purpose (non-embedded) because it runs many user-installed apps, even though it contains embedded systems inside it (e.g. the camera controller)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How an embedded system works: input, process, output",
+    "p": "Most embedded systems are control systems. **Sensors** provide input about the environment, the **processor** (microcontroller) runs the fixed program to make decisions, and **actuators** or outputs carry out actions. This often happens in a continuous loop, sometimes in **real time**.",
+    "bullets": [
+     "Input: sensors (temperature, pressure, light, motion) or simple buttons/dials",
+     "Process: microcontroller compares readings with stored values and decides what to do",
+     "Output: actuators (motors, valves, heaters, pumps), lights, displays, buzzers",
+     "Program stored as **firmware** in ROM/flash so it is ready at power on",
+     "Loop repeats continuously while the device is on",
+     "Real-time systems must respond within strict time limits (e.g. ABS, airbags)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Firmware",
+      "p": "The control program is held in non-volatile memory (ROM/flash) because it must be present every time the device is switched on and rarely needs changing."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A washing machine's embedded system: sensors and buttons feed the microcontroller, which runs firmware from ROM and controls actuators such as the motor, heater and water valve.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"e1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#1b2540\"/></marker></defs><text x=\"60\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d4ed8\">INPUT</text><rect x=\"10\" y=\"40\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"61\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Temperature</text><rect x=\"10\" y=\"100\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"121\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Water level</text><rect x=\"10\" y=\"160\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"181\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Buttons / dial</text><text x=\"200\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b45309\">PROCESS</text><rect x=\"145\" y=\"70\" width=\"110\" height=\"100\" rx=\"10\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"200\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Micro-</text><text x=\"200\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">controller</text><text x=\"200\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">firmware in ROM</text><text x=\"340\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" fill=\"#15803d\">OUTPUT</text><rect x=\"290\" y=\"40\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"340\" y=\"61\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Drum motor</text><rect x=\"290\" y=\"100\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"340\" y=\"121\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Heater</text><rect x=\"290\" y=\"160\" width=\"100\" height=\"34\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"340\" y=\"181\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Water valve</text><line x1=\"110\" y1=\"57\" x2=\"143\" y2=\"90\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><line x1=\"110\" y1=\"117\" x2=\"143\" y2=\"117\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><line x1=\"110\" y1=\"177\" x2=\"143\" y2=\"150\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><line x1=\"255\" y1=\"90\" x2=\"288\" y2=\"57\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><line x1=\"255\" y1=\"117\" x2=\"288\" y2=\"117\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><line x1=\"255\" y1=\"150\" x2=\"288\" y2=\"177\" stroke=\"#1b2540\" marker-end=\"url(#e1)\"/><text x=\"200\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b21a8\">loop repeats continuously</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Hardware of embedded systems",
+    "p": "Embedded systems use hardware designed for their single task. Because the task is known in advance, the designer can choose the smallest, cheapest, lowest-power components that will do the job.",
+    "bullets": [
+     "Often a **microcontroller**: processor, RAM, ROM/flash and I/O on a single chip",
+     "Low processing power and small amounts of memory are enough",
+     "Little or no secondary storage",
+     "Small physical size so it fits inside the product",
+     "**Low power consumption**: important for battery devices and heat",
+     "Often must be very reliable and run for years without restarting"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Microcontroller",
+      "p": "A single chip containing a processor, memory and input/output, used to control an embedded system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Software of embedded systems",
+    "p": "Embedded software is written for one device and is usually fixed. It is stored as firmware in ROM or flash memory and starts automatically when the device is switched on.",
+    "bullets": [
+     "Single, fixed program (firmware) rather than many applications",
+     "Stored in non-volatile memory (ROM/flash)",
+     "Usually no full operating system, or a very small specialised one",
+     "User cannot install other programs",
+     "Updates are rare; some devices allow firmware updates (e.g. smart TVs)",
+     "Code is often written to be efficient because of limited memory and processing power"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Why ROM?",
+      "p": "Firmware is in ROM because it is non-volatile (present at power on) and should not be accidentally changed."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Key differences: embedded versus non-embedded",
+    "p": "This is the most commonly examined part of the topic. Compare on purpose, hardware, software, interface, cost and power, always giving both sides.",
+    "bullets": [
+     "Purpose: dedicated function vs general purpose",
+     "Location: inside a larger device vs a stand-alone computer",
+     "Software: fixed firmware vs user-installable applications and full OS",
+     "Hardware: low-power, cheap, limited memory vs powerful processor, lots of RAM and storage",
+     "Interface: minimal (buttons, small display) vs full keyboard, mouse, monitor",
+     "Cost and power: cheaper and lower power vs more expensive and higher power"
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Embedded system",
+      "Non-embedded system"
+     ],
+     "rows": [
+      [
+       "Purpose",
+       "Dedicated function",
+       "General purpose"
+      ],
+      [
+       "Where it is",
+       "Part of a larger device",
+       "Stand-alone computer"
+      ],
+      [
+       "Software",
+       "Fixed firmware in ROM/flash",
+       "Many apps, full OS"
+      ],
+      [
+       "Install software?",
+       "No (or firmware updates only)",
+       "Yes, user chooses"
+      ],
+      [
+       "Processing power",
+       "Low, enough for task",
+       "High"
+      ],
+      [
+       "Memory/storage",
+       "Small; little or no storage",
+       "Large RAM and storage"
+      ],
+      [
+       "User interface",
+       "Minimal or none",
+       "Full I/O devices"
+      ],
+      [
+       "Power use",
+       "Low",
+       "Higher"
+      ],
+      [
+       "Cost per unit",
+       "Low",
+       "Higher"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "Embedded systems are dedicated, built in and low power; non-embedded systems are general purpose, run many programs and need more power.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"15\" width=\"175\" height=\"210\" rx=\"12\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"102\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Embedded</text><text x=\"102\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Dedicated function</text><text x=\"102\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Inside larger device</text><text x=\"102\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Fixed firmware</text><text x=\"102\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Low power, low cost</text><text x=\"102\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Minimal interface</text><text x=\"102\" y=\"206\" font-size=\"11\" text-anchor=\"middle\" fill=\"#b45309\">e.g. microwave</text><rect x=\"210\" y=\"15\" width=\"175\" height=\"210\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"297\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Non-embedded</text><text x=\"297\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">General purpose</text><text x=\"297\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Stand-alone computer</text><text x=\"297\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Install many apps</text><text x=\"297\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Higher power, cost</text><text x=\"297\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Full interface</text><text x=\"297\" y=\"206\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d4ed8\">e.g. laptop</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Advantages of embedded systems",
+    "p": "Because they are designed for one job, embedded systems can be optimised in ways that general-purpose computers cannot.",
+    "bullets": [
+     "**Cheap** to mass-produce: only the hardware needed is included",
+     "**Small**: fit inside products",
+     "**Low power**: long battery life, little heat",
+     "**Reliable**: simple, well-tested fixed program with fewer things to go wrong",
+     "Fast, predictable response for their task (important for real-time control)",
+     "Start instantly because firmware is ready in ROM"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Limitations of embedded systems",
+    "p": "The same features that make embedded systems efficient also limit them.",
+    "bullets": [
+     "Can only perform their dedicated task",
+     "Difficult or impossible to upgrade or add new features",
+     "Limited processing power and memory",
+     "Faults in firmware may require replacing the device or a technician update",
+     "Connected embedded devices (smart home, Internet of Things) may have weak security and be hard to patch"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Not 'no processor'",
+      "p": "Embedded systems DO contain a CPU, memory and I/O; they are real computers, just dedicated ones."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Identifying embedded systems in exam questions",
+    "p": "Exam questions may list devices and ask which contain embedded systems, or ask you to explain why a device is embedded. Apply the definition and justify.",
+    "bullets": [
+     "Ask: does it have a single dedicated function?",
+     "Ask: is the computer part of a larger device?",
+     "Ask: can the user install other programs? If no, likely embedded",
+     "Justify with the device's actual function, e.g. 'controls the wash cycle'",
+     "For 'why use an embedded system here?': cheap, small, low power, reliable, only one task needed"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Two-part justification",
+      "p": "Name the dedicated function AND state it is part of a larger device."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Grade 9 checklist",
+    "p": "Combine the definition, examples and justified comparisons.",
+    "bullets": [
+     "Definition: a computer system with a dedicated function within a larger mechanical or electrical system",
+     "Examples: washing machine, microwave, car ABS/engine management, thermostat, traffic lights",
+     "Non-embedded: general purpose, user installs software (PC, laptop)",
+     "Differences: purpose, software, hardware power, interface, cost, power use",
+     "Firmware held in ROM/flash: non-volatile and not meant to change",
+     "Embedded systems contain processor, memory and I/O, often on a microcontroller"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Definition",
+      "p": "Learn the AQA wording exactly: dedicated function within a larger mechanical or electrical system."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Specialist tool versus Swiss army knife",
+   "p": "An embedded system is like a specialist tool such as a tin opener built into a kitchen gadget: it does one job, cheaply, reliably and without fuss, and you never think of it separately from the gadget. A non-embedded computer is like a Swiss army knife: it can do many different jobs and you choose which tool to pull out, but it is bigger, costs more and is less optimised for any single job. The analogy breaks down because a Swiss army knife's tools are fixed, whereas a general-purpose computer can gain completely new abilities by installing new software."
+  },
+  "terms": [
+   {
+    "t": "Embedded system",
+    "d": "A computer system with a dedicated function within a larger mechanical or electrical system."
+   },
+   {
+    "t": "Non-embedded system",
+    "d": "A general-purpose computer able to run a wide range of programs chosen by the user."
+   },
+   {
+    "t": "General purpose",
+    "d": "Able to perform many different tasks depending on the software installed."
+   },
+   {
+    "t": "Dedicated function",
+    "d": "A single, specific task (or small set of related tasks) a system is designed to perform."
+   },
+   {
+    "t": "Microcontroller",
+    "d": "A single chip combining a processor, memory and input/output, used in embedded systems."
+   },
+   {
+    "t": "Firmware",
+    "d": "Software permanently stored in ROM or flash memory that controls a device's hardware."
+   },
+   {
+    "t": "ROM",
+    "d": "Non-volatile, read-only memory often used to store an embedded system's firmware."
+   },
+   {
+    "t": "Sensor",
+    "d": "An input device that measures a physical quantity such as temperature, pressure or light."
+   },
+   {
+    "t": "Actuator",
+    "d": "An output device that produces movement or a physical action, e.g. motor, valve, pump."
+   },
+   {
+    "t": "Control system",
+    "d": "A system that uses sensor input and a program to control outputs, often in a continuous loop."
+   },
+   {
+    "t": "Real-time system",
+    "d": "A system that must respond to inputs within a guaranteed, very short time, e.g. ABS or airbags."
+   },
+   {
+    "t": "Internet of Things (IoT)",
+    "d": "Everyday embedded devices connected to the internet, such as smart thermostats and doorbells."
+   },
+   {
+    "t": "User interface",
+    "d": "The means by which a user interacts with a system, e.g. buttons, display, keyboard."
+   },
+   {
+    "t": "Low power consumption",
+    "d": "Using little electrical energy, which extends battery life and reduces heat."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An embedded system is a computer without a processor.",
+    "r": "An embedded system contains a processor, memory and input/output; it is a computer with a dedicated function."
+   },
+   {
+    "w": "A laptop is an embedded system because it has components built in.",
+    "r": "A laptop is a general-purpose non-embedded system because it can run many different programs chosen by the user."
+   },
+   {
+    "w": "Embedded systems are more powerful than PCs.",
+    "r": "Embedded systems usually have less processing power and memory, as they only need enough for their dedicated task."
+   },
+   {
+    "w": "Embedded systems store their programs on a hard disk.",
+    "r": "Embedded programs (firmware) are usually stored in ROM or flash memory."
+   },
+   {
+    "w": "An embedded system is any small computer.",
+    "r": "The key feature is a dedicated function within a larger mechanical or electrical system, not size."
+   },
+   {
+    "w": "Embedded systems are expensive because they are specialised.",
+    "r": "Embedded systems are cheap to mass-produce because they only include the hardware needed for one task."
+   },
+   {
+    "w": "Users can easily install new apps on a washing machine.",
+    "r": "Embedded systems run fixed firmware; users cannot normally install other software."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term embedded system.",
+    "marks": 1,
+    "model": [
+     "A computer system with a dedicated function within a larger mechanical/electrical system"
+    ],
+    "tip": "Dedicated function + part of a larger system."
+   },
+   {
+    "q": "Give two examples of devices that contain an embedded system.",
+    "marks": 2,
+    "model": [
+     "Any two from: washing machine, microwave, dishwasher, car engine management/ABS, central heating thermostat, traffic lights, digital camera, pacemaker"
+    ],
+    "tip": "Avoid laptop/PC."
+   },
+   {
+    "q": "Give one example of a non-embedded system.",
+    "marks": 1,
+    "model": [
+     "Desktop PC / laptop / server"
+    ],
+    "tip": "A general-purpose computer."
+   },
+   {
+    "q": "Explain two differences between an embedded system and a non-embedded system.",
+    "marks": 4,
+    "model": [
+     "Embedded has a dedicated function whereas non-embedded is general purpose",
+     "Embedded software is fixed firmware whereas non-embedded allows the user to install many programs",
+     "Embedded uses less processing power/memory whereas non-embedded has more powerful hardware",
+     "Embedded is cheaper / uses less power whereas non-embedded costs more / uses more power",
+     "Embedded has minimal user interface whereas non-embedded has full I/O",
+     "(Two differences, each with both sides = 2 marks)"
+    ],
+    "tip": "Give both sides of each difference."
+   },
+   {
+    "q": "Explain why the program for an embedded system is often stored in ROM.",
+    "marks": 2,
+    "model": [
+     "ROM is non-volatile so the program is available when the device is switched on",
+     "ROM is read only so the program cannot be accidentally changed/deleted (it does not need to change)"
+    ],
+    "tip": "Link properties to the need."
+   },
+   {
+    "q": "Explain why a microwave oven uses an embedded system rather than a general-purpose computer.",
+    "marks": 3,
+    "model": [
+     "It only needs to perform a dedicated task (control power and time)",
+     "An embedded system is cheaper to manufacture",
+     "It is smaller so fits inside the oven",
+     "Uses less power / more reliable",
+     "(Any three)"
+    ],
+    "tip": "Apply each point to the microwave."
+   },
+   {
+    "q": "Describe how an embedded system in a central heating thermostat controls the temperature of a house.",
+    "marks": 3,
+    "model": [
+     "A temperature sensor measures the room temperature",
+     "The processor compares it with the set (target) temperature",
+     "If below target, it switches the boiler/heating on; if above, switches it off",
+     "Process repeats continuously"
+    ],
+    "tip": "Input, process, output, loop."
+   },
+   {
+    "q": "State two characteristics of the hardware used in an embedded system.",
+    "marks": 2,
+    "model": [
+     "Low processing power",
+     "Small amount of memory / little or no secondary storage",
+     "Low power consumption",
+     "Small physical size",
+     "Often a microcontroller on a single chip"
+    ],
+    "tip": "Hardware, not software."
+   },
+   {
+    "q": "A student says a smartphone is an embedded system. Evaluate this statement.",
+    "marks": 4,
+    "model": [
+     "A smartphone is general purpose: the user can install and run many different apps",
+     "So it is better classed as a non-embedded system",
+     "However it contains embedded systems within it, e.g. camera controller, modem",
+     "It is a stand-alone device rather than a component with a dedicated function in a larger system"
+    ],
+    "tip": "Give a conclusion with justification."
+   },
+   {
+    "q": "Discuss the advantages and disadvantages of using embedded systems in household appliances.",
+    "marks": 6,
+    "model": [
+     "Advantage: cheap to mass-produce as only necessary hardware included",
+     "Advantage: small, fits inside the appliance",
+     "Advantage: low power consumption",
+     "Advantage: reliable and responds quickly as it runs one fixed program",
+     "Disadvantage: cannot be used for other tasks",
+     "Disadvantage: difficult to upgrade / add features",
+     "Disadvantage: if connected to the internet may have security weaknesses that are hard to patch",
+     "Justified conclusion: benefits outweigh limitations for appliances that only need one function"
+    ],
+    "tip": "Balance both sides and conclude."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Model answer: For each device state whether it is embedded or non-embedded and justify: (a) a dishwasher, (b) a desktop PC, (c) a car's anti-lock braking system.",
+    "steps": [
+     "(a) Dishwasher: embedded, because its computer has the dedicated function of controlling wash cycles and is part of a larger appliance",
+     "(b) Desktop PC: non-embedded, because it is general purpose and the user can install many programs",
+     "(c) ABS: embedded, because it has the dedicated function of controlling braking and is part of the car"
+    ],
+    "ans": "Dishwasher and ABS are embedded; the desktop PC is non-embedded."
+   },
+   {
+    "q": "Applied example: describe the operation of the embedded system in a washing machine during the heating stage of a wash.",
+    "steps": [
+     "User selects a 40 degree programme using a dial (input)",
+     "Water level sensor confirms the drum has filled; microcontroller closes the water valve",
+     "Temperature sensor sends readings to the microcontroller",
+     "Firmware compares the reading with 40 degrees",
+     "Below 40: heater switched on; at 40: heater switched off",
+     "Readings repeated continuously throughout the stage"
+    ],
+    "ans": "Sensors provide input, the microcontroller runs firmware from ROM to compare with stored values, and actuators (valve, heater) are controlled in a continuous loop."
+   },
+   {
+    "q": "Model answer: Explain two reasons why embedded systems usually have low processing power and little memory. (4 marks)",
+    "steps": [
+     "Reason 1: they only perform a dedicated task",
+     "So only enough processing power and memory for that task is needed",
+     "Reason 2: keeping hardware minimal reduces cost and power consumption",
+     "This makes devices cheaper to mass-produce and gives longer battery life / less heat"
+    ],
+    "ans": "A dedicated task needs only modest hardware, and minimal hardware keeps cost and power use low."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.3.10",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:02.641Z"
+ },
+ "cs_aqa.3.7": {
+  "summary": "The CPU runs every program by repeating the **Fetch-Execute cycle**: fetch an instruction from main memory, decode it, then execute it, billions of times per second. How fast it gets through instructions depends mainly on three factors AQA names: **clock speed** (cycles per second), **number of processor cores** (how many instructions can be processed at the same time) and **cache size** and type (how often the CPU can avoid waiting for slower RAM). At grade 9 you must explain WHY each factor helps and why the improvement is limited in real life.",
+  "core": [
+   {
+    "h": "What CPU performance means",
+    "p": "CPU performance is how many instructions the processor can complete in a given time. A faster CPU finishes tasks sooner, runs more programs at once without slowing down and keeps applications responsive. AQA expects you to explain the effect of clock speed, number of cores and cache size (and cache type) on performance.",
+    "bullets": [
+     "Performance = how quickly instructions are fetched, decoded and executed",
+     "Every instruction goes through the **Fetch-Execute cycle**",
+     "Three main factors: **clock speed**, **number of cores**, **cache size/type**",
+     "Each factor helps in a different way, and each has limits",
+     "Exam answers must link the factor to MORE instructions processed per second"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The golden link",
+      "p": "Always finish with the consequence: so more instructions can be executed per second, so the CPU performs better."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The Fetch-Execute cycle overview",
+    "p": "The CPU carries out a program by repeatedly fetching an instruction from main memory, decoding it to work out what it means, and executing it. This loop continues until the computer is switched off. It is sometimes called the Fetch-Decode-Execute cycle.",
+    "bullets": [
+     "**Fetch**: the next instruction is copied from main memory into the CPU",
+     "**Decode**: the control unit works out what the instruction means",
+     "**Execute**: the instruction is carried out (e.g. a calculation by the ALU, or data loaded/stored)",
+     "The cycle then repeats for the next instruction",
+     "Instructions and data are both stored in main memory (stored program concept)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Fetch-Execute cycle",
+      "p": "The continuous process by which the CPU fetches an instruction from main memory, decodes it and executes it."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The fetch stage in detail",
+    "p": "The **program counter (PC)** holds the memory address of the next instruction. That address is copied to the **memory address register (MAR)** and sent along the address bus. The instruction stored at that address is sent back along the data bus into the **memory buffer register (MBR)**, also called the memory data register. The program counter is then incremented so it points to the following instruction.",
+    "bullets": [
+     "Address copied from **PC** to **MAR**",
+     "Address sent to main memory on the **address bus**; control unit sends a read signal on the **control bus**",
+     "Instruction at that address copied along the **data bus** into the **MBR / MDR**",
+     "**PC incremented** by 1 so it holds the address of the next instruction",
+     "Instruction then passed on to be decoded"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Order matters",
+      "p": "In a sequencing question, the PC is incremented during the fetch stage, before decode and execute."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Fetch stage: the address in the program counter goes to the MAR and along the address bus; the instruction comes back along the data bus into the MBR, then the PC is incremented.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"a1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"200\" height=\"200\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#1b2540\"/><text x=\"110\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">CPU</text><rect x=\"30\" y=\"60\" width=\"160\" height=\"36\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"110\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Program Counter (PC)</text><rect x=\"30\" y=\"120\" width=\"160\" height=\"36\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"110\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">MAR</text><rect x=\"30\" y=\"172\" width=\"160\" height=\"36\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"110\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">MBR (MDR)</text><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"118\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a1)\"/><rect x=\"290\" y=\"60\" width=\"100\" height=\"150\" rx=\"8\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"340\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Main memory</text><line x1=\"190\" y1=\"138\" x2=\"288\" y2=\"138\" stroke=\"#b45309\" stroke-width=\"2\" marker-end=\"url(#a1)\"/><text x=\"240\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"#b45309\">address bus</text><line x1=\"290\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#15803d\" stroke-width=\"2\" marker-end=\"url(#a1)\"/><text x=\"240\" y=\"206\" font-size=\"11\" text-anchor=\"middle\" fill=\"#15803d\">data bus</text><text x=\"200\" y=\"232\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Then PC = PC + 1</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Decode and execute stages",
+    "p": "In the decode stage the **control unit** interprets the instruction to find out what operation is needed and what data (operand) it uses. In the execute stage the instruction is carried out: the **ALU** may perform an arithmetic or logic operation, data may be loaded from or stored in memory, or the program counter may be changed for a jump/branch.",
+    "bullets": [
+     "Decode: control unit splits the instruction into **opcode** (operation) and **operand** (data or address)",
+     "Control unit sends control signals to the components needed",
+     "Execute: ALU does calculations and comparisons (e.g. ADD, compare)",
+     "Execute may read/write main memory (load/store)",
+     "A branch/jump instruction changes the value in the PC",
+     "Results are often held in a register (e.g. the accumulator)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Decoding is not done by the ALU",
+      "p": "The control unit decodes; the ALU only does arithmetic and logic during execute."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The Fetch-Execute cycle is a continuous loop: fetch from memory, decode in the control unit, execute (often using the ALU), then repeat.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"a2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"140\" y=\"15\" width=\"120\" height=\"50\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"200\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">FETCH</text><text x=\"200\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">from main memory</text><rect x=\"260\" y=\"160\" width=\"125\" height=\"50\" rx=\"10\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"322\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">DECODE</text><text x=\"322\" y=\"199\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">by control unit</text><rect x=\"15\" y=\"160\" width=\"125\" height=\"50\" rx=\"10\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"77\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">EXECUTE</text><text x=\"77\" y=\"199\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">e.g. ALU calculates</text><path d=\"M262,50 Q320,80 322,156\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a2)\"/><path d=\"M258,190 L144,190\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a2)\"/><path d=\"M77,158 Q80,80 136,50\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#a2)\"/><text x=\"200\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b21a8\">repeats continuously</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Clock speed",
+    "p": "The **clock** sends out regular electrical pulses that keep all the CPU's components in step. **Clock speed** is the number of cycles the clock completes per second, measured in **hertz (Hz)**; modern CPUs run at gigahertz (GHz), billions of cycles per second. Each cycle allows a step of the Fetch-Execute cycle to happen, so a higher clock speed means more instructions can be fetched, decoded and executed every second.",
+    "bullets": [
+     "Clock speed measured in Hz: 1 GHz = 1 000 000 000 cycles per second",
+     "A 3.5 GHz CPU completes 3.5 billion cycles per second",
+     "**Higher clock speed = more instructions executed per second = better performance**",
+     "Doubling clock speed does not always double performance: the CPU may be waiting for data from RAM",
+     "Higher clock speeds produce more **heat** and use more power, so need better cooling",
+     "**Overclocking** runs a CPU faster than its rated speed: faster but risks overheating/instability"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Clock speed",
+      "p": "The number of instruction cycles (pulses) the CPU's clock produces per second, measured in hertz."
+     },
+     {
+      "k": "warn",
+      "t": "Not a speed in metres",
+      "p": "Clock speed is a frequency (cycles per second), not how fast electricity travels."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Number of processor cores",
+    "p": "A **core** is a complete processing unit able to fetch, decode and execute instructions on its own. A multi-core processor (dual-core, quad-core, octa-core) has several cores on one chip, so it can process several instructions at the same time, in parallel. This increases the number of instructions completed per second, especially when running many programs or programs written to use multiple cores.",
+    "bullets": [
+     "Each core runs its own Fetch-Execute cycle independently",
+     "More cores = more instructions processed **simultaneously**",
+     "Great for multitasking: different programs can run on different cores",
+     "Doubling cores does **not** double performance",
+     "Some tasks cannot be split up: each step depends on the previous result (sequential)",
+     "Software must be written to use multiple cores, otherwise extra cores sit idle",
+     "Cores share resources (e.g. L3 cache, RAM, buses), and coordinating cores takes time"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why not double?",
+      "p": "Not all programs can be split into parallel tasks, and the cores must communicate and share memory, which adds overhead."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A quad-core CPU can work on four instructions at once, one per core, while a single-core CPU must process instructions one after another.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"40\" width=\"150\" height=\"150\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"90\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Single-core CPU</text><rect x=\"40\" y=\"80\" width=\"100\" height=\"70\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"90\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Core 1</text><text x=\"90\" y=\"215\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">1 instruction at a time</text><rect x=\"225\" y=\"40\" width=\"160\" height=\"150\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"305\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Quad-core CPU</text><rect x=\"238\" y=\"52\" width=\"64\" height=\"58\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"270\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Core 1</text><rect x=\"308\" y=\"52\" width=\"64\" height=\"58\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"340\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Core 2</text><rect x=\"238\" y=\"120\" width=\"64\" height=\"58\" rx=\"6\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"270\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Core 3</text><rect x=\"308\" y=\"120\" width=\"64\" height=\"58\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"340\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Core 4</text><text x=\"305\" y=\"215\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">up to 4 at the same time</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Cache memory and why it speeds up the CPU",
+    "p": "**Cache** is a small amount of very fast memory built into or very close to the CPU. It stores copies of frequently used instructions and data. Accessing main memory (RAM) is much slower than the CPU can process, so without cache the CPU would spend a lot of time waiting. When the CPU needs something, it checks cache first; if it is there (a cache hit) it is fetched much faster than from RAM.",
+    "bullets": [
+     "Cache is faster than RAM but smaller and more expensive per byte",
+     "Holds **frequently used** instructions and data",
+     "CPU checks cache first: **cache hit** = fast, **cache miss** = must fetch from slower RAM",
+     "**Larger cache** = more data can be stored close to the CPU = more cache hits = less waiting for RAM",
+     "So more instructions are executed per second",
+     "Benefit levels off: beyond a point, extra cache gives smaller gains, and larger caches are slightly slower to search and cost more"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cache",
+      "p": "A small amount of fast memory inside or close to the CPU that stores frequently used data and instructions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Cache type: levels L1, L2 and L3",
+    "p": "Cache is arranged in levels. **Level 1 (L1)** cache is the smallest and fastest, inside each core. **Level 2 (L2)** is larger but slower. **Level 3 (L3)** is larger again, slower still, and usually shared between all the cores. The CPU checks L1, then L2, then L3, and only then main memory. The type/level of cache therefore affects performance: the closer and faster the cache that holds the data, the quicker the instruction is processed.",
+    "bullets": [
+     "L1: smallest, fastest, closest to the processor (inside each core)",
+     "L2: larger, slightly slower, often one per core",
+     "L3: largest cache, slowest cache, shared between cores",
+     "All cache levels are still much faster than RAM",
+     "Search order: L1 then L2 then L3 then RAM",
+     "More of the faster cache types (e.g. bigger L1/L2) improves performance most"
+    ],
+    "table": {
+     "head": [
+      "Level",
+      "Size",
+      "Speed",
+      "Location"
+     ],
+     "rows": [
+      [
+       "L1",
+       "Smallest (KB)",
+       "Fastest",
+       "Inside each core"
+      ],
+      [
+       "L2",
+       "Medium",
+       "Fast",
+       "Per core / near core"
+      ],
+      [
+       "L3",
+       "Largest (MB)",
+       "Slowest cache",
+       "Shared by all cores"
+      ],
+      [
+       "RAM",
+       "Much larger (GB)",
+       "Much slower",
+       "Outside CPU"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Cache type marks",
+      "p": "If asked about cache type, mention levels and that L1 is faster than L2 which is faster than L3."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The memory hierarchy near the CPU: each level further from the core is larger but slower. The CPU searches L1, then L2, then L3, then RAM.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"85\" width=\"70\" height=\"70\" rx=\"8\" fill=\"#1d4ed8\" stroke=\"#1b2540\"/><text x=\"50\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\">Core</text><rect x=\"100\" y=\"95\" width=\"55\" height=\"50\" rx=\"6\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"127\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">L1</text><rect x=\"170\" y=\"85\" width=\"60\" height=\"70\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"200\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">L2</text><rect x=\"245\" y=\"72\" width=\"60\" height=\"96\" rx=\"6\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"275\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">L3</text><rect x=\"320\" y=\"55\" width=\"68\" height=\"130\" rx=\"6\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"354\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">RAM</text><line x1=\"100\" y1=\"205\" x2=\"385\" y2=\"205\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"385,200 395,205 385,210\" fill=\"#1b2540\"/><text x=\"240\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">larger capacity, slower access</text><text x=\"200\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Checked in order: L1, L2, L3, RAM</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "How the three factors work together",
+    "p": "The factors are linked. A very high clock speed is wasted if the CPU is constantly waiting for data from RAM, which is why cache matters. Extra cores only help if the work can be split up and each core can get its data quickly. Real performance depends on the balance of all three and on the software being run.",
+    "bullets": [
+     "Clock speed: how many cycles per second each core runs",
+     "Cores: how many instructions in parallel",
+     "Cache: how often the CPU avoids waiting for RAM",
+     "A bottleneck in one factor limits the benefit of the others",
+     "Other factors (not the focus here) such as RAM size can also affect overall system speed"
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "How it improves performance",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Higher clock speed",
+       "More Fetch-Execute cycles per second",
+       "More heat and power; may wait for memory"
+      ],
+      [
+       "More cores",
+       "Several instructions processed at once",
+       "Software must support it; some tasks are sequential"
+      ],
+      [
+       "Larger cache",
+       "More hits, less waiting for slow RAM",
+       "Expensive; diminishing returns"
+      ],
+      [
+       "Faster cache type (L1)",
+       "Data reaches the core quicker",
+       "L1 is very small"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Comparing two CPUs in an exam",
+    "p": "Exam questions often give two CPU specifications and ask which is better or to explain the difference. Compare factor by factor, state which is better on each and explain why, then reach a justified conclusion that considers what the computer will be used for.",
+    "bullets": [
+     "Identify the factor that differs (e.g. 3.2 GHz vs 2.8 GHz)",
+     "State the effect: higher clock speed means more instructions per second",
+     "Consider the task: a game or video editor written for many cores benefits from more cores",
+     "A single-threaded program benefits more from higher clock speed than from extra cores",
+     "Mention cache if given: larger cache reduces RAM accesses",
+     "Conclude with a reason, not just a choice"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the numbers",
+      "p": "Quote the figures from the question; examiners reward applied answers, not generic ones."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Heat, power and practical limits",
+    "p": "Manufacturers cannot simply keep increasing clock speed because faster switching produces more heat and uses more energy. This is a major reason chips gained more cores rather than ever-higher clock speeds. Mobile devices limit clock speed to save battery life.",
+    "bullets": [
+     "Higher clock speed = more heat generated",
+     "Too much heat can damage components or make the CPU unstable",
+     "CPUs may reduce clock speed automatically when hot (throttling)",
+     "Multiple cores give more performance without huge clock speed rises",
+     "Laptops and phones balance performance with battery life"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Overclocking",
+      "p": "Overclocking can improve performance but increases heat; it does not make a CPU last longer."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Grade 9 checklist",
+    "p": "Top answers use precise terms, explain the mechanism and include a limitation or a balanced judgement.",
+    "bullets": [
+     "Name the stages correctly: fetch, decode, execute",
+     "Fetch: address from PC, instruction from main memory, PC incremented",
+     "Decode by the control unit; execute may use the ALU",
+     "Clock speed in Hz/GHz = cycles per second",
+     "Cores allow parallel processing; not double performance",
+     "Cache: faster than RAM, stores frequently used data, L1 fastest",
+     "Always link to: more instructions processed per second"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Three-part answer",
+      "p": "State the factor, explain the mechanism, give the effect on performance."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A kitchen of chefs",
+   "p": "The CPU is a kitchen. Each recipe step is an instruction: the chef reads the next step (fetch), works out what it means (decode) and does it (execute). Clock speed is how fast each chef works. Cores are the number of chefs: four chefs can cook four dishes at once, but they cannot all stir the same pot, so a single dish is not made four times faster. Cache is the worktop next to the chef holding the ingredients used most; RAM is the pantry down the corridor. A bigger worktop means fewer trips to the pantry. The analogy breaks down because real chefs can improvise and do steps in any order, while a CPU strictly follows each instruction in turn, and chefs do not speed up by billions of times per second."
+  },
+  "terms": [
+   {
+    "t": "CPU",
+    "d": "Central processing unit: the component that fetches, decodes and executes program instructions."
+   },
+   {
+    "t": "Fetch-Execute cycle",
+    "d": "The repeated process of fetching an instruction from main memory, decoding it and executing it."
+   },
+   {
+    "t": "Fetch",
+    "d": "Copying the next instruction from main memory into the CPU, using the address held in the program counter."
+   },
+   {
+    "t": "Decode",
+    "d": "The control unit interpreting the instruction to determine what operation to carry out."
+   },
+   {
+    "t": "Execute",
+    "d": "Carrying out the decoded instruction, for example an ALU calculation or a memory load/store."
+   },
+   {
+    "t": "Program counter (PC)",
+    "d": "Register holding the memory address of the next instruction to be fetched."
+   },
+   {
+    "t": "MAR",
+    "d": "Memory address register: holds the address of the memory location to be read from or written to."
+   },
+   {
+    "t": "MBR / MDR",
+    "d": "Memory buffer (data) register: holds the instruction or data just read from, or about to be written to, memory."
+   },
+   {
+    "t": "Clock",
+    "d": "Component that generates regular electrical pulses to synchronise the CPU's operations."
+   },
+   {
+    "t": "Clock speed",
+    "d": "Number of clock cycles per second, measured in hertz (Hz), e.g. 3 GHz = 3 billion cycles per second."
+   },
+   {
+    "t": "Hertz (Hz)",
+    "d": "Unit of frequency: one cycle per second."
+   },
+   {
+    "t": "Core",
+    "d": "An independent processing unit within a CPU that can fetch, decode and execute instructions."
+   },
+   {
+    "t": "Multi-core processor",
+    "d": "A CPU with two or more cores, able to process several instructions simultaneously."
+   },
+   {
+    "t": "Cache",
+    "d": "Small, very fast memory in or near the CPU storing frequently used instructions and data."
+   },
+   {
+    "t": "Cache hit / miss",
+    "d": "Hit: requested data is found in cache. Miss: it is not, so it must be fetched from slower RAM."
+   },
+   {
+    "t": "L1, L2, L3 cache",
+    "d": "Levels of cache: L1 is smallest and fastest, L3 is largest, slowest and usually shared between cores."
+   },
+   {
+    "t": "Overclocking",
+    "d": "Running a CPU at a higher clock speed than the manufacturer's rating, increasing performance and heat."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Doubling the number of cores doubles the speed of the computer.",
+    "r": "Performance improves but not by double: some tasks cannot be split into parallel parts and software must be written to use multiple cores."
+   },
+   {
+    "w": "Clock speed is how fast data travels through the wires.",
+    "r": "Clock speed is the number of cycles (pulses) per second, measured in Hz/GHz."
+   },
+   {
+    "w": "Cache stores files permanently so they load faster.",
+    "r": "Cache is small, fast, volatile memory that holds frequently used instructions and data close to the CPU."
+   },
+   {
+    "w": "The ALU decodes the instruction.",
+    "r": "The control unit decodes instructions; the ALU performs arithmetic and logical operations during execution."
+   },
+   {
+    "w": "Fetch means getting the instruction from the hard disk.",
+    "r": "Instructions are fetched from main memory (RAM)."
+   },
+   {
+    "w": "A bigger cache means more storage for the computer.",
+    "r": "A bigger cache means more frequently used data can be held close to the CPU, so fewer slower RAM accesses are needed."
+   },
+   {
+    "w": "The program counter is incremented after the instruction is executed.",
+    "r": "The PC is incremented during the fetch stage, once the address has been copied to the MAR."
+   },
+   {
+    "w": "A higher clock speed always makes every program faster with no drawbacks.",
+    "r": "It increases instructions per second but produces more heat and uses more power; performance may be limited by waiting for memory."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the unit used to measure clock speed.",
+    "marks": 1,
+    "model": [
+     "Hertz / Hz (accept GHz / MHz)"
+    ],
+    "tip": "Gigahertz alone is accepted."
+   },
+   {
+    "q": "Name the three stages of the Fetch-Execute cycle in the correct order.",
+    "marks": 1,
+    "model": [
+     "Fetch, decode, execute (all three in order)"
+    ],
+    "tip": "Order is required for the mark."
+   },
+   {
+    "q": "State what is meant by a clock speed of 3.2 GHz.",
+    "marks": 1,
+    "model": [
+     "The CPU's clock completes 3.2 billion cycles per second"
+    ],
+    "tip": "Use 'billion' or 3 200 000 000."
+   },
+   {
+    "q": "Explain how increasing the clock speed of a CPU can improve its performance.",
+    "marks": 2,
+    "model": [
+     "More clock cycles per second",
+     "So more instructions can be fetched, decoded and executed per second"
+    ],
+    "tip": "Two linked points: mechanism then effect."
+   },
+   {
+    "q": "Explain why a quad-core processor may not be four times faster than a single-core processor with the same clock speed.",
+    "marks": 2,
+    "model": [
+     "Some programs/tasks cannot be split up to run in parallel",
+     "Software may not be written to use multiple cores",
+     "Cores must share resources / communicate, adding overhead",
+     "(Any two)"
+    ],
+    "tip": "Avoid just saying 'it depends'; give a reason."
+   },
+   {
+    "q": "Describe what cache memory is and explain why increasing cache size can improve CPU performance.",
+    "marks": 3,
+    "model": [
+     "Cache is small, fast memory inside/close to the CPU",
+     "It stores frequently used instructions/data",
+     "Larger cache means more data held, so fewer slower accesses to RAM / more cache hits",
+     "So instructions are processed faster"
+    ],
+    "tip": "Max 3: definition plus mechanism plus effect."
+   },
+   {
+    "q": "Describe the fetch stage of the Fetch-Execute cycle.",
+    "marks": 3,
+    "model": [
+     "Address of next instruction held in the program counter is copied to the MAR",
+     "Instruction at that address is copied from main memory (via data bus) to the MBR/MDR",
+     "Program counter is incremented"
+    ],
+    "tip": "Name the registers for full marks."
+   },
+   {
+    "q": "Describe what happens in the decode and execute stages of the Fetch-Execute cycle.",
+    "marks": 2,
+    "model": [
+     "Decode: the control unit interprets/works out what the instruction means",
+     "Execute: the instruction is carried out, e.g. ALU performs calculation / data loaded or stored"
+    ],
+    "tip": "Say who decodes: the control unit."
+   },
+   {
+    "q": "Explain the difference between L1 and L3 cache.",
+    "marks": 2,
+    "model": [
+     "L1 is smaller than L3",
+     "L1 is faster than L3",
+     "L1 is inside each core whereas L3 is usually shared between cores",
+     "(Any two)"
+    ],
+    "tip": "Comparative words: smaller, faster."
+   },
+   {
+    "q": "A school is choosing between CPU A (2.4 GHz, 8 cores, 16 MB cache) and CPU B (3.6 GHz, 4 cores, 8 MB cache) for computers used for video editing. Discuss which CPU would be more suitable.",
+    "marks": 6,
+    "model": [
+     "CPU B has a higher clock speed so each core executes more instructions per second",
+     "CPU B would be better for single-threaded tasks",
+     "CPU A has more cores so can process more instructions simultaneously",
+     "Video editing software is usually designed to use many cores in parallel",
+     "CPU A has larger cache so fewer slow RAM accesses / more cache hits",
+     "Doubling cores does not double performance; parallelism depends on software",
+     "Justified conclusion, e.g. CPU A is more suitable because video editing benefits from multiple cores and larger cache"
+    ],
+    "tip": "Cover all three factors, apply to the task and give a justified conclusion."
+   },
+   {
+    "q": "Give one disadvantage of increasing the clock speed of a CPU.",
+    "marks": 1,
+    "model": [
+     "Generates more heat / uses more power / may need better cooling / reduces battery life"
+    ],
+    "tip": "One clear drawback is enough."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A CPU has a clock speed of 2.5 GHz. If it completes one instruction per clock cycle, how many instructions can it execute in 0.1 seconds?",
+    "steps": [
+     "2.5 GHz = 2.5 x 1 000 000 000 = 2 500 000 000 cycles per second",
+     "One instruction per cycle means 2 500 000 000 instructions per second",
+     "In 0.1 s: 2 500 000 000 x 0.1 = 250 000 000"
+    ],
+    "ans": "250 000 000 instructions (250 million)."
+   },
+   {
+    "q": "Model answer: Explain two ways a CPU's design could be changed to improve performance. (4 marks)",
+    "steps": [
+     "Point 1: Increase the clock speed",
+     "Explain: more cycles per second, so more instructions are fetched, decoded and executed per second",
+     "Point 2: Increase the cache size",
+     "Explain: more frequently used data held close to the CPU, so fewer slower RAM accesses and less waiting"
+    ],
+    "ans": "Higher clock speed gives more instructions per second; larger cache reduces time waiting for data from RAM. (Increasing the number of cores, allowing parallel processing, is also creditworthy.)"
+   },
+   {
+    "q": "Applied example: trace the Fetch-Execute cycle for an instruction stored at address 20 that adds a number to the accumulator.",
+    "steps": [
+     "Fetch: PC holds 20; 20 copied to MAR",
+     "Instruction at address 20 copied from main memory to MBR via data bus",
+     "PC incremented to 21",
+     "Decode: control unit interprets the instruction as ADD with an operand",
+     "Execute: ALU adds the operand to the value in the accumulator; result stored in accumulator",
+     "Cycle repeats with the instruction at address 21"
+    ],
+    "ans": "Fetch (PC to MAR, memory to MBR, PC becomes 21), decode by control unit, execute with the ALU, then repeat."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.3.7",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.200Z"
+ },
+ "cs_aqa.3.8": {
+  "summary": "A computer uses several types of memory, each chosen for a job: **registers** and **cache** inside or next to the CPU are tiny but extremely fast, **RAM** is the main memory holding the programs and data currently in use, and **ROM** permanently stores the start-up (boot) instructions. RAM, cache and registers are **volatile** (contents lost when power is off) while ROM is **non-volatile**. Grade 9 answers explain WHY each type is needed by linking speed, capacity, cost and volatility.",
+  "core": [
+   {
+    "h": "Why computers need different types of memory",
+    "p": "No single memory technology is fast, large, cheap and permanent all at once. Very fast memory is expensive, so only small amounts are used close to the CPU. Larger, cheaper memory is slower. Computers therefore combine several types in a **memory hierarchy** so the CPU gets data quickly while the system stays affordable.",
+    "bullets": [
+     "Fast memory is expensive per byte, so it is small",
+     "Cheaper memory gives more capacity but is slower",
+     "The CPU works far faster than RAM can supply data",
+     "Some data must survive power-off (ROM) and some only needs to exist while running (RAM)",
+     "Each type has a specific role: registers, cache, RAM, ROM"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Trade-off",
+      "p": "Speed versus capacity versus cost: the closer to the CPU, the faster, smaller and more expensive per byte."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The memory hierarchy: registers at the top are fastest, smallest and most expensive per byte; moving down, memory gets larger, cheaper and slower.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><polygon points=\"200,15 245,65 155,65\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"200\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">Registers</text><polygon points=\"155,70 245,70 285,115 115,115\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"200\" y=\"97\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Cache</text><polygon points=\"115,120 285,120 325,165 75,165\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"200\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">RAM (main memory)</text><polygon points=\"75,170 325,170 365,215 35,215\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"200\" y=\"197\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Secondary storage</text><line x1=\"30\" y1=\"25\" x2=\"30\" y2=\"150\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"25,25 30,15 35,25\" fill=\"#1b2540\"/><text x=\"38\" y=\"30\" font-size=\"11\" fill=\"#1b2540\">Faster</text><line x1=\"370\" y1=\"25\" x2=\"370\" y2=\"150\" stroke=\"#1b2540\" stroke-width=\"2\"/><polygon points=\"365,150 370,160 375,150\" fill=\"#1b2540\"/><text x=\"362\" y=\"30\" font-size=\"11\" text-anchor=\"end\" fill=\"#1b2540\">Larger</text><text x=\"200\" y=\"234\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">cheaper per byte towards bottom</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Volatile and non-volatile memory",
+    "p": "**Volatile** memory needs a constant power supply to keep its contents; when the power is switched off, the data is lost. **Non-volatile** memory keeps its contents without power. This difference decides what each type of memory can be used for.",
+    "bullets": [
+     "Volatile: RAM, cache, registers",
+     "Non-volatile: ROM (and all secondary storage, such as SSDs and hard disks)",
+     "Unsaved work in RAM is lost in a power cut because RAM is volatile",
+     "The boot instructions must be in non-volatile memory so they exist when the computer is switched on"
+    ],
+    "table": {
+     "head": [
+      "Memory",
+      "Volatile?",
+      "Typical size"
+     ],
+     "rows": [
+      [
+       "Registers",
+       "Volatile",
+       "A few bytes each"
+      ],
+      [
+       "Cache",
+       "Volatile",
+       "KB to MB"
+      ],
+      [
+       "RAM",
+       "Volatile",
+       "GB"
+      ],
+      [
+       "ROM",
+       "Non-volatile",
+       "KB to MB"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Volatile",
+      "p": "Memory that loses its contents when the power is turned off."
+     },
+     {
+      "k": "def",
+      "t": "Non-volatile",
+      "p": "Memory that keeps its contents when the power is turned off."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Main memory",
+    "p": "**Main memory** is memory the CPU can access directly. In AQA terms, main memory is made up of RAM and ROM. Programs must be loaded into main memory before the CPU can run them, because the CPU fetches instructions and data from main memory, not directly from secondary storage.",
+    "bullets": [
+     "Directly accessible by the CPU",
+     "Consists of RAM and ROM",
+     "Holds the instructions and data the CPU is currently using (RAM) and start-up instructions (ROM)",
+     "Faster than secondary storage but has much less capacity",
+     "Programs are copied from secondary storage into RAM to be run"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Memory is not storage",
+      "p": "Main memory (RAM/ROM) is different from secondary storage (hard disk, SSD). Do not call a hard disk 'memory'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "RAM (Random Access Memory)",
+    "p": "**RAM** holds the operating system, the programs currently running and the data they are using. It can be both read from and written to, so its contents change constantly as you open and close programs. RAM is volatile, so everything in it is lost when the computer is turned off, which is why work must be saved to secondary storage.",
+    "bullets": [
+     "Read and write",
+     "**Volatile**: contents lost when power is off",
+     "Stores the OS, running programs and their data",
+     "Much larger than cache or ROM (typically several GB)",
+     "Faster than secondary storage, slower than cache",
+     "More RAM lets more programs/data be held at once, reducing slowdowns"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "RAM",
+      "p": "Volatile, read/write main memory that stores the programs and data currently in use."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "ROM (Read Only Memory)",
+    "p": "**ROM** is non-volatile memory whose contents are written during manufacture and normally cannot be changed by the user. It stores the instructions needed to start the computer, known as the **boot program** (bootstrap loader, part of the BIOS/firmware). When the power is turned on, RAM is empty, so the CPU runs instructions from ROM which check the hardware and load the operating system from secondary storage into RAM.",
+    "bullets": [
+     "**Read only**: contents cannot normally be changed",
+     "**Non-volatile**: keeps contents without power",
+     "Stores the start-up / boot instructions (BIOS, bootstrap loader)",
+     "Small capacity compared with RAM",
+     "Needed because RAM is empty when the computer is switched on",
+     "Common in embedded systems to hold the fixed program"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "ROM",
+      "p": "Non-volatile, read-only main memory that stores the instructions needed to start up the computer."
+     },
+     {
+      "k": "tip",
+      "t": "Why ROM for booting?",
+      "p": "Two marks: it is non-volatile so instructions are there when powered on; it is read only so they cannot be accidentally changed or deleted."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "RAM compared with ROM",
+    "p": "RAM and ROM are both main memory but differ in volatility, whether they can be written to and what they store. This comparison is one of the most common exam questions on this point.",
+    "bullets": [
+     "RAM is volatile; ROM is non-volatile",
+     "RAM is read/write; ROM is read only",
+     "RAM holds programs and data in use; ROM holds boot instructions",
+     "RAM is much larger than ROM",
+     "RAM contents change constantly; ROM contents are fixed"
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "RAM",
+      "ROM"
+     ],
+     "rows": [
+      [
+       "Volatility",
+       "Volatile",
+       "Non-volatile"
+      ],
+      [
+       "Read / write",
+       "Read and write",
+       "Read only"
+      ],
+      [
+       "Contents",
+       "OS, running programs, data",
+       "Boot-up instructions (BIOS)"
+      ],
+      [
+       "Changes?",
+       "Constantly",
+       "Fixed at manufacture"
+      ],
+      [
+       "Typical size",
+       "Gigabytes",
+       "Kilobytes to megabytes"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "RAM and ROM are both main memory: RAM is read/write and volatile, ROM is read only and non-volatile.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"20\" width=\"175\" height=\"200\" rx=\"12\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"102\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">RAM</text><text x=\"102\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Volatile</text><text x=\"102\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Read and write</text><text x=\"102\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Programs in use</text><text x=\"102\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Size: gigabytes</text><rect x=\"210\" y=\"20\" width=\"175\" height=\"200\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"297\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">ROM</text><text x=\"297\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Non-volatile</text><text x=\"297\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Read only</text><text x=\"297\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Boot instructions</text><text x=\"297\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Size: KB to MB</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Cache memory",
+    "p": "**Cache** is a small amount of very fast, volatile memory located inside or very close to the CPU. It holds copies of frequently used instructions and data so the CPU does not have to wait for slower RAM. The CPU checks cache first; if the data is there it is accessed much faster.",
+    "bullets": [
+     "Faster than RAM, slower than registers",
+     "Much smaller than RAM and more expensive per byte",
+     "**Volatile**",
+     "Stores frequently used instructions and data",
+     "Arranged in levels: L1 (fastest, smallest), L2, L3 (largest, slowest cache)",
+     "Reduces the time the CPU spends waiting for data from RAM"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cache",
+      "p": "Small, fast, volatile memory in or near the CPU that stores frequently used data and instructions."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Registers",
+    "p": "**Registers** are tiny storage locations inside the CPU itself. They are the fastest memory in the computer and hold the data, instructions and addresses the CPU is working on at this exact moment, for example the address of the next instruction or the result of a calculation. Each holds only a few bytes.",
+    "bullets": [
+     "Inside the CPU: the **fastest** type of memory",
+     "Smallest capacity: each register holds a single value (a few bytes)",
+     "**Volatile**",
+     "Hold the current instruction, data being processed, memory addresses and results",
+     "Examples: program counter, accumulator, MAR, MBR/MDR",
+     "Needed because even cache is too slow for the values used in every clock cycle"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Register",
+      "p": "A very small, very fast memory location inside the CPU that holds data or instructions currently being processed."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Where each memory type sits: registers and L1/L2 cache are inside the CPU, RAM and ROM form main memory outside the CPU, connected by buses.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"15\" y=\"25\" width=\"180\" height=\"190\" rx=\"12\" fill=\"#eef2ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"105\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">CPU</text><rect x=\"35\" y=\"60\" width=\"140\" height=\"55\" rx=\"8\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"105\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Registers</text><rect x=\"35\" y=\"135\" width=\"140\" height=\"55\" rx=\"8\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"105\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Cache</text><rect x=\"255\" y=\"25\" width=\"130\" height=\"190\" rx=\"12\" fill=\"#f1f5f9\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"320\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1b2540\">Main memory</text><rect x=\"270\" y=\"60\" width=\"100\" height=\"65\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"320\" y=\"97\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">RAM</text><rect x=\"270\" y=\"140\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"320\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">ROM</text><line x1=\"195\" y1=\"120\" x2=\"255\" y2=\"120\" stroke=\"#6b21a8\" stroke-width=\"4\"/><text x=\"225\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b21a8\">buses</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Comparing registers, cache, RAM and ROM",
+    "p": "Each memory type exists because it fills a gap the others cannot. Learn the table so you can compare any two types on speed, size, volatility and purpose.",
+    "bullets": [
+     "Speed: registers > cache > RAM > secondary storage",
+     "Capacity: registers < cache < RAM",
+     "Cost per byte: highest for registers and cache",
+     "Only ROM (of these four) is non-volatile"
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Location",
+      "Speed",
+      "Volatile?",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Registers",
+       "Inside CPU",
+       "Fastest",
+       "Yes",
+       "Values being processed right now"
+      ],
+      [
+       "Cache",
+       "In/near CPU",
+       "Very fast",
+       "Yes",
+       "Frequently used data/instructions"
+      ],
+      [
+       "RAM",
+       "Main memory",
+       "Fast",
+       "Yes",
+       "OS, running programs, data"
+      ],
+      [
+       "ROM",
+       "Main memory",
+       "Fast",
+       "No",
+       "Boot-up instructions"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "What happens when the computer starts up",
+    "p": "Start-up shows why both volatile and non-volatile memory are needed. At switch-on RAM is empty. The CPU runs the boot program stored in ROM. This tests the hardware and then loads the operating system from secondary storage into RAM, from where it runs.",
+    "bullets": [
+     "Power on: RAM, cache and registers are empty",
+     "CPU fetches first instructions from ROM",
+     "Boot program checks hardware (power-on self test)",
+     "Operating system copied from secondary storage into RAM",
+     "OS now runs from RAM; user can load further programs into RAM"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Link",
+      "p": "ROM is needed because it is non-volatile; RAM is needed because it is fast and can be written to."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why not just use more cache or more ROM?",
+    "p": "Grade 9 answers explain design choices. Cache and registers are too expensive to make in large amounts and must be physically close to the CPU. ROM cannot be written to during normal use, so it cannot store programs and data that change. RAM gives a balance of speed, capacity and cost for working data.",
+    "bullets": [
+     "Cache is very expensive per byte and limited by space on the chip",
+     "ROM is read only, so it cannot hold changing data",
+     "RAM is volatile, so it cannot keep data permanently: secondary storage is needed for that",
+     "The combination gives high performance at reasonable cost"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Justify",
+      "p": "In 'explain why' questions, give the property AND why that property suits the job."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Grade 9 checklist",
+    "p": "Use precise terms and always justify each memory type with its key property.",
+    "bullets": [
+     "Volatile = loses data without power; non-volatile = keeps it",
+     "RAM: volatile, read/write, programs and data in use",
+     "ROM: non-volatile, read only, boot instructions",
+     "Cache: small, fast, volatile, frequently used data",
+     "Registers: inside CPU, fastest, hold current values",
+     "Main memory = RAM + ROM, directly accessed by CPU"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "ROM is not secondary storage",
+      "p": "ROM is main memory, even though it is non-volatile."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A student at an exam desk",
+   "p": "Registers are what you hold in your head at this second: tiny but instant. Cache is the few sheets of notes in front of you on the desk. RAM is your open bag beside the desk: much more fits, but it takes longer to reach in. ROM is the instructions printed on the front of the exam paper: fixed, you can read them but not change them, and they are there before you start. When the exam ends (power off), your head, desk and bag are cleared (volatile), but the printed instructions remain (non-volatile). The analogy breaks down because a real bag keeps its contents when you leave, whereas RAM loses everything instantly when power is lost, and the speed differences in a computer are far greater."
+  },
+  "terms": [
+   {
+    "t": "Memory",
+    "d": "Components that hold data and instructions the CPU can access directly, e.g. RAM, ROM, cache, registers."
+   },
+   {
+    "t": "Main memory",
+    "d": "Memory directly accessible by the CPU, consisting of RAM and ROM."
+   },
+   {
+    "t": "RAM",
+    "d": "Random access memory: volatile, read/write memory holding the OS, programs and data currently in use."
+   },
+   {
+    "t": "ROM",
+    "d": "Read only memory: non-volatile memory storing instructions needed to boot the computer."
+   },
+   {
+    "t": "Cache",
+    "d": "Small, very fast volatile memory in or near the CPU holding frequently used data and instructions."
+   },
+   {
+    "t": "Register",
+    "d": "Tiny, fastest memory location inside the CPU holding a value currently being processed."
+   },
+   {
+    "t": "Volatile",
+    "d": "Loses its contents when the power supply is removed."
+   },
+   {
+    "t": "Non-volatile",
+    "d": "Retains its contents when the power supply is removed."
+   },
+   {
+    "t": "Boot program",
+    "d": "Instructions stored in ROM that run at start-up, test hardware and load the operating system into RAM."
+   },
+   {
+    "t": "BIOS",
+    "d": "Basic input/output system: firmware stored in ROM that starts the computer."
+   },
+   {
+    "t": "Memory hierarchy",
+    "d": "Arrangement of memory types from fastest, smallest and most expensive (registers) to slowest, largest and cheapest."
+   },
+   {
+    "t": "Secondary storage",
+    "d": "Non-volatile storage for long-term keeping of data and programs, not directly accessed by the CPU."
+   },
+   {
+    "t": "L1 cache",
+    "d": "The smallest and fastest level of cache, inside each processor core."
+   },
+   {
+    "t": "Program counter",
+    "d": "A register holding the address of the next instruction to fetch."
+   },
+   {
+    "t": "Accumulator",
+    "d": "A register that holds the results of calculations performed by the ALU."
+   },
+   {
+    "t": "Firmware",
+    "d": "Software permanently stored in ROM, such as the boot program or an embedded device's control program."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "ROM is a type of secondary storage because it keeps data when off.",
+    "r": "ROM is main memory; it is non-volatile but is directly accessed by the CPU."
+   },
+   {
+    "w": "RAM stores your files permanently.",
+    "r": "RAM is volatile; files are stored permanently on secondary storage. RAM holds data currently in use."
+   },
+   {
+    "w": "Volatile means the memory is fast.",
+    "r": "Volatile means the contents are lost when the power is switched off."
+   },
+   {
+    "w": "ROM stores the operating system.",
+    "r": "ROM stores the boot program/BIOS which loads the operating system from secondary storage into RAM."
+   },
+   {
+    "w": "Cache is non-volatile so data is ready next time.",
+    "r": "Cache is volatile; it stores frequently used data while the computer is running."
+   },
+   {
+    "w": "Registers are part of RAM.",
+    "r": "Registers are inside the CPU and are faster than both cache and RAM."
+   },
+   {
+    "w": "More ROM makes a computer faster.",
+    "r": "More RAM or cache can improve performance; ROM only holds start-up instructions."
+   },
+   {
+    "w": "RAM is used to store data for a long time.",
+    "r": "RAM stores data temporarily while programs run; it is volatile."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by volatile memory.",
+    "marks": 1,
+    "model": [
+     "Memory that loses its contents when the power is turned off"
+    ],
+    "tip": "Mention power."
+   },
+   {
+    "q": "Give one example of non-volatile memory.",
+    "marks": 1,
+    "model": [
+     "ROM (accept flash/SSD/hard disk as secondary storage examples if question allows)"
+    ],
+    "tip": "ROM is the safest answer for main memory."
+   },
+   {
+    "q": "State the purpose of ROM in a computer.",
+    "marks": 1,
+    "model": [
+     "Stores the instructions needed to start up / boot the computer (BIOS / bootstrap)"
+    ],
+    "tip": "Not 'stores the OS'."
+   },
+   {
+    "q": "Explain why the boot-up instructions are stored in ROM rather than RAM.",
+    "marks": 2,
+    "model": [
+     "ROM is non-volatile so the instructions are kept when the computer is switched off / available at power on",
+     "ROM is read only so the instructions cannot be accidentally changed/deleted/overwritten"
+    ],
+    "tip": "Contrast with RAM being volatile."
+   },
+   {
+    "q": "Describe two differences between RAM and ROM.",
+    "marks": 4,
+    "model": [
+     "RAM is volatile whereas ROM is non-volatile",
+     "RAM can be read and written whereas ROM is read only",
+     "RAM stores programs/data currently in use whereas ROM stores boot instructions",
+     "RAM usually has a larger capacity than ROM",
+     "(Two differences, each fully described = 2 marks)"
+    ],
+    "tip": "Use 'whereas' to state both sides."
+   },
+   {
+    "q": "Explain the purpose of cache memory.",
+    "marks": 2,
+    "model": [
+     "Stores frequently used instructions/data",
+     "Faster to access than RAM so the CPU spends less time waiting / improves performance"
+    ],
+    "tip": "Purpose plus why it helps."
+   },
+   {
+    "q": "State where registers are located and one reason they are used.",
+    "marks": 2,
+    "model": [
+     "Inside the CPU",
+     "Hold data/instructions/addresses currently being processed, accessed fastest"
+    ],
+    "tip": "Location is a separate mark."
+   },
+   {
+    "q": "Put these in order from fastest to slowest: RAM, registers, secondary storage, cache.",
+    "marks": 1,
+    "model": [
+     "Registers, cache, RAM, secondary storage"
+    ],
+    "tip": "All four in order for the mark."
+   },
+   {
+    "q": "A user loses their unsaved essay during a power cut. Explain why.",
+    "marks": 2,
+    "model": [
+     "The essay was held in RAM",
+     "RAM is volatile so its contents are lost when power is removed"
+    ],
+    "tip": "Apply the property to the scenario."
+   },
+   {
+    "q": "Explain why a computer has cache, RAM and secondary storage rather than just one type of memory.",
+    "marks": 6,
+    "model": [
+     "Faster memory is more expensive per byte so only small amounts are practical",
+     "Registers/cache are fastest and close to the CPU, reducing waiting time",
+     "Cache stores frequently used data to avoid slower RAM accesses",
+     "RAM provides larger capacity for running programs at moderate cost and speed",
+     "RAM is volatile, so non-volatile secondary storage is needed to keep data permanently",
+     "ROM (non-volatile) is needed to hold boot instructions",
+     "Combining types balances speed, capacity, cost and volatility"
+    ],
+    "tip": "Structure around speed, capacity, cost and volatility, with a conclusion."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Model answer: Compare RAM and cache memory. (4 marks)",
+    "steps": [
+     "Both are volatile memory",
+     "Cache is faster to access than RAM",
+     "Cache is much smaller in capacity than RAM and more expensive per byte",
+     "Cache is in or near the CPU and holds frequently used data; RAM is main memory holding all running programs and data"
+    ],
+    "ans": "Cache is smaller, faster and closer to the CPU, holding frequently used data; RAM is larger, slower main memory holding all programs in use. Both are volatile."
+   },
+   {
+    "q": "Applied example: a washing machine stores its wash programmes in ROM and the user's chosen settings in RAM. Explain why each is suitable.",
+    "steps": [
+     "Wash programmes never change and must be available every time it is switched on",
+     "ROM is non-volatile and read only, so programmes are kept and cannot be overwritten",
+     "The chosen settings change each wash and only need storing while it runs",
+     "RAM is read/write so settings can be changed; being volatile is acceptable as they are only needed during the cycle"
+    ],
+    "ans": "ROM suits fixed programmes (non-volatile, read only); RAM suits temporary changing settings (read/write)."
+   },
+   {
+    "q": "Model answer: Describe what happens in memory when a computer is switched on and a user opens a word processor.",
+    "steps": [
+     "RAM is empty as it is volatile",
+     "CPU runs the boot program from ROM, which is non-volatile",
+     "Boot program loads the operating system from secondary storage into RAM",
+     "User opens the word processor: it is copied from secondary storage into RAM",
+     "Frequently used parts of the program/data are copied into cache; values being processed are held in registers"
+    ],
+    "ans": "ROM boots the computer, the OS and word processor are loaded into RAM, and cache and registers hold the most frequently and immediately used data."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.3.8",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.225Z"
+ },
+ "cs_aqa.3.9": {
+  "summary": "Main memory (RAM) is volatile, so computers need **non-volatile secondary storage** to keep programs and data permanently. AQA expects you to explain how **magnetic** (hard disk drive), **solid state** (flash memory, SSD) and **optical** (CD/DVD/Blu-ray) storage work, compare solid state with magnetic storage, and explain **cloud storage** with its advantages and disadvantages compared with local storage. Grade 9 answers choose and justify the best storage for a given scenario using capacity, speed, portability, durability, reliability and cost.",
+  "core": [
+   {
+    "h": "Why secondary storage is needed",
+    "p": "RAM is volatile, so its contents are lost when the power is switched off. It is also relatively expensive and limited in capacity. **Secondary storage** is non-volatile and keeps programs and data permanently, ready to be loaded into RAM when needed. The CPU cannot access secondary storage directly: data must first be copied into main memory.",
+    "bullets": [
+     "**Non-volatile**: keeps data without power",
+     "Stores the operating system, applications and user files long term",
+     "Much larger capacity than RAM and cheaper per gigabyte",
+     "Slower than main memory",
+     "Not directly accessed by the CPU: data is copied to RAM first",
+     "Can be internal (built in) or external/portable"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Secondary storage",
+      "p": "Non-volatile storage used to store programs and data permanently; it is not directly accessed by the CPU."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Main memory versus secondary storage",
+    "p": "Main memory and secondary storage do different jobs. Main memory holds what is being used right now and is fast; secondary storage holds everything long term and is large but slower.",
+    "bullets": [
+     "Main memory: directly accessed by CPU; secondary: not directly accessed",
+     "Main memory (RAM) volatile; secondary storage non-volatile",
+     "Main memory faster; secondary storage slower",
+     "Secondary storage has much greater capacity and lower cost per GB"
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Main memory (RAM)",
+      "Secondary storage"
+     ],
+     "rows": [
+      [
+       "Volatility",
+       "Volatile",
+       "Non-volatile"
+      ],
+      [
+       "CPU access",
+       "Direct",
+       "Not direct (via RAM)"
+      ],
+      [
+       "Speed",
+       "Fast",
+       "Slower"
+      ],
+      [
+       "Capacity",
+       "GB",
+       "Hundreds of GB to TB"
+      ],
+      [
+       "Cost per GB",
+       "Higher",
+       "Lower"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Magnetic storage: how a hard disk drive works",
+    "p": "A **hard disk drive (HDD)** stores data on one or more rigid circular **platters** coated in a magnetic material. The platters spin at high speed. A **read/write head** on a moving **arm** floats just above the surface. To write, the head magnetises tiny regions of the surface in one of two directions, representing 1 and 0. To read, the head detects the direction of magnetisation. Data is arranged in concentric **tracks** divided into **sectors**.",
+    "bullets": [
+     "Platters coated with magnetic material, spinning (e.g. 5400 or 7200 rpm)",
+     "Read/write head on an actuator arm moves across the platter",
+     "Each tiny area is magnetised one of two ways: represents a binary 1 or 0",
+     "Tracks (circles) split into sectors",
+     "Access time includes moving the head and waiting for the platter to spin round",
+     "Moving parts make HDDs slower and more vulnerable to knocks than SSDs",
+     "Magnetic tape works the same way magnetically but uses serial access; used for back-ups"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Mechanism marks",
+      "p": "Spinning platters, moving read/write head, magnetised areas represent 0 and 1."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Hard disk drive: magnetic platters spin while a read/write head on an arm moves across them, reading or setting the magnetic direction of tiny areas on circular tracks.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" rx=\"12\" fill=\"#f1f5f9\" stroke=\"#1b2540\"/><circle cx=\"140\" cy=\"125\" r=\"95\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"125\" r=\"70\" fill=\"none\" stroke=\"#1d4ed8\" stroke-dasharray=\"4 3\"/><circle cx=\"140\" cy=\"125\" r=\"45\" fill=\"none\" stroke=\"#1d4ed8\" stroke-dasharray=\"4 3\"/><circle cx=\"140\" cy=\"125\" r=\"12\" fill=\"#94a3b8\" stroke=\"#1b2540\"/><line x1=\"330\" y1=\"190\" x2=\"175\" y2=\"80\" stroke=\"#b45309\" stroke-width=\"6\"/><circle cx=\"330\" cy=\"190\" r=\"12\" fill=\"#fde68a\" stroke=\"#b45309\"/><rect x=\"165\" y=\"72\" width=\"16\" height=\"12\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><text x=\"300\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#b91c1c\">read/write head</text><line x1=\"270\" y1=\"44\" x2=\"183\" y2=\"74\" stroke=\"#b91c1c\"/><text x=\"320\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#b45309\">actuator arm</text><text x=\"140\" y=\"215\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">spinning platter</text><text x=\"140\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d4ed8\">tracks</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Solid state storage: how flash memory works",
+    "p": "**Solid state** storage, such as a **solid state drive (SSD)**, USB flash drive or SD card, uses **flash memory** with **no moving parts**. Data is stored by trapping (or releasing) electrical charge in millions of tiny cells made from transistors called floating-gate transistors. The charge stays even without power, so flash is non-volatile. A controller chip manages reading and writing to the cells.",
+    "bullets": [
+     "Uses flash memory (NAND flash) chips",
+     "Electrical charge trapped in cells represents binary data",
+     "Charge remains without power: **non-volatile**",
+     "**No moving parts**: fast access, silent, robust",
+     "Controller manages where data is stored and spreads writes evenly",
+     "Each cell can only be rewritten a limited number of times before it wears out",
+     "Used in laptops, phones, tablets, cameras (SD cards), USB sticks"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Solid state",
+      "p": "Storage with no moving parts that stores data electronically in flash memory."
+     },
+     {
+      "k": "warn",
+      "t": "Not magnetic",
+      "p": "SSDs do not use magnetism; data is stored as electrical charge."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Solid state drive: a controller chip reads and writes NAND flash memory chips electronically; there are no moving parts.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"20\" y=\"30\" width=\"360\" height=\"170\" rx=\"12\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"/><rect x=\"40\" y=\"80\" width=\"80\" height=\"70\" rx=\"6\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"80\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Controller</text><rect x=\"150\" y=\"55\" width=\"95\" height=\"55\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"197\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">NAND flash</text><rect x=\"265\" y=\"55\" width=\"95\" height=\"55\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"312\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">NAND flash</text><rect x=\"150\" y=\"125\" width=\"95\" height=\"55\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"197\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">NAND flash</text><rect x=\"265\" y=\"125\" width=\"95\" height=\"55\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"312\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">NAND flash</text><line x1=\"120\" y1=\"115\" x2=\"150\" y2=\"82\" stroke=\"#1b2540\"/><line x1=\"120\" y1=\"115\" x2=\"150\" y2=\"152\" stroke=\"#1b2540\"/><text x=\"200\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Solid state drive (SSD)</text><text x=\"200\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" fill=\"#15803d\">no moving parts</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Optical storage",
+    "p": "**Optical** discs (CD, DVD, Blu-ray) store data as a spiral track of microscopic **pits** and **lands** on a reflective surface. A **laser** shines on the spinning disc; light reflects differently depending on the surface, and a sensor detects the change in reflection, which is interpreted as binary. Writable discs use a laser to change a dye or the surface.",
+    "bullets": [
+     "Laser reads the spinning disc",
+     "Pits and lands reflect light differently: changes interpreted as 0s and 1s",
+     "Cheap per disc and portable, e.g. distributing films or software",
+     "Low capacity compared with HDD/SSD (CD about 700 MB, DVD about 4.7 GB, Blu-ray 25 GB+)",
+     "Slow access and easily scratched",
+     "Less common today because of downloads, streaming and flash drives"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Read the question",
+      "p": "If asked how optical storage works, mention laser, pits and lands, and reflection."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Solid state compared with magnetic storage",
+    "p": "This comparison is examined frequently. Solid state wins on speed, durability, power use, size and noise; magnetic wins on cost per gigabyte and very large capacities at low cost. Think about which matters for the scenario.",
+    "bullets": [
+     "SSD faster access/read/write: no head to move, no spin-up, so faster boot and load times",
+     "SSD more robust/durable: no moving parts to damage if dropped (ideal for laptops)",
+     "SSD lighter, smaller, silent and uses less power (longer battery life, less heat)",
+     "HDD cheaper per GB, so better for storing large amounts cheaply",
+     "HDD available in very high capacities at low cost",
+     "SSD cells wear out after a limited number of writes (but modern SSDs last many years)"
+    ],
+    "table": {
+     "head": [
+      "Factor",
+      "Solid state (SSD)",
+      "Magnetic (HDD)"
+     ],
+     "rows": [
+      [
+       "Access speed",
+       "Faster",
+       "Slower (moving parts)"
+      ],
+      [
+       "Moving parts",
+       "None",
+       "Spinning platters, moving arm"
+      ],
+      [
+       "Durability",
+       "More robust, shock resistant",
+       "Damaged by knocks/drops"
+      ],
+      [
+       "Cost per GB",
+       "Higher",
+       "Lower"
+      ],
+      [
+       "Capacity for price",
+       "Lower",
+       "Higher"
+      ],
+      [
+       "Power and noise",
+       "Low power, silent",
+       "More power, audible"
+      ],
+      [
+       "Size/weight",
+       "Smaller, lighter",
+       "Larger, heavier"
+      ],
+      [
+       "Lifespan issue",
+       "Limited write cycles",
+       "Mechanical wear"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Explain, do not just state",
+      "p": "'SSD is faster BECAUSE there are no moving parts, so no time is spent moving a read/write head.'"
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing storage: the key criteria",
+    "p": "Scenario questions ask you to recommend storage. Judge each option against the needs of the user and justify your choice.",
+    "bullets": [
+     "**Capacity**: how much data must be stored?",
+     "**Speed**: how quickly must data be accessed?",
+     "**Portability**: size and weight, is it carried around?",
+     "**Durability**: will it be knocked or dropped?",
+     "**Reliability**: how likely is failure or data loss?",
+     "**Cost**: price per GB and total budget",
+     "Example: laptop = SSD (robust, light, fast, low power)",
+     "Example: large server back-up = HDD or tape (cheap per GB, huge capacity)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Scenario words",
+      "p": "Words like 'travels', 'dropped', 'battery' point to solid state; 'large amount cheaply' points to magnetic."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Cloud storage",
+    "p": "**Cloud storage** means storing data on remote servers, owned and managed by a third party, accessed over the **internet**. The data is still physically stored on secondary storage devices (usually magnetic and solid state drives) in large data centres. Examples include services for file storage, photo back-up and email.",
+    "bullets": [
+     "Data stored remotely on servers in data centres",
+     "Accessed via the internet from any connected device",
+     "Provider manages hardware, maintenance and back-ups",
+     "Usually pay by subscription, with some free storage",
+     "Data still sits on physical HDDs/SSDs, just not your own",
+     "**Local storage** = storage on devices you own and control (internal drive, USB stick)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cloud storage",
+      "p": "Storing data on remote servers, managed by a third party, accessed via the internet."
+     },
+     {
+      "k": "warn",
+      "t": "The cloud is real hardware",
+      "p": "Cloud data is stored on physical secondary storage in a data centre."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Cloud storage: devices send and retrieve files over the internet to remote servers in a data centre run by a third-party provider.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><defs><marker id=\"c1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"#1b2540\"/></marker></defs><rect x=\"15\" y=\"30\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Laptop</text><rect x=\"15\" y=\"100\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Phone</text><rect x=\"15\" y=\"170\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"60\" y=\"195\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Tablet</text><ellipse cx=\"200\" cy=\"120\" rx=\"60\" ry=\"38\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"200\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Internet</text><line x1=\"105\" y1=\"50\" x2=\"150\" y2=\"98\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><line x1=\"105\" y1=\"120\" x2=\"138\" y2=\"120\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><line x1=\"105\" y1=\"190\" x2=\"150\" y2=\"142\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><line x1=\"260\" y1=\"120\" x2=\"286\" y2=\"120\" stroke=\"#1b2540\" marker-end=\"url(#c1)\"/><rect x=\"290\" y=\"55\" width=\"95\" height=\"130\" rx=\"8\" fill=\"#fde68a\" stroke=\"#b45309\"/><text x=\"337\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1b2540\">Data centre</text><rect x=\"305\" y=\"92\" width=\"65\" height=\"18\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><rect x=\"305\" y=\"118\" width=\"65\" height=\"18\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><rect x=\"305\" y=\"144\" width=\"65\" height=\"18\" fill=\"#bbf7d0\" stroke=\"#15803d\"/><text x=\"337\" y=\"205\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1b2540\">remote servers</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Advantages of cloud storage compared with local storage",
+    "p": "Cloud storage's main strengths come from data being held remotely and managed by a specialist provider.",
+    "bullets": [
+     "Access files from **anywhere, on any device** with an internet connection",
+     "Easy **sharing and collaboration**: several people can work on the same file",
+     "Provider handles **back-ups**, maintenance and hardware upgrades",
+     "Storage can be **scaled** up or down easily: pay for what you need",
+     "No need to buy and maintain your own storage hardware",
+     "Data is safe if your own device is lost, stolen or damaged",
+     "Automatic syncing between devices"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Disadvantages of cloud storage compared with local storage",
+    "p": "The weaknesses mostly come from relying on an internet connection and on a third party.",
+    "bullets": [
+     "**Requires an internet connection**: no access offline",
+     "Upload/download speed limited by bandwidth; large files slow to transfer",
+     "**Security and privacy**: data held by a third party could be hacked or accessed",
+     "The user has less control over their data and where it is stored (possibly another country with different laws)",
+     "Ongoing **subscription costs** that can add up over time",
+     "If the provider has an outage or closes down, data may be unavailable or lost"
+    ],
+    "table": {
+     "head": [
+      "Cloud storage",
+      "Local storage"
+     ],
+     "rows": [
+      [
+       "Access anywhere with internet",
+       "Access only from the device / location"
+      ],
+      [
+       "Needs internet connection",
+       "Works offline"
+      ],
+      [
+       "Provider does back-ups",
+       "User responsible for back-ups"
+      ],
+      [
+       "Ongoing subscription",
+       "One-off hardware cost"
+      ],
+      [
+       "Third party holds data",
+       "User has full control"
+      ],
+      [
+       "Easily scaled",
+       "Must buy new hardware to expand"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Balance",
+      "p": "6-mark discussions need both sides and a justified conclusion for the scenario."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Typical uses of each storage type",
+    "p": "Linking each technology to real uses shows understanding and gains application marks.",
+    "bullets": [
+     "SSD: laptops, smartphones, tablets, fast desktop boot drives",
+     "Flash cards/USB: cameras, transferring files between computers",
+     "HDD: desktop computers needing large cheap capacity, servers, back-up drives",
+     "Magnetic tape: archiving large back-ups in organisations (cheap, high capacity, serial access)",
+     "Optical: distributing films, games or software; archiving that will not change",
+     "Cloud: sharing documents, backing up phone photos, team collaboration"
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Grade 9 checklist",
+    "p": "Precise mechanisms plus justified comparisons secure top marks.",
+    "bullets": [
+     "Secondary storage is non-volatile and not directly accessed by the CPU",
+     "Magnetic: spinning platters, read/write head, magnetised areas = 0/1",
+     "Solid state: flash memory, electrical charge in cells, no moving parts",
+     "Optical: laser, pits and lands, reflection",
+     "SSD vs HDD: speed, durability, power, cost per GB, capacity",
+     "Cloud: remote servers via internet; weigh access/collaboration against reliance on internet and security"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Justify every choice",
+      "p": "State the property, explain why it matters for this user."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Where you keep your belongings",
+   "p": "RAM is your desk: everything you are using now, but it is cleared every night. A hard disk is a record player style filing cabinet with a spinning carousel and a mechanical arm that has to swing to the right drawer: large and cheap but slow and fragile. An SSD is a wall of electronic lockers that open instantly with no moving parts, but cost more per locker. Cloud storage is a rented storage unit across town: you can reach it from anywhere if the roads (internet) are open, the company looks after it, but you pay rent and must trust them with your things. The analogy breaks down because cloud data can be copied to many places at once and accessed in seconds, whereas a real storage unit holds one physical copy you must travel to."
+  },
+  "terms": [
+   {
+    "t": "Secondary storage",
+    "d": "Non-volatile storage for keeping programs and data permanently; not directly accessed by the CPU."
+   },
+   {
+    "t": "Non-volatile",
+    "d": "Retains data without a power supply."
+   },
+   {
+    "t": "Magnetic storage",
+    "d": "Storage that records data by magnetising areas of a surface in one of two directions, e.g. HDD, magnetic tape."
+   },
+   {
+    "t": "Hard disk drive (HDD)",
+    "d": "Magnetic storage device with spinning platters and a moving read/write head."
+   },
+   {
+    "t": "Platter",
+    "d": "Rigid circular disk coated in magnetic material inside a hard disk drive."
+   },
+   {
+    "t": "Read/write head",
+    "d": "Component on an arm that magnetises (writes) or detects (reads) areas on a platter."
+   },
+   {
+    "t": "Solid state storage",
+    "d": "Storage with no moving parts that uses flash memory to store data as electrical charge."
+   },
+   {
+    "t": "Flash memory",
+    "d": "Non-volatile memory that stores data by trapping electrical charge in cells; used in SSDs, USB drives and SD cards."
+   },
+   {
+    "t": "SSD",
+    "d": "Solid state drive: a secondary storage device built from flash memory chips and a controller."
+   },
+   {
+    "t": "Optical storage",
+    "d": "Storage read by a laser detecting pits and lands on a disc, e.g. CD, DVD, Blu-ray."
+   },
+   {
+    "t": "Pits and lands",
+    "d": "Indented and flat areas on an optical disc that reflect laser light differently to represent data."
+   },
+   {
+    "t": "Cloud storage",
+    "d": "Storing data on remote servers managed by a third party, accessed via the internet."
+   },
+   {
+    "t": "Local storage",
+    "d": "Storage on devices owned and physically controlled by the user."
+   },
+   {
+    "t": "Data centre",
+    "d": "A facility containing many servers and storage devices used to provide cloud services."
+   },
+   {
+    "t": "Capacity",
+    "d": "The amount of data a storage device can hold, e.g. 1 TB."
+   },
+   {
+    "t": "Access speed",
+    "d": "How quickly data can be read from or written to a storage device."
+   },
+   {
+    "t": "Durability",
+    "d": "How well a storage device withstands physical damage such as knocks and drops."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "An SSD is faster because it has more memory.",
+    "r": "An SSD is faster because it has no moving parts, so there is no delay moving a read/write head or waiting for a disk to spin."
+   },
+   {
+    "w": "Cloud storage means data is not stored anywhere physical.",
+    "r": "Cloud data is stored on physical secondary storage in remote data centres, accessed via the internet."
+   },
+   {
+    "w": "Hard disks store data using electrical charge.",
+    "r": "Hard disks store data magnetically: areas of the platter are magnetised in one of two directions."
+   },
+   {
+    "w": "SSDs are cheaper than hard disks.",
+    "r": "SSDs cost more per gigabyte; HDDs are cheaper for large capacities."
+   },
+   {
+    "w": "Cloud storage is more secure because it is online.",
+    "r": "Cloud storage can be a security risk because data is held by a third party and can be targeted by hackers; access depends on the provider."
+   },
+   {
+    "w": "Secondary storage is accessed directly by the CPU.",
+    "r": "Data in secondary storage must be loaded into main memory before the CPU can use it."
+   },
+   {
+    "w": "SSDs are better in every way.",
+    "r": "SSDs are faster and more robust, but HDDs offer higher capacity for the same cost."
+   },
+   {
+    "w": "Optical discs are read by a magnet.",
+    "r": "Optical discs are read by a laser detecting differences in reflection from pits and lands."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Explain why computers need secondary storage.",
+    "marks": 2,
+    "model": [
+     "RAM/main memory is volatile, so data is lost when power is off",
+     "Secondary storage is non-volatile so programs and data are stored permanently / large capacity"
+    ],
+    "tip": "Link to RAM being volatile."
+   },
+   {
+    "q": "Give one example of a solid state storage device.",
+    "marks": 1,
+    "model": [
+     "SSD / USB flash drive / SD card / memory stick"
+    ],
+    "tip": "Name a device, not 'flash'."
+   },
+   {
+    "q": "Describe how data is stored on a magnetic hard disk drive.",
+    "marks": 3,
+    "model": [
+     "Platters coated in magnetic material spin",
+     "A read/write head on a moving arm moves across the surface",
+     "Areas are magnetised in one of two directions representing 0 and 1",
+     "Head detects magnetic direction to read data"
+    ],
+    "tip": "Three distinct mechanism points."
+   },
+   {
+    "q": "Explain how solid state storage stores data.",
+    "marks": 2,
+    "model": [
+     "Uses flash memory / no moving parts",
+     "Data stored as electrical charge trapped in cells/transistors, which remains without power"
+    ],
+    "tip": "Say charge, not magnetism."
+   },
+   {
+    "q": "Give two reasons why a solid state drive is more suitable than a hard disk drive for a laptop.",
+    "marks": 2,
+    "model": [
+     "No moving parts so more robust/less likely to be damaged if dropped",
+     "Faster access/boot/load times",
+     "Lighter/smaller",
+     "Uses less power so longer battery life",
+     "Silent / produces less heat",
+     "(Any two)"
+    ],
+    "tip": "Link to the laptop context."
+   },
+   {
+    "q": "Give one reason why a hard disk drive might be chosen instead of an SSD.",
+    "marks": 1,
+    "model": [
+     "Lower cost per gigabyte / more capacity for the same price"
+    ],
+    "tip": "Cost per GB is the classic answer."
+   },
+   {
+    "q": "Describe how data is read from an optical disc.",
+    "marks": 2,
+    "model": [
+     "A laser is shone onto the spinning disc",
+     "Pits and lands reflect light differently; the changes are detected and interpreted as binary"
+    ],
+    "tip": "Laser and reflection."
+   },
+   {
+    "q": "Explain what is meant by cloud storage.",
+    "marks": 2,
+    "model": [
+     "Data is stored on remote servers / owned by a third party",
+     "Accessed via the internet"
+    ],
+    "tip": "Remote AND internet."
+   },
+   {
+    "q": "Give two advantages and two disadvantages of using cloud storage compared with local storage.",
+    "marks": 4,
+    "model": [
+     "Advantage: access from anywhere/any device with internet",
+     "Advantage: easy sharing/collaboration",
+     "Advantage: provider handles back-ups/maintenance; scalable",
+     "Disadvantage: needs an internet connection",
+     "Disadvantage: security/privacy risk, data held by third party",
+     "Disadvantage: ongoing subscription cost / reliance on provider"
+    ],
+    "tip": "Two of each, clearly labelled."
+   },
+   {
+    "q": "A photographer travels the world taking high-resolution photos and needs to store and share them with clients. Discuss suitable storage options.",
+    "marks": 6,
+    "model": [
+     "SSD in laptop/camera flash cards: robust with no moving parts, suitable for travel",
+     "SSD is fast for transferring large photo files",
+     "Portable HDD is cheaper per GB for large back-ups but fragile if knocked",
+     "Cloud storage lets clients access/share photos from anywhere",
+     "Cloud also provides off-site back-up if equipment is lost/stolen",
+     "Cloud needs internet, which may be unavailable or slow abroad; large uploads take time",
+     "Security/privacy of client photos with third party",
+     "Justified conclusion, e.g. SSD for working storage plus cloud for sharing and back-up"
+    ],
+    "tip": "Cover more than one technology and reach a justified recommendation."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A camera takes photos of 6 MB each. How many photos fit on a 64 GB SD card? (Use 1 GB = 1000 MB.)",
+    "steps": [
+     "64 GB = 64 x 1000 = 64 000 MB",
+     "Photos = 64 000 / 6 = 10 666.67",
+     "Only whole photos can be stored, so round down"
+    ],
+    "ans": "10 666 photos."
+   },
+   {
+    "q": "Model answer: Compare solid state and magnetic storage for a school's file server that must store 20 TB of student work. (4 marks)",
+    "steps": [
+     "Magnetic HDDs are cheaper per GB, so 20 TB is far more affordable",
+     "HDDs are available in large capacities, so fewer drives needed",
+     "SSDs give faster access, useful if many students load files at once",
+     "Server is stationary so HDD fragility is less of an issue; recommend HDD (possibly with SSD for frequently used files)"
+    ],
+    "ans": "Magnetic storage is most suitable for the bulk 20 TB because of low cost per GB and high capacity; durability is less important in a fixed server."
+   },
+   {
+    "q": "Applied example: a small business is deciding whether to move its files from an office hard disk to cloud storage. Give a balanced recommendation.",
+    "steps": [
+     "For cloud: staff can access files from home or on the move",
+     "For cloud: provider handles back-ups so files survive office fire/theft",
+     "For cloud: easy to add storage as the business grows",
+     "Against: depends on reliable internet; outages stop work",
+     "Against: monthly subscription; customer data held by a third party raises security concerns",
+     "Weigh: business needs remote access and off-site back-up"
+    ],
+    "ans": "Move to cloud storage for remote access and off-site back-ups, but keep a local copy of key files in case the internet fails, and choose a reputable, secure provider."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.3.9",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.244Z"
  }
 }
