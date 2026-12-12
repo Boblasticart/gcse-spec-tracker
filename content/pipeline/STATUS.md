@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-11 03:15 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-12 02:50 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**3722 of 5168 done** (72%). This run: 143 saved, 157 failed the checks.
+**3953 of 5168 done** (76%). This run: 181 saved, 119 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -34,16 +34,17 @@ Last run finished: 2026-12-11 03:15 UTC. This file is written by the pipeline af
 | hist_edx (finished) | 233 | 233 |
 | hist_ocra (finished) | 136 | 136 |
 | hist_ocrb (finished) | 158 | 158 |
-| geo_eduqasa | 66 | 67 |
-| geo_eduqasb | 58 | 59 |
-| geo_edxa | 76 | 81 |
-| geo_edxb | 59 | 73 |
-| geo_ocra | 39 | 56 |
-| geo_ocrb | 44 | 78 |
-| rs_aqaa | 130 | 162 |
-| rs_aqab | 62 | 115 |
-| rs_eduqas | 3 | 112 |
-| cs_aqa | 11 | 59 |
+| geo_eduqasa (finished) | 67 | 67 |
+| geo_eduqasb (finished) | 59 | 59 |
+| geo_edxa | 80 | 81 |
+| geo_edxb | 66 | 73 |
+| geo_ocra | 49 | 56 |
+| geo_ocrb | 64 | 78 |
+| rs_aqaa | 155 | 162 |
+| rs_aqab | 96 | 115 |
+| rs_eduqas | 69 | 112 |
+| rs_edxa | 15 | 288 |
+| cs_aqa (finished) | 59 | 59 |
 | cs_eduqas (finished) | 61 | 61 |
 | cs_edx (finished) | 66 | 66 |
 | pe_aqa (finished) | 48 | 48 |
@@ -54,36 +55,43 @@ Last run finished: 2026-12-11 03:15 UTC. This file is written by the pipeline af
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 7 specs. Waiting for another try: 155 items.
+Not started yet: 6 specs. Waiting for another try: 109 items.
 
-**Stuck (failed 6 runs, needs a person to look): 2**
+**Stuck (failed 6 runs, needs a person to look): 10**
 
-- geo_eduqasa.4.6: figure 1: figure is not a usable SVG
-- geo_eduqasb.1.11: groq/openai/gpt-oss-120b failed: The reply stopped early (length) after 23113 characters.
+- geo_edxa.14.4: geo_edxa.14.4 figure 1: overlap: "Main B-Road" overlaps "8 p/10m"
+- geo_edxb.0.2: 1 worked examples (expected at least 2)
+- geo_edxb.6.2: geo_edxb.6.2 figure 1: overlap: "Industry Sector" overlaps "Transport corridor"
+- geo_edxb.6.5: groq/openai/gpt-oss-120b failed: The reply stopped early (length) after 24232 characters.
+- geo_edxb.8.3: summary is 0 characters (expected at least 200)
+- geo_edxb.10.1: 2 diagrams (expected at least 3)
+- geo_edxb.13.2: groq/openai/gpt-oss-120b failed: The reply stopped early (length) after 23184 characters.
+- geo_edxb.13.3: groq/openai/gpt-oss-120b failed: The AI did not return JSON. (21663 characters, ending "roven reserves</text></svg>" } ] }")
+- geo_ocra.1.0: figure 3: figure is not a usable SVG
+- geo_ocra.1.4: gemini/gemini-3.6-flash failed: The AI did not return JSON. (38380 characters, ending "en of Migrants</text></svg>" } ] }")
 
 ## AI providers
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 334 |
-| groq | 44 |
+| gemini | 339 |
+| groq | 35 |
 | openrouter | 45 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 98 | 91 |  |
-| gemini/gemini-3.8-flash | 52 | 25 |  |
+| gemini/gemini-flash-lite-latest | 231 | 205 |  |
+| gemini/gemini-3.8-flash | 59 | 37 |  |
+| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 32 | 38 |  |
 | openrouter/particle-ai/particle-1:free | 31 | 100 |  |
-| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 14 | 21 |  |
-| gemini/gemini-flash-latest | 12 | 5 |  |
-| groq/openai/gpt-oss-120b | 8 | 21 |  |
-| gemini/gemini-3.6-flash | 5 | 17 |  |
-| gemini/gemini-3.7-flash | 3 | 2 |  |
+| groq/openai/gpt-oss-120b | 18 | 40 |  |
+| gemini/gemini-3.6-flash | 15 | 36 |  |
+| gemini/gemini-3.7-flash | 6 | 2 |  |
 | gemini/gemini-3-flash-preview | 2 | 15 | skipped for now |
 | gemini/gemini-3.5-flash-lite | 1 | 10 | skipped for now |
 | groq/openai/gpt-oss-20b | 1 | 9 | skipped for now |
 | openrouter/meta/muse-ember-1.1:free | 0 | 11 | skipped for now |
-| gemini/gemini-3.5-flash | 0 | 3 |  |
+| gemini/gemini-3.5-flash | 0 | 4 |  |
 | gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
 | gemini/gemini-3.1-flash-lite-preview | 0 | 13 | skipped for now |
-| groq/qwen/qwen3.8-27b | 0 | 2 |  |
+| groq/qwen/qwen3.8-27b | 0 | 5 |  |
