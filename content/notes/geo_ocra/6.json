@@ -1712,5 +1712,2549 @@
   "src": "pre",
   "by": "gemini/gemini-flash-lite-latest",
   "ts": "2026-12-08T22:24:41.775Z"
+ },
+ "geo_ocra.6.4": {
+  "summary": "Statistical skills in OCR GCSE Geography J383 enable geographers to summarise, analyze, and interpret quantitative data collected during field investigations and secondary research. Understanding measures of central tendency (mean, median, mode) and spread (range, quartiles, interquartile range) allows students to describe data distributions accurately and evaluate the impact of anomalous values. Furthermore, analysing bivariate data using scatter graphs, lines of best fit, interpolation, and extrapolation provides the tools to identify correlations and predict geographical trends across physical and human environments.",
+  "core": [
+   {
+    "h": "Measures of Central Tendency: Mean, Median, and Mode",
+    "p": "Measures of central tendency provide a single summary value that represents the center or typical value of a geographical dataset. Selecting the correct measure depends on data type and distribution.",
+    "bullets": [
+     "**Mean**: The arithmetic average calculated by summing all data values and dividing by the total number of observations ($N$). Used for continuous data like rainfall or river velocity, but highly vulnerable to extreme values (anomalies).",
+     "**Median**: The middle value when data is ordered sequentially from smallest to largest. If $N$ is odd, it is the exact middle point; if $N$ is even, it is the mean of the two central numbers. It is resistant to outliers.",
+     "**Mode**: The most frequently occurring value in a dataset. Useful for categorical data (e.g., predominant land use type) or modal sediment sizes in coastal geography."
+    ],
+    "table": {
+     "head": [
+      "Measure",
+      "Calculation Method",
+      "Geographical Strengths",
+      "Geographical Weaknesses"
+     ],
+     "rows": [
+      [
+       "Mean",
+       "Sum of values divided by count",
+       "Includes every piece of data; ideal for further statistical calculations",
+       "Distorted by extreme outliers (e.g., one flood event skewing annual rainfall)"
+      ],
+      [
+       "Median",
+       "Middle position in ordered data",
+       "Not affected by extreme outliers or skewed distributions",
+       "Does not use the specific value of every data point"
+      ],
+      [
+       "Mode",
+       "Most frequent value",
+       "Easy to spot; works with non-numerical categories",
+       "A dataset may have no mode, or multiple modes (bimodal)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Central Tendency",
+      "p": "A statistical measure that identifies a single value as representative of an entire dataset's central or typical value."
+     },
+     {
+      "k": "tip",
+      "t": "Exam Choice Tip",
+      "p": "If an exam question asks which average to use for data containing extreme anomalies (e.g., house prices or river discharge), select the **median** because it is not distorted by outliers."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Measures of Spread: Range and Extremes",
+    "p": "While central tendency shows the middle of a dataset, measures of spread describe how widely data points are distributed around that center.",
+    "bullets": [
+     "**Range**: Calculated as the difference between the maximum value and the minimum value ($\\text{Range} = \\text{Maximum} - \\text{Minimum}$).",
+     "**Maximum and Minimum**: The highest and lowest observations recorded in a sample, representing the overall extremes of the dataset.",
+     "**Limitations of Range**: Because range relies entirely on the two extreme values, a single anomaly can produce a misleadingly large value for spread."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common Calculation Error",
+      "p": "Never state the range as two numbers (e.g., '10 to 45'). Range is always a single calculated value representing the difference (e.g., $45 - 10 = 35$)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Quartiles and Ranking Data",
+    "p": "Quartiles divide an ordered dataset into four equal parts, each containing 25% of the total observations. They provide a structural understanding of data distribution.",
+    "bullets": [
+     "**Lower Quartile ($Q_1$)**: Represents the 25th percentile mark; one-quarter of ordered observations fall below this value.",
+     "**Median ($Q_2$)**: Represents the 50th percentile mark; half of the observations fall below this value.",
+     "**Upper Quartile ($Q_3$)**: Represents the 75th percentile mark; three-quarters of ordered observations fall below this value.",
+     "**Finding Position**: For $N$ ordered data points, position formulas can be applied, or data can be repeatedly halved to find $Q_1$, $Q_2$, and $Q_3$."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Ordering First",
+      "p": "Always arrange raw data in ascending order from smallest to largest before attempting to identify quartiles or the median."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interquartile Range (IQR)",
+    "p": "The Interquartile Range measures the spread of the middle 50% of an ordered dataset, removing the influence of extreme values at either end.",
+    "bullets": [
+     "**Formula**: $\\text{IQR} = Q_3 - Q_1$ (Upper Quartile minus Lower Quartile).",
+     "**Why Use IQR?**: Provides a far more reliable measure of spread than the total range because it ignores top and bottom 25% outliers.",
+     "**Geographical Application**: Used to compare variability in beach sediment size, pedestrian counts between sites, or river bedload roundness."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interquartile Range (IQR)",
+      "p": "The difference between the upper quartile ($Q_3$) and lower quartile ($Q_1$), representing the spread of the central 50% of data."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Bivariate Data and Variable Relationships",
+    "p": "Bivariate data involves pairs of linked numerical measurements collected from the same location or entity to investigate potential relationships.",
+    "bullets": [
+     "**Independent Variable ($X$-axis)**: The variable that causes or influences change, controlled or set by context (e.g., distance downstream along a river).",
+     "**Dependent Variable ($Y$-axis)**: The variable measured to see if it changes in response to the independent variable (e.g., river velocity or pebble size).",
+     "**Geographical Examples**: Distance from CBD vs Land Value; Bradshaw Model variables (Discharge vs Channel Width)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Axis Standard Rules",
+      "p": "In OCR GCSE Geography, always place the independent variable on the horizontal $X$-axis and the dependent variable on the vertical $Y$-axis."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Types of Geographical Correlation",
+    "p": "Correlation describes the direction and strength of the relationship between two variables plotted on a scatter plot.",
+    "bullets": [
+     "**Positive Correlation**: As the independent variable increases, the dependent variable also increases (e.g., distance downstream vs river discharge).",
+     "**Negative Correlation**: As the independent variable increases, the dependent variable decreases (e.g., distance from river source vs sediment particle size).",
+     "**Zero / No Correlation**: No visible relationship exists between the two variables (e.g., pedestrian count vs height above sea level).",
+     "**Strength**: Points clustered tightly around a trendline indicate strong correlation; widely scattered points indicate weak correlation."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Correlation vs Causation",
+      "p": "Correlation shows a statistical link between variables, but does not automatically prove that one variable causes the change in the other."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Scatter Graphs and Plotting Bivariate Data",
+    "p": "Scatter graphs display bivariate data as individual coordinate points, allowing geographers to visually assess relationships and identify anomalies.",
+    "bullets": [
+     "**Plotting Rules**: Mark each coordinate accurately using a sharp pencil with neat crosses ($\\times$) or small dots with circles.",
+     "**Axis Requirements**: Axes must be linear, evenly scaled, fully labelled with units, and starting at sensible origin points.",
+     "**Identifying Anomalies**: Points located far away from the overall cluster or trendline are anomalous data points."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Spotting Anomalies",
+      "p": "In field data, an anomaly on a scatter graph could stem from measurement errors or a localized geographical anomaly (e.g., artificial groynes trapping sediment)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Lines of Best Fit (Trendlines)",
+    "p": "A line of best fit is a straight or curved line drawn through the middle of data points on a scatter graph to show the overall statistical trend.",
+    "bullets": [
+     "**Rules for Drawing**: Must be drawn with a ruler (for linear trends), following the trend of the data with roughly equal numbers of points above and below the line.",
+     "**Handling Outliers**: Ignore obvious anomalies when determining the trajectory of the line of best fit.",
+     "**Origin Rule**: Do NOT automatically force the line of best fit to pass through $(0,0)$ unless logically meaningful for the context."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Line of Best Fit",
+      "p": "A line drawn on a scatter graph representing the general mathematical trend of bivariate data points."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Interpolation of Bivariate Data",
+    "p": "Interpolation is the method of estimating an unknown value *within* the range of existing measured data points using the line of best fit.",
+    "bullets": [
+     "**Procedure**: Locate the given value on one axis, move vertically/horizontally to intersect the line of best fit, then read across to the opposite axis.",
+     "**Reliability**: High reliability because the estimate falls inside known experimental data boundaries.",
+     "**Exam Precision**: Always use dashed construct lines on the graph to show clear reading technique for full marks."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interpolation",
+      "p": "Estimating an intermediate data value inside the bounds of known measured data points using a line of best fit."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Extrapolation of Bivariate Data",
+    "p": "Extrapolation involves extending the line of best fit beyond the highest or lowest measured data values to predict future or distant outcomes.",
+    "bullets": [
+     "**Procedure**: Extend the trendline linearly beyond the plotted data points and read off corresponding predictions.",
+     "**Geographical Risks**: Highly unreliable because physical and human geography systems hit physical thresholds or non-linear limits.",
+     "**Example Limit**: Extending a trend of river discharge downstream cannot exceed total catchment precipitation capacity."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Extrapolation",
+      "p": "Extending a line of best fit beyond the range of collected data points to project unmeasured values."
+     },
+     {
+      "k": "warn",
+      "t": "Extrapolation Risk Trap",
+      "p": "OCR questions frequently ask why extrapolation can be invalid. Explain that trends often change outside tested ranges due to environmental constraints."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating Statistical Techniques in Fieldwork",
+    "p": "Choosing appropriate statistical methods is essential when evaluating geographical enquiries, justifying decisions, and acknowledging limitations.",
+    "bullets": [
+     "**Sample Size Impact**: Small sample sizes make quartiles and lines of best fit unrepresentative and statistically weak.",
+     "**Data Skewness**: Heavily skewed data (e.g., flood frequency) requires median and IQR rather than mean and standard range.",
+     "**Data Quality**: Anomalies caused by faulty equipment or poor sampling technique must be identified and removed before calculating trends."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Synoptic Skill Link",
+      "p": "In Section B fieldwork questions, evaluate statistical choices by discussing how sample size and outliers influenced your conclusions."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The River Cruise Speed Controller",
+   "p": "Statistical analysis is like monitoring a boat river cruise. The median and mean give your typical cruising speed along the route. The Interquartile Range (IQR) acts like checking your speed while moving smoothly in open waters, ignoring the momentary stops at locks or emergency speed bursts (anomalies). A scatter graph plots river width against boat speed: drawing a line of best fit allows you to interpolate how fast you will travel at a midpoint dock, but extrapolating speed far out into the ocean breaks down because ocean waves and currents introduce entirely new physical forces."
+  },
+  "terms": [
+   {
+    "t": "Mean",
+    "d": "The arithmetic average calculated by dividing the sum of all values by the total count of values."
+   },
+   {
+    "t": "Median",
+    "d": "The physical middle value in a dataset that has been ordered from smallest to largest."
+   },
+   {
+    "t": "Mode",
+    "d": "The value that appears most frequently within a dataset."
+   },
+   {
+    "t": "Range",
+    "d": "The total numerical difference calculated between the maximum and minimum values in a dataset."
+   },
+   {
+    "t": "Lower Quartile (Q1)",
+    "d": "The value below which 25% of the ordered data values fall."
+   },
+   {
+    "t": "Upper Quartile (Q3)",
+    "d": "The value below which 75% of the ordered data values fall."
+   },
+   {
+    "t": "Interquartile Range (IQR)",
+    "d": "The numerical difference between the upper quartile and lower quartile (Q3 - Q1)."
+   },
+   {
+    "t": "Bivariate Data",
+    "d": "Data involving two paired numerical variables to investigate relationships or correlations."
+   },
+   {
+    "t": "Independent Variable",
+    "d": "The variable plotted on the X-axis that is controlled or chosen as the cause of change."
+   },
+   {
+    "t": "Dependent Variable",
+    "d": "The variable plotted on the Y-axis that is measured to observe the response to changes in the X variable."
+   },
+   {
+    "t": "Line of Best Fit",
+    "d": "A line drawn through data points on a scatter graph that best represents the general trend."
+   },
+   {
+    "t": "Positive Correlation",
+    "d": "A relationship where both variables increase together."
+   },
+   {
+    "t": "Negative Correlation",
+    "d": "A relationship where one variable increases as the other decreases."
+   },
+   {
+    "t": "Interpolation",
+    "d": "Estimating an unknown value within the upper and lower boundaries of measured data points using a trendline."
+   },
+   {
+    "t": "Extrapolation",
+    "d": "Predicting values beyond the highest or lowest measured data points by extending a trendline."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Writing range as '12 - 48' or '12 to 48'",
+    "r": "Calculate the single subtraction value: 48 - 12 = 36."
+   },
+   {
+    "w": "Calculating quartiles without sorting raw data first",
+    "r": "Always arrange data points sequentially from lowest to highest before finding quartiles."
+   },
+   {
+    "w": "Forcing the line of best fit through the origin (0,0)",
+    "r": "Only pass through (0,0) if logically valid for the data context; follow the trend of data points."
+   },
+   {
+    "w": "Confusing interpolation with extrapolation",
+    "r": "Interpolation estimates INSIDE measured data boundaries; extrapolation predicts OUTSIDE measured limits."
+   },
+   {
+    "w": "Placing the independent variable on the Y-axis",
+    "r": "Independent variables must always go on the horizontal X-axis."
+   },
+   {
+    "w": "Stating that positive correlation proves one factor causes another",
+    "r": "Correlation shows statistical association, not definite direct cause (correlation does not equal causation)."
+   },
+   {
+    "w": "Using the mean when data has massive extreme outliers",
+    "r": "Recommend the median when extreme anomalies exist because it is not skewed by outliers."
+   },
+   {
+    "w": "Drawing lines of best fit by connecting dots point-to-point",
+    "r": "Draw a single continuous straight line (or smooth curve) passing through the middle cluster of points."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Calculate the range for the following pebble size measurements (in mm): 14, 18, 22, 25, 31, 84.",
+    "marks": 2,
+    "model": [
+     "Identify maximum (84) and minimum (14)",
+     "Calculation: 84 - 14 = 70 mm"
+    ],
+    "tip": "Show your simple subtraction working to secure full marks."
+   },
+   {
+    "q": "State the median value of the following dataset: 3, 5, 7, 8, 12, 15, 19.",
+    "marks": 1,
+    "model": [
+     "Median = 8"
+    ],
+    "tip": "The data is already ordered; 8 is the exact 4th number out of 7."
+   },
+   {
+    "q": "Calculate the Interquartile Range (IQR) for this ordered dataset: 10, 12, 15, 18, 20, 24, 28, 32.",
+    "marks": 3,
+    "model": [
+     "Lower Quartile (Q1) = 13.5 (midpoint between 12 and 15)",
+     "Upper Quartile (Q3) = 26.0 (midpoint between 24 and 28)",
+     "IQR = 26.0 - 13.5 = 12.5"
+    ],
+    "tip": "For an even number of points, find the mean of the two middle numbers in each half."
+   },
+   {
+    "q": "Explain one advantage of using the interquartile range rather than the range to describe data spread. (2 marks)",
+    "marks": 2,
+    "model": [
+     "The IQR focuses on the central 50% of the dataset (1 mark)",
+     "Therefore it is not distorted by extreme values or anomalies at the upper or lower ends (1 mark)"
+    ],
+    "tip": "Use words like 'anomalies' and 'central 50%' for precise technical credit."
+   },
+   {
+    "q": "Define the term 'bivariate data' in geographical fieldwork. (1 mark)",
+    "marks": 1,
+    "model": [
+     "Data that involves pairs of linked numerical measurements to investigate a relationship."
+    ],
+    "tip": "Key word is 'pairs' or 'two variables'."
+   },
+   {
+    "q": "Describe the difference between interpolation and extrapolation on a scatter graph. (2 marks)",
+    "marks": 2,
+    "model": [
+     "Interpolation estimates an unknown value within the boundaries of existing measured data (1 mark)",
+     "Extrapolation extends the trendline beyond the maximum/minimum measured points to project future values (1 mark)"
+    ],
+    "tip": "Emphasize 'within' vs 'beyond' measured data limits."
+   },
+   {
+    "q": "Explain why extending a line of best fit (extrapolation) might produce inaccurate predictions in river geography. (2 marks)",
+    "marks": 2,
+    "model": [
+     "Physical environments reach natural thresholds or non-linear limits downstream (1 mark)",
+     "For instance, channel velocity or discharge cannot grow infinitely beyond total basin rainfall limits (1 mark)"
+    ],
+    "tip": "Link statistical theory back to physical geography processes."
+   },
+   {
+    "q": "A student collected river velocity data: 0.2 m/s, 0.3 m/s, 0.3 m/s, 0.4 m/s, 1.8 m/s. Which measure of central tendency should they use? Justify your choice. (3 marks)",
+    "marks": 3,
+    "model": [
+     "The student should use the median (1 mark)",
+     "Because 1.8 m/s is an extreme anomalous outlier (1 mark)",
+     "The median (0.3 m/s) represents typical velocity without being distorted upward like the mean (0.6 m/s) (1 mark)"
+    ],
+    "tip": "Calculate both or reference the outlier directly to prove your justification."
+   },
+   {
+    "q": "Evaluate the usefulness of scatter graphs and lines of best fit when investigating urban land values. (4 marks)",
+    "marks": 4,
+    "model": [
+     "Scatter graphs allow geographers to visually plot distance from CBD against land value to see clear trends (1 mark)",
+     "Lines of best fit allow interpolation of land values at locations where data was not directly collected (1 mark)",
+     "However, lines of best fit simplify complex spatial trends, ignoring localized spikes like secondary shopping centers (1 mark)",
+     "Extrapolating land values outside urban boundaries fails as rural land values flatten out rather than remaining linear (1 mark)"
+    ],
+    "tip": "Provide balanced points covering both strengths and limitations."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Finding Median, Quartiles, and IQR from Fieldwork Data\nData collected for river pebble long axes (mm): 42, 15, 28, 55, 33, 19, 61, 24, 48.",
+    "steps": [
+     "Step 1: Order the raw data sequentially from smallest to largest:\n15, 19, 24, 28, 33, 42, 48, 55, 61 ($N = 9$).",
+     "Step 2: Identify the Median ($Q_2$):\nPosition = $(9 + 1) / 2 = 5$th item.\nMedian = 33 mm.",
+     "Step 3: Identify Lower Quartile ($Q_1$):\nLower half = 15, 19, 24, 28.\n$Q_1 = (19 + 24) / 2 = 21.5$ mm.",
+     "Step 4: Identify Upper Quartile ($Q_3$):\nUpper half = 42, 48, 55, 61.\n$Q_3 = (48 + 55) / 2 = 51.5$ mm.",
+     "Step 5: Calculate Interquartile Range ($\\text{IQR} = Q_3 - Q_1$):\n$\\text{IQR} = 51.5 - 21.5 = 30.0$ mm."
+    ],
+    "ans": "Median = 33 mm, Q1 = 21.5 mm, Q3 = 51.5 mm, IQR = 30 mm."
+   },
+   {
+    "q": "Scatter Graph Interpolation and Extrapolation Problem\nA scatter graph shows Distance Downstream (km) on the X-axis and River Discharge ($m^3/s$) on the Y-axis. Data is plotted from 2 km to 14 km. A straight line of best fit passes through $(4, 1.2)$ and $(12, 3.6)$.\na) Interpolate river discharge at 8 km.\nb) Extrapolate river discharge at 18 km.",
+    "steps": [
+     "Step 1: Determine the gradient of the linear line of best fit:\n$\\text{Gradient} = (3.6 - 1.2) / (12 - 4) = 2.4 / 8 = 0.3 \\text{ m}^3/\\text{s per km}$.",
+     "Step 2: Formulate trendline equation: $Y = 0.3X + 0.0$.",
+     "Step 3: Interpolate at $X = 8\\text{ km}$ (within data range 2-14 km):\n$Y = 0.3 \\times 8 = 2.4\\text{ m}^3/\\text{s}$.",
+     "Step 4: Extrapolate at $X = 18\\text{ km}$ (beyond data range 2-14 km):\n$Y = 0.3 \\times 18 = 5.4\\text{ m}^3/\\text{s}$."
+    ],
+    "ans": "a) Interpolated discharge at 8 km = 2.4 m³/s; b) Extrapolated discharge at 18 km = 5.4 m³/s."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Scatter graph illustrating bivariate data, line of best fit, interpolation within measured bounds, and extrapolation beyond measured bounds.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"55\" y=\"25\" width=\"320\" height=\"165\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"55\" y1=\"190\" x2=\"375\" y2=\"190\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"190\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"215\" y=\"222\" font-size=\"11\" font-weight=\"bold\" fill=\"#1b2540\" text-anchor=\"middle\">Distance Downstream (km)</text><text x=\"18\" y=\"110\" font-size=\"11\" font-weight=\"bold\" fill=\"#1b2540\" text-anchor=\"middle\" transform=\"rotate(-90 18 110)\">River Discharge (m³/s)</text><line x1=\"75\" y1=\"170\" x2=\"275\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"275\" y1=\"70\" x2=\"355\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/><circle cx=\"85\" cy=\"160\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"115\" cy=\"155\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"140\" cy=\"130\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"175\" cy=\"125\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"205\" cy=\"98\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"245\" cy=\"80\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"270\" cy=\"75\" r=\"4\" fill=\"#2563eb\"/><line x1=\"160\" y1=\"190\" x2=\"160\" y2=\"127\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><line x1=\"160\" y1=\"127\" x2=\"55\" y2=\"127\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><circle cx=\"160\" cy=\"127\" r=\"5\" fill=\"#16a34a\"/><rect x=\"70\" y=\"32\" width=\"125\" height=\"22\" fill=\"#bbf7d0\" stroke=\"#16a34a\" rx=\"4\"/><text x=\"132\" y=\"47\" font-size=\"11\" font-weight=\"bold\" fill=\"#14532d\" text-anchor=\"middle\">Interpolation (Safe)</text><rect x=\"235\" y=\"32\" width=\"135\" height=\"22\" fill=\"#fecaca\" stroke=\"#dc2626\" rx=\"4\"/><text x=\"302\" y=\"47\" font-size=\"11\" font-weight=\"bold\" fill=\"#7f1d1d\" text-anchor=\"middle\">Extrapolation (Uncertain)</text></svg>"
+   },
+   {
+    "cap": "Box plot structure showing quartiles Q1, Median (Q2), Q3, extremes, and the Interquartile Range (IQR).",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><line x1=\"50\" y1=\"190\" x2=\"360\" y2=\"190\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"50\" y=\"210\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">10</text><text x=\"120\" y=\"210\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">25</text><text x=\"190\" y=\"210\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">40</text><text x=\"270\" y=\"210\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">60</text><text x=\"350\" y=\"210\" font-size=\"11\" fill=\"#1b2540\" text-anchor=\"middle\">80</text><text x=\"205\" y=\"230\" font-size=\"11\" font-weight=\"bold\" fill=\"#1b2540\" text-anchor=\"middle\">Sediment Size (mm)</text><line x1=\"50\" y1=\"100\" x2=\"120\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"270\" y1=\"100\" x2=\"350\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"80\" x2=\"50\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"350\" y1=\"80\" x2=\"350\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/><rect x=\"120\" y=\"60\" width=\"150\" height=\"80\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"190\" y1=\"60\" x2=\"190\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"120\" y=\"20\" width=\"150\" height=\"25\" fill=\"#fde68a\" stroke=\"#d97706\" rx=\"4\"/><text x=\"195\" y=\"37\" font-size=\"11\" font-weight=\"bold\" fill=\"#78350f\" text-anchor=\"middle\">IQR = Q3 - Q1 (Middle 50%)</text><text x=\"50\" y=\"70\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Min</text><text x=\"120\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\" text-anchor=\"middle\">Q1 (25%)</text><text x=\"190\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\" text-anchor=\"middle\">Median Q2</text><text x=\"270\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\" text-anchor=\"middle\">Q3 (75%)</text><text x=\"350\" y=\"70\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Max</text></svg>"
+   },
+   {
+    "cap": "Comparison of types of correlation: Positive, Negative, and Zero correlation.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><g transform=\"translate(20, 30)\"><rect width=\"105\" height=\"140\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><line x1=\"10\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"20\" x2=\"10\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"110\" x2=\"85\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"105\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"45\" cy=\"75\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"65\" cy=\"55\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"80\" cy=\"35\" r=\"3\" fill=\"#16a34a\"/><text x=\"52\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#14532d\" text-anchor=\"middle\">Positive</text><text x=\"52\" y=\"170\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">e.g. Discharge</text></g><g transform=\"translate(145, 30)\"><rect width=\"105\" height=\"140\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><line x1=\"10\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"20\" x2=\"10\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"30\" x2=\"85\" y2=\"110\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"35\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"45\" cy=\"55\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"65\" cy=\"85\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"80\" cy=\"105\" r=\"3\" fill=\"#dc2626\"/><text x=\"52\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#7f1d1d\" text-anchor=\"middle\">Negative</text><text x=\"52\" y=\"170\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">e.g. Particle Size</text></g><g transform=\"translate(270, 30)\"><rect width=\"105\" height=\"140\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><line x1=\"10\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"20\" x2=\"10\" y2=\"120\" stroke=\"#1b2540\"/><circle cx=\"25\" cy=\"45\" r=\"3\" fill=\"#475569\"/><circle cx=\"40\" cy=\"95\" r=\"3\" fill=\"#475569\"/><circle cx=\"60\" cy=\"30\" r=\"3\" fill=\"#475569\"/><circle cx=\"75\" cy=\"105\" r=\"3\" fill=\"#475569\"/><circle cx=\"85\" cy=\"60\" r=\"3\" fill=\"#475569\"/><text x=\"52\" y=\"155\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\" text-anchor=\"middle\">Zero / None</text><text x=\"52\" y=\"170\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">e.g. Altitude/Footfall</text></g></svg>"
+   },
+   {
+    "cap": "Visualizing how extreme anomalies distort the Mean while leaving the Median unaffected.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"200\" y=\"25\" font-size=\"11\" font-weight=\"bold\" fill=\"#1b2540\" text-anchor=\"middle\">Impact of Outliers on Central Tendency</text><rect x=\"30\" y=\"45\" width=\"340\" height=\"50\" fill=\"#e9d5ff\" stroke=\"#9333ea\" rx=\"6\"/><text x=\"200\" y=\"65\" font-size=\"11\" font-weight=\"bold\" fill=\"#581c87\" text-anchor=\"middle\">Dataset: 4,  5,  5,  6,  7,  8,  47 (Anomaly)</text><text x=\"200\" y=\"83\" font-size=\"11\" fill=\"#6b21a8\" text-anchor=\"middle\">Total Sum = 82 | Count N = 7</text><rect x=\"40\" y=\"115\" width=\"150\" height=\"90\" fill=\"#fecaca\" stroke=\"#dc2626\" rx=\"6\"/><text x=\"115\" y=\"135\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\" text-anchor=\"middle\">MEAN = 11.7</text><text x=\"115\" y=\"160\" font-size=\"11\" fill=\"#7f1d1d\" text-anchor=\"middle\">Skewed by outlier (47)</text><text x=\"115\" y=\"180\" font-size=\"11\" fill=\"#7f1d1d\" text-anchor=\"middle\">Unrepresentative!</text><rect x=\"210\" y=\"115\" width=\"150\" height=\"90\" fill=\"#bbf7d0\" stroke=\"#16a34a\" rx=\"6\"/><text x=\"285\" y=\"135\" font-size=\"11\" font-weight=\"bold\" fill=\"#14532d\" text-anchor=\"middle\">MEDIAN = 6.0</text><text x=\"285\" y=\"160\" font-size=\"11\" fill=\"#14532d\" text-anchor=\"middle\">Ignores extreme value</text><text x=\"285\" y=\"180\" font-size=\"11\" font-weight=\"bold\" fill=\"#14532d\" text-anchor=\"middle\">True central value!</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.4",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-12-12T01:56:37.648Z"
+ },
+ "geo_ocra.6.6": {
+  "summary": "Visual and written sources provide rich qualitative and quantitative evidence across all aspects of OCR GCSE Geography, from physical landscape processes to socio-economic urban change. Mastering this specification point requires students to critically analyse images, field sketches, newspaper articles, blogs, and official reports by scrutinising their provenance, purpose, framing, and potential bias. Grade 9 candidates must go beyond simple descriptions, systematically evaluating the reliability, validity, and overall usefulness of diverse sources while explaining how source triangulation builds robust geographical conclusions.",
+  "core": [
+   {
+    "h": "1. Introduction to Visual and Written Sources in Geography",
+    "p": "Geographers rely on a wide range of secondary and primary sources to investigate geographical processes, human interactions, and environmental changes. Visual and written sources offer qualitative depth and contextual detail that quantitative data alone cannot capture.",
+    "bullets": [
+     "**Visual sources** include ground-level photographs, oblique and vertical aerial photos, satellite imagery, field sketches, infographics, and cartoons.",
+     "**Written sources** encompass newspaper articles, opinion blogs, government reports, local council planning documents, tourist brochures, and academic literature.",
+     "**Qualitative data** refers to non-numerical information describing qualities, opinions, feelings, and descriptive characteristics of a place or process.",
+     "**Secondary sources** are materials produced by someone else at a later date, whereas primary visual sources (like student field sketches) are collected directly by the researcher."
+    ],
+    "table": {
+     "head": [
+      "Source Category",
+      "Examples",
+      "Primary Use in Geography"
+     ],
+     "rows": [
+      [
+       "Visual Sources",
+       "Ground photos, satellite images, field sketches",
+       "Observing spatial patterns, landforms, architectural density, and land-use change over time."
+      ],
+      [
+       "Written Sources",
+       "Local news reports, blogs, council reports",
+       "Understanding stakeholder views, environmental conflicts, economic regeneration, and local perceptions."
+      ],
+      [
+       "Mixed Media",
+       "Infographics, annotated planning proposals",
+       "Combining statistical summary with visual and textual narrative for multi-faceted analysis."
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Qualitative Source",
+      "p": "Information expressed in visual, textual, or descriptive form rather than numerical values, capturing perceptions, attitudes, environmental quality, and spatial details."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Ground-Level and Aerial Photographs",
+    "p": "Photographs provide instantaneous visual records of physical and human landscapes. However, every photograph represents a selective capture of reality influenced by the photographer's position, framing, timing, and intent.",
+    "bullets": [
+     "**Ground-level photographs** capture eye-level details such as coastal defense condition, street-level retail character, or soil erosion severe spots.",
+     "**Aerial photographs** are divided into **vertical aerial photos** (taken directly from above at 90 degrees, useful for mapping land cover) and **oblique aerial photos** (taken at an angle, providing 3D context of height and landscape relief).",
+     "**Strengths of photography**: Provides realistic snapshot detail, captures human scale, enables visual comparison over time (historical photo comparison).",
+     "**Limitations of photography**: Suffer from **camera frame bias** (selective inclusion/exclusion), lighting/weather variation, and lack of temporal depth (cannot show processes happening before or after)."
+    ],
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Exam Trap: Assuming Photographs are Objective",
+      "p": "Never assume a photo shows 'unbiased reality'. A photographer can deliberately tilt the lens to show litter while excluding a tidy park 2 metres away, or photograph a beach at high tide to exaggerate coastal erosion."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 1: Photographic Frame Bias and Selective Inclusion/Exclusion in Visual Fieldwork",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"20\" y=\"30\" width=\"360\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\" rx=\"6\"/><path d=\"M20 150 Q100 120 200 160 T380 140 L380 210 L20 210 Z\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"80\" r=\"25\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"70\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Sun/Bright</text><rect x=\"230\" y=\"50\" width=\"130\" height=\"110\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,4\" rx=\"4\"/><text x=\"295\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Cropped Photo View</text><path d=\"M250 130 L270 100 L290 120 L320 90 L350 140 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><text x=\"295\" y=\"152\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7f1d1d\">Derelict Building Focus</text><text x=\"110\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Regenerated Park (Excluded)</text><text x=\"200\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">Full Reality vs. Selected Photographic Framing</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "3. Satellite Imagery and Remote Sensing Data",
+    "p": "Satellite images provide macro-scale spatial data collected via remote sensors on orbiting satellites. They are vital for monitoring global, regional, and environmental changes over wide areas.",
+    "bullets": [
+     "**False-colour imagery** highlights specific environmental attributes, such as infrared bands highlighting healthy vegetation in bright red/pink.",
+     "**True-colour imagery** presents landscapes as human eyes see them, useful for urban sprawl and deforestation monitoring.",
+     "**Strengths**: Vast spatial coverage, consistent temporal interval (enabling clear time-series analysis of tropical rainforest loss or ice sheet retreat), non-intrusive data collection.",
+     "**Limitations**: Spatial resolution may mask micro-scale details (e.g., individual shop front conditions), cloud cover can obstruct optical sensors, high cost for high-resolution imagery."
+    ],
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Synoptic Application",
+      "p": "Satellite imagery connects directly to Paper 1 (Ecosystems & Deforestation) and Paper 2 (Urban Growth & Megacities), allowing geographers to quantify large-scale land-use transitions over decades."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Field Sketches and Diagrams",
+    "p": "Field sketches are primary visual representations recorded directly by geographers to isolate key features of physical or human environments, removing unwanted visual background noise.",
+    "bullets": [
+     "**Key components**: Title, orientation (direction facing), scale/labels, clear outlines, and detailed annotations explaining geographical processes.",
+     "**Advantages over photos**: Selective filtering allows the drawer to emphasize important features (e.g., wave-cut notch, cliff joints) while omitting transient distractions like cars, people, or clouds.",
+     "**Limitations**: Highly subjective, dependent on the drawer's artistic skill and geographical knowledge, prone to scale distortion and omission of subtle real-world features."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Ground Photograph",
+      "Field Sketch"
+     ],
+     "rows": [
+      [
+       "Detail Level",
+       "High visual detail, captures total scene.",
+       "Selective detail, isolates target features."
+      ],
+      [
+       "Objectivity",
+       "High spatial accuracy within frame.",
+       "Subjective; scale and shapes may be exaggerated."
+      ],
+      [
+       "Clutter",
+       "Includes temporary objects (e.g. vehicles).",
+       "Excludes background noise for clarity."
+      ],
+      [
+       "Annotation",
+       "Requires overlay post-capture.",
+       "Annotations added directly in real-time."
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "OCR Skill Focus",
+      "p": "When asked to evaluate a student's field sketch in Paper 3, check whether annotations explain 'WHY' a process occurs (e.g., 'Hydraulic action undercutting cliff base') rather than just naming features ('Cliff')."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Written Media: Newspapers, Blogs, and Online Articles",
+    "p": "Written articles express local, national, and international perspectives on geographical events, policies, and developments. They reflect societal opinions and political stances.",
+    "bullets": [
+     "**Tabloid vs. Broadsheet Press**: Tabloids often use sensationalist language, emotive headlines, and simplified arguments; broadsheets generally provide deeper contextual analysis but may still carry subtle political editorial leanings.",
+     "**Personal Blogs & Social Media**: Highly subjective, informal visual/written content reflecting individual live experiences. Useful for qualitative sentiment analysis during flood disasters or urban conflicts.",
+     "**Editorial Line**: The underlying political or ideological stance of a publication that influences which facts are emphasized and which are omitted.",
+     "**Emotive Language**: Use of words designed to evoke strong emotional reactions (e.g., 'devastating surge', 'destroying communities') rather than neutral objective descriptions."
+    ],
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Editorial Bias",
+      "p": "The intentional or unintentional framing of written content by editors or publishers to promote a specific political, economic, or social agenda."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Official Reports, Council Documents, and Academic Sources",
+    "p": "Formal reports produced by local authorities, non-governmental organisations (NGOs), environmental agencies, and universities provide high-density quantitative and qualitative data.",
+    "bullets": [
+     "**Government & Environment Agency Reports**: Highly reliable for official statistics, flood risk management strategies, and census trends. However, political motivation may soft-pedal policy failures.",
+     "**NGO Reports (e.g., Greenpeace, Oxfam)**: Detailed field assessments but frequently written to advocate for specific policy changes or fundraising campaigns, potentially exaggerating environmental crises.",
+     "**Academic Journals**: Rigorously peer-reviewed, providing robust, verified geographical findings, but often written in complex jargon with limited access for general public review."
+    ],
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Evaluating Data Integrity",
+      "p": "Always cross-reference official council planning reports with independent environmental impact assessments to check for missing socio-economic impacts."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Promotional Material, Tourist Brochures, and Social Media",
+    "p": "Promotional media are intentionally engineered to project positive, alluring images of places to attract tourism, inward investment, or homebuyers. They represent curated spatial marketing.",
+    "bullets": [
+     "**Tourist Brochures & Marketing Sites**: Focus exclusively on aesthetic beauty, sunny weather, cultural heritage, and modern amenities.",
+     "**Deliberate Omissions**: Systematically exclude poverty, traffic congestion, industrial decay, high crime rates, and seasonal weather extremes.",
+     "**Rebranding Context**: Crucial for Paper 2 urban dynamic studies. City marketing agencies use curated media to reshape public perception of decaying industrial zones."
+    ],
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Commercial Motive",
+      "p": "Any source designed to make money (e.g., estate agent listings, resort brochures) has an intrinsic commercial bias. Treat its claims as hyperbole rather than objective fact."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Understanding Bias and Subjectivity in Sources",
+    "p": "Bias occurs when a source presents a slanted or incomplete view of reality, favoring one perspective or outcome over others. Recognizing bias is essential for critical geographic evaluation.",
+    "bullets": [
+     "**Commercial Bias**: Driven by profit motives; exaggerates positive features while hiding negative operational impacts (e.g., mining company brochures).",
+     "**Political Bias**: Driven by ideological agendas; selective use of economic data to praise or criticize government regeneration schemes.",
+     "**Personal / Stakeholder Bias**: Individual subjective perspectives influenced by personal values, economic security, or emotional ties to a landscape.",
+     "**Confirmation Bias**: The tendency of researchers or authors to seek out and highlight only data that confirms their pre-existing hypotheses."
+    ],
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Bias",
+      "p": "A inclination or prejudice in favour of or against one person, group, idea, or result, preventing neutral, objective presentation of geographical information."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 2: The Spectrum of Bias across Diverse Geographical Information Sources",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><line x1=\"40\" y1=\"120\" x2=\"360\" y2=\"120\" stroke=\"#334155\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"360,115 370,120 360,125\" fill=\"#334155\"/><polygon points=\"40,115 30,120 40,125\" fill=\"#334155\"/><rect x=\"40\" y=\"40\" width=\"90\" height=\"60\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\" rx=\"6\"/><text x=\"85\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Peer-Reviewed</text><text x=\"85\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\">Academic Data</text><rect x=\"155\" y=\"40\" width=\"90\" height=\"60\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\" rx=\"6\"/><text x=\"200\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Broadsheet /</text><text x=\"200\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\">Council Reports</text><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\" rx=\"6\"/><text x=\"315\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Commercial /</text><text x=\"315\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Tourist Ads</text><text x=\"85\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\" font-weight=\"bold\">High Objectivity</text><text x=\"315\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">High Subjectivity</text><text x=\"200\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Objectivity vs. Subjectivity Spectrum</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "9. Assessing Source Reliability and Provenance",
+    "p": "Reliability measures how trustworthy and consistent a source is. Evaluating provenance involves inspecting WHO created the source, WHEN it was published, and WHY it was produced.",
+    "bullets": [
+     "**Author/Publisher Expertise**: Is the author a qualified climate scientist, a government statistician, a paid marketing executive, or an anonymous blogger?",
+     "**Currency / Date**: Is the data up-to-date? Historical articles from 1990 may accurately reflect past coastal erosion rates but fail to reflect current hard engineering defenses.",
+     "**Objectivity of Purpose**: Was the text written to inform objectively, persuade politically, or sell commercially?",
+     "**Fact vs. Opinion**: Distinguish strictly between verifiable statistical facts ('sea wall constructed in 2014 costing £3m') and subjective value statements ('the sea wall is an ugly eyesore')."
+    ],
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Reliability",
+      "p": "The degree to which a source can be trusted to provide accurate, truthful, unbiased, and consistent geographical information."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Evaluating Source Validity and Usefulness",
+    "p": "Validity measures how relevant and appropriate a source is for answering a specific geographical enquiry question. A source can be 100% reliable but completely invalid if it addresses the wrong topic or spatial scale.",
+    "bullets": [
+     "**Spatial Relevance**: Does the source cover the exact geographical location under investigation, or does it apply to a regional scale that obscures local variation?",
+     "**Temporal Relevance**: Does the time period of the source match the time frame of the enquiry?",
+     "**Conceptual Relevance**: Does the source provide data that directly answers the core enquiry question (e.g., measuring environmental quality rather than house prices)?",
+     "**Completeness / Gaps**: What key stakeholder voices or spatial areas are missing from the source?"
+    ],
+    "table": {
+     "head": [
+      "Criteria",
+      "Core Question Asked",
+      "Key Evaluation Indicator"
+     ],
+     "rows": [
+      [
+       "Reliability",
+       "Can I trust this source?",
+       "Author credentials, publication date, absence of commercial bias."
+      ],
+      [
+       "Validity",
+       "Does this directly answer my specific question?",
+       "Spatial precision, thematic relevance, appropriate data scale."
+      ],
+      [
+       "Usefulness",
+       "What value does it add to my enquiry overall?",
+       "Combination of high reliability, high validity, and unique insights."
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Validity",
+      "p": "The extent to which a source accurately measures or describes what it claims to measure, and its direct relevance to the geographical enquiry question."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 3: Reliability vs. Validity Matrix in Source Evaluation",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"60\" y=\"30\" width=\"150\" height=\"80\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"220\" y=\"30\" width=\"150\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"60\" y=\"120\" width=\"150\" height=\"80\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"220\" y=\"120\" width=\"150\" height=\"80\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"135\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Low Reliability</text><text x=\"135\" y=\"75\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\">High Validity</text><text x=\"135\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#78350f\">(Relevant local blog)</text><text x=\"295\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">High Reliability</text><text x=\"295\" y=\"75\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\">High Validity</text><text x=\"295\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#14532d\">(IDEAL: Environment Agency report)</text><text x=\"135\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Low Reliability</text><text x=\"135\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Low Validity</text><text x=\"135\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#991b1b\">(Unverified social media rumor)</text><text x=\"295\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">High Reliability</text><text x=\"295\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\">Low Validity</text><text x=\"295\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#581c87\">(National census off-topic data)</text><text x=\"200\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Evaluating Reliability vs. Validity Quadrants</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "11. Source Triangulation in Geographical Enquiries",
+    "p": "Triangulation is the practice of cross-referencing multiple independent sources of data—qualitative, quantitative, visual, and written—to verify findings and reduce bias.",
+    "bullets": [
+     "**Combining Secondary Written Sources with Primary Data**: Comparing resident complaints in newspaper reports against primary environmental quality survey (EQS) scores.",
+     "**Combining Visual Data with Map Evidence**: Cross-checking land use shown in satellite imagery with Ordnance Survey (OS) map symbols and ground-level fieldwork photos.",
+     "**Building Balanced Arguments**: Using triangulation ensures geographers do not form one-sided conclusions based on a single unreliable or biased source."
+    ],
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Triangulation",
+      "p": "The cross-checking of data using multiple independent methods or sources (e.g. photos, statistics, interviews) to confirm accuracy and strengthen geographical conclusions."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Figure 4: The Triangulation Model for Validating Geographical Evidence",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><polygon points=\"200,30 70,180 330,180\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/><circle cx=\"200\" cy=\"50\" r=\"35\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"200\" y=\"48\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"bold\">Visual Sources</text><text x=\"200\" y=\"60\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1e3a8a\">(Photos/Sketches)</text><circle cx=\"80\" cy=\"170\" r=\"35\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Written Sources</text><text x=\"80\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#14532d\">(Articles/Reports)</text><circle cx=\"320\" cy=\"170\" r=\"35\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"320\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Quantitative Data</text><text x=\"320\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#78350f\">(Stats/OS Maps)</text><circle cx=\"200\" cy=\"135\" r=\"30\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"200\" y=\"132\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">Robust</text><text x=\"200\" y=\"144\" font-size=\"9\" text-anchor=\"middle\" fill=\"#581c87\">Conclusion</text><text x=\"200\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">Triangulation of Diverse Evidence Types</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "12. Structuring Grade 9 Exam Responses on Source Evaluation",
+    "p": "To achieve Grade 9 marks in OCR Paper 3 source evaluation questions, candidates must apply a structured analytical framework to scrutinize visual and written resources.",
+    "bullets": [
+     "**Step 1: Provenance Check**: Identify who wrote/captured the source, the date, and the publishing medium.",
+     "**Step 2: Content Analysis**: Identify what factual claims or visual elements are presented.",
+     "**Step 3: Purpose & Bias Assessment**: Explain WHY the source was created and how commercial/political motives warp the narrative.",
+     "**Step 4: Strengths & Limitations**: Explicitly contrast what the source tells us versus what it obscures or leaves out.",
+     "**Step 5: Synthesis / Triangulation Recommendation**: Explain how combining this source with secondary numerical data or map evidence rectifies its limitations."
+    ],
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Grade 9 Evaluative Formula",
+      "p": "Always use the evaluative structure: 'The source is useful for showing X, but limited because it omits Y due to Z bias. To make this valid for enquiry, I would cross-reference with W.'"
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Courtroom Trial Analogy",
+   "p": "Evaluating visual and written sources in geography is like a judge presiding over a courtroom trial. A single photograph or witness statement (written article) cannot prove a case on its own. The witness (author) might have a personal vendetta or financial incentive to lie (bias), or they might only have seen part of the incident through a narrow window (photographic frame bias). To reach a fair and accurate verdict (robust geographical conclusion), the judge must cross-examine the witness's credentials (provenance), check for ulterior motives (purpose), and compare the testimony with physical forensics and CCTV footage (triangulation with quantitative data and maps). The analogy breaks down because in geography, landscapes and human opinions constantly evolve over time, whereas a legal trial focuses on a single static past event."
+  },
+  "terms": [
+   {
+    "t": "Visual Source",
+    "d": "Any graphic representation of geographical data, including photographs, aerial images, satellite scans, field sketches, and diagrams."
+   },
+   {
+    "t": "Written Source",
+    "d": "Textual materials such as news articles, blogs, government documents, council planning briefs, tourist brochures, and academic reports."
+   },
+   {
+    "t": "Bias",
+    "d": "A non-neutral inclination or prejudice towards a particular viewpoint, resulting in selective presentation of information."
+   },
+   {
+    "t": "Reliability",
+    "d": "The trustworthiness, accuracy, and consistency of a source and its author."
+   },
+   {
+    "t": "Validity",
+    "d": "The relevance, appropriateness, and accuracy of a source in directly addressing a specific geographical enquiry question."
+   },
+   {
+    "t": "Subjectivity",
+    "d": "Information or judgments based on personal opinions, feelings, beliefs, and interpretations rather than objective facts."
+   },
+   {
+    "t": "Objectivity",
+    "d": "Information presented neutrally based on observable, verifiable facts and statistical evidence without emotional bias."
+   },
+   {
+    "t": "Provenance",
+    "d": "The origin, background, authorship, date, and publication context of a visual or written resource."
+   },
+   {
+    "t": "Triangulation",
+    "d": "The technique of cross-referencing three or more independent sources or data collection methods to confirm findings and eliminate bias."
+   },
+   {
+    "t": "Photographic Frame Bias",
+    "d": "The limitation inherent in photographs where the photographer selectively chooses what to include or exclude within the lens frame."
+   },
+   {
+    "t": "Qualitative Data",
+    "d": "Non-numerical descriptive information that details qualities, perspectives, impressions, and character of place."
+   },
+   {
+    "t": "Infographic",
+    "d": "A visual presentation combining images, charts, and text to summarize geographical data and complex ideas quickly."
+   },
+   {
+    "t": "Commercial Motive",
+    "d": "The drive to generate profit, which often causes promotional materials to highlight positives and hide negative impacts."
+   },
+   {
+    "t": "Oblique Aerial Photo",
+    "d": "A photograph taken from an aircraft or drone at an angled pitch, displaying both surface land-use area and 3D height relief."
+   },
+   {
+    "t": "Vertical Aerial Photo",
+    "d": "A photograph taken directly overhead at a 90-degree downward angle, resembling a map projection useful for measuring surface cover."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Photographs show the absolute truth because the camera cannot lie.",
+    "r": "Photographs suffer from camera frame bias, angle selection, timing, and lighting; the photographer chooses what to include and exclude."
+   },
+   {
+    "w": "Tourist brochures are good sources of geographical facts about a town's environmental quality.",
+    "r": "Tourist brochures have strong commercial bias and deliberately exclude negative aspects like pollution, crime, or poverty to market the destination."
+   },
+   {
+    "w": "Reliability and validity mean the exact same thing.",
+    "r": "Reliability refers to how trustworthy and accurate a source is; validity refers to how directly relevant and suitable it is for answering the specific enquiry question."
+   },
+   {
+    "w": "Field sketches are worse than photographs in every single way.",
+    "r": "Field sketches allow geographers to selectively filter out visual clutter (e.g., cars, clouds) and directly annotate specific geographical processes in real-time."
+   },
+   {
+    "w": "Old written articles are completely useless in geography.",
+    "r": "Older written sources are highly valuable for temporal comparative analysis, enabling geographers to track changes in landscape or public opinion over time."
+   },
+   {
+    "w": "If an article has numerical statistics, it cannot be biased.",
+    "r": "Authors can cherry-pick specific statistics while suppressing contradicting numbers to construct a biased written argument."
+   },
+   {
+    "w": "Evaluating a source just means describing what is shown in the image or text.",
+    "r": "Evaluating requires analyzing provenance, author intent, selective framing, limitations, bias, and suggesting triangulation methods."
+   },
+   {
+    "w": "Satellite images provide all the qualitative detail needed for urban socio-economic studies.",
+    "r": "Satellite imagery shows macro-scale physical layout and building density, but cannot capture qualitative human experiences, opinions, or local micro-quality."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define what is meant by 'bias' in geographical sources. (1 mark)",
+    "marks": 1,
+    "model": [
+     "Bias is a non-neutral or slanted perspective in a source that favors one viewpoint or outcome over others."
+    ],
+    "tip": "Keep definitions concise and use exact specification terms like 'non-neutral' or 'slanted perspective'."
+   },
+   {
+    "q": "Outline ONE advantage and ONE limitation of using ground-level photographs in a geographical enquiry. (2 marks)",
+    "marks": 2,
+    "model": [
+     "Advantage: Captures real-time, high visual detail of human and physical landscape features.",
+     "Limitation: Subject to photographic frame bias, where features outside the camera frame are excluded."
+    ],
+    "tip": "Ensure you clearly state one advantage and one limitation separately for full marks."
+   },
+   {
+    "q": "Explain why tourist brochures may be considered unreliable sources of environmental quality data. (3 marks)",
+    "marks": 3,
+    "model": [
+     "Tourist brochures are produced with a commercial motive to attract visitors and generate income.",
+     "Consequently, they exhibit commercial bias by selectively photographing aesthetically pleasing, clean areas.",
+     "They deliberately omit negative environmental factors such as litter, traffic congestion, and industrial pollution."
+    ],
+    "tip": "Link the commercial motive directly to selective framing and intentional omissions."
+   },
+   {
+    "q": "Study a given local newspaper article reporting on a proposed wind farm development. Suggest TWO ways this article might present a biased perspective. (2 marks)",
+    "marks": 2,
+    "model": [
+     "Using emotive language (e.g. 'blighting our pristine landscape') to manipulate reader sentiment.",
+     "Quoting only anti-wind farm local campaigners while excluding statements from renewable energy engineers."
+    ],
+    "tip": "Focus on language choice and selective quote selection as key indicators of written media bias."
+   },
+   {
+    "q": "Compare the usefulness of vertical aerial photographs and field sketches for studying coastal erosion. (4 marks)",
+    "marks": 4,
+    "model": [
+     "Vertical aerial photos provide precise spatial coverage and accurate scale across large stretches of coastline, making them excellent for quantifying land loss over time.",
+     "However, aerial photos cannot clearly capture vertical relief features such as wave-cut notches under cliff bases.",
+     "Field sketches allow the geographer to focus directly on specific wave processes and annotate cliff joints and undercut zones while filtering out background clutter.",
+     "However, field sketches are subjective and prone to scale distortion depending on the student's drawing skills."
+    ],
+    "tip": "Structure four-mark comparisons by directly balancing the unique strengths and limitations of both media types."
+   },
+   {
+    "q": "Explain the importance of 'triangulation' when evaluating qualitative sources in a geographical enquiry. (4 marks)",
+    "marks": 4,
+    "model": [
+     "Qualitative sources such as blogs or opinion articles often contain personal bias and subjective impressions.",
+     "Triangulation involves cross-referencing these qualitative findings with independent secondary data and quantitative surveys.",
+     "By comparing news reports against primary data (e.g., environmental quality scores or traffic counts), geographers can verify whether reported issues are widespread or isolated.",
+     "This process mitigates source bias and allows geographers to draw objective, robust conclusions."
+    ],
+    "tip": "Explicitly mention how combining qualitative, quantitative, and primary data builds reliable conclusions."
+   },
+   {
+    "q": "Evaluate the usefulness and limitations of using secondary written articles from national newspapers in a study of urban regeneration. (6 marks)",
+    "marks": 6,
+    "model": [
+     "National newspaper articles are useful because they provide detailed contextual narratives, background history, and diverse stakeholder quotes regarding major urban regeneration projects.",
+     "They highlight political debate and social impacts, such as community displacement, which quantitative census data may miss.",
+     "However, national newspapers have clear limitations including political editorial bias, which can lead to sensationalized headlines or slanted reporting depending on the newspaper's political stance.",
+     "Furthermore, national journalists may lack micro-local knowledge, leading to generalizations that do not accurately represent specific sub-districts within the regenerated zone.",
+     "Additionally, articles represent a single snapshot in time and may quickly become outdated as regeneration progresses.",
+     "In conclusion, while useful for understanding political sentiment, newspaper articles must be triangulated with local authority census data and ground-level primary fieldwork photos to ensure validity."
+    ],
+    "tip": "For 6-mark evaluation questions, provide a balanced assessment covering both usefulness and limitations, concluding with a judgment on triangulation."
+   },
+   {
+    "q": "Distinguish between the 'reliability' and 'validity' of a written geographical source. (2 marks)",
+    "marks": 2,
+    "model": [
+     "Reliability refers to how trustworthy, factual, and unbiased the source and its author are.",
+     "Validity refers to how directly relevant, accurate, and suitable the data is for answering the specific enquiry question."
+    ],
+    "tip": "Use clear comparative phrases to show you understand the precise distinction."
+   },
+   {
+    "q": "Explain how satellite imagery can be used synoptically to investigate both physical and human geography topics. (4 marks)",
+    "marks": 4,
+    "model": [
+     "In physical geography, satellite images monitor temporal change in natural systems, such as measuring tropical rainforest deforestation rates or glacier retreat.",
+     "In human geography, satellite imagery tracks urban growth, informal settlement expansion, and land-use transitions in megacities.",
+     "False-colour infrared satellite imagery helps geographers distinguish healthy vegetation from built-up concrete environments.",
+     "By offering broad spatial scale and repeating temporal orbits, satellite images provide objective macro-level evidence across multiple geographical themes."
+    ],
+    "tip": "Make explicit links to Paper 1 (Physical) and Paper 2 (Human) topics to demonstrate synoptic understanding."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A student investigating river flooding collected two secondary sources:\nSource A: A local council flood risk engineering report (2023) containing topographical flood risk maps and discharge statistics.\nSource B: A post on a personal social media blog written by a local resident during a flood event in 2021, complaining about slow emergency services.\n\nEvaluate the reliability, validity, and usefulness of Source A and Source B for an enquiry titled 'To what extent does engineering protect local homes from flood risk?' (6 marks)",
+    "steps": [
+     "Step 1: Analyze Source A provenance and purpose. The council report is authored by qualified civil engineers and updated recently (2023). Purpose is technical and planning-focused. High reliability.",
+     "Step 2: Assess Source A validity and usefulness for the enquiry question. Contains direct topographical flood risk maps and discharge data, making it highly valid for evaluating engineering capabilities.",
+     "Step 3: Analyze Source B provenance and purpose. Authored by an affected resident during an emotional crisis (2021). High personal bias, subjective opinion, potential emotional exaggeration. Lower reliability for objective engineering measurements.",
+     "Step 4: Assess Source B validity and usefulness. It provides valuable qualitative insight into real human impacts and service failure during actual floods, which official models might ignore. Highly valid for human response, but limited for evaluating technical engineering efficacy.",
+     "Step 5: Synthesize and conclude on triangulation. Conclude that Source A is more reliable and useful for evaluating physical engineering protection, but Source B provides complementary qualitative human context. Combining both yields the most complete answer."
+    ],
+    "ans": "Source A has high reliability and high validity for evaluating flood protection because it is produced by qualified engineers and contains recent objective discharge statistics. However, it may overlook resident emergency experiences. Source B has lower reliability due to personal emotional bias and subjective reaction during a disaster, but offers high qualitative value regarding local flood impacts. Overall, Source A is more useful for assessing technical engineering success, but triangulating Source A with Source B provides a complete assessment of both physical defenses and human emergency management."
+   },
+   {
+    "q": "A geography student takes a ground-level photograph of a coastal bay to show evidence of severe cliff erosion. State TWO visual limitations of this photographic evidence and explain how the student could improve the enquiry's validity. (4 marks)",
+    "steps": [
+     "Step 1: Identify limitation 1 (Photographic framing / selective inclusion). The photo only shows the eroded section, excluding adjacent stabilized sea walls.",
+     "Step 2: Identify limitation 2 (Lack of scale and temporal depth). The photograph cannot reveal the rate of erosion per year or historical cliff position.",
+     "Step 3: Explain improvement step 1 (Methodological improvement). Take an annotated field sketch with scale markers and compass direction.",
+     "Step 4: Explain improvement step 2 (Triangulation). Compare historical OS maps or aerial photographs from 20 years ago to calculate exact erosion rates in metres per year."
+    ],
+    "ans": "Two limitations are camera frame bias (focusing solely on damaged cliff sections while excluding nearby hard engineering) and lack of temporal depth (cannot show the annual rate of erosion). To improve validity, the student should cross-reference the photograph with historical OS maps and aerial photos from 20 years ago to quantify exact cliff retreat in metres per year, and annotate a field sketch detailing specific hydraulic action processes."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Figure 1: Photographic Frame Bias and Selective Inclusion/Exclusion in Visual Fieldwork",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"20\" y=\"30\" width=\"360\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2\" rx=\"6\"/><path d=\"M20 150 Q100 120 200 160 T380 140 L380 210 L20 210 Z\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"80\" r=\"25\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"70\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Sun/Bright</text><rect x=\"230\" y=\"50\" width=\"130\" height=\"110\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,4\" rx=\"4\"/><text x=\"295\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Cropped Photo View</text><path d=\"M250 130 L270 100 L290 120 L320 90 L350 140 Z\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><text x=\"295\" y=\"152\" font-size=\"10\" text-anchor=\"middle\" fill=\"#7f1d1d\">Derelict Building Focus</text><text x=\"110\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Regenerated Park (Excluded)</text><text x=\"200\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1e293b\">Full Reality vs. Selected Photographic Framing</text></svg>"
+   },
+   {
+    "cap": "Figure 2: The Spectrum of Bias across Diverse Geographical Information Sources",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><line x1=\"40\" y1=\"120\" x2=\"360\" y2=\"120\" stroke=\"#334155\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"360,115 370,120 360,125\" fill=\"#334155\"/><polygon points=\"40,115 30,120 40,125\" fill=\"#334155\"/><rect x=\"40\" y=\"40\" width=\"90\" height=\"60\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\" rx=\"6\"/><text x=\"85\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Peer-Reviewed</text><text x=\"85\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\">Academic Data</text><rect x=\"155\" y=\"40\" width=\"90\" height=\"60\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\" rx=\"6\"/><text x=\"200\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Broadsheet /</text><text x=\"200\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\">Council Reports</text><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"2\" rx=\"6\"/><text x=\"315\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Commercial /</text><text x=\"315\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Tourist Ads</text><text x=\"85\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#166534\" font-weight=\"bold\">High Objectivity</text><text x=\"315\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">High Subjectivity</text><text x=\"200\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Objectivity vs. Subjectivity Spectrum</text></svg>"
+   },
+   {
+    "cap": "Figure 3: Reliability vs. Validity Matrix in Source Evaluation",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"60\" y=\"30\" width=\"150\" height=\"80\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"220\" y=\"30\" width=\"150\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"60\" y=\"120\" width=\"150\" height=\"80\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\" rx=\"4\"/><rect x=\"220\" y=\"120\" width=\"150\" height=\"80\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"135\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Low Reliability</text><text x=\"135\" y=\"75\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\">High Validity</text><text x=\"135\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#78350f\">(Relevant local blog)</text><text x=\"295\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">High Reliability</text><text x=\"295\" y=\"75\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\">High Validity</text><text x=\"295\" y=\"90\" font-size=\"9\" text-anchor=\"middle\" fill=\"#14532d\">(IDEAL: Environment Agency report)</text><text x=\"135\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"bold\">Low Reliability</text><text x=\"135\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#991b1b\">Low Validity</text><text x=\"135\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#991b1b\">(Unverified social media rumor)</text><text x=\"295\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">High Reliability</text><text x=\"295\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\">Low Validity</text><text x=\"295\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#581c87\">(National census off-topic data)</text><text x=\"200\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Evaluating Reliability vs. Validity Quadrants</text></svg>"
+   },
+   {
+    "cap": "Figure 4: The Triangulation Model for Validating Geographical Evidence",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><polygon points=\"200,30 70,180 330,180\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/><circle cx=\"200\" cy=\"50\" r=\"35\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"200\" y=\"48\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"bold\">Visual Sources</text><text x=\"200\" y=\"60\" font-size=\"9\" text-anchor=\"middle\" fill=\"#1e3a8a\">(Photos/Sketches)</text><circle cx=\"80\" cy=\"170\" r=\"35\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"bold\">Written Sources</text><text x=\"80\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#14532d\">(Articles/Reports)</text><circle cx=\"320\" cy=\"170\" r=\"35\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"320\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#78350f\" font-weight=\"bold\">Quantitative Data</text><text x=\"320\" y=\"180\" font-size=\"9\" text-anchor=\"middle\" fill=\"#78350f\">(Stats/OS Maps)</text><circle cx=\"200\" cy=\"135\" r=\"30\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"2\"/><text x=\"200\" y=\"132\" font-size=\"10\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"bold\">Robust</text><text x=\"200\" y=\"144\" font-size=\"9\" text-anchor=\"middle\" fill=\"#581c87\">Conclusion</text><text x=\"200\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">Triangulation of Diverse Evidence Types</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.6",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.6-flash",
+  "ts": "2026-12-12T01:57:46.861Z"
+ },
+ "geo_ocra.6.0": {
+  "summary": "Cartographic skills are the foundation of geographical analysis. They involve constructing accurate maps, cross‑sections and using coordinates, scale and distance to translate real‑world locations onto paper or a digital screen. Mastery of these techniques lets you measure, compare and interpret spatial data precisely, which is essential for high‑level GCSE Geography.",
+  "core": [
+   {
+    "h": "1. Map construction – the basics",
+    "p": "Creating a map starts with selecting a suitable base (OS map, satellite image or GIS layer) and then adding the required features using standard symbols and a clear legend.",
+    "bullets": [
+     "Choose the appropriate **projection** (e.g., Transverse Mercator for OS maps) to minimise distortion.",
+     "Add a **title**, **north arrow**, **scale bar**, and **legend**.",
+     "Use **standardised symbols** (e.g., blue line for rivers, black line for roads).",
+     "Ensure **consistent line weight** and colour coding for readability."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Always sketch a rough layout first to avoid overcrowding.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Grid references and coordinates",
+    "p": "OS grid references locate points on British maps; latitude and longitude are used for global maps. Knowing how to read and write them is essential for accurate location work.",
+    "bullets": [
+     "OS grid reference: two‑letter prefix + easting + northing (e.g., SU 12345 67890).",
+     "Six‑figure grid reference gives accuracy to 100 m; eight‑figure to 10 m.",
+     "Latitude: degrees north/south of the Equator; Longitude: degrees east/west of the Prime Meridian.",
+     "Convert between OS grid and lat/long using the **OSGB36** to **WGS84** transformation (calculator or GIS)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Grid reference",
+      "p": "A set of letters and numbers that pinpoint a location on a map using a coordinate system."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "3. Scale – ratio, representative fraction and bar scale",
+    "p": "Scale shows the relationship between map distance and ground distance. It is used to calculate real‑world distances and areas.",
+    "bullets": [
+     "Scale ratio (e.g., 1:25 000) = 1 cm on map = 25 000 cm (250 m) on ground.",
+     "Representative Fraction (RF) is the same as the ratio, written as a fraction.",
+     "Bar scale is a graphic bar that can be measured directly with a ruler.",
+     "When converting, **Distance on map × Scale denominator = Ground distance**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Higher tier requirement",
+      "p": "Calculate distances using both ratio and bar scale, and explain why a larger scale map shows more detail."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "4. Measuring distance on a map",
+    "p": "Use a ruler or a pair of compasses to measure straight‑line distances, then apply the scale to obtain the ground distance.",
+    "bullets": [
+     "Measure the line on the map (cm).",
+     "Multiply by the scale denominator (e.g., 1 cm × 25 000 = 25 000 cm).",
+     "Convert to appropriate units (metres, kilometres).",
+     "For curved routes, use a **divider** to trace the line and then measure the total length."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Do not forget to convert centimetres to metres before reporting the final answer."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Constructing a cross‑section",
+    "p": "A cross‑section shows a vertical slice through the landscape, illustrating changes in elevation and landform form.",
+    "bullets": [
+     "Select a line of interest on the map (e.g., a river valley).",
+     "Record the **spot heights** or contour intervals along that line.",
+     "Plot the heights on graph paper using a vertical scale (e.g., 1 cm = 10 m).",
+     "Connect the points with a smooth line to represent the land surface.",
+     "Add a **baseline** (ground level) and label key features (ridge, valley floor, etc.)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Cross‑section",
+      "p": "A vertical profile that shows the shape of the land surface along a chosen line."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Using contour lines and spot heights",
+    "p": "Contours depict elevation; the spacing indicates slope steepness. Spot heights give exact elevations at a point.",
+    "bullets": [
+     "Contour interval = vertical distance between adjacent lines (check map legend).",
+     "Close contours = steep slope; wide contours = gentle slope.",
+     "Spot height is marked with a black dot and the exact height (e.g., 350 m).",
+     "To calculate slope: **(rise/run) × 100 = % slope**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "When drawing a cross‑section, use the **average** of the two nearest contour lines if a spot height is missing."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Scale and distance in GIS",
+    "p": "Digital maps retain the same concepts of scale and distance, but tools automate calculations.",
+    "bullets": [
+     "Set the **projected coordinate system** (e.g., British National Grid).",
+     "Use the **measure tool** to obtain distances directly in metres.",
+     "Scale bars can be added automatically; ensure the map view is at the intended scale.",
+     "Export maps with a **scale denominator** in the layout for exam compliance."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Higher tier",
+      "p": "Explain why GIS can reduce cumulative error when measuring multiple distances compared with manual methods."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Practical: constructing a 1:25 000 map of a study area",
+    "p": "Step‑by‑step guide required for the practical task in the exam.",
+    "bullets": [
+     "Select a 5 km × 5 km area on an OS Explorer map.",
+     "Draw a 20 cm × 20 cm grid on tracing paper (1 cm = 250 m).",
+     "Transfer key features (rivers, roads, settlements) using symbols.",
+     "Add a north arrow, title, legend and a 1 cm bar scale.",
+     "Check accuracy by locating three known grid references."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Pitfall",
+      "p": "Do not change the scale after you have started drawing; it invalidates all measurements."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Calculating area using grid squares",
+    "p": "Area can be derived from the number of full and partial grid squares within a feature.",
+    "bullets": [
+     "Count full squares inside the feature.",
+     "Estimate partial squares (½, ¼, ⅛) and add them.",
+     "Multiply total squares by the area each square represents (scale dependent).",
+     "Convert to hectares (1 ha = 10 000 m²) if required."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use a **transparent sheet** to overlay the feature and improve counting accuracy."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Interpreting and critiquing map accuracy",
+    "p": "Understanding sources of error helps evaluate the reliability of spatial information.",
+    "bullets": [
+     "Positional error – caused by projection distortion or poor datum selection.",
+     "Scale error – using a small‑scale map for detailed work leads to loss of detail.",
+     "Symbol misinterpretation – ensure the legend is clear.",
+     "Human error – transcription mistakes when transferring data."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Higher tier",
+      "p": "Discuss how a 1:250 000 map would affect the precision of distance measurements compared with a 1:25 000 map."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Summary of cartographic terminology",
+    "p": "A quick reference sheet for exam recall.",
+    "bullets": [
+     "Projection, datum, grid reference, spot height, contour interval, scale ratio, RF, bar scale, north arrow, legend, cross‑section, slope gradient, GIS, digitising, map accuracy."
+    ],
+    "table": {
+     "head": [
+      "Term",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "Projection",
+       "Method of representing the curved Earth on a flat surface."
+      ],
+      [
+       "Datum",
+       "Mathematical model of the Earth used as a reference for coordinates."
+      ],
+      [
+       "Spot height",
+       "Exact elevation of a point, shown as a black dot with a number."
+      ],
+      [
+       "Contour interval",
+       "Vertical distance between adjacent contour lines on a map."
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Map as a recipe",
+   "p": "Think of a map like a cooking recipe: the scale is the serving size, coordinates are the ingredient list, and the legend is the key to the cooking symbols. Just as you must adjust quantities when changing the serving size, you must recalculate distances when you change the map scale. The analogy breaks down because a recipe doesn’t have a north arrow – maps need orientation, which recipes don’t."
+  },
+  "terms": [
+   {
+    "t": "Projection",
+    "d": "Method of representing the curved surface of the Earth on a flat map."
+   },
+   {
+    "t": "Datum",
+    "d": "Reference surface (ellipsoid) used to define locations on the Earth."
+   },
+   {
+    "t": "Grid reference",
+    "d": "Alphanumeric code that pinpoints a location on a map using a coordinate system."
+   },
+   {
+    "t": "Spot height",
+    "d": "Exact elevation of a specific point, shown as a black dot with a height value."
+   },
+   {
+    "t": "Contour interval",
+    "d": "Vertical distance between adjacent contour lines on a map."
+   },
+   {
+    "t": "Scale ratio",
+    "d": "Numeric expression of the relationship between map distance and ground distance (e.g., 1:25 000)."
+   },
+   {
+    "t": "Representative fraction (RF)",
+    "d": "Another term for scale ratio, written as a fraction."
+   },
+   {
+    "t": "Bar scale",
+    "d": "Graphic bar on a map that shows the distance represented by a given length."
+   },
+   {
+    "t": "Cross‑section",
+    "d": "A vertical slice through the landscape showing changes in elevation."
+   },
+   {
+    "t": "Slope gradient",
+    "d": "Ratio of vertical rise to horizontal run, expressed as a percentage or degree."
+   },
+   {
+    "t": "GIS",
+    "d": "Geographic Information System – software for storing, analysing and visualising spatial data."
+   },
+   {
+    "t": "Digitising",
+    "d": "The process of converting paper map features into digital format."
+   },
+   {
+    "t": "North arrow",
+    "d": "Symbol indicating the direction of north on a map."
+   },
+   {
+    "t": "Legend",
+    "d": "Key that explains the symbols used on a map."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "I always use the same scale for any map because it’s easier.",
+    "r": "The scale must match the purpose; larger scale maps show more detail, smaller scale maps cover larger areas."
+   },
+   {
+    "w": "A 6‑figure grid reference is accurate to 10 m.",
+    "r": "A 6‑figure grid reference is accurate to 100 m; an 8‑figure reference gives 10 m accuracy."
+   },
+   {
+    "w": "You can read latitude and longitude directly from an OS map.",
+    "r": "OS maps use the British National Grid; latitude/longitude must be converted or obtained from a GIS."
+   },
+   {
+    "w": "When measuring distance, you only need the ratio, not the bar scale.",
+    "r": "Both ratio and bar scale are acceptable; you must state which you used and apply it correctly."
+   },
+   {
+    "w": "Cross‑sections are drawn using contour lines only.",
+    "r": "Cross‑sections use spot heights and contour intervals; you may interpolate between them."
+   },
+   {
+    "w": "Scale error only affects distance, not area calculations.",
+    "r": "Scale error affects both distance and area; area calculations must use the correct scale factor squared."
+   },
+   {
+    "w": "GIS automatically removes all map distortion.",
+    "r": "GIS still depends on the chosen projection; distortion can remain if the projection is unsuitable."
+   },
+   {
+    "w": "A north arrow can point to magnetic north.",
+    "r": "A north arrow on a map indicates true north unless otherwise stated."
+   },
+   {
+    "w": "Bar scales are optional on exam maps.",
+    "r": "A scale bar is a required element in the map layout for full marks."
+   },
+   {
+    "w": "You can change the map’s scale after drawing the features.",
+    "r": "Changing the scale after drawing invalidates all measurements; the scale must be set before drawing."
+   }
+  ],
+  "exam": [
+   {
+    "q": "A student measures a distance of 3.2 cm between two towns on a 1:50 000 map. Calculate the ground distance in kilometres.",
+    "marks": 2,
+    "model": [
+     "3.2 cm × 50 000 = 160 000 cm",
+     "Convert to km: 160 000 cm ÷ 100 000 = 1.6 km"
+    ],
+    "tip": "Write the conversion step explicitly; examiners look for the unit change."
+   },
+   {
+    "q": "Explain why a 1:25 000 map is more suitable than a 1:250 000 map for measuring the length of a river within a small catchment.",
+    "marks": 4,
+    "model": [
+     "1:25 000 provides greater detail (more symbols, finer contour intervals).",
+     "Smaller scale (1:250 000) would generalise the river, reducing accuracy.",
+     "Higher detail allows more precise distance measurement using the ruler or divider.",
+     "Therefore the 1:25 000 map yields a more reliable measurement of river length."
+    ],
+    "tip": "Link detail to measurement accuracy; avoid generic statements about ‘clarity’."
+   },
+   {
+    "q": "A map has a contour interval of 20 m. The contour lines are 0.5 cm apart on the map. Calculate the slope gradient between these two contours.",
+    "marks": 6,
+    "model": [
+     "Rise = 20 m (contour interval)",
+     "Run = 0.5 cm × scale denominator (e.g., 1:10 000 → 0.5 cm = 5 m)",
+     "Gradient = (20 m ÷ 5 m) × 100 = 400 %",
+     "State that a 400 % gradient equals about 76° (optional for higher tier)."
+    ],
+    "tip": "Show the conversion from map distance to ground distance before calculating the gradient."
+   },
+   {
+    "q": "Convert the OS grid reference SU 12345 67890 to a six‑figure reference and state its accuracy.",
+    "marks": 2,
+    "model": [
+     "Six‑figure reference: SU 123 679",
+     "Accuracy: 100 m (each 100 m square)."
+    ],
+    "tip": "Remember to round the easting and northing to the nearest 100 m."
+   },
+   {
+    "q": "Using a 1 cm bar scale on a 1:25 000 map, a student measures 4.5 cm for the width of a lake. What is the actual width in metres?",
+    "marks": 2,
+    "model": [
+     "1 cm = 250 m (scale 1:25 000)",
+     "Width = 4.5 cm × 250 m = 1 125 m"
+    ],
+    "tip": "State the conversion factor clearly."
+   },
+   {
+    "q": "Draw a simple cross‑section of a hill using the following spot heights taken along a line: 150 m, 180 m, 210 m, 240 m. Use a vertical scale of 1 cm = 30 m and a horizontal scale of 1 cm = 200 m. Label the ridge and valley.",
+    "marks": 8,
+    "model": [
+     "Plot each height at the correct horizontal interval (200 m apart).",
+     "Convert heights to cm (e.g., 150 m ÷ 30 m cm⁻¹ = 5 cm).",
+     "Connect points with a smooth line to show the hill shape.",
+     "Label highest point as ridge, lowest as valley.",
+     "Include baseline and scales on the diagram."
+    ],
+    "tip": "Neatness and correct scaling are worth marks; label all axes."
+   },
+   {
+    "q": "A student uses a GIS to measure the distance between two points and records 2 350 m. The map layout shows a scale of 1:10 000. Explain how the GIS has produced this distance and why it is reliable.",
+    "marks": 4,
+    "model": [
+     "GIS uses the projected coordinate system (British National Grid) to calculate Euclidean distance directly in metres.",
+     "The scale in the layout does not affect the measurement because the GIS works with real‑world coordinates.",
+     "Because the projection minimises distortion for the study area, the distance is accurate.",
+     "Therefore GIS provides a reliable measurement without manual conversion."
+    ],
+    "tip": "Mention the role of the coordinate system and projection."
+   },
+   {
+    "q": "Identify three sources of error when constructing a hand‑drawn map and suggest one way to minimise each.",
+    "marks": 6,
+    "model": [
+     "Positional error – minimise by using a grid and checking three known grid references.",
+     "Scale error – set the scale before drawing and keep it constant.",
+     "Symbol misinterpretation – use a clear legend and standard symbols.",
+     "Human transcription error – double‑check all transferred data."
+    ],
+    "tip": "Use bullet points; each source + mitigation counts as one mark."
+   },
+   {
+    "q": "Calculate the area of a woodland shown on a 1:25 000 map. The woodland covers 12 full grid squares and 6 half squares. Each grid square represents 0.5 km². State the area in hectares.",
+    "marks": 4,
+    "model": [
+     "Full squares: 12 × 0.5 km² = 6 km²",
+     "Half squares: 6 × 0.5 km² ÷ 2 = 1.5 km²",
+     "Total area = 7.5 km²",
+     "Convert to hectares: 7.5 km² × 100 = 750 ha"
+    ],
+    "tip": "Show each step; conversion from km² to ha is ×100."
+   },
+   {
+    "q": "Why is it important to include a north arrow on a map used for field navigation?",
+    "marks": 2,
+    "model": [
+     "It shows the direction of true north, allowing the user to orient the map correctly with the landscape."
+    ],
+    "tip": "Link orientation to accurate navigation."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A 1:40 000 map shows two villages 2.5 cm apart. Find the ground distance in kilometres.",
+    "steps": [
+     "Scale denominator = 40 000; 2.5 cm × 40 000 = 100 000 cm",
+     "Convert to km: 100 000 cm ÷ 100 000 = 1 km"
+    ],
+    "ans": "1 km"
+   },
+   {
+    "q": "Convert the six‑figure grid reference TQ 456 789 to a four‑figure reference and state the accuracy.",
+    "steps": [
+     "Four‑figure reference uses the first two digits of easting and northing: TQ 45 78",
+     "Accuracy of a four‑figure reference is 1 km (each square is 1 km × 1 km)."
+    ],
+    "ans": "TQ 45 78; accuracy = 1 km"
+   },
+   {
+    "q": "Using a 1 cm bar scale on a 1:25 000 map, a student measures 3 cm for a road. What is the road length in metres?",
+    "steps": [
+     "1 cm = 250 m (scale 1:25 000)",
+     "Length = 3 cm × 250 m = 750 m"
+    ],
+    "ans": "750 m"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Map scale bar showing 0 cm, 1 cm and 2 cm representing 0 km, 0.5 km and 1 km on a 1:25 000 map.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#dbeafe\"/><stop offset=\"100%\" stop-color=\"#bbf7d0\"/></linearGradient></defs><rect x=\"50\" y=\"180\" width=\"300\" height=\"30\" fill=\"url(#grad)\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"210\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"200\" y1=\"180\" x2=\"200\" y2=\"210\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"350\" y1=\"180\" x2=\"350\" y2=\"210\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"45\" y=\"230\" font-size=\"12\" fill=\"#1b2540\">0 km</text><text x=\"195\" y=\"230\" font-size=\"12\" fill=\"#1b2540\">0.5 km</text><text x=\"345\" y=\"230\" font-size=\"12\" fill=\"#1b2540\">1 km</text></svg>"
+   },
+   {
+    "cap": "Cross‑section showing spot heights of 150 m, 180 m, 210 m and 240 m plotted with a vertical scale 1 cm = 30 m.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"50\" y=\"50\" width=\"300\" height=\"150\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"50\" stroke=\"#1b2540\" stroke-width=\"2\"/><polyline points=\"100,165 175,130 250,95 325,60\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"95\" y=\"170\" font-size=\"11\" fill=\"#1b2540\">150 m</text><text x=\"170\" y=\"135\" font-size=\"11\" fill=\"#1b2540\">180 m</text><text x=\"245\" y=\"100\" font-size=\"11\" fill=\"#1b2540\">210 m</text><text x=\"320\" y=\"65\" font-size=\"11\" fill=\"#1b2540\">240 m</text><text x=\"10\" y=\"125\" font-size=\"12\" fill=\"#1b2540\" transform=\"rotate(-90 10,125)\">Elevation (cm)</text><text x=\"200\" y=\"225\" font-size=\"12\" fill=\"#1b2540\">Distance (cm)</text></svg>"
+   },
+   {
+    "cap": "Example of contour lines with close spacing indicating a steep slope and wide spacing indicating a gentle slope.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M70 150 L330 150\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M80 130 L320 130\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M90 110 L310 110\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M100 90 L300 90\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M110 70 L290 70\" stroke=\"#1b2540\" stroke-width=\"2\"/><text x=\"70\" y=\"165\" font-size=\"11\" fill=\"#1b2540\">Wide spacing – gentle slope</text><text x=\"70\" y=\"55\" font-size=\"11\" fill=\"#1b2540\">Close spacing – steep slope</text></svg>"
+   },
+   {
+    "cap": "OS grid reference example showing how a six‑figure reference pinpoints a 100 m square.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"50\" y=\"50\" width=\"300\" height=\"140\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\"/><line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"190\" stroke=\"#1b2540\" stroke-width=\"1\"/><line x1=\"50\" y1=\"120\" x2=\"350\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"120\" r=\"5\" fill=\"#1b2540\"/><text x=\"210\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">SU 12345 67890</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.0",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-12T01:58:11.761Z"
+ },
+ "geo_ocra.6.7": {
+  "summary": "Synoptic questions require you to combine knowledge, case studies, data skills and geographical concepts from both Paper 1 (Physical) and Paper 2 (Human) into a single, structured answer. You must recognise command words, select relevant evidence, link themes such as sustainability or inequality, and apply cartographic, graphical, numerical and statistical techniques to support a balanced evaluation. Mastery of this skill turns separate topics into a coherent argument that examiners reward with top marks. Practice integrating diverse sources and writing clear, linked paragraphs under timed conditions. ",
+  "core": [
+   {
+    "h": "1. Understanding Command Words in Synoptic Questions",
+    "p": "Command words tell you exactly what the examiner wants: ‘assess’, ‘evaluate’, ‘compare’, ‘explain’, ‘justify’. In synoptic items you often see a mix, e.g. ‘Assess the extent to which…’ followed by ‘Use evidence from both papers’. Knowing the hierarchy (describe < explain < assess < evaluate) lets you allocate depth and time correctly.",
+    "bullets": [
+     "Describe – state facts only",
+     "Explain – give reasons and processes",
+     "Compare – identify similarities and differences",
+     "Assess – weigh up evidence, give a judgement",
+     "Evaluate – make a supported judgement with criteria"
+    ],
+    "table": {
+     "head": [
+      "Command Word",
+      "Typical Mark Allocation",
+      "Response Depth"
+     ],
+     "rows": [
+      [
+       "Describe",
+       "1–2",
+       "Facts, no reasoning"
+      ],
+      [
+       "Explain",
+       "2–4",
+       "Reasons, processes"
+      ],
+      [
+       "Compare",
+       "3–4",
+       "Side‑by‑side points"
+      ],
+      [
+       "Assess",
+       "4–6",
+       "Balanced weighting, judgement"
+      ],
+      [
+       "Evaluate",
+       "6–9",
+       "Criteria‑based judgement, synthesis"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Command Word",
+      "p": "A verb in the question stem that defines the required cognitive level and structure of the answer."
+     },
+     {
+      "k": "tip",
+      "t": "Highlight command words",
+      "p": "Circle every command word in the question before you start writing; it shapes your plan."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Command word hierarchy flowchart",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"70\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Describe</text><rect x=\"150\" y=\"20\" width=\"100\" height=\"40\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Explain</text><rect x=\"280\" y=\"20\" width=\"100\" height=\"40\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"330\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Compare</text><rect x=\"20\" y=\"100\" width=\"100\" height=\"40\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"70\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Assess</text><rect x=\"150\" y=\"100\" width=\"100\" height=\"40\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Evaluate</text><line x1=\"120\" y1=\"40\" x2=\"150\" y2=\"40\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"250\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "2. Identifying the Synoptic Links Between Papers 1 & 2",
+    "p": "Synoptic questions are built on thematic bridges: climate change impacts (Paper 1) and mitigation policies (Paper 2); river flooding (Paper 1) and urban planning responses (Paper 2); ecosystem services (Paper 1) and sustainable development goals (Paper 2). Recognising these links lets you pull case studies from both papers into one argument.",
+    "bullets": [
+     "Physical–Human interaction themes: hazard risk, resource management, sustainability",
+     "Common concepts: systems, feedback loops, scale, interdependence",
+     "Shared case studies: e.g. Bangladesh floods (Paper 1) & Dhaka adaptation (Paper 2)",
+     "Cross‑paper data: climate graphs (Paper 1) + population pyramids (Paper 2)"
+    ],
+    "table": {
+     "head": [
+      "Theme",
+      "Paper 1 Focus",
+      "Paper 2 Focus",
+      "Synoptic Link"
+     ],
+     "rows": [
+      [
+       "Coastal hazards",
+       "Erosion, sea‑level rise",
+       "Coastal defence, managed retreat",
+       "Cost‑benefit of protection"
+      ],
+      [
+       "Water security",
+       "River regimes, aquifers",
+       "Water demand, governance",
+       "Allocation conflicts"
+      ],
+      [
+       "Urban heat",
+       "Microclimate, UHI effect",
+       "Green infrastructure, planning",
+       "Mitigation effectiveness"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Synoptic link",
+      "p": "A conceptual bridge that lets you use evidence from both papers to answer a single question."
+     },
+     {
+      "k": "tip",
+      "t": "Make a link table",
+      "p": "Before the exam, create a one‑page table of 8–10 themes with Paper 1 & 2 case studies; memorise it."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Theme link diagram showing physical and human columns with arrows",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"150\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"95\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Paper 1 Physical</text><text x=\"95\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Climate graphs</text><text x=\"95\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Flood maps</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Ecosystem maps</text><rect x=\"230\" y=\"30\" width=\"150\" height=\"180\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"305\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Paper 2 Human</text><text x=\"305\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Policy docs</text><text x=\"305\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Census data</text><text x=\"305\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• GIS layers</text><line x1=\"170\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><text x=\"200\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Synoptic links</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "3. Selecting and Integrating Evidence from Both Papers",
+    "p": "High‑mark answers weave quantitative data (e.g. mean temperature rise, population density) with qualitative case‑study detail (e.g. community perception). Use the ‘PEEL’ structure for each paragraph: Point, Evidence (from Paper 1 or 2), Explanation, Link back to question. Balance physical and human evidence; avoid a one‑sided answer.",
+    "bullets": [
+     "Quote specific figures: ‘Mean annual temp +1.2 °C (Paper 1, Fig. 3)’",
+     "Reference named case studies: ‘In the 2017 Kerala floods… (Paper 2, p. 14)’",
+     "Use maps/graphs: refer to OS map symbols, choropleth categories",
+     "Statistical support: mention IQR, correlation coefficient if relevant"
+    ],
+    "table": {
+     "head": [
+      "Evidence Type",
+      "Paper 1 Example",
+      "Paper 2 Example",
+      "Integration Tip"
+     ],
+     "rows": [
+      [
+       "Quantitative",
+       "Mean discharge 250 m³/s",
+       "Population 1.2 M",
+       "Compare rates per capita"
+      ],
+      [
+       "Qualitative",
+       "Farmer interview on drought",
+       "NGO report on migration",
+       "Contrast perspectives"
+      ],
+      [
+       "Cartographic",
+       "Flood extent polygon",
+       "Land‑use zoning map",
+       "Overlay in GIS"
+      ],
+      [
+       "Statistical",
+       "Correlation r = 0.68",
+       "Regression slope 0.45",
+       "Discuss significance"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "PEEL",
+      "p": "Point, Evidence, Explanation, Link – a paragraph structure that ensures each idea is supported and connected to the question."
+     },
+     {
+      "k": "warn",
+      "t": "Don’t dump data",
+      "p": "Listing numbers without explanation gains no marks; always explain what the data shows."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "PEEL paragraph template with example",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">PEEL Structure</text><rect x=\"20\" y=\"80\" width=\"110\" height=\"120\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"75\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Point</text><text x=\"75\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">State the main idea</text><rect x=\"150\" y=\"80\" width=\"110\" height=\"120\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"205\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Evidence</text><text x=\"205\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Data from P1/P2</text><rect x=\"280\" y=\"80\" width=\"110\" height=\"120\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"335\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Explanation</text><text x=\"335\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Why it matters</text><rect x=\"20\" y=\"210\" width=\"360\" height=\"20\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"223\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Link back to question / next point</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Applying Geographical Concepts Across Papers",
+    "p": "Concepts such as **systems**, **feedback**, **scale**, **interdependence**, **sustainability**, and **risk** are the glue. When a question asks ‘Evaluate the sustainability of…’, you must define sustainability (meeting present needs without compromising future generations) and then apply it to both a physical process (e.g. groundwater recharge) and a human response (e.g. water pricing).",
+    "bullets": [
+     "Systems: inputs, processes, outputs, stores – use for river basins & urban water supply",
+     "Positive/negative feedback: climate‑ice albedo & policy‑behaviour loops",
+     "Scale: local (village), regional (catchment), global (climate agreements)",
+     "Interdependence: trade‑offs between agriculture and ecosystem services",
+     "Sustainability: Brundtland definition, three pillars (env, econ, social)"
+    ],
+    "table": {
+     "head": [
+      "Concept",
+      "Paper 1 Application",
+      "Paper 2 Application",
+      "Synoptic Use"
+     ],
+     "rows": [
+      [
+       "Systems",
+       "Hydrological cycle",
+       "Urban water infrastructure",
+       "Show how human alteration changes system"
+      ],
+      [
+       "Feedback",
+       "Permafrost thaw → methane",
+       "Carbon tax → emission cuts",
+       "Link physical feedback to policy response"
+      ],
+      [
+       "Scale",
+       "Local flood event",
+       "National flood defence budget",
+       "Assess effectiveness across scales"
+      ],
+      [
+       "Sustainability",
+       "Soil erosion rates",
+       "Agri‑env schemes",
+       "Judge long‑term viability"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Sustainability",
+      "p": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Brundtland, 1987)."
+     },
+     {
+      "k": "tip",
+      "t": "Concept flashcards",
+      "p": "Write each concept on a card with a Paper 1 and Paper 2 example; test yourself weekly."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Structuring a Synoptic Answer – The ‘Big Picture’ Plan",
+    "p": "A 9‑mark synoptic question typically needs 3–4 well‑developed paragraphs plus a concise conclusion. Spend 2–3 minutes planning: (1) deconstruct the command words, (2) list 3–4 synoptic themes, (3) assign a case study or data set to each, (4) decide the judgement criteria. Write the conclusion first in your plan – it forces a clear stance.",
+    "bullets": [
+     "Plan time: 2–3 min for 9‑marker, 1 min for 4‑marker",
+     "Use a 2‑column table: Theme | Evidence (P1/P2) | Judgement",
+     "Write a thesis statement: ‘Overall, … is more sustainable because…’",
+     "Each paragraph = one theme, PEEL structure",
+     "Conclusion = restate thesis, summarise weighting, final judgement"
+    ],
+    "table": {
+     "head": [
+      "Step",
+      "Action",
+      "Time",
+      "Output"
+     ],
+     "rows": [
+      [
+       "1",
+       "Highlight command words",
+       "30 s",
+       "List of required skills"
+      ],
+      [
+       "2",
+       "Identify synoptic themes",
+       "45 s",
+       "3–4 theme headings"
+      ],
+      [
+       "3",
+       "Match evidence",
+       "60 s",
+       "Theme‑evidence table"
+      ],
+      [
+       "4",
+       "Draft thesis",
+       "30 s",
+       "One‑sentence judgement"
+      ],
+      [
+       "5",
+       "Write paragraphs",
+       "5–6 min",
+       "Full answer"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Write the conclusion first",
+      "p": "Even in the plan, a draft conclusion clarifies your line of argument and prevents drift."
+     },
+     {
+      "k": "warn",
+      "t": "Don’t over‑plan",
+      "p": "Spending >4 min planning leaves insufficient writing time; practice 2‑min plans."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Synoptic answer planning template",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#f9fafb\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">Synoptic Plan Template</text><line x1=\"10\" y1=\"45\" x2=\"390\" y2=\"45\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"70\" font-size=\"11\" fill=\"#1b2540\">Command words:</text><rect x=\"130\" y=\"55\" width=\"250\" height=\"20\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"100\" font-size=\"11\" fill=\"#1b2540\">Themes (3‑4):</text><rect x=\"130\" y=\"85\" width=\"250\" height=\"60\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"165\" font-size=\"11\" fill=\"#1b2540\">Evidence table:</text><rect x=\"130\" y=\"150\" width=\"250\" height=\"60\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"225\" font-size=\"11\" fill=\"#1b2540\">Thesis / Conclusion:</text><rect x=\"130\" y=\"210\" width=\"250\" height=\"20\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/></svg>"
+     }
+    ]
+   },
+   {
+    "h": "6. Using Cartographic & GIS Skills in Synoptic Answers",
+    "p": "Examiners reward explicit reference to map evidence: ‘As shown on the OS map (grid ref 123456), the floodplain width is 2 km’. You can also describe GIS overlay: ‘Layering population density (Paper 2) onto flood risk (Paper 1) reveals 15 % of residents in high‑risk zones’. Mention scale, projection, and data limitations.",
+    "bullets": [
+     "Quote grid references, contour intervals, spot heights",
+     "Describe choropleth classes: ‘>200 people/km²’",
+     "Explain GIS buffer analysis: ‘500 m buffer around river’",
+     "Note data age: ‘2011 census vs 2023 flood map’",
+     "Use scale bar to calculate real distances"
+    ],
+    "table": {
+     "head": [
+      "Skill",
+      "Paper 1 Example",
+      "Paper 2 Example",
+      "Synoptic Statement"
+     ],
+     "rows": [
+      [
+       "OS grid reference",
+       "Flood extent at 123456",
+       "Housing density at 123456",
+       "Overlay shows coincidence"
+      ],
+      [
+       "Contour interpretation",
+       "Valley cross‑section",
+       "Road network elevation",
+       "Assess evacuation routes"
+      ],
+      [
+       "GIS overlay",
+       "Soil erosion risk layer",
+       "Land‑use change layer",
+       "Identify hotspot areas"
+      ],
+      [
+       "Scale calculation",
+       "River length 45 km",
+       "Pipeline length 30 km",
+       "Compare infrastructure reach"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "GIS Overlay",
+      "p": "The process of stacking multiple spatial data layers to analyse relationships between them."
+     },
+     {
+      "k": "tip",
+      "t": "Mention specific tools",
+      "p": "Name ‘buffer’, ‘intersect’, ‘spatial join’ – shows technical competence."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Graphical & Numerical Skills for Data Integration",
+    "p": "Synoptic questions often provide a graph (e.g. temperature anomaly) and a table (e.g. GDP per capita). You must calculate percentages, ratios, or rates of change, then interpret them together. Example: ‘Calculate the % increase in mean temperature 1990‑2020 (0.8 °C) and compare to % rise in CO₂ emissions (12 %)’. Show the calculation steps.",
+    "bullets": [
+     "Percentage change = ((new‑old)/old)×100",
+     "Ratio = value A ÷ value B (simplify)",
+     "Mean, median, mode – choose appropriate central tendency",
+     "Interquartile range (IQR) = Q3‑Q1 – shows spread",
+     "Line of best fit – estimate correlation, extrapolate cautiously"
+    ],
+    "table": {
+     "head": [
+      "Calculation",
+      "Formula",
+      "Paper 1 Data",
+      "Paper 2 Data",
+      "Synoptic Insight"
+     ],
+     "rows": [
+      [
+       "% temp rise",
+       "((T2020‑T1990)/T1990)×100",
+       "0.8 °C rise",
+       "—",
+       "Shows warming magnitude"
+      ],
+      [
+       "% emission rise",
+       "((E2020‑E1990)/E1990)×100",
+       "—",
+       "12 % rise",
+       "Links human driver"
+      ],
+      [
+       "GDP per capita ratio",
+       "GDP2020/GDP1990",
+       "—",
+       "1.45",
+       "Economic growth vs env pressure"
+      ],
+      [
+       "IQR of rainfall",
+       "Q3‑Q1",
+       "150 mm",
+       "—",
+       "Variability affects agriculture"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Interquartile Range (IQR)",
+      "p": "The difference between the upper quartile (Q3) and lower quartile (Q1); measures the spread of the middle 50 % of data."
+     },
+     {
+      "k": "warn",
+      "t": "Extrapolation risk",
+      "p": "Extending a trend beyond the data range is speculative; always qualify with ‘if current trends continue’."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Percentage change calculation worked example",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"180\" fill=\"#f9fafb\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">% Change Worked Example</text><text x=\"40\" y=\"80\" font-size=\"11\" fill=\"#1b2540\">Formula: ((New‑Old)/Old)×100</text><text x=\"40\" y=\"100\" font-size=\"11\" fill=\"#1b2540\">Temp 1990 = 14.2 °C</text><text x=\"40\" y=\"115\" font-size=\"11\" fill=\"#1b2540\">Temp 2020 = 15.0 °C</text><text x=\"40\" y=\"130\" font-size=\"11\" fill=\"#1b2540\">Change = 0.8 °C</text><text x=\"40\" y=\"145\" font-size=\"11\" fill=\"#1b2540\">% = (0.8/14.2)×100 = 5.6 %</text><text x=\"40\" y=\"170\" font-size=\"11\" fill=\"#1b2540\">Interpret: 5.6 % warming in 30 yr</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "8. Statistical Skills – Central Tendency, Spread & Bivariate Analysis",
+    "p": "When a synoptic question supplies a data set, you may need to compute mean, median, mode, standard deviation, or Spearman’s rank correlation. Know when each is appropriate: mean for symmetric data, median for skewed, mode for categorical. For bivariate data, plot scatter, draw line of best fit, calculate r (Pearson) or ρ (Spearman) and comment on strength and significance.",
+    "bullets": [
+     "Mean = Σx/n – sensitive to outliers",
+     "Median = middle value – robust",
+     "Mode = most frequent – categorical",
+     "Standard deviation = √(Σ(x‑mean)²/n) – spread",
+     "Spearman’s ρ – rank data, non‑linear monotonic",
+     "Pearson’s r – linear, interval data"
+    ],
+    "table": {
+     "head": [
+      "Statistic",
+      "When to Use",
+      "Paper 1 Example",
+      "Paper 2 Example",
+      "Synoptic Comment"
+     ],
+     "rows": [
+      [
+       "Mean",
+       "Symmetric interval data",
+       "Mean annual discharge",
+       "Mean household income",
+       "Compare average resource use"
+      ],
+      [
+       "Median",
+       "Skewed data",
+       "Median flood peak",
+       "Median rent",
+       "Shows typical experience"
+      ],
+      [
+       "Spearman ρ",
+       "Ordinal or non‑linear",
+       "Rank of erosion sites",
+       "Rank of policy spend",
+       "Assess policy targeting"
+      ],
+      [
+       "Std dev",
+       "Spread around mean",
+       "Rainfall variability",
+       "Income inequality",
+       "High variability = risk"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Spearman’s Rank Correlation (ρ)",
+      "p": "A non‑parametric measure of monotonic association between two ranked variables; ranges –1 to +1."
+     },
+     {
+      "k": "tip",
+      "t": "Show calculation steps",
+      "p": "Even if the answer only asks for the value, writing the formula and substitution gains method marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Evaluating Sources – Bias, Reliability & Utility",
+    "p": "Synoptic questions may include a newspaper article, NGO report, or government briefing. You must assess: author perspective, date, funding, methodology, and relevance. Use the **CRAAP** test (Currency, Relevance, Authority, Accuracy, Purpose). Then weigh the source against your own case‑study knowledge.",
+    "bullets": [
+     "Currency – is the data up‑to‑date for the question’s timeframe?",
+     "Relevance – does it address the specific theme?",
+     "Authority – who wrote it? Peer‑reviewed vs lobby group",
+     "Accuracy – cross‑check with other sources",
+     "Purpose – inform, persuade, sell?"
+    ],
+    "table": {
+     "head": [
+      "Source Type",
+      "Typical Bias",
+      "Checklist Question",
+      "Synoptic Use"
+     ],
+     "rows": [
+      [
+       "Government report",
+       "Policy‑positive",
+       "Is data independently verified?",
+       "Baseline for evaluation"
+      ],
+      [
+       "NGO briefing",
+       "Advocacy‑driven",
+       "What evidence underpins claims?",
+       "Counter‑point to gov view"
+      ],
+      [
+       "Newspaper article",
+       "Sensationalism",
+       "Are quotes contextualised?",
+       "Public perception evidence"
+      ],
+      [
+       "Academic paper",
+       "Low bias, high rigour",
+       "Peer‑reviewed? Sample size?",
+       "Robust quantitative support"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "CRAAP Test",
+      "p": "A mnemonic for evaluating information sources: Currency, Relevance, Authority, Accuracy, Purpose."
+     },
+     {
+      "k": "warn",
+      "t": "Don’t dismiss all non‑academic sources",
+      "p": "They can illustrate stakeholder views; acknowledge bias but still use them."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Designing Data Collection for Synoptic Fieldwork",
+    "p": "Though Paper 3 focuses on skills, synoptic questions may ask you to design a mini‑investigation that links a physical process (e.g. infiltration rates) with a human response (e.g. garden water‑butt uptake). You must state aim, hypothesis, variables, sampling strategy, equipment, risk assessment, and how you would analyse data (graphs, stats).",
+    "bullets": [
+     "Aim – clear, focused, synoptic",
+     "Hypothesis – testable, directional",
+     "Independent variable – physical (soil type) / human (awareness)",
+     "Dependent variable – measurable outcome",
+     "Sampling – systematic, stratified, random",
+     "Risk assessment – identify, mitigate"
+    ],
+    "table": {
+     "head": [
+      "Component",
+      "Physical Example",
+      "Human Example",
+      "Synoptic Link"
+     ],
+     "rows": [
+      [
+       "Aim",
+       "Measure infiltration",
+       "Survey water‑butt use",
+       "Link soil to behaviour"
+      ],
+      [
+       "Hypothesis",
+       "Sandy soil > clay infiltration",
+       "Higher awareness > more butts",
+       "Combine env & social"
+      ],
+      [
+       "Variables",
+       "Soil texture (IV), rate (DV)",
+       "Awareness score (IV), butts (DV)",
+       "Dual IV/DV design"
+      ],
+      [
+       "Sampling",
+       "Grid 10 m intervals",
+       "Stratified by housing type",
+       "Spatial overlap"
+      ],
+      [
+       "Analysis",
+       "Mean, box‑plot, t‑test",
+       "Chi‑square, bar chart",
+       "Compare significance"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Stratified Sampling",
+      "p": "Dividing the population into subgroups (strata) and sampling each proportionally to ensure representation."
+     },
+     {
+      "k": "tip",
+      "t": "Mention GIS for site selection",
+      "p": "Shows integration of Paper 3 cartographic skills."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Writing High‑Quality Conclusions & Judgements",
+    "p": "The conclusion is where the synoptic judgement lives. Restate your thesis, summarise the weighting of evidence (e.g. ‘Physical evidence suggests high risk, but human adaptation reduces vulnerability’), and give a final, qualified judgement (‘Overall, the scheme is partially sustainable because…’). Avoid new evidence here.",
+    "bullets": [
+     "Restate thesis in different words",
+     "Summarise each theme’s weight",
+     "Use evaluative language: ‘largely’, ‘partially’, ‘limited’",
+     "Reference criteria used (e.g. sustainability pillars)",
+     "End with a clear, concise final statement"
+    ],
+    "table": {
+     "head": [
+      "Element",
+      "Example Phrase",
+      "Mark Gain"
+     ],
+     "rows": [
+      [
+       "Thesis restatement",
+       "In conclusion, the flood defence is only partly effective…",
+       "1"
+      ],
+      [
+       "Weighting summary",
+       "Physical data shows 70 % risk; social data shows 30 % mitigation",
+       "2"
+      ],
+      [
+       "Evaluative language",
+       "The scheme is largely unsustainable because…",
+       "1"
+      ],
+      [
+       "Criteria reference",
+       "Measured against the three pillars of sustainability",
+       "1"
+      ],
+      [
+       "Final judgement",
+       "Therefore, the scheme meets only the economic pillar.",
+       "1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use ‘Overall’ or ‘In summary’",
+      "p": "Signposts the conclusion for the examiner."
+     },
+     {
+      "k": "warn",
+      "t": "No new case studies",
+      "p": "Introducing fresh evidence in the conclusion loses coherence marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "12. Exam Technique – Time Management & Mark Allocation",
+    "p": "Paper 3 Section A synoptic questions range from 4 to 9 marks. Allocate roughly 1 minute per mark for writing, plus 2–3 minutes planning. For a 9‑marker: 3 min plan, 6 min write. For a 4‑marker: 1 min plan, 3 min write. Practice with past papers under timed conditions; use a highlighter for command words and a pencil for quick plan tables.",
+    "bullets": [
+     "9‑marker → 3‑paragraph body + conclusion",
+     "6‑marker → 2‑paragraph body + brief conclusion",
+     "4‑marker → 1‑paragraph + one‑sentence judgement",
+     "Always leave 1 min to review for SPaG and completeness",
+     "Mark scheme rewards: knowledge, application, analysis, evaluation"
+    ],
+    "table": {
+     "head": [
+      "Question Marks",
+      "Plan Time",
+      "Write Time",
+      "Structure"
+     ],
+     "rows": [
+      [
+       "9",
+       "3 min",
+       "6 min",
+       "3 PEEL paragraphs + conclusion"
+      ],
+      [
+       "6",
+       "2 min",
+       "4 min",
+       "2 PEEL paragraphs + conclusion"
+      ],
+      [
+       "4",
+       "1 min",
+       "3 min",
+       "1 PEEL paragraph + judgement"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Practice 2‑minute plans",
+      "p": "Set a timer; write only the plan table. Build speed and confidence."
+     },
+     {
+      "k": "warn",
+      "t": "Don’t over‑write",
+      "p": "Excess length wastes time; concise, focused answers score higher."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Synoptic answer as a layered cake",
+   "p": "Think of a synoptic answer like a layered cake: each layer (paragraph) is a distinct theme (sponge), the filling between layers is the evidence from Paper 1 and Paper 2 (jam and cream), and the icing on top is the conclusion that holds everything together and gives the final flavour (judgement). If you miss a layer, the cake collapses; if you overload one layer, it becomes unbalanced. The analogy breaks down because a cake is static – an answer must show dynamic reasoning and weighting, not just stacking."
+  },
+  "terms": [
+   {
+    "t": "Synoptic question",
+    "d": "A question that requires integration of knowledge, skills, and case studies from both Paper 1 (Physical Geography) and Paper 2 (Human Geography) into a single coherent response."
+   },
+   {
+    "t": "Command word",
+    "d": "A verb in the question stem (e.g. assess, evaluate, compare) that defines the cognitive demand and structure of the answer."
+   },
+   {
+    "t": "PEEL",
+    "d": "Paragraph structure: Point, Evidence, Explanation, Link – ensures each paragraph is focused, supported, and connected to the question."
+   },
+   {
+    "t": "Systems thinking",
+    "d": "Viewing geographical phenomena as interconnected systems with inputs, processes, outputs, stores, and feedback loops."
+   },
+   {
+    "t": "Feedback loop",
+    "d": "A process where the output of a system influences its own input, either amplifying (positive) or dampening (negative) change."
+   },
+   {
+    "t": "Scale",
+    "d": "The spatial or temporal level at which a geographical process is examined (local, regional, national, global)."
+   },
+   {
+    "t": "Interdependence",
+    "d": "Mutual reliance between physical and human systems; changes in one affect the other."
+   },
+   {
+    "t": "Sustainability",
+    "d": "Development meeting present needs without compromising future generations’ ability to meet theirs (Brundtland definition)."
+   },
+   {
+    "t": "GIS overlay",
+    "d": "Stacking multiple spatial data layers to analyse spatial relationships and patterns."
+   },
+   {
+    "t": "Interquartile range (IQR)",
+    "d": "The difference between the upper quartile (Q3) and lower quartile (Q1); measures spread of the middle 50 % of data."
+   },
+   {
+    "t": "Spearman’s rank correlation (ρ)",
+    "d": "Non‑parametric statistic measuring monotonic association between two ranked variables; ranges –1 to +1."
+   },
+   {
+    "t": "CRAAP test",
+    "d": "Evaluation framework for sources: Currency, Relevance, Authority, Accuracy, Purpose."
+   },
+   {
+    "t": "Stratified sampling",
+    "d": "Dividing a population into subgroups (strata) and sampling each proportionally to ensure representation."
+   },
+   {
+    "t": "Extrapolation",
+    "d": "Estimating values beyond the range of observed data; carries high uncertainty."
+   },
+   {
+    "t": "Bivariate analysis",
+    "d": "Statistical examination of the relationship between two variables, often using scatter plots and correlation coefficients."
+   },
+   {
+    "t": "Judgement criteria",
+    "d": "Explicit standards (e.g. sustainability pillars, cost‑benefit) used to weigh evidence and reach a conclusion."
+   },
+   {
+    "t": "Mark allocation",
+    "d": "The distribution of marks across knowledge, application, analysis, and evaluation in a question; guides depth of response."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Writing a description only when the command word is ‘assess’ or ‘evaluate’",
+    "r": "Provide a balanced weighing of evidence and a supported judgement, not just facts."
+   },
+   {
+    "w": "Using only Paper 1 or only Paper 2 case studies",
+    "r": "Integrate at least one named case study or data set from each paper in every synoptic answer."
+   },
+   {
+    "w": "Listing statistics without explaining their significance",
+    "r": "Interpret every number: what it shows, why it matters, and how it links to the question."
+   },
+   {
+    "w": "Ignoring the command word hierarchy and treating all questions as ‘describe’",
+    "r": "Match response depth to the command word: explain, compare, assess, evaluate each need more reasoning."
+   },
+   {
+    "w": "Introducing new evidence in the conclusion",
+    "r": "Conclusions must synthesise only evidence already presented; no new case studies or data."
+   },
+   {
+    "w": "Failing to mention GIS or cartographic skills when map evidence is relevant",
+    "r": "Explicitly reference grid references, contour interpretation, or GIS overlay to gain skill marks."
+   },
+   {
+    "w": "Over‑extrapolating trends without qualification",
+    "r": "State ‘if current trends continue’ and acknowledge uncertainty; do not present extrapolation as fact."
+   },
+   {
+    "w": "Writing overly long answers that repeat points",
+    "r": "Be concise: each paragraph should add a new theme or weighting; repetition wastes time and marks."
+   },
+   {
+    "w": "Not defining key geographical concepts (e.g. sustainability) before applying them",
+    "r": "Provide a brief definition then apply; examiners award marks for correct conceptual understanding."
+   },
+   {
+    "w": "Neglecting to evaluate source bias in questions that provide articles or reports",
+    "r": "Apply CRAAP or similar framework; comment on authority, purpose, and reliability."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term ‘synoptic question’ in the context of OCR Geography A.",
+    "marks": 2,
+    "model": [
+     "A question requiring integration of knowledge, skills, and case studies from both Paper 1 (Physical) and Paper 2 (Human) into a single answer.",
+     "Shows understanding of cross‑paper links and the need for balanced evidence."
+    ],
+    "tip": "Use the exact phrasing ‘integration of Paper 1 and Paper 2’ for full marks."
+   },
+   {
+    "q": "Identify two command words that require a judgement and explain the difference in depth between them.",
+    "marks": 4,
+    "model": [
+     "‘Assess’ – weigh up evidence and give a supported judgement, usually 4–6 marks.",
+     "‘Evaluate’ – make a criteria‑based judgement with synthesis, typically 6–9 marks.",
+     "Assess needs balanced weighting; evaluate needs explicit criteria and final stance."
+    ],
+    "tip": "Name the command words and give mark ranges; mention criteria for evaluate."
+   },
+   {
+    "q": "Explain how you would use a GIS overlay to answer a synoptic question on flood risk and social vulnerability.",
+    "marks": 6,
+    "model": [
+     "Import flood extent layer (Paper 1) and population density/deprivation layer (Paper 2).",
+     "Use intersect tool to identify households within flood zone.",
+     "Calculate percentage of vulnerable population exposed.",
+     "Map output to show hotspots; reference in answer as spatial evidence.",
+     "Discuss limitations: data currency, resolution, classification choices.",
+     "Conclude how overlay supports judgement on risk management priorities."
+    ],
+    "tip": "Name specific GIS tools (intersect, buffer) and mention data limitations."
+   },
+   {
+    "q": "Calculate the percentage increase in mean annual temperature from 1990 (14.2 °C) to 2020 (15.0 °C). Show your working.",
+    "marks": 3,
+    "model": [
+     "Percentage change = ((15.0 – 14.2) / 14.2) × 100",
+     "= (0.8 / 14.2) × 100 = 5.63 % (≈5.6 %).",
+     "Correct formula, substitution, and final answer to 1 decimal place."
+    ],
+    "tip": "Always write the formula first; round only at the end."
+   },
+   {
+    "q": "Using the CRAAP test, evaluate the reliability of a 2015 NGO report on coastal erosion used in a synoptic answer.",
+    "marks": 4,
+    "model": [
+     "Currency – 2015 data may be outdated for current erosion rates.",
+     "Relevance – directly addresses coastal erosion theme.",
+     "Authority – NGO may have advocacy bias; check author credentials.",
+     "Accuracy – cross‑check with peer‑reviewed studies or government data.",
+     "Purpose – likely to persuade policy; treat claims cautiously."
+    ],
+    "tip": "Address all five CRAAP elements; give a balanced verdict."
+   },
+   {
+    "q": "Outline a PEEL paragraph structure for a synoptic answer on water security.",
+    "marks": 4,
+    "model": [
+     "Point – State the main argument (e.g. ‘Physical scarcity is worsened by human demand’).",
+     "Evidence – Cite Paper 1 data (mean river discharge) and Paper 2 data (per capita abstraction).",
+     "Explanation – Explain how over‑abstraction lowers groundwater, linking physical and human processes.",
+     "Link – Connect back to question (e.g. ‘Therefore, water security is critically compromised’)."
+    ],
+    "tip": "Label each PEEL component explicitly in your plan."
+   },
+   {
+    "q": "Describe two statistical techniques suitable for analysing bivariate data in a synoptic investigation and when each is appropriate.",
+    "marks": 4,
+    "model": [
+     "Pearson’s r – for linear relationships between two interval/ratio variables (e.g. temperature vs CO₂).",
+     "Spearman’s ρ – for monotonic but non‑linear or ordinal data (e.g. ranked erosion risk vs policy spend)."
+    ],
+    "tip": "State data type requirements for each test."
+   },
+   {
+    "q": "Explain the concept of ‘interdependence’ and give one example linking a physical process and a human response.",
+    "marks": 3,
+    "model": [
+     "Interdependence = mutual reliance between physical and human systems; change in one affects the other.",
+     "Example: Deforestation (human) reduces evapotranspiration (physical), leading to reduced rainfall and further agricultural stress."
+    ],
+    "tip": "Define then exemplify; keep example clearly cross‑paper."
+   },
+   {
+    "q": "A 9‑mark synoptic question asks: ‘Evaluate the sustainability of a coastal defence scheme.’ Provide a brief plan (bullet points) showing themes, evidence, and judgement criteria.",
+    "marks": 6,
+    "model": [
+     "Theme 1 – Physical effectiveness: erosion rates (Paper 1), scheme design specs (Paper 2).",
+     "Theme 2 – Economic viability: cost‑benefit analysis, maintenance costs (Paper 2).",
+     "Theme 3 – Social equity: community displacement, access to beaches (Paper 2).",
+     "Theme 4 – Environmental impact: habitat loss, sediment starvation (Paper 1).",
+     "Criteria – Three pillars of sustainability (environmental, economic, social).",
+     "Judgement – Weigh each pillar; conclude ‘partially sustainable’ with justification."
+    ],
+    "tip": "Use a table in the plan; keep each theme to one bullet."
+   },
+   {
+    "q": "Identify two common mistakes students make when answering synoptic questions and how to avoid them.",
+    "marks": 4,
+    "model": [
+     "Mistake 1 – Using evidence from only one paper. Avoid by preparing a cross‑paper case‑study bank.",
+     "Mistake 2 – Describing instead of evaluating. Avoid by highlighting command words and structuring PEEL with explicit judgement."
+    ],
+    "tip": "Link each mistake to a concrete avoidance strategy."
+   },
+   {
+    "q": "Explain why extrapolation of a temperature trend beyond the data range is risky in a synoptic answer.",
+    "marks": 2,
+    "model": [
+     "Extrapolation assumes current trends continue unchanged, ignoring feedbacks, policy changes, or natural variability.",
+     "It presents speculation as fact, which examiners penalise; always qualify with ‘if trends continue’."
+    ],
+    "tip": "Mention uncertainty and need for qualification."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the interquartile range (IQR) for the following annual rainfall data (mm): 820, 950, 1010, 1080, 1150, 1200, 1300.",
+    "steps": [
+     "Order data (already ordered).",
+     "Find median (Q2) = 1080 (4th value).",
+     "Lower half: 820, 950, 1010 → Q1 = median of lower half = 950.",
+     "Upper half: 1150, 1200, 1300 → Q3 = median of upper half = 1200.",
+     "IQR = Q3 – Q1 = 1200 – 950 = 250 mm."
+    ],
+    "ans": "IQR = 250 mm"
+   },
+   {
+    "q": "A synoptic question provides a scatter plot of CO₂ emissions (x‑axis) vs mean temperature anomaly (y‑axis) for 30 years. The line of best fit has equation y = 0.02x + 0.1. Estimate the temperature anomaly when emissions reach 450 ppm and comment on reliability.",
+    "steps": [
+     "Substitute x = 450 into equation: y = 0.02(450) + 0.1 = 9.0 + 0.1 = 9.1 °C anomaly.",
+     "Note this is extrapolation because 450 ppm lies beyond the observed data range (max ~410 ppm).",
+     "Reliability is low; state ‘if current linear trend continues’ and mention possible non‑linear feedbacks."
+    ],
+    "ans": "Estimated anomaly = 9.1 °C; low reliability due to extrapolation beyond data range."
+   },
+   {
+    "q": "Write a concise conclusion (≈50 words) for a 9‑mark synoptic answer evaluating a river restoration project, using the three sustainability pillars.",
+    "steps": [
+     "Restate thesis: ‘Overall, the project is partially sustainable.’",
+     "Summarise environmental gain: improved habitat, but limited flood reduction.",
+     "Summarise economic: high upfront cost, long‑term savings uncertain.",
+     "Summarise social: community support, but access restrictions for anglers.",
+     "Final judgement: ‘Meets environmental pillar, falls short on economic and social.’"
+    ],
+    "ans": "Overall, the project is partially sustainable. Environmentally it restores habitat, yet flood risk reduction is modest. Economically, high capital costs outweigh uncertain long‑term savings. Socially, community backing exists but angler access is limited. Therefore, it satisfies the environmental pillar but not the economic or social pillars."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Command word hierarchy flowchart",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L9,3 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"70\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Describe</text><rect x=\"150\" y=\"20\" width=\"100\" height=\"40\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Explain</text><rect x=\"280\" y=\"20\" width=\"100\" height=\"40\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"330\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Compare</text><rect x=\"20\" y=\"100\" width=\"100\" height=\"40\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"70\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Assess</text><rect x=\"150\" y=\"100\" width=\"100\" height=\"40\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Evaluate</text><line x1=\"120\" y1=\"40\" x2=\"150\" y2=\"40\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"250\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"100\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#arrow)\"/></svg>"
+   },
+   {
+    "cap": "Theme link diagram showing physical and human columns with arrows",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 Z\" fill=\"#1b2540\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"150\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"95\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Paper 1 Physical</text><text x=\"95\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Climate graphs</text><text x=\"95\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Flood maps</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Ecosystem maps</text><rect x=\"230\" y=\"30\" width=\"150\" height=\"180\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"305\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1b2540\">Paper 2 Human</text><text x=\"305\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Policy docs</text><text x=\"305\" y=\"95\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• Census data</text><text x=\"305\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">• GIS layers</text><line x1=\"170\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar)\"/><text x=\"200\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Synoptic links</text></svg>"
+   },
+   {
+    "cap": "PEEL paragraph template with example",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">PEEL Structure</text><rect x=\"20\" y=\"80\" width=\"110\" height=\"120\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"75\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Point</text><text x=\"75\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">State the main idea</text><rect x=\"150\" y=\"80\" width=\"110\" height=\"120\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"205\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Evidence</text><text x=\"205\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Data from P1/P2</text><rect x=\"280\" y=\"80\" width=\"110\" height=\"120\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"335\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Explanation</text><text x=\"335\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b2540\">Why it matters</text><rect x=\"20\" y=\"210\" width=\"360\" height=\"20\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"223\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1b2540\">Link back to question / next point</text></svg>"
+   },
+   {
+    "cap": "Synoptic answer planning template",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#f9fafb\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">Synoptic Plan Template</text><line x1=\"10\" y1=\"45\" x2=\"390\" y2=\"45\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"70\" font-size=\"11\" fill=\"#1b2540\">Command words:</text><rect x=\"130\" y=\"55\" width=\"250\" height=\"20\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"100\" font-size=\"11\" fill=\"#1b2540\">Themes (3‑4):</text><rect x=\"130\" y=\"85\" width=\"250\" height=\"60\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"165\" font-size=\"11\" fill=\"#1b2540\">Evidence table:</text><rect x=\"130\" y=\"150\" width=\"250\" height=\"60\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/><text x=\"30\" y=\"225\" font-size=\"11\" fill=\"#1b2540\">Thesis / Conclusion:</text><rect x=\"130\" y=\"210\" width=\"250\" height=\"20\" fill=\"#fff\" stroke=\"#1b2540\" stroke-width=\"1\"/></svg>"
+   },
+   {
+    "cap": "Percentage change calculation worked example",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"360\" height=\"180\" fill=\"#f9fafb\" stroke=\"#1b2540\" stroke-width=\"2\" rx=\"5\"/><text x=\"200\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1b2540\">% Change Worked Example</text><text x=\"40\" y=\"80\" font-size=\"11\" fill=\"#1b2540\">Formula: ((New‑Old)/Old)×100</text><text x=\"40\" y=\"100\" font-size=\"11\" fill=\"#1b2540\">Temp 1990 = 14.2 °C</text><text x=\"40\" y=\"115\" font-size=\"11\" fill=\"#1b2540\">Temp 2020 = 15.0 °C</text><text x=\"40\" y=\"130\" font-size=\"11\" fill=\"#1b2540\">Change = 0.8 °C</text><text x=\"40\" y=\"145\" font-size=\"11\" fill=\"#1b2540\">% = (0.8/14.2)×100 = 5.6 %</text><text x=\"40\" y=\"170\" font-size=\"11\" fill=\"#1b2540\">Interpret: 5.6 % warming in 30 yr</text></svg>"
+   }
+  ],
+  "pid": "geo_ocra.6.7",
+  "sid": "geo_ocra",
+  "v": 2,
+  "src": "pre",
+  "by": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "ts": "2026-12-12T02:04:37.572Z"
  }
 }

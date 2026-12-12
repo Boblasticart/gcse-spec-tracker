@@ -1810,5 +1810,502 @@
   "src": "pre",
   "by": "gemini/gemini-3.8-flash",
   "ts": "2026-12-11T01:48:08.397Z"
+ },
+ "geo_edxa.12.3": {
+  "summary": "Secondary data such as a geology map (e.g. BGS Geology of Britain viewer) provides essential background on rock type, structure and resistance, which helps explain observed coastal processes. Combining this with another secondary source – for example, historic aerial photographs or LiDAR digital elevation models – allows you to link geological controls to present‑day beach morphology and sediment characteristics, giving a robust, evidence‑based interpretation for your coastal investigation.",
+  "core": [
+   {
+    "h": "Why use secondary data in coastal investigations?",
+    "p": "Secondary data give you pre‑existing information that can’t be collected in a short field visit, helping you to understand the geological framework and past changes that influence current coastal processes.",
+    "bullets": [
+     "Provides context for primary field measurements",
+     "Shows long‑term trends (e.g. shoreline retreat over decades)",
+     "Helps identify the rock types that control erosion rates"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Geology maps reveal rock resistance – harder rocks = less erosion, softer rocks = more erosion.",
+      "p": ""
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Typical BGS Geology of Britain viewer layout – layers can be switched to show lithology, structure and age.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"20\" y=\"30\" fill=\"#1b2540\">Base map (OS OpenLayers)</text> <text x=\"20\" y=\"50\" fill=\"#1b2540\">Lithology layer (e.g. Sandstone)</text> <text x=\"20\" y=\"70\" fill=\"#1b2540\">Structural layer (faults, folds)</text> <text x=\"20\" y=\"90\" fill=\"#1b2540\">Age layer (Jurassic, Cretaceous)</text> <text x=\"20\" y=\"110\" fill=\"#1b2540\">Scale bar</text> <text x=\"20\" y=\"130\" fill=\"#1b2540\">North arrow</text> <text x=\"20\" y=\"150\" fill=\"#1b2540\">Legend</text> <text x=\"20\" y=\"170\" fill=\"#1b2540\">Zoom controls</text> <text x=\"20\" y=\"190\" fill=\"#1b2540\">Search bar</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Key features of a BGS geology map",
+    "p": "The British Geological Survey (BGS) maps are colour‑coded by lithology and include symbols for structural features. Understanding the legend is vital for interpreting coastal resistance.",
+    "bullets": [
+     "Colour key – each colour = a specific rock type (e.g. light brown = sandstone, dark grey = basalt)",
+     "Symbols – arrows for dip direction, lines for faults, hatchings for unconformities",
+     "Scale – usually 1:50 000 for regional work, 1:25 000 for detailed coastal sections"
+    ],
+    "table": {
+     "head": [
+      "Colour",
+      "Rock type",
+      "Typical resistance to erosion"
+     ],
+     "rows": [
+      [
+       "#fde68a",
+       "Sandstone",
+       "Medium – erodes in wave‑cut platforms"
+      ],
+      [
+       "#bbf7d0",
+       "Limestone",
+       "High – forms cliffs and headlands"
+      ],
+      [
+       "#fecaca",
+       "Clay",
+       "Low – rapid retreat, soft shorelines"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Lithology – the physical characteristics of a rock, especially its mineral composition and grain size.",
+      "p": ""
+     },
+     {
+      "k": "tip",
+      "t": "Always note the dip direction on a geology map – it tells you which side of a rock layer is exposed to wave attack.",
+      "p": ""
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Simplified geology legend – colours linked to rock types and typical erosion resistance.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <rect x=\"20\" y=\"30\" width=\"30\" height=\"20\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <text x=\"60\" y=\"45\" fill=\"#1b2540\">Sandstone – medium</text> <rect x=\"20\" y=\"70\" width=\"30\" height=\"20\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <text x=\"60\" y=\"85\" fill=\"#1b2540\">Limestone – high</text> <rect x=\"20\" y=\"110\" width=\"30\" height=\"20\" fill=\"#fecaca\" stroke=\"#1b2540\"/> <text x=\"60\" y=\"125\" fill=\"#1b2540\">Clay – low</text> <line x1=\"20\" y1=\"150\" x2=\"50\" y2=\"150\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"55,148 65,150 55,152\" fill=\"#1b2540\"/> <text x=\"70\" y=\"155\" fill=\"#1b2540\">Fault symbol</text> <line x1=\"20\" y1=\"180\" x2=\"50\" y2=\"180\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"55,178 65,180 55,182\" fill=\"#1b2540\"/> <text x=\"70\" y=\"185\" fill=\"#1b2540\">Dip arrow (direction of dip)</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Choosing a second secondary source",
+    "p": "A second source should complement the geology map by showing how the coast has changed over time or by providing quantitative elevation data.",
+    "bullets": [
+     "Historic aerial photographs – reveal shoreline retreat or progradation",
+     "LiDAR Digital Elevation Model (DEM) – gives precise beach profile heights",
+     "Ordnance Survey (OS) MasterMap – detailed topography and built‑environment layers"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not rely on a single aerial photograph; you need at least two dates to demonstrate change.",
+      "p": ""
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Example of a historic aerial photograph (1950) compared with a recent satellite image (2020) showing shoreline retreat.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"180\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"20\" y=\"30\" fill=\"#1b2540\">1950 Aerial Photo</text> <rect x=\"210\" y=\"10\" width=\"180\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <text x=\"220\" y=\"30\" fill=\"#1b2540\">2020 Satellite</text> <line x1=\"200\" y1=\"120\" x2=\"210\" y2=\"120\" stroke=\"#1b2540\" stroke-dasharray=\"4 2\"/> <text x=\"205\" y=\"115\" fill=\"#1b2540\" font-size=\"10\">Coastline shift</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Linking geology to coastal processes",
+    "p": "The type of rock controls how waves interact with the coast, influencing erosion, transport and deposition.",
+    "bullets": [
+     "**Hard rock (e.g. granite, limestone)** → wave energy reflected, steep cliffs, headlands, low sediment supply",
+     "**Soft rock (e.g. clay, sandstones)** → wave energy absorbed, gentle slopes, high rates of retreat, abundant beach material"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Rock resistance = a major factor in determining whether a coast is erosional or depositional.",
+      "p": ""
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Schematic cross‑section showing how hard and soft rocks affect wave impact and beach profile.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"50\" y=\"150\" width=\"100\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <text x=\"55\" y=\"170\" fill=\"#1b2540\" font-size=\"10\">Hard rock</text> <path d=\"M150 150 L200 100 L250 150\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <text x=\"210\" y=\"130\" fill=\"#1b2540\" font-size=\"10\">Soft rock</text> <line x1=\"100\" y1=\"150\" x2=\"100\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"95,118 105,118 100,108\" fill=\"#1b2540\"/> <text x=\"80\" y=\"115\" fill=\"#1b2540\" font-size=\"10\">Wave attack</text> <line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"80\" stroke=\"#1b2540\" stroke-width=\"2\"/> <polygon points=\"195,78 205,78 200,68\" fill=\"#1b2540\"/> <text x=\"180\" y=\"75\" fill=\"#1b2540\" font-size=\"10\">Wave attack</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Extracting useful information from a geology map",
+    "p": "When you open the BGS Geology of Britain viewer, you need to record specific data that will later be linked to your field measurements.",
+    "bullets": [
+     "Identify the lithology of the cliff face at your study site",
+     "Note any faults or folds that may create zones of weakness",
+     "Record the dip direction and angle – influences which layers are exposed to wave action",
+     "Take the map scale and convert map distances to real‑world distances (e.g. 1 cm = 500 m)"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the ‘Measure distance’ tool in the BGS viewer to obtain the exact length of a rock unit along the coast.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Using historic aerial photographs as secondary data",
+    "p": "Aerial photographs allow you to quantify shoreline change, which can be related back to the underlying geology.",
+    "bullets": [
+     "Georeference the images in GIS – align them with known coordinates",
+     "Digitise the shoreline for at least two dates",
+     "Calculate shoreline change rate (m yr⁻¹) using the formula: **Rate = (Distance moved) / (Time interval)**",
+     "Compare rates on hard‑rock vs soft‑rock sections"
+    ],
+    "table": {
+     "head": [
+      "Date",
+      "Shoreline position (m from fixed datum)",
+      "Change (m)"
+     ],
+     "rows": [
+      [
+       "1950",
+       "0",
+       "-"
+      ],
+      [
+       "2020",
+       "-15",
+       "-15"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Georeferencing – the process of aligning a raster image to a coordinate system using known control points.",
+      "p": ""
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Digitised shorelines (blue = 1950, red = 2020) over a geology map showing different rock types.",
+      "svg": "<svg viewBox=\"0 0 400 240\" fill=\"#dbeafe\" stroke=\"#1b2540\" font-size=\"12\"><rect x=\"10\" y=\"10\" width=\"380\" height=\"220\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <line x1=\"50\" y1=\"180\" x2=\"350\" y2=\"180\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"55\" y=\"175\" fill=\"#1b2540\" font-size=\"10\">1950 Shoreline</text> <line x1=\"55\" y1=\"180\" x2=\"355\" y2=\"180\" stroke=\"#ff0000\" stroke-width=\"2\"/> <text x=\"60\" y=\"190\" fill=\"#ff0000\" font-size=\"10\">2020 Shoreline</text> <rect x=\"200\" y=\"100\" width=\"30\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#1b2540\"/> <text x=\"205\" y=\"120\" fill=\"#1b2540\" font-size=\"10\">Limestone</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Linking secondary data to primary fieldwork",
+    "p": "Your secondary data should directly support the measurements you take on the beach.",
+    "bullets": [
+     "If the geology map shows a transition from limestone to clay, expect a change in beach profile shape at that point – test this with a beach‑morphology survey",
+     "Use historic shoreline rates to predict future erosion risk for any infrastructure you have recorded in your field notes",
+     "Combine LiDAR DEM heights with measured sediment grain‑size to explain why certain sections are steeper"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "A clear link between secondary and primary data is essential for a high‑level evaluation.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Evaluating the reliability of secondary data",
+    "p": "All secondary sources have limitations; you must assess their suitability for your enquiry.",
+    "bullets": [
+     "Geology maps – may be outdated where recent landslides have exposed new rock",
+     "Aerial photographs – cloud cover or low resolution can obscure the shoreline",
+     "LiDAR DEM – may have gaps in vegetated cliffs or water surfaces"
+    ],
+    "table": {
+     "head": [
+      "Source",
+      "Strength",
+      "Weakness"
+     ],
+     "rows": [
+      [
+       "BGS geology map",
+       "Accurate lithology, large area",
+       "Scale may be too coarse for small sites"
+      ],
+      [
+       "Historic aerial photo",
+       "Shows long‑term change",
+       "Georeferencing errors possible"
+      ],
+      [
+       "LiDAR DEM",
+       "High vertical accuracy (<0.1 m)",
+       "No data over water"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "State at least one limitation for each secondary source you use in your evaluation.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Presenting secondary data in your report",
+    "p": "Clear presentation helps the examiner see how secondary data underpin your conclusions.",
+    "bullets": [
+     "Insert a small, coloured geology map inset with a clear legend",
+     "Show a timeline of shoreline positions with dates and measured change",
+     "Use a table to summarise rock type, dip, and observed erosion rate"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Label all figures (e.g. Fig 1, Fig 2) and refer to them in the text.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Link to the mark scheme – what examiners look for",
+    "p": "For a top mark you must demonstrate a full understanding of how secondary data inform your investigation and evaluate their reliability.",
+    "bullets": [
+     "Identify the relevant secondary sources (geology map + one other)",
+     "Explain why each source is appropriate for the enquiry",
+     "Extract and record specific data (rock type, dip, shoreline change rate)",
+     "Link this data to primary observations (e.g. beach profile shape)",
+     "Critically evaluate strengths and limitations"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Evaluation – weighing the reliability, accuracy and relevance of data sources.",
+      "p": ""
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Think of a coastline like a kitchen countertop made of different materials – a hard granite slab (hard rock) resists cuts, while a soft wooden board (soft rock) gets gouged easily. Waves are like a chef’s knife: they carve the soft wood quickly but only leave shallow scratches on the granite. The analogy breaks down because, unlike a static countertop, the coast is constantly reshaped by tides, sediment supply and human activity.",
+   "p": ""
+  },
+  "terms": [
+   {
+    "t": "Lithology",
+    "d": "The physical characteristics of a rock, especially its mineral composition and grain size."
+   },
+   {
+    "t": "Geology map",
+    "d": "A map that shows the distribution, type and structure of rocks at the Earth's surface."
+   },
+   {
+    "t": "Dip",
+    "d": "The angle at which a rock layer inclines from the horizontal, measured perpendicular to the strike."
+   },
+   {
+    "t": "Strike",
+    "d": "The direction of a horizontal line on a rock surface, measured relative to north."
+   },
+   {
+    "t": "Fault",
+    "d": "A fracture in the Earth's crust along which movement has occurred."
+   },
+   {
+    "t": "Aerial photograph",
+    "d": "A photograph taken from an aircraft or satellite, used to view land‑surface features."
+   },
+   {
+    "t": "Georeferencing",
+    "d": "Aligning a raster image to a coordinate system using known control points."
+   },
+   {
+    "t": "LiDAR",
+    "d": "Light Detection and Ranging – a remote‑sensing method that produces high‑resolution digital elevation models."
+   },
+   {
+    "t": "Digital Elevation Model (DEM)",
+    "d": "A raster representation of ground surface elevations."
+   },
+   {
+    "t": "Shoreline change rate",
+    "d": "The distance a shoreline has moved per year, calculated as (distance moved) ÷ (time interval)."
+   },
+   {
+    "t": "Erosion resistance",
+    "d": "The ability of a rock to withstand removal by wave action; higher in hard rocks, lower in soft rocks."
+   },
+   {
+    "t": "Headland",
+    "d": "A protruding part of the coast made of resistant rock, where waves are reflected."
+   },
+   {
+    "t": "Bay",
+    "d": "An indentation in the coastline formed where softer rocks have been eroded."
+   },
+   {
+    "t": "Evaluation",
+    "d": "Critical assessment of the reliability, accuracy and relevance of data sources."
+   },
+   {
+    "t": "Primary data",
+    "d": "Data collected directly by the investigator in the field."
+   },
+   {
+    "t": "Secondary data",
+    "d": "Data collected by others, such as maps, photographs, or published statistics."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "‘Geology maps show the exact age of the rocks’",
+    "r": "Maps show relative age (e.g., Jurassic) and lithology, not precise absolute ages."
+   },
+   {
+    "w": "‘Aerial photos are always accurate for measuring shoreline change’",
+    "r": "They can be distorted, need georeferencing and may have cloud cover."
+   },
+   {
+    "w": "‘Only one secondary source is needed’",
+    "r": "The specification requires a geology map **and** one other source."
+   },
+   {
+    "w": "‘Dip direction is the same as strike’",
+    "r": "Dip is perpendicular to strike; they are different measurements."
+   },
+   {
+    "w": "‘All cliffs are made of hard rock’",
+    "r": "Coastal cliffs can be composed of soft rocks like clay, which erode rapidly."
+   },
+   {
+    "w": "‘LiDAR works over water, so you can get beach profiles directly’",
+    "r": "LiDAR cannot penetrate water; you need separate tide‑adjusted surveys."
+   },
+   {
+    "w": "‘You can copy the geology map legend verbatim without citation’",
+    "r": "You must reference the source (e.g., BGS Geology of Britain viewer, 2023)."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State two reasons why a geology map is a valuable secondary source for a coastal investigation.",
+    "marks": 2,
+    "model": [
+     "Shows the distribution and type of rocks, indicating their resistance to erosion.",
+     "Provides structural information (faults, dip) that can explain zones of weakness."
+    ],
+    "tip": "Use the exact terms ‘rock type’ and ‘structural features’."
+   },
+   {
+    "q": "Explain how you would use a historic aerial photograph to calculate shoreline change rate over 30 years.",
+    "marks": 4,
+    "model": [
+     "Georeference the photograph using at least three control points.",
+     "Digitise the shoreline for the historic photo and a recent image.",
+     "Measure the perpendicular distance between the two digitised shorelines.",
+     "Divide the distance by the time interval (30 years) to obtain the rate (m yr⁻¹)."
+    ],
+    "tip": "Mention the formula **Rate = Distance / Time**."
+   },
+   {
+    "q": "A stretch of coast consists of limestone and clay. Using a geology map and LiDAR DEM, predict which section will have the steepest beach profile and why.",
+    "marks": 6,
+    "model": [
+     "Identify limestone (hard rock) and clay (soft rock) on the geology map.",
+     "LiDAR DEM shows higher elevations over limestone and lower over clay.",
+     "Hard rock resists erosion, causing wave energy to be reflected and a steep, narrow beach.",
+     "Soft rock erodes more, producing a gentler slope and wider beach.",
+     "Therefore the limestone section will have the steepest profile because of higher erosion resistance."
+    ],
+    "tip": "Link both secondary sources (geology + DEM) to the physical process."
+   },
+   {
+    "q": "Evaluate the reliability of using a BGS geology map and a 1970 aerial photograph for a 2025 coastal enquiry.",
+    "marks": 8,
+    "model": [
+     "BGS map – strength: accurate lithology, wide coverage; weakness: may be outdated where recent landslides have exposed new rock.",
+     "1970 aerial photo – strength: shows long‑term change; weakness: lower resolution, possible georeferencing errors, cloud cover.",
+     "Both sources together give a good picture of rock control and historic change, but limitations must be acknowledged in conclusions."
+    ],
+    "tip": "Give at least one strength and one weakness for each source."
+   },
+   {
+    "q": "Why must you record the dip direction of rock layers when investigating coastal erosion?",
+    "marks": 2,
+    "model": [
+     "Dip direction shows which side of the rock is exposed to wave attack, influencing erosion rates."
+    ],
+    "tip": "Use the term ‘dip direction’ exactly."
+   },
+   {
+    "q": "List three types of secondary data that could support a coastal fieldwork investigation and give one specific example of each.",
+    "marks": 6,
+    "model": [
+     "Geology map – e.g., BGS Geology of Britain viewer.",
+     "Historic aerial photograph – e.g., 1950 Ordnance Survey aerial image.",
+     "LiDAR DEM – e.g., 2020 Environment Agency LiDAR dataset."
+    ],
+    "tip": "Be concise; each point earns one mark."
+   },
+   {
+    "q": "Using the formula Rate = Distance / Time, calculate the shoreline retreat rate if the shoreline moved 45 m landward between 1980 and 2020.",
+    "marks": 4,
+    "model": [
+     "Distance = 45 m, Time = 40 years.",
+     "Rate = 45 m / 40 yr = 1.125 m yr⁻¹ (≈1.1 m yr⁻¹)."
+    ],
+    "tip": "Show the calculation steps clearly."
+   },
+   {
+    "q": "Explain how a fault line shown on a geology map could affect coastal landform development.",
+    "marks": 4,
+    "model": [
+     "A fault creates a zone of weakness where rock is fractured.",
+     "Waves exploit this weakness, leading to increased erosion.",
+     "Resulting landforms may include a bay or a headland where the fault cuts through resistant rock."
+    ],
+    "tip": "Mention both the structural feature and the resulting process."
+   },
+   {
+    "q": "State one limitation of using LiDAR DEM data for analysing beach morphology.",
+    "marks": 1,
+    "model": [
+     "LiDAR cannot capture the sea surface, so data are missing over water."
+    ],
+    "tip": "Keep the answer short."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate the shoreline change rate using a 1950 aerial photo and a 2020 satellite image where the shoreline moved 30 m seaward.",
+    "steps": [
+     "Identify the time interval: 2020 – 1950 = 70 years.",
+     "Measure the distance of shoreline movement: 30 m.",
+     "Apply the formula Rate = Distance / Time.",
+     "Rate = 30 m / 70 yr = 0.43 m yr⁻¹ (seaward)."
+    ],
+    "ans": "0.43 m yr⁻¹ seaward"
+   },
+   {
+    "q": "From a BGS geology map you note a limestone outcrop (hard rock) and a clay band (soft rock) each 500 m long along the coast. If measured erosion rates are 0.2 m yr⁻¹ on limestone and 1.5 m yr⁻¹ on clay, calculate the total retreat over 10 years for each section.",
+    "steps": [
+     "Limestone: 0.2 m yr⁻¹ × 10 yr = 2 m retreat.",
+     "Clay: 1.5 m yr⁻¹ × 10 yr = 15 m retreat."
+    ],
+    "ans": "Limestone retreats 2 m; Clay retreats 15 m over 10 years."
+   }
+  ],
+  "pid": "geo_edxa.12.3",
+  "sid": "geo_edxa",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-12T01:45:11.777Z"
  }
 }

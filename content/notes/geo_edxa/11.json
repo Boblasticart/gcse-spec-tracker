@@ -2028,5 +2028,466 @@
   "src": "pre",
   "by": "gemini/gemini-3.8-flash",
   "ts": "2026-12-11T01:48:13.844Z"
+ },
+ "geo_edxa.11.3": {
+  "summary": "In Edexcel GCSE Geography A Paper 3, secondary data sources are essential for contextualising primary river fieldwork findings across broader spatial and temporal scales. The specification requires the use of an Environment Agency (EA) flood risk map alongside one other secondary source, such as British Geological Survey (BGS) bedrock maps, Ordnance Survey (OS) 1:25,000 maps, or National River Flow Archive (NRFA) hydrograph data. Evaluating these secondary sources for reliability, spatial resolution, age, and potential bias is critical for achieving Grade 9 marks in fieldwork analysis and evaluation questions.",
+  "core": [
+   {
+    "h": "Role of Secondary Data in River Fieldwork",
+    "p": "Primary river fieldwork provides high-resolution, empirical measurements of channel variables (e.g., width, depth, wetted perimeter, velocity, and bedload roundness) at specific sample sites on a single day. However, primary data is inherently restricted in time and space. Secondary data comprises information collected by others for another purpose, providing vital catchment-scale context, historical depth, and long-term hydrological patterns that single-day student fieldwork cannot capture.",
+    "bullets": [
+     "**Spatial contextualisation**: Allows students to see whether their chosen 50 m reach is representative of the whole drainage basin or abnormal due to local human modification.",
+     "**Temporal contextualisation**: Connects baseflow conditions observed on a field trip day to high-magnitude, low-frequency storm hydrographs and flood return periods.",
+     "**Risk assessment and planning**: Identifies hazardous river reaches, historical flood extents, and access rights prior to entering the river channel.",
+     "**Hypothesis generation and triangulation**: Enables students to test whether primary discharge increases downstream in line with Bradshaw's model when cross-referenced against official gauging station records."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Secondary Data",
+      "p": "Data collected by an external party, organisation, or agency prior to and independent of the student's own geographical investigation, used to supplement or contextualise primary findings."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Source 1: Environment Agency (EA) Flood Risk Maps",
+    "p": "The Environment Agency produces digital GIS flood risk maps covering England. These predictive models show the spatial probability of flooding from rivers and the sea, as well as surface water (pluvial) and groundwater. For GCSE students, the 'Flood Map for Planning' categorises land into standardised Flood Zones that directly dictate spatial planning decisions and flood defence allocation.",
+    "bullets": [
+     "**Flood Zone 1 (Low Probability)**: Land assessed as having a less than 1 in 1,000 annual probability of river or sea flooding (<0.1% Annual Exceedance Probability [AEP]).",
+     "**Flood Zone 2 (Medium Probability)**: Land having between a 1 in 100 and 1 in 1,000 annual probability of river flooding (0.1% to 1.0% AEP).",
+     "**Flood Zone 3a (High Probability)**: Land having a 1 in 100 or greater annual probability of river flooding (>=1.0% AEP) or 1 in 200 for coastal flooding.",
+     "**Flood Zone 3b (Functional Floodplain)**: Land where water has to flow or be stored in times of flood (typically >=1 in 20 annual probability, or >=5% AEP).",
+     "**Data format**: Interactive web GIS displaying colour-coded polygon overlays across satellite imagery or base mapping."
+    ],
+    "table": {
+     "head": [
+      "Flood Zone",
+      "Annual Exceedance Probability (AEP)",
+      "Return Period",
+      "Appropriate Land Use"
+     ],
+     "rows": [
+      [
+       "Zone 1 (Low)",
+       "< 0.1%",
+       "> 1 in 1,000 years",
+       "All uses permitted, including critical infrastructure and hospitals"
+      ],
+      [
+       "Zone 2 (Medium)",
+       "0.1% - 1.0%",
+       "1 in 100 to 1 in 1,000 years",
+       "Essential infrastructure, water-compatible, and less vulnerable uses"
+      ],
+      [
+       "Zone 3a (High)",
+       ">= 1.0%",
+       ">= 1 in 100 years",
+       "Water-compatible; highly vulnerable uses require sequential/exception test"
+      ],
+      [
+       "Zone 3b (Functional)",
+       ">= 5.0%",
+       ">= 1 in 20 years",
+       "Only water-compatible uses (e.g., docks, marinas, nature conservation)"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Annual Exceedance Probability (AEP)",
+      "p": "A 1 in 100-year flood has a 1% chance of occurring in ANY given year. It does NOT mean it happens only once every century."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How EA Flood Maps Link to Primary Fieldwork Data",
+    "p": "In Paper 3 fieldwork questions, examiners look for explicit links between secondary flood outlines and primary fieldwork observations. Students must be able to justify why certain sites displayed morphological traits that either matched or contradicted the EA predictive models.",
+    "bullets": [
+     "**Bankfull cross-sectional area**: Where students record small cross-sectional areas and low bank heights, the EA map frequently indicates Flood Zone 3 due to low channel capacity.",
+     "**Channel modification**: Urban sample sites channelled into smooth concrete culverts reduce roughness (Manning's n), accelerating downstream transit and increasing downstream flood risk zones.",
+     "**Infiltration and land use**: Measuring low infiltration rates on compacted agricultural floodplains explains why the EA map classifies surrounding fields as prone to surface water ponding.",
+     "**Verification of model accuracy**: Primary evidence of fresh wrack lines (debris deposited in tree branches) or mud lines on bridge piers allows ground-truthing of EA flood extents."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Examiner Marking Focus",
+      "p": "Do not simply say 'we looked at a map'. State the exact data extracted: e.g., 'Site 3 was located in Flood Zone 3a (1% annual risk), which explained our primary observation of extensive sand deposits and low river banks.'"
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Strengths of Environment Agency Flood Maps",
+    "p": "EA flood maps are sophisticated computational outputs that provide distinct advantages over localized field observations, forming an objective baseline for investigating flood risk along an entire drainage basin.",
+    "bullets": [
+     "**Sophisticated hydrological modelling**: Built upon LiDAR elevation data (accurate to within 5-15 cm vertically) combined with long-term river gauge hydrographs and hydraulic flow simulations (e.g., HEC-RAS or TUFLOW).",
+     "**Catchment-wide coverage**: Covers every significant watercourse in England, enabling seamless comparison across upper, middle, and lower basin sample sites.",
+     "**Standardised risk zoning**: Standardised methodology allows consistent comparison between different catchments across the UK without operator bias.",
+     "**Regular institutional updates**: The Environment Agency routinely refines polygons following major storm events or newly completed hard-engineering flood defence schemes."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Limitations and Sources of Error in EA Flood Maps",
+    "p": "Despite their computational rigour, EA flood risk maps suffer from intrinsic limitations that high-achieving candidates must evaluate critically in 6-mark and 8-mark fieldwork questions.",
+    "bullets": [
+     "**Coarse spatial resolution**: Small-scale local features (such as private garden walls, raised kerbs, or small drainage ditches) may not be resolved in the digital terrain model, altering actual water pathways.",
+     "**Static assumptions**: Models assume flood defences hold up to their design capacity; they often fail to model catastrophic sudden defence breach or blockage by woody debris.",
+     "**Climate change lag**: Many current maps do not fully integrate future climate change scenarios (e.g., predicted 20-40% increases in peak fluvial flows by 2080).",
+     "**Surface vs fluvial distinction**: Students sometimes confuse the EA Fluvial Flood Map with the Surface Water (Pluvial) Flood Map, which model entirely different hydrological mechanisms."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common Error: Conflating Flood Types",
+      "p": "River flooding occurs when channel capacity is exceeded (overtopping). Pluvial flooding occurs when rainfall rate exceeds ground infiltration capacity before water even reaches the channel."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Source 2 Option A: British Geological Survey (BGS) Geology Maps",
+    "p": "A prominent 'other secondary source' is the British Geological Survey (BGS) 1:50,000 digital bedrock and superficial geology map (available via the Geology of Britain viewer). Geology is the fundamental physical control governing catchment infiltration, runoff, and river discharge.",
+    "bullets": [
+     "**Lithological permeability**: Identifying permeable lithologies (e.g., Chalk, Sherwood Sandstone) versus impermeable bedrock (e.g., London Clay, Millstone Grit, slate) explains spatial differences in lag time and baseflow contribution.",
+     "**Superficial deposits**: Maps distinguish between alluvium/river terrace gravels (highly porous flood deposits) and impermeable glacial till (boulder clay), directly explaining overland flow rates.",
+     "**Cross-referencing with primary bedload**: Explains bedload geology found at sample sites (e.g., chert, flint, limestone) and links rock durability to primary roundness and size data.",
+     "**Evaluation**: BGS maps are exceptionally reliable and peer-reviewed by geologists, but 1:50,000 scale ignores localised soil compaction from farming or urban tarmac."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Hydrogeological Link",
+      "p": "Impermeable bedrock (e.g., clay) forces rapid surface runoff, generating 'flashy' storm hydrographs and wider EA Flood Zone 3 envelopes."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Source 2 Option B: National River Flow Archive (NRFA) / Gauge Data",
+    "p": "The National River Flow Archive (NRFA) or Environment Agency real-time river level gauges represent an ideal quantitative secondary source to complement student velocity and discharge measurements.",
+    "bullets": [
+     "**Long-term flow duration curves**: Provides Q95 (low baseflow exceeded 95% of the time) and Q10 (high flow exceeded 10% of the time) values for the catchment.",
+     "**Ground-truthing student discharge**: Students measure discharge ($Q = A \\times V$) on one afternoon; NRFA gauging stations show whether the river was in drought, baseflow, or spate during the trip.",
+     "**High temporal precision**: Electronic ultrasonic and electromagnetic gauges log discharge continuously every 15 minutes, removing human flow-meter timing errors.",
+     "**Limitations**: Gauge stations are fixed in specific reach locations (often downstream); students cannot access gauge data for remote headwater tributaries where they took primary readings."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Source 2 Option C: Ordnance Survey (OS) Topographic Maps (1:25,000 Explorer)",
+    "p": "Ordnance Survey 1:25,000 Explorer maps are the foundational spatial secondary source used in UK river enquiries for planning, measurement, and catchment morphometry.",
+    "bullets": [
+     "**Catchment area and boundary**: Allows manual or GIS delineation of the drainage basin divide (watershed) by tracing contour ridgelines.",
+     "**Stream order and drainage density**: Calculation of drainage density (total stream length divided by basin area in $\\text{km/km}^2$) to predict catchment response time.",
+     "**Gradient and relief**: Counting contour lines (orange lines at 5 m or 10 m vertical intervals) gives the long profile gradient, which can be plotted against primary velocity data.",
+     "**Land cover context**: Identifies woodland (high interception), moorland, or built-up urban settlements that alter hydrological response.",
+     "**Limitations**: OS maps show static land use and high-water lines that may be decades old unless updated digitally; they show channel planform but no cross-sectional depth or velocity."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Calculating Gradient from OS Maps",
+      "p": "Gradient = $\\frac{\\text{Vertical change in height (contours, m)}}{\\text{Horizontal distance along river channel (m)}}$. Always ensure both values use the same units before dividing."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Comparative Evaluation: Primary vs Secondary Data",
+    "p": "Answering 8-mark Paper 3 fieldwork questions requires students to weigh primary fieldwork against secondary evidence, identifying how both combine to form a robust geographical enquiry.",
+    "bullets": [
+     "**Temporal resolution**: Primary data provides a 1-day instantaneous snapshot; secondary data (EA, NRFA) provides multi-decadal historical depth.",
+     "**Spatial coverage**: Primary data captures precise channel micro-morphology at 3 to 6 sites; secondary data maps the entire drainage network across hundreds of square kilometres.",
+     "**Data control**: Primary data has known sampling bias and operator errors (e.g., impellers caught in weeds); secondary data has rigorous institutional quality control, but collection methodologies are fixed.",
+     "**Cost and accessibility**: Primary fieldwork is resource-intensive and physically constrained by access; secondary data is instantly accessible online free of charge."
+    ],
+    "table": {
+     "head": [
+      "Criterion",
+      "Primary Fieldwork Data (e.g., Velocity/Depth)",
+      "EA Flood Risk Map",
+      "BGS / OS Maps"
+     ],
+     "rows": [
+      [
+       "Spatial Extent",
+       "Micro-scale (isolated points)",
+       "Macro-scale (basin-wide)",
+       "Meso-to-macro scale"
+      ],
+      [
+       "Temporal Scope",
+       "Single day snapshot",
+       "Statistical return periods (e.g., 1 in 100 yr)",
+       "Decadal / geological"
+      ],
+      [
+       "Primary Error Source",
+       "Operator error, equipment friction",
+       "Modelling interpolation, defence failure",
+       "Generalisation, cartographic scale"
+      ],
+      [
+       "Cost / Access",
+       "High time and travel cost",
+       "Freely accessible via open web GIS",
+       "Freely accessible / low cost"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Synthesising and Triangulating Fieldwork Findings",
+    "p": "Triangulation is the practice of cross-verifying primary measurements against two or more independent secondary sources. This process validates field observations and underpins rigorous geographical conclusions.",
+    "bullets": [
+     "**Step 1: Identify an anomaly**: Fieldwork at Site 4 records an unexpected drop in velocity despite an increase in channel cross-sectional area downstream.",
+     "**Step 2: Cross-check secondary map (OS 1:25,000)**: Map shows a sudden flattening of relief contours (hydraulic gradient drops from 1:40 to 1:250) and a major artificial weir 100 m downstream creating backwater ponding.",
+     "**Step 3: Cross-check EA Flood Risk Map**: Confirms Site 4 is enclosed within Flood Zone 3b functional floodplain because the flattened gradient and backwater ponding cause frequent overbank spill.",
+     "**Step 4: Conclusion**: The anomaly is explained by human channel manipulation and natural topography rather than measurement error."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Triangulation Principle",
+      "p": "Never accept a primary fieldwork anomaly as simple 'operator error' without first checking secondary geological, topographic, and flood maps to see if physical catchment properties explain the variance."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The Dashboard and the Dashcam",
+   "p": "Conducting primary river fieldwork is like looking at a single frame from a car's dashcam: it gives an ultra-detailed, authentic view of exactly what is in front of the vehicle at that split second. Using secondary data (EA flood maps and OS/BGS maps) is like looking at the satellite GPS navigation and traffic hazard system. The GPS shows the overall terrain, elevation contours, past accident hotspots, and upcoming hazards that are completely invisible from the driver's front window. The analogy breaks down because GPS maps reflect real-time physical roads, whereas EA flood maps are probabilistic computer simulations: they predict where water would go under calculated statistical extremes, not where water is currently flowing."
+  },
+  "terms": [
+   {
+    "t": "Secondary Data",
+    "d": "Information or datasets collected by an outside individual or organisation for an independent purpose, utilised by students to support their enquiry."
+   },
+   {
+    "t": "Environment Agency (EA)",
+    "d": "The non-departmental public body sponsored by DEFRA responsible for managing flood risk, water resources, and environmental regulation across England."
+   },
+   {
+    "t": "Flood Zone 1",
+    "d": "Land assessed by the EA as having a low probability of fluvial or sea flooding (<0.1% annual probability or <1 in 1,000 years)."
+   },
+   {
+    "t": "Flood Zone 2",
+    "d": "Land assessed by the EA as having a medium probability of river flooding (0.1% to 1.0% annual probability, or 1 in 100 to 1 in 1,000 years)."
+   },
+   {
+    "t": "Flood Zone 3a",
+    "d": "Land with a high probability of river flooding (>=1.0% annual probability, or >=1 in 100 years), requiring stringent planning sequential tests."
+   },
+   {
+    "t": "Flood Zone 3b",
+    "d": "Functional floodplain land where water has to flow or be stored during flood events (typically >=5% annual probability, or >=1 in 20 years)."
+   },
+   {
+    "t": "Annual Exceedance Probability (AEP)",
+    "d": "The statistical probability of a flood of a given magnitude being equalled or exceeded in any single calendar year, expressed as a percentage."
+   },
+   {
+    "t": "Return Period",
+    "d": "The average recurrence interval over a long period of time for a flood event of a given magnitude (e.g., a 1 in 100-year flood)."
+   },
+   {
+    "t": "LiDAR",
+    "d": "Light Detection and Ranging; an airborne remote sensing technology using pulsed lasers to create high-resolution digital elevation models of terrain."
+   },
+   {
+    "t": "British Geological Survey (BGS)",
+    "d": "The UK national body providing geological mapping, hydrogeological data, and earth science expertise."
+   },
+   {
+    "t": "National River Flow Archive (NRFA)",
+    "d": "The UK's central repository for hydrometric river flow data and gauging station records."
+   },
+   {
+    "t": "Triangulation",
+    "d": "The methodological practice of cross-referencing primary fieldwork data against two or more secondary data sources to verify reliability and conclusions."
+   },
+   {
+    "t": "Permeability",
+    "d": "The capacity of a rock or soil structure to transmit water through interconnected pore spaces, joints, or bedding planes."
+   },
+   {
+    "t": "Pluvial Flooding",
+    "d": "Surface water flooding generated when high-intensity rainfall exceeds the ground's infiltration capacity, independent of river channel overtopping."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A 1 in 100-year flood zone means the river only floods once every 100 years.",
+    "r": "A 1 in 100-year flood (Flood Zone 3a) has a 1% chance (1 in 100) of occurring in ANY individual year, regardless of when the last flood took place."
+   },
+   {
+    "w": "Secondary data is always accurate because it comes from official government websites.",
+    "r": "Secondary data has clear limitations: EA maps rely on computational model assumptions, have resolution limits that miss local walls, and may lag behind recent climate changes."
+   },
+   {
+    "w": "We collected secondary data to measure river velocity at our field sites.",
+    "r": "Secondary data is information collected by others (e.g., EA flood maps, NRFA gauges). Primary data is what students collect themselves in the field."
+   },
+   {
+    "w": "OS maps show how high the flood water reached during our trip.",
+    "r": "OS maps show standard topographic features, surface contours, and normal mean waterlines; they do not depict dynamic flood extents or flood risk zones."
+   },
+   {
+    "w": "The EA flood map proved our primary discharge measurements were wrong.",
+    "r": "The EA map shows probabilistic flood risk zones under extreme events, whereas student discharge reflects baseflow conditions on a single day; they measure different variables."
+   },
+   {
+    "w": "Secondary data is only used during the planning stage of fieldwork.",
+    "r": "Secondary data must be used throughout the enquiry cycle: planning risk assessments, contextualising primary findings, explaining anomalies, and evaluating conclusions."
+   },
+   {
+    "w": "Surface water flooding and river flooding are the exact same thing on the EA map.",
+    "r": "Fluvial flooding comes from river channels overflowing their banks; surface water (pluvial) flooding occurs when rainfall cannot infiltrate the ground and ponds locally."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term 'secondary data' in the context of a river investigation.",
+    "marks": 1,
+    "model": [
+     "Data or information that has been collected by someone else / an external organisation prior to the investigation."
+    ],
+    "tip": "Keep it precise: mention that it is pre-existing data gathered by an external third party."
+   },
+   {
+    "q": "State one secondary source used in a river enquiry and outline how it was used.",
+    "marks": 2,
+    "model": [
+     "Environment Agency flood risk map (1 mark).",
+     "Used to identify whether primary fieldwork sample sites were located in Flood Zone 1, 2, or 3 to assess local flood vulnerability (1 mark)."
+    ],
+    "tip": "Name the specific source clearly, then give a functional, applied use linked to river enquiry."
+   },
+   {
+    "q": "Explain one advantage of using an Environment Agency flood risk map alongside primary river measurements.",
+    "marks": 2,
+    "model": [
+     "The EA map provides macro-scale data covering the entire drainage catchment (1 mark),",
+     "which allows students to see if their small-scale sample sites are representative of broader basin-wide flood vulnerability (1 mark)."
+    ],
+    "tip": "Use a point-and-explanation structure (PE) linking the source's strength directly to the student investigation."
+   },
+   {
+    "q": "Explain one limitation of using an Environment Agency flood risk map in a river fieldwork enquiry.",
+    "marks": 2,
+    "model": [
+     "The models rely on digital elevation models that may lack fine spatial resolution (1 mark),",
+     "meaning small local physical barriers such as garden walls or raised kerbs are ignored, distorting actual micro-scale flood extent (1 mark)."
+    ],
+    "tip": "Focus on scale or resolution limitations rather than vague assertions that 'the map might be wrong'."
+   },
+   {
+    "q": "Explain how British Geological Survey (BGS) geology maps can help explain primary river data.",
+    "marks": 4,
+    "model": [
+     "BGS maps identify the underlying bedrock and superficial deposits across the river basin (1 mark).",
+     "If the map indicates impermeable lithologies such as clay in the headwaters, surface runoff will dominate over infiltration (1 mark).",
+     "This explains higher primary discharge rates and faster flow velocities measured downstream during fieldwork (1 mark).",
+     "It also helps explain the lithology and rounding rate of primary bedload samples collected from the riverbed (1 mark)."
+    ],
+    "tip": "Chain your geographical reasoning from bedrock permeability to runoff, discharge, and primary bedload."
+   },
+   {
+    "q": "Explain how Ordnance Survey (OS) maps can be used to contextualise primary river channel measurements.",
+    "marks": 4,
+    "model": [
+     "OS 1:25,000 maps show contour lines indicating elevation changes across the river valley (1 mark).",
+     "Students can calculate the channel gradient between field sites by dividing vertical contour drop by horizontal channel distance (1 mark).",
+     "This gradient provides a theoretical explanation for changes in primary flow velocity recorded with flow meters (1 mark).",
+     "Additionally, OS maps show catchment land use (e.g., afforestation vs urbanisation) which contextualises primary discharge variations (1 mark)."
+    ],
+    "tip": "Name the specific scale of OS map (1:25,000 Explorer) to show examiner-grade fieldwork practice."
+   },
+   {
+    "q": "For a river enquiry you have carried out, explain how secondary data helped you evaluate your conclusions.",
+    "marks": 4,
+    "model": [
+     "Our primary fieldwork concluded that downstream flood risk increased due to larger cross-sectional areas and discharge (1 mark).",
+     "However, cross-referencing with the EA flood map revealed that the upper catchment was actually classified as Flood Zone 3 due to narrow, steep-sided V-shaped valleys with minimal channel capacity (1 mark).",
+     "Furthermore, National River Flow Archive (NRFA) hydrograph data showed our fieldwork was conducted during an abnormally dry baseflow period (Q90) (1 mark).",
+     "This secondary evidence prevented us from making false generalised conclusions about typical river behaviour and real-world flood hazard (1 mark)."
+    ],
+    "tip": "Always refer directly to your own enquiry and show how secondary data altered or verified your final conclusions."
+   },
+   {
+    "q": "Evaluate the use of secondary sources in investigating river environments. Refer to an Environment Agency flood risk map and one other source.",
+    "marks": 6,
+    "model": [
+     "Secondary sources provide essential spatial and temporal context that cannot be obtained from a single day of primary channel measurements.",
+     "The Environment Agency flood risk map provided long-term statistical modelling (e.g. Flood Zones 1, 2, and 3a), allowing us to understand flood probabilities (such as the 1% annual risk) across our whole basin. However, its computer models assume flood walls hold and miss micro-relief features like roadside kerbs.",
+     "Our second source, an OS 1:25,000 map, allowed accurate calculation of stream order, drainage density, and river gradient using contour spacing. This explained why our primary velocity increased at Site 2 where the gradient steepened.",
+     "A limitation of OS maps is that they are cartographic snapshots updated infrequently, missing recent urban development that increases impermeable surface cover.",
+     "In conclusion, while primary data gives precise, site-specific channel geometry, secondary sources are indispensable for scaling up findings to basin-wide processes and assessing true long-term flood vulnerability."
+    ],
+    "tip": "Structure in balanced paragraphs: EA map evaluation, second source evaluation, followed by a justified evaluative conclusion comparing both against primary data."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A student measures discharge at three fieldwork sites along the River Holme. Site 1: 0.12 m3/s; Site 2: 0.45 m3/s; Site 3: 0.38 m3/s. They examine the EA Flood Risk Map (which designates Site 3 as Flood Zone 3b) and an OS 1:25,000 map. Explain the anomaly at Site 3 using the secondary sources.",
+    "steps": [
+     "Identify the primary anomaly: Downstream discharge normally increases (Bradshaw Model), but Site 3 shows a decrease from 0.45 m3/s to 0.38 m3/s.",
+     "Analyse OS Map evidence: The OS map shows an artificial diversion channel (mill leat) splitting off 150 m upstream of Site 3, reducing the discharge entering the main channel reach.",
+     "Analyse EA Flood Risk Map evidence: The EA map designates Site 3 as Flood Zone 3b (functional floodplain, >=5% annual flood probability), indicating that during high flows this reach spills onto land, and water is actively diverted into storage cells.",
+     "Synthesise conclusion: The drop in primary discharge is not operator error; secondary data proves upstream abstraction/diversion reduces main channel discharge, while the low channel capacity causes the EA to classify it as functional floodplain."
+    ],
+    "ans": "The unexpected drop in discharge at Site 3 is explained by secondary OS mapping showing an upstream diversion channel taking flow, whilst the EA Flood Risk Map confirms the site is Flood Zone 3b functional floodplain prone to natural water loss and lateral overbank storage."
+   },
+   {
+    "q": "Calculate the river gradient between two sample points from an OS 1:25,000 map where Spot Height A is 210 m, Spot Height B is 85 m, and the river channel distance measured using a string is 6.2 km. State the gradient as a ratio.",
+    "steps": [
+     "Step 1: Calculate vertical elevation change (drop) = 210 m - 85 m = 125 m.",
+     "Step 2: Convert horizontal channel distance to metres = 6.2 km * 1,000 = 6,200 m.",
+     "Step 3: Divide horizontal distance by vertical drop: 6,200 / 125 = 49.6.",
+     "Step 4: Express as a standardised ratio 1 : X = 1 : 49.6 (or round to 1 : 50)."
+    ],
+    "ans": "The channel gradient between Spot Height A and B is 1 : 49.6 (or 1 in 50)."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Environment Agency Flood Zone classification and annual risk profiles.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"20\" y=\"24\" fill=\"#1b2540\" font-size=\"13\" font-weight=\"bold\">EA Flood Risk Map: Zone Categories</text><rect x=\"20\" y=\"40\" width=\"360\" height=\"44\" fill=\"#fecaca\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"32\" y=\"58\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Flood Zone 3 (High Probability)</text><text x=\"32\" y=\"74\" fill=\"#1b2540\" font-size=\"11\">&gt;=1.0% annual river flood risk (1 in 100 yr)</text><rect x=\"20\" y=\"94\" width=\"360\" height=\"44\" fill=\"#fed7aa\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"32\" y=\"112\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Flood Zone 2 (Medium Probability)</text><text x=\"32\" y=\"128\" fill=\"#1b2540\" font-size=\"11\">0.1% to 1.0% annual river risk (1 in 1,000 yr)</text><rect x=\"20\" y=\"148\" width=\"360\" height=\"44\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"32\" y=\"166\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Flood Zone 1 (Low Probability)</text><text x=\"32\" y=\"182\" fill=\"#1b2540\" font-size=\"11\">&lt;0.1% annual probability (&gt;1 in 1,000 yr)</text><path d=\"M20 206 L380 206\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"20\" y=\"224\" fill=\"#475569\" font-size=\"11\">Zone 3b: Functional floodplain (&gt;=5% annual risk)</text></svg>"
+   },
+   {
+    "cap": "Cross-sectional comparison of Flood Zones across river channel topography.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#ffffff\" rx=\"8\"/><text x=\"20\" y=\"24\" fill=\"#1b2540\" font-size=\"13\" font-weight=\"bold\">Valley Cross-Section and EA Flood Extents</text><path d=\"M20 70 Q70 160 140 170 L170 200 L230 200 L260 170 Q330 160 380 70\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/><path d=\"M170 200 L230 200 L230 190 L170 190 Z\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1\"/><text x=\"175\" y=\"185\" fill=\"#1d4ed8\" font-size=\"11\">Baseflow</text><path d=\"M140 170 L260 170 L260 168 L140 168 Z\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" fill=\"none\"/><text x=\"265\" y=\"168\" fill=\"#dc2626\" font-size=\"11\">Zone 3 (1%)</text><path d=\"M95 130 L305 130 L305 128 L95 128 Z\" stroke=\"#ea580c\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" fill=\"none\"/><text x=\"310\" y=\"130\" fill=\"#ea580c\" font-size=\"11\">Zone 2 (0.1%)</text><path d=\"M45 90 L355 90 L355 88 L45 88 Z\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" fill=\"none\"/><text x=\"295\" y=\"84\" fill=\"#16a34a\" font-size=\"11\">Zone 1 (&lt;0.1%)</text><text x=\"20\" y=\"226\" fill=\"#475569\" font-size=\"11\">Overbank flow spills progressively across terraces</text></svg>"
+   },
+   {
+    "cap": "Triangulating primary fieldwork data with secondary maps.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"20\" y=\"24\" fill=\"#1b2540\" font-size=\"13\" font-weight=\"bold\">Data Triangulation in Fieldwork Enquiry</text><rect x=\"25\" y=\"46\" width=\"155\" height=\"52\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"33\" y=\"66\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Primary Field Data</text><text x=\"33\" y=\"84\" fill=\"#1e3a8a\" font-size=\"11\">Channel width, depth, flow</text><rect x=\"220\" y=\"46\" width=\"155\" height=\"52\" fill=\"#fde68a\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"228\" y=\"66\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">EA Flood Risk Map</text><text x=\"228\" y=\"84\" fill=\"#78350f\" font-size=\"11\">Flood Zones 1, 2, and 3</text><rect x=\"25\" y=\"130\" width=\"155\" height=\"52\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"33\" y=\"150\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">OS / BGS Maps</text><text x=\"33\" y=\"168\" fill=\"#14532d\" font-size=\"11\">Relief, gradient, bedrock</text><rect x=\"220\" y=\"130\" width=\"155\" height=\"52\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"228\" y=\"150\" fill=\"#1b2540\" font-size=\"11\" font-weight=\"bold\">Valid Conclusion</text><text x=\"228\" y=\"168\" fill=\"#581c87\" font-size=\"11\">Verified catchment model</text><line x1=\"180\" y1=\"72\" x2=\"220\" y2=\"72\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"102\" y1=\"98\" x2=\"102\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"297\" y1=\"98\" x2=\"297\" y2=\"130\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"156\" x2=\"220\" y2=\"156\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"20\" y=\"214\" fill=\"#475569\" font-size=\"11\">Cross-verifying eliminates isolated sampling bias</text></svg>"
+   }
+  ],
+  "pid": "geo_edxa.11.3",
+  "sid": "geo_edxa",
+  "v": 2,
+  "src": "pre",
+  "by": "gemini/gemini-3.8-flash",
+  "ts": "2026-12-12T01:43:26.702Z"
  }
 }

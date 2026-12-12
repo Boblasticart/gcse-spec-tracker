@@ -1,0 +1,2146 @@
+{
+ "cs_aqa.6.0": {
+  "summary": "A **database** is a persistent, organised store of data that can be searched, sorted and updated by a program. A **relational database** stores data in **multiple tables** that are **linked together using keys**. Each table holds data about one kind of thing (an entity): every **record** (row) describes one instance and every **field** (column) holds one attribute with a set **data type**. A **primary key** uniquely identifies each record in a table, and a **foreign key** is a field in one table that is the primary key of another table, creating the link (relationship) between them.",
+  "core": [
+   {
+    "h": "What is a database?",
+    "p": "A **database** is a **persistent, organised store of data**. Persistent means the data is kept in secondary storage and survives when the program closes or the computer is switched off. Organised means the data is structured (into tables, records and fields) so it can be **searched, sorted, added to, edited and deleted** quickly and accurately by a database management system (DBMS) or by SQL queries.",
+    "bullets": [
+     "Examples: a school's student records, an online shop's customers and orders, a library's books and loans, a hospital's patient appointments.",
+     "Data is stored in a **structured** way, unlike a word-processed list, so a computer can query it.",
+     "Stored on **secondary storage** (e.g. a hard disk or server), so it is **persistent**.",
+     "Can be accessed by many users and programs at the same time.",
+     "A **DBMS** (database management system) is the software that creates, stores and controls access to the database."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Database",
+      "p": "A persistent, organised store of data."
+     },
+     {
+      "k": "tip",
+      "t": "Two key words",
+      "p": "For a 1 or 2 mark definition use both **persistent** and **organised** (or structured). 'A place to store data' alone rarely earns the mark."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "What is a relational database?",
+    "p": "A **relational database** stores data in **more than one table**, where each table holds data about **one entity** (one type of thing, e.g. Customer, Product, Order). The tables are **linked (related) using primary keys and foreign keys**. Because each fact is stored only once, in the table it belongs to, the data takes less space and is easier to keep accurate.",
+    "bullets": [
+     "**Entity**: a thing about which data is stored, e.g. Student, Teacher, Course.",
+     "Each entity gets its **own table**.",
+     "Tables are joined by a **relationship**: the **primary key** of one table appears as a **foreign key** in another.",
+     "Queries can combine data from **two linked tables** (e.g. which customer placed which order).",
+     "Contrast: a **flat file database** has just **one table**, so the same details are often repeated many times."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Relational database",
+      "p": "A database that stores data in multiple tables which are linked together using primary and foreign keys."
+     },
+     {
+      "k": "key",
+      "t": "Must-know",
+      "p": "Relational = **multiple tables + links via keys**. Mention both parts in a definition."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tables",
+    "p": "A **table** is a collection of data about **one entity**, organised into rows (records) and columns (fields). Every record in a table has the **same fields**, in the same order, which is what makes the data structured and searchable.",
+    "bullets": [
+     "Each table should be given a meaningful **name**, usually the entity name, e.g. Student, Book, Loan.",
+     "A table has a fixed set of **fields** (columns) and any number of **records** (rows).",
+     "One table per entity: do not mix data about books and borrowers in one table.",
+     "In exam questions tables are shown as grids with the field names in the top row.",
+     "The order of records in a table does not matter: SQL ORDER BY can sort them when they are retrieved."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Table",
+      "p": "A collection of related records about one entity, organised into rows (records) and columns (fields)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Records",
+    "p": "A **record** is **one row** of a table. It holds **all of the data about one single item** (one instance of the entity), for example everything stored about one student or one order.",
+    "bullets": [
+     "Record = **row** (horizontal).",
+     "Each record contains one value for **every field** in the table (some may be left empty).",
+     "Each record must be **uniquely identifiable**, which is why every table needs a primary key.",
+     "Counting records: if a table shows 6 rows of data under the header row, there are **6 records** (the header row of field names is not a record)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Record",
+      "p": "A complete set of data about one item (one row in a table)."
+     },
+     {
+      "k": "warn",
+      "t": "Do not count the header",
+      "p": "The top row of a printed table contains **field names**, not data, so it is not a record."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Anatomy of a table called Student. Each column is a field (StudentID, Name, Form) with its own data type; each row is a record about one student, with the highlighted green row being one record; StudentID is the primary key because no two students share a value.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"160\" y=\"24\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Table: Student</text><rect x=\"20\" y=\"40\" width=\"280\" height=\"120\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"40\" width=\"280\" height=\"30\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"100\" width=\"280\" height=\"30\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"40\" width=\"93\" height=\"120\" fill=\"#fde68a\" fill-opacity=\"0.6\" stroke=\"#92400e\" stroke-width=\"2\"/><line x1=\"113\" y1=\"40\" x2=\"113\" y2=\"160\" stroke=\"#1b2540\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"160\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1b2540\"/><text x=\"66\" y=\"60\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">StudentID</text><text x=\"160\" y=\"60\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"253\" y=\"60\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Form</text><text x=\"66\" y=\"90\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1001</text><text x=\"160\" y=\"90\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ali Khan</text><text x=\"253\" y=\"90\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"66\" y=\"120\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1002</text><text x=\"160\" y=\"120\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Beth Ng</text><text x=\"253\" y=\"120\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10B</text><text x=\"66\" y=\"150\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1003</text><text x=\"160\" y=\"150\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Cal Roy</text><text x=\"253\" y=\"150\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><line x1=\"302\" y1=\"55\" x2=\"314\" y2=\"55\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"318\" y=\"59\" font-size=\"11\" font-family=\"Arial\" fill=\"#1d4ed8\">Field names</text><line x1=\"302\" y1=\"115\" x2=\"314\" y2=\"115\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"318\" y=\"119\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\">Record (row)</text><line x1=\"66\" y1=\"162\" x2=\"66\" y2=\"177\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"66\" y=\"190\" font-size=\"11\" font-family=\"Arial\" fill=\"#92400e\" text-anchor=\"middle\">Primary key</text><line x1=\"160\" y1=\"162\" x2=\"160\" y2=\"177\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"160\" y=\"190\" font-size=\"11\" font-family=\"Arial\" fill=\"#7c3aed\" text-anchor=\"middle\">Field (column)</text><text x=\"66\" y=\"212\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Integer</text><text x=\"160\" y=\"212\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">String</text><text x=\"253\" y=\"212\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">String</text><text x=\"352\" y=\"212\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Data types</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Fields",
+    "p": "A **field** is **one column** of a table. It stores **one single piece of information (an attribute)** about every record, such as Surname or DateOfBirth. Every field has a **field name** and a **data type**, and every value in that column must be of that data type.",
+    "bullets": [
+     "Field = **column** (vertical).",
+     "**Field name**: a meaningful identifier with no spaces is good practice, e.g. DateOfBirth or Date_Of_Birth.",
+     "Each field holds **one attribute** of the entity: a Student table might have StudentID, FirstName, Surname, DateOfBirth, Form.",
+     "Store data in its **smallest useful parts** (e.g. FirstName and Surname as separate fields) so it can be searched and sorted on each part.",
+     "The number of fields = the number of columns in the table."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Field",
+      "p": "A single item of data stored about every record (one column in a table)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Data types for fields",
+    "p": "When a table is designed, every field is given a **data type**. This tells the DBMS **what kind of data** can be stored, **how much storage** to allocate and **which operations** are allowed (you can add two Integers but not two Booleans). Choosing the right data type also acts as simple **validation**, because data of the wrong type is rejected.",
+    "bullets": [
+     "**Integer**: whole numbers, e.g. Quantity, Age, StudentID (when it is purely numeric and used for counting or ordering).",
+     "**Real** (float): numbers with a fractional part, e.g. Price 4.99, Height 1.72.",
+     "**Boolean**: only two values, True or False, e.g. Paid, IsMember.",
+     "**Character**: a single letter, digit or symbol, e.g. Grade 'A'.",
+     "**String** (text): a sequence of characters, e.g. Surname, Postcode.",
+     "**Date/Time**: dates and times, e.g. DateOfBirth, OrderDate; allows date comparison and sorting.",
+     "Telephone numbers and postcodes should be **String**, not Integer: they can start with 0, contain spaces or letters, and you never do arithmetic on them."
+    ],
+    "table": {
+     "head": [
+      "Data type",
+      "Example field",
+      "Example value"
+     ],
+     "rows": [
+      [
+       "Integer",
+       "Quantity",
+       "12"
+      ],
+      [
+       "Real",
+       "Price",
+       "4.99"
+      ],
+      [
+       "Boolean",
+       "Paid",
+       "True"
+      ],
+      [
+       "Character",
+       "Grade",
+       "A"
+      ],
+      [
+       "String",
+       "Surname",
+       "Patel"
+      ],
+      [
+       "Date/Time",
+       "DateOfBirth",
+       "03/05/2009"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Phone numbers",
+      "p": "Choosing Integer for a phone number is a classic wrong answer: the leading 0 would be lost and it is never used in calculations. Use **String**."
+     },
+     {
+      "k": "tip",
+      "t": "Justify the choice",
+      "p": "If a question asks you to justify a data type, say what the data looks like (e.g. 'contains letters', 'has a decimal part', 'only two possible values')."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Primary keys",
+    "p": "A **primary key** is a **field that uniquely identifies each record** in a table. No two records can have the same primary key value, and it must never be empty. This uniqueness is essential: without it the DBMS could not tell two people called 'John Smith' apart, and links between tables would be ambiguous.",
+    "bullets": [
+     "Every table in a relational database should have **one primary key**.",
+     "Values must be **unique** and **not blank (not null)**.",
+     "Usually an ID field invented for the purpose, e.g. StudentID, ProductCode, OrderNumber, because natural data such as names or dates of birth can be repeated.",
+     "Should **not change** over time; an email address or surname can change, so it is a poor choice.",
+     "In table designs the primary key is often shown **underlined** or labelled PK.",
+     "Rarely, two fields together form the key (a composite key), e.g. StudentID + CourseID in an Enrolment table, when neither is unique on its own."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Primary key",
+      "p": "A field that uniquely identifies each record in a table."
+     },
+     {
+      "k": "warn",
+      "t": "Unique, not just 'identifies'",
+      "p": "'A field that identifies a record' loses the mark. The word **uniquely** (or 'no two records have the same value') is required."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing a suitable primary key",
+    "p": "Exam questions often give a table and ask which field is the most suitable primary key, or why a given field is not suitable. Test each candidate field: **could two records ever share this value?** If yes, it cannot be the primary key.",
+    "bullets": [
+     "Surname, FirstName, Town, DateOfBirth: **not suitable**, values can be repeated.",
+     "Email address: unique but can **change** and is long; an ID is better.",
+     "StudentID, ISBN, VehicleRegistration, OrderID: **suitable**, each is unique to one record.",
+     "If no field is unique, **add a new ID field** (often an auto-incrementing integer).",
+     "Look at the sample data in the question: if any value appears twice in a column, that column cannot be the primary key."
+    ],
+    "table": {
+     "head": [
+      "Field",
+      "Suitable primary key?",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Surname",
+       "No",
+       "Two students can share a surname"
+      ],
+      [
+       "DateOfBirth",
+       "No",
+       "Many people share a birthday"
+      ],
+      [
+       "Email",
+       "Possible but weak",
+       "Unique, but can change"
+      ],
+      [
+       "StudentID",
+       "Yes",
+       "Created to be unique for each student"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Use the data",
+      "p": "Point to evidence in the given table, e.g. 'Smith appears in two records, so Surname is not unique'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Foreign keys",
+    "p": "A **foreign key** is a **field in one table that is the primary key in another table**. It is how tables are **linked**: the value in the foreign key field matches exactly one record in the other table, so the DBMS can look up the related data instead of storing it again.",
+    "bullets": [
+     "Example: Order(OrderID, CustomerID, OrderDate). CustomerID is the **primary key of Customer** and a **foreign key in Order**.",
+     "A foreign key value **can repeat** in its own table: one customer can place many orders, so the same CustomerID appears in many Order records.",
+     "The foreign key and the primary key it refers to must have the **same data type** (and normally the same meaning; often the same name).",
+     "A foreign key value should match an existing primary key value; an order for customer 999 is meaningless if there is no customer 999 (this is called referential integrity).",
+     "A table can have **more than one foreign key**, e.g. Loan(LoanID, BookID, MemberID, DateDue)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Foreign key",
+      "p": "A field in one table that is the primary key in another table, used to link the two tables."
+     },
+     {
+      "k": "key",
+      "t": "PK vs FK",
+      "p": "A primary key must be **unique** in its own table. A foreign key does **not** have to be unique in its own table."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Relationships between tables",
+    "p": "A **relationship** is the link between two tables made by matching a **foreign key** to a **primary key**. The most common type at GCSE is **one-to-many**: one record in the first table relates to many records in the second (one customer, many orders). The foreign key always goes on the **'many'** side.",
+    "bullets": [
+     "**One-to-many**: one Teacher teaches many Classes; one Author writes many Books. FK goes in the many table.",
+     "**One-to-one**: one Student has one Locker (less common).",
+     "**Many-to-many**: many Students take many Courses; in practice this is split using a link table, e.g. Enrolment(StudentID, CourseID).",
+     "Linking lets SQL combine data from two tables, e.g. WHERE Customer.CustomerID = Order.CustomerID.",
+     "Because the customer's name and address live only in the Customer table, a change there is seen by every linked order."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Where does the FK go?",
+      "p": "Ask: 'which side has many?' The foreign key goes in that table. Putting OrderID in the Customer table would only allow one order per customer."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Reading table designs in exam questions",
+    "p": "AQA questions often describe tables in a compact form or as a grid of sample data. You must be able to identify the table name, fields, records, primary key and foreign key, and explain how two tables are linked.",
+    "bullets": [
+     "Compact form: Book(**BookID**, Title, AuthorID, Year). Name outside the brackets, fields inside, primary key underlined or listed first.",
+     "To find a foreign key: look for a field whose name matches another table's primary key.",
+     "State the link precisely: 'AuthorID is the primary key of Author and a foreign key in Book.'",
+     "Count carefully: fields = columns; records = data rows, excluding the heading row.",
+     "When asked for a data type, give a standard name (Integer, Real, Boolean, Character, String, Date/Time)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Name both tables",
+      "p": "For 'explain how the tables are linked' (2 marks) name the field **and** say which table it is the primary key of and which table it is a foreign key in."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Why use keys and tables? (linking ideas)",
+    "p": "Keys are what make a relational database work. The primary key guarantees that each record can be found and referred to unambiguously; the foreign key lets other tables refer to that record **by its key** rather than copying its details. This is the reason relational databases reduce repeated data and keep data consistent (covered in the next spec point).",
+    "bullets": [
+     "Primary key gives **fast, unambiguous lookup** of a single record.",
+     "Foreign key creates the **link**, so details are stored once and referenced many times.",
+     "Data types enforce sensible values, a basic form of **validation**.",
+     "Splitting data into one table per entity makes the database easier to **maintain and extend**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The chain of reasoning",
+      "p": "Unique primary key -> other tables can store it as a foreign key -> details are held once -> less repetition and fewer inconsistencies."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A school filing cabinet",
+   "p": "A relational database is like a filing cabinet with separate drawers (tables): one drawer for students, one for clubs, one for club memberships. Each card in a drawer is a record, and each printed box on the card (name, form, date of birth) is a field. Every student card has a unique student number stamped on it (the primary key). The membership drawer does not copy each student's whole card; it just writes the student number (a foreign key) so you can go and find the full card in the student drawer. Where it breaks down: a real database can follow those links and search millions of records instantly, enforces data types and uniqueness automatically, and lets many users read and update the same data at once, which a paper cabinet cannot."
+  },
+  "terms": [
+   {
+    "t": "Database",
+    "d": "A persistent, organised store of data."
+   },
+   {
+    "t": "Persistent",
+    "d": "Kept in secondary storage so the data remains after the program ends or power is lost."
+   },
+   {
+    "t": "DBMS",
+    "d": "Database management system: software that creates, stores, manages and controls access to a database."
+   },
+   {
+    "t": "Relational database",
+    "d": "A database that stores data in multiple tables linked together by primary and foreign keys."
+   },
+   {
+    "t": "Flat file database",
+    "d": "A database consisting of a single table."
+   },
+   {
+    "t": "Entity",
+    "d": "A thing (person, object, event) about which data is stored; each entity has its own table."
+   },
+   {
+    "t": "Table",
+    "d": "A collection of records about one entity, arranged in rows and columns."
+   },
+   {
+    "t": "Record",
+    "d": "A complete set of data about one item; one row of a table."
+   },
+   {
+    "t": "Field",
+    "d": "One item of data stored for every record; one column of a table."
+   },
+   {
+    "t": "Field name",
+    "d": "The identifier given to a field, shown at the top of its column."
+   },
+   {
+    "t": "Data type",
+    "d": "The kind of data a field can hold, e.g. Integer, Real, Boolean, Character, String, Date/Time."
+   },
+   {
+    "t": "Primary key",
+    "d": "A field that uniquely identifies each record in a table."
+   },
+   {
+    "t": "Foreign key",
+    "d": "A field in one table that is the primary key in another table, used to link the tables."
+   },
+   {
+    "t": "Composite key",
+    "d": "A primary key made from two or more fields that together are unique."
+   },
+   {
+    "t": "Relationship",
+    "d": "A link between two tables made by matching a foreign key to a primary key."
+   },
+   {
+    "t": "One-to-many relationship",
+    "d": "One record in one table relates to many records in another; the foreign key is in the 'many' table."
+   },
+   {
+    "t": "Referential integrity",
+    "d": "The rule that every foreign key value must match an existing primary key value in the linked table."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "A primary key is a field that identifies a record.",
+    "r": "A field that **uniquely** identifies each record in a table."
+   },
+   {
+    "w": "A foreign key is a key from another database.",
+    "r": "A field in one table that is the **primary key in another table** (in the same database), used to link the tables."
+   },
+   {
+    "w": "A record is a column of data.",
+    "r": "A record is a **row**: all the data about one item. A field is a column."
+   },
+   {
+    "w": "Surname would be a good primary key.",
+    "r": "Surname is **not unique**; two people can share it. Use an ID field such as StudentID."
+   },
+   {
+    "w": "Telephone number should be stored as an Integer.",
+    "r": "**String**: it may start with 0 or contain spaces/+, and no calculations are done on it."
+   },
+   {
+    "w": "A relational database is a database with a table.",
+    "r": "It has **multiple tables linked by primary and foreign keys**."
+   },
+   {
+    "w": "The foreign key must be unique in its table.",
+    "r": "Only the primary key must be unique; a foreign key value can appear many times (one customer, many orders)."
+   },
+   {
+    "w": "Counting the heading row as a record.",
+    "r": "The heading row holds **field names**, so it is not a record."
+   },
+   {
+    "w": "A database is just where you save files.",
+    "r": "A database is a **persistent, organised** (structured) store of data that can be searched and queried."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State what is meant by a relational database.",
+    "marks": 2,
+    "model": [
+     "Data is stored in more than one table / multiple tables;",
+     "Tables are linked using (primary and foreign) keys / relationships;"
+    ],
+    "tip": "Two marks means two separate ideas: multiple tables, and links via keys."
+   },
+   {
+    "q": "Define the term primary key.",
+    "marks": 1,
+    "model": [
+     "A field that uniquely identifies each record in a table;"
+    ],
+    "tip": "The word 'uniquely' is essential."
+   },
+   {
+    "q": "Define the term foreign key.",
+    "marks": 1,
+    "model": [
+     "A field in one table that is the primary key in another table // a field used to link to the primary key of another table;"
+    ],
+    "tip": "Mention 'primary key of another table'."
+   },
+   {
+    "q": "A table Member has fields MemberID, FirstName, Surname, Town, Phone. Explain why Surname would not be a suitable primary key.",
+    "marks": 2,
+    "model": [
+     "Surname values are not unique;",
+     "Two/more members could have the same surname so records could not be uniquely identified;"
+    ],
+    "tip": "Give the reason and its consequence."
+   },
+   {
+    "q": "The table Member contains 8 rows of data below the field names. State how many records and how many fields the table has.",
+    "marks": 2,
+    "model": [
+     "8 records;",
+     "5 fields;"
+    ],
+    "tip": "Records are rows of data, fields are columns; ignore the header row when counting records."
+   },
+   {
+    "q": "State the most appropriate data type for each field: Phone, DateJoined, FeesPaid (whether the member has paid), MonthlyFee.",
+    "marks": 4,
+    "model": [
+     "Phone: String / Text;",
+     "DateJoined: Date / Date/Time;",
+     "FeesPaid: Boolean;",
+     "MonthlyFee: Real / Float / Currency;"
+    ],
+    "tip": "Use standard type names; phone numbers are always String."
+   },
+   {
+    "q": "Explain why the Phone field should not be stored as an Integer.",
+    "marks": 2,
+    "model": [
+     "Phone numbers can start with 0 which would be removed;",
+     "They may contain non-numeric characters such as spaces or +;",
+     "No arithmetic is performed on phone numbers;"
+    ],
+    "tip": "Any two distinct points."
+   },
+   {
+    "q": "A database has tables Author(AuthorID, Name, Country) and Book(BookID, Title, AuthorID, Year). Identify the foreign key and explain how it links the two tables.",
+    "marks": 3,
+    "model": [
+     "AuthorID in the Book table is the foreign key;",
+     "AuthorID is the primary key of the Author table;",
+     "Each book's AuthorID matches one record in Author so the author's details can be found / one author can be linked to many books;"
+    ],
+    "tip": "Name the field, say where it is PK and where it is FK, then describe the link."
+   },
+   {
+    "q": "Explain why a foreign key does not need to contain unique values but a primary key must.",
+    "marks": 2,
+    "model": [
+     "A primary key must identify exactly one record in its table so cannot repeat;",
+     "A foreign key may appear many times because many records (e.g. many books) can relate to the same record in the other table (one author);"
+    ],
+    "tip": "Use the one-to-many idea."
+   },
+   {
+    "q": "A shop stores customers and orders. Describe a suitable design for a relational database with two tables, identifying the primary key of each table, the foreign key, and a suitable data type for three of the fields.",
+    "marks": 6,
+    "model": [
+     "Customer table with fields e.g. CustomerID, Name, Email, Phone;",
+     "Order table with fields e.g. OrderID, CustomerID, OrderDate, Total;",
+     "CustomerID is the primary key of Customer;",
+     "OrderID is the primary key of Order;",
+     "CustomerID in Order is a foreign key linking to Customer (one customer, many orders);",
+     "Appropriate data types e.g. CustomerID Integer, OrderDate Date/Time, Total Real, Name/Phone String;"
+    ],
+    "tip": "Cover every requested element explicitly: two tables, two primary keys, the foreign key and data types."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A library uses tables Member(MemberID, Name, Phone) and Loan(LoanID, MemberID, BookTitle, DueDate). Identify all keys and explain the relationship.",
+    "steps": [
+     "Find each table's unique identifier: Member records are uniquely identified by MemberID; Loan records by LoanID. These are the primary keys.",
+     "Look for a field in one table that matches another table's primary key: MemberID appears in Loan.",
+     "So MemberID is a foreign key in Loan, referring to the primary key MemberID in Member.",
+     "Decide the relationship: one member can borrow many books, so the same MemberID can appear in many Loan records: one-to-many, with the foreign key on the 'many' side (Loan)."
+    ],
+    "ans": "Primary keys: MemberID (Member), LoanID (Loan). Foreign key: MemberID in Loan. One member has many loans (one-to-many)."
+   },
+   {
+    "q": "Choose a data type for each field of Product(ProductCode, Description, Price, StockLevel, OnSale, Size) where ProductCode looks like 'PX042', Size is one of S, M or L, and OnSale is yes/no.",
+    "steps": [
+     "ProductCode contains letters and digits: String (and it is the primary key since each code is unique).",
+     "Description is text: String.",
+     "Price has pence, a fractional part: Real.",
+     "StockLevel is a whole count of items: Integer.",
+     "OnSale has only two values: Boolean.",
+     "Size is a single character S, M or L: Character."
+    ],
+    "ans": "ProductCode String (PK); Description String; Price Real; StockLevel Integer; OnSale Boolean; Size Character."
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Two tables linked by a key. CustomerID is the primary key of Customer (unique for each customer). The same field appears in Order as a foreign key, so each order points to exactly one customer while one customer can have many orders (one-to-many).",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"24\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Linking tables with keys</text><rect x=\"20\" y=\"50\" width=\"150\" height=\"110\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"50\" width=\"150\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"95\" y=\"68\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Customer</text><rect x=\"24\" y=\"82\" width=\"142\" height=\"20\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"30\" y=\"96\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">CustomerID (PK)</text><text x=\"30\" y=\"119\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">Name</text><text x=\"30\" y=\"142\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">Email</text><rect x=\"230\" y=\"50\" width=\"150\" height=\"110\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"50\" width=\"150\" height=\"26\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><text x=\"305\" y=\"68\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Order</text><rect x=\"234\" y=\"82\" width=\"142\" height=\"20\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"240\" y=\"96\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">OrderID (PK)</text><rect x=\"234\" y=\"105\" width=\"142\" height=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"240\" y=\"119\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">CustomerID (FK)</text><text x=\"240\" y=\"142\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\">OrderDate</text><line x1=\"166\" y1=\"92\" x2=\"234\" y2=\"115\" stroke=\"#b91c1c\" stroke-width=\"2\"/><circle cx=\"166\" cy=\"92\" r=\"3\" fill=\"#b91c1c\" stroke=\"#b91c1c\"/><circle cx=\"234\" cy=\"115\" r=\"3\" fill=\"#b91c1c\" stroke=\"#b91c1c\"/><text x=\"184\" y=\"86\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\">1</text><text x=\"212\" y=\"134\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\">many</text><text x=\"95\" y=\"188\" font-size=\"11\" font-family=\"Arial\" fill=\"#92400e\" text-anchor=\"middle\">PK: unique per record</text><text x=\"305\" y=\"188\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\">FK: PK of another table</text><text x=\"200\" y=\"216\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">One customer, many orders</text></svg>"
+   },
+   {
+    "cap": "Common data types for database fields with an example field and value for each. Choosing the correct type controls what can be stored, how much space it needs and which operations (such as arithmetic or date comparisons) are possible.",
+    "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"20\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Field data types</text><rect x=\"30\" y=\"32\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1e3a8a\"/><text x=\"90\" y=\"49\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Integer</text><rect x=\"170\" y=\"32\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#1e3a8a\"/><text x=\"270\" y=\"49\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Quantity: 12</text><rect x=\"30\" y=\"64\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#166534\"/><text x=\"90\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Real</text><rect x=\"170\" y=\"64\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#166534\"/><text x=\"270\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Price: 4.99</text><rect x=\"30\" y=\"96\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"90\" y=\"113\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Boolean</text><rect x=\"170\" y=\"96\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#92400e\"/><text x=\"270\" y=\"113\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Paid: True</text><rect x=\"30\" y=\"128\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#fecaca\" stroke=\"#991b1b\"/><text x=\"90\" y=\"145\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Character</text><rect x=\"170\" y=\"128\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#991b1b\"/><text x=\"270\" y=\"145\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Grade: A</text><rect x=\"30\" y=\"160\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#e9d5ff\" stroke=\"#6b21a8\"/><text x=\"90\" y=\"177\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">String</text><rect x=\"170\" y=\"160\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#6b21a8\"/><text x=\"270\" y=\"177\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Phone: 01632 960123</text><rect x=\"30\" y=\"192\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#cffafe\" stroke=\"#155e75\"/><text x=\"90\" y=\"209\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Date/Time</text><rect x=\"170\" y=\"192\" width=\"200\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#155e75\"/><text x=\"270\" y=\"209\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">DateOfBirth: 03/05/2009</text></svg>"
+   }
+  ],
+  "pid": "cs_aqa.6.0",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.404Z"
+ },
+ "cs_aqa.6.1": {
+  "summary": "When all data is kept in one big table (a flat file), the same details, such as a customer's name and address, are typed in again for every order. This repetition is **data redundancy**, and it leads to **data inconsistency** when one copy is changed but the others are not, so the database holds conflicting versions of the same fact. A **relational database** avoids this by storing data about each entity in its **own table**, holding each fact **only once**, and linking tables with **primary and foreign keys**. A change is then made in one place and is automatically seen everywhere the data is referenced.",
+  "core": [
+   {
+    "h": "What the spec requires",
+    "p": "AQA requires you to **understand that the use of a relational database facilitates the elimination of data inconsistency and data redundancy**. In exam answers you must define both terms, show how a single-table (flat file) design causes them, and explain step by step how splitting the data into linked tables removes them.",
+    "bullets": [
+     "Know the definitions of **data redundancy** and **data inconsistency** word for word.",
+     "Explain the **cause**: the same data being stored many times in one table.",
+     "Explain the **cure**: separate tables for each entity, each fact stored once, tables linked by **primary key / foreign key**.",
+     "Explain the **consequence**: updates happen in one place, so copies can never disagree.",
+     "'Facilitates' means a relational design **makes it possible**; a badly designed set of tables can still repeat data."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Two-word core",
+      "p": "Relational databases reduce **redundancy** (repeated data) and therefore reduce **inconsistency** (conflicting data)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Data redundancy",
+    "p": "**Data redundancy** is when the **same data is stored more than once unnecessarily**. In a flat file of orders, the customer's name, address and phone number are repeated on every order that customer makes. The extra copies add nothing new; they only take up space and create more chances for mistakes.",
+    "bullets": [
+     "Wastes **storage space** (each copy uses bytes on disk; in large databases this is significant).",
+     "Takes **more time to enter** data, because the same details are typed repeatedly.",
+     "Increases the chance of **typing errors** when data is re-entered (e.g. 'Leeds' typed as 'Leds').",
+     "Makes **updating slower**: every copy must be found and changed.",
+     "It is the **cause** of most data inconsistency."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Data redundancy",
+      "p": "The unnecessary repetition of the same data in a database (the same data stored in more than one place)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Data inconsistency",
+    "p": "**Data inconsistency** is when **different copies of the same data do not match**, so the database contains **conflicting** values for the same fact. It happens when data is stored redundantly and an update is applied to some copies but not all, or when one copy is mistyped.",
+    "bullets": [
+     "Example: a customer moves house; the address is changed on their latest order but not on three older orders, so the database shows **two different addresses** for one person.",
+     "Users cannot tell which copy is **correct**, so the data becomes **unreliable**.",
+     "Leads to real problems: deliveries to the wrong address, letters with misspelt names, wrong totals in reports.",
+     "Searches may miss records: searching for 'Leeds' will not find a record mistyped as 'Leds'.",
+     "Inconsistency is a **result of redundancy**: if a fact is stored only once, there is nothing for it to disagree with."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Data inconsistency",
+      "p": "When different versions of the same data exist in a database and do not match (conflicting copies of the same data)."
+     },
+     {
+      "k": "warn",
+      "t": "Not the same thing",
+      "p": "Redundancy = **repeated** data. Inconsistency = **conflicting** data. Many students mix them up; redundancy causes inconsistency."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The flat file problem",
+    "p": "A **flat file database** stores everything in **one table**. When the data describes more than one entity (e.g. customers and their orders), information about one entity is repeated for every related record of the other entity. This is where redundancy, and then inconsistency, come from.",
+    "bullets": [
+     "One table: OrderID, CustomerName, CustomerTown, CustomerPhone, Item, Price.",
+     "A customer with 20 orders has their name, town and phone stored **20 times**.",
+     "Changing that customer's phone number means **20 updates**, any of which might be missed.",
+     "Flat files are fine for small, simple data about **one entity only**, e.g. a list of contacts."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Point at the data",
+      "p": "In a question with a sample table, quote a specific example of repetition, e.g. 'Ann Lee, Leeds appears in three records'."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A flat file of orders. Ann Lee's name and town are stored again on every order she places (rows highlighted in red). This repetition is data redundancy: it wastes storage space and every copy must be updated if her details change.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"24\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Flat file: one table</text><rect x=\"20\" y=\"40\" width=\"360\" height=\"130\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"40\" width=\"360\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"66\" width=\"180\" height=\"26\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><rect x=\"110\" y=\"118\" width=\"180\" height=\"26\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><rect x=\"110\" y=\"144\" width=\"180\" height=\"26\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"170\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"170\" stroke=\"#1b2540\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"170\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"92\" x2=\"380\" y2=\"92\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"118\" x2=\"380\" y2=\"118\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"144\" x2=\"380\" y2=\"144\" stroke=\"#1b2540\"/><text x=\"65\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">OrderID</text><text x=\"155\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustName</text><text x=\"245\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustTown</text><text x=\"335\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Item</text><text x=\"65\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"155\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"245\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"335\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pen</text><text x=\"65\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"155\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Raj Das</text><text x=\"245\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">York</text><text x=\"335\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"65\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"155\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"245\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"335\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"65\" y=\"161\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">4</text><text x=\"155\" y=\"161\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"245\" y=\"161\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"335\" y=\"161\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ruler</text><text x=\"200\" y=\"196\" font-size=\"12\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">Repeated data = redundancy</text><text x=\"200\" y=\"218\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Wastes storage space</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "How a relational database removes redundancy",
+    "p": "A relational design puts data about **each entity in its own table**. Customer details are stored **once** in a Customer table, identified by a **primary key** (CustomerID). The Order table does not repeat the name or town; it stores only the **CustomerID as a foreign key**, which points to the single Customer record.",
+    "bullets": [
+     "Step 1: identify the entities (Customer, Order).",
+     "Step 2: give each entity its own table with its own **primary key**.",
+     "Step 3: move the repeated fields (name, town, phone) into the Customer table, so each customer's details appear **once**.",
+     "Step 4: put the Customer's primary key into Order as a **foreign key** to keep the link.",
+     "The only thing repeated is the short key value, which is needed to make the link: this is **controlled, minimal** repetition, not redundancy of the customer's details."
+    ],
+    "table": {
+     "head": [
+      "Design",
+      "Where Ann Lee's town is stored",
+      "Copies"
+     ],
+     "rows": [
+      [
+       "Flat file",
+       "On every one of her order records",
+       "3 (one per order)"
+      ],
+      [
+       "Relational",
+       "Once, in her Customer record",
+       "1"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Store once, reference many times",
+      "p": "Each fact lives in one place (the table for its entity); every other table refers to it using its key."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "How a relational database removes inconsistency",
+    "p": "Because each fact is stored **only once**, there is only **one copy to update**. When Ann Lee moves from Leeds to Bradford, the single Town value in her Customer record is changed, and every order that links to her CustomerID automatically shows the new town. There are no other copies left behind with the old value, so **conflicting versions cannot exist**.",
+    "bullets": [
+     "Update in **one place**, change seen **everywhere** via the key link.",
+     "No chance of **missing** a copy during an update.",
+     "Less re-typing means fewer **data entry errors** such as misspellings.",
+     "Data is **more reliable / accurate / consistent**, so reports and searches give correct results."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Chain your reasoning",
+      "p": "Full-mark answers link the steps: separate tables -> data stored once -> only one copy to change -> no conflicting copies -> no inconsistency."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Example: before and after",
+    "p": "The same order data can be held in one table or two. In the relational version Ann Lee's details appear once in Customer, and the Order table uses CustID C1 three times to link her orders to that one record.",
+    "bullets": [
+     "Flat file: Orders(OrderID, CustName, CustTown, Item) with Ann Lee, Leeds typed three times.",
+     "Relational: Customer(**CustID**, Name, Town) and Order(**OrderID**, CustID, Item).",
+     "CustID is the **primary key** of Customer and a **foreign key** in Order.",
+     "To change Ann's town: flat file = 3 updates; relational = 1 update."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": [
+     {
+      "cap": "The same data split into two linked tables. Ann Lee's name and town are now stored once in Customer. The Order table holds only CustID (a foreign key matching the primary key in Customer), so changing her town is a single update.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"100\" y=\"38\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Customer</text><text x=\"300\" y=\"38\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Order</text><rect x=\"10\" y=\"50\" width=\"180\" height=\"72\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"50\" width=\"180\" height=\"24\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"74\" width=\"180\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#166534\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"122\" stroke=\"#1b2540\"/><line x1=\"130\" y1=\"50\" x2=\"130\" y2=\"122\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"98\" x2=\"190\" y2=\"98\" stroke=\"#1b2540\"/><text x=\"40\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustID</text><text x=\"100\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"160\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Town</text><text x=\"40\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"100\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"160\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"40\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C2</text><text x=\"100\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Raj Das</text><text x=\"160\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">York</text><rect x=\"210\" y=\"50\" width=\"180\" height=\"120\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"50\" width=\"180\" height=\"24\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"270\" y=\"74\" width=\"60\" height=\"24\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"270\" y=\"122\" width=\"60\" height=\"48\" fill=\"#fde68a\" stroke=\"#92400e\"/><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"170\" stroke=\"#1b2540\"/><line x1=\"330\" y1=\"50\" x2=\"330\" y2=\"170\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"98\" x2=\"390\" y2=\"98\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"122\" x2=\"390\" y2=\"122\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"146\" x2=\"390\" y2=\"146\" stroke=\"#1b2540\"/><text x=\"240\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">OrderID</text><text x=\"300\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustID</text><text x=\"360\" y=\"66\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Item</text><text x=\"240\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"300\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"360\" y=\"90\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pen</text><text x=\"240\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"300\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C2</text><text x=\"360\" y=\"114\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"240\" y=\"138\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"300\" y=\"138\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"360\" y=\"138\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"240\" y=\"162\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">4</text><text x=\"300\" y=\"162\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"360\" y=\"162\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ruler</text><text x=\"100\" y=\"146\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\">Details stored once</text><text x=\"200\" y=\"198\" font-size=\"12\" font-family=\"Arial\" fill=\"#92400e\" text-anchor=\"middle\" font-weight=\"bold\">CustID: FK links to PK</text><text x=\"200\" y=\"220\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Change town once: 1 update</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "How inconsistency arises in a flat file",
+    "p": "Imagine Ann Lee moves to Bradford. In the flat file, the clerk updates her most recent order but forgets the older two. The database now says she lives in Leeds **and** in Bradford. That is data inconsistency, caused directly by the redundant copies.",
+    "bullets": [
+     "Partial update: some copies changed, others not.",
+     "Mistyped copy: one record says 'Leeds', another 'Leds'.",
+     "Result: unreliable data, wrong decisions, failed searches.",
+     "Relational fix: only one Town value exists, so it cannot disagree with itself."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Do not say 'deleted'",
+      "p": "Inconsistency is about copies that **do not match**, not about data being lost. Describe the mismatch."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Data inconsistency after a partial update. Ann Lee's town was changed to Bradford on order 3 only; orders 1 and 2 still say Leeds. The database now holds conflicting values for the same fact, so nobody can tell which is correct.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"24\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">After a partial update</text><rect x=\"20\" y=\"40\" width=\"240\" height=\"104\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"40\" width=\"240\" height=\"26\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"66\" width=\"80\" height=\"52\" fill=\"#fde68a\" stroke=\"#92400e\"/><rect x=\"180\" y=\"118\" width=\"80\" height=\"26\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"144\" stroke=\"#1b2540\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"144\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"92\" x2=\"260\" y2=\"92\" stroke=\"#1b2540\"/><line x1=\"20\" y1=\"118\" x2=\"260\" y2=\"118\" stroke=\"#1b2540\"/><text x=\"60\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">OrderID</text><text x=\"140\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustName</text><text x=\"220\" y=\"57\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustTown</text><text x=\"60\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"140\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"220\" y=\"83\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"60\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"140\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"220\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Leeds</text><text x=\"60\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"140\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann Lee</text><text x=\"220\" y=\"135\" font-size=\"12\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">Bradford</text><polyline points=\"266,70 272,70 272,114 266,114\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"278\" y=\"96\" font-size=\"11\" font-family=\"Arial\" fill=\"#92400e\">Not updated</text><line x1=\"264\" y1=\"131\" x2=\"274\" y2=\"131\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"278\" y=\"135\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\">Updated</text><text x=\"200\" y=\"174\" font-size=\"12\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">Same customer, two towns</text><text x=\"200\" y=\"196\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">= data inconsistency</text><text x=\"200\" y=\"218\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\">Fix: store town once</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Other problems a flat file causes",
+    "p": "Repeating data about two entities in one table causes further awkward situations (called anomalies). You do not need the formal names at GCSE, but describing them strengthens a 6 mark answer about why relational databases are better.",
+    "bullets": [
+     "**Adding** data: you cannot record a new customer until they place an order, because every row is an order.",
+     "**Deleting** data: deleting a customer's only order also deletes everything known about that customer.",
+     "**Updating** data: changing one fact means changing many rows, risking inconsistency.",
+     "In a relational design each entity has its own table, so customers can exist without orders and deleting an order leaves the Customer record untouched."
+    ],
+    "table": {
+     "head": [
+      "Situation",
+      "Flat file",
+      "Relational database"
+     ],
+     "rows": [
+      [
+       "Change a customer's town",
+       "Edit every order row for that customer",
+       "Edit one Customer record"
+      ],
+      [
+       "Add a customer with no orders yet",
+       "Not possible without a fake order",
+       "Insert a row into Customer"
+      ],
+      [
+       "Delete a customer's only order",
+       "Customer's details lost too",
+       "Customer record kept"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Benefits summarised",
+    "p": "Reducing redundancy and inconsistency brings several practical advantages that exam questions often ask you to explain.",
+    "bullets": [
+     "**Less storage space** used, because data is not duplicated.",
+     "**Faster, easier updates**: change once, effective everywhere.",
+     "**More accurate, reliable, consistent data** (data integrity).",
+     "**Fewer data entry errors**, as details are not retyped.",
+     "**Easier maintenance**: each table is small and about one thing.",
+     "**Flexible queries**: SQL can combine linked tables to show exactly the data needed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Explain, do not list",
+      "p": "In 'explain' questions each benefit needs a 'because': 'less storage is used **because** each customer's details are stored once rather than on every order'."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Limits and fine points",
+    "p": "Relational databases **facilitate** the elimination of redundancy; they do not guarantee it. The designer must still split the data sensibly. Also, a small amount of repetition is deliberate and necessary.",
+    "bullets": [
+     "Foreign key values (e.g. CustID C1 on several orders) **are repeated**, but this is needed to create the links and the values are short; the descriptive details are not repeated.",
+     "If a designer still puts CustomerTown in the Order table, redundancy and inconsistency come back.",
+     "Relational databases need more careful **design** and queries across two tables are slightly more complex to write.",
+     "Formal design rules for removing redundancy (normalisation) are beyond GCSE; you only need the idea of one table per entity linked by keys."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Key repetition is fine",
+      "p": "Repeating a foreign key value is not counted as data redundancy in mark schemes; it is how the relationship works."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "The class contact sheet",
+   "p": "Imagine every teacher keeps their own paper copy of each student's home phone number. When a family changes number, the office tells some teachers but not others, so different teachers now hold different numbers: that is redundancy causing inconsistency. A relational database is like keeping one official contact record in the school office and having every teacher's register just list the student's ID number; whoever needs the phone number looks it up in that one place, so updating it once fixes it for everyone. Where it breaks down: in real life looking something up in the office takes time, but a database follows the key link instantly, and it can also stop you entering an ID that does not exist, which a paper register cannot."
+  },
+  "terms": [
+   {
+    "t": "Data redundancy",
+    "d": "Unnecessary repetition of the same data in a database, i.e. the same data stored in more than one place."
+   },
+   {
+    "t": "Data inconsistency",
+    "d": "When different copies of the same data do not match, giving conflicting values for one fact."
+   },
+   {
+    "t": "Flat file database",
+    "d": "A database that stores all its data in a single table."
+   },
+   {
+    "t": "Relational database",
+    "d": "A database that stores data in multiple tables linked by primary and foreign keys."
+   },
+   {
+    "t": "Entity",
+    "d": "A thing about which data is stored; each entity has its own table in a relational design."
+   },
+   {
+    "t": "Primary key",
+    "d": "A field that uniquely identifies each record in a table."
+   },
+   {
+    "t": "Foreign key",
+    "d": "A field in one table that is the primary key of another table, used to link them."
+   },
+   {
+    "t": "Relationship",
+    "d": "The link between two tables formed by matching a foreign key to a primary key."
+   },
+   {
+    "t": "Data integrity",
+    "d": "The accuracy, consistency and reliability of data over its lifetime."
+   },
+   {
+    "t": "Update",
+    "d": "Changing existing data; in a relational design a fact is updated in one place only."
+   },
+   {
+    "t": "Partial update",
+    "d": "Changing some but not all copies of repeated data, which creates inconsistency."
+   },
+   {
+    "t": "Data entry error",
+    "d": "A mistake made when typing data in, more likely when the same data is re-entered many times."
+   },
+   {
+    "t": "Storage space",
+    "d": "The amount of secondary storage a database uses; redundancy increases it."
+   },
+   {
+    "t": "One-to-many relationship",
+    "d": "One record in one table relates to many records in another, e.g. one customer to many orders."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Data redundancy means data that is no longer needed or out of date.",
+    "r": "Data redundancy is the **same data being stored more than once** (unnecessary duplication)."
+   },
+   {
+    "w": "Data inconsistency means data that is wrong.",
+    "r": "Data inconsistency is when **different copies of the same data do not match** (conflicting versions)."
+   },
+   {
+    "w": "Relational databases are better because they have more tables.",
+    "r": "They store each item of data **once** in its own table and **link** tables with keys, so there is less duplication and only one copy to update."
+   },
+   {
+    "w": "Relational databases stop all errors.",
+    "r": "They reduce redundancy and inconsistency; they do not stop a user typing the single copy wrongly."
+   },
+   {
+    "w": "Redundancy is bad because it uses more storage (and nothing else).",
+    "r": "Also give the main consequence: repeated copies can be **updated inconsistently**, making data unreliable."
+   },
+   {
+    "w": "The foreign key being repeated in the Order table is data redundancy.",
+    "r": "Repeating a key value is needed to link records; the **descriptive data** (name, town) is stored only once."
+   },
+   {
+    "w": "Splitting data into tables makes updates happen automatically.",
+    "r": "An update is still made by the user, but it only needs to be made **once**, and all linked records then show the new value."
+   },
+   {
+    "w": "Describing redundancy and inconsistency as the same thing.",
+    "r": "Redundancy (repetition) is the **cause**; inconsistency (mismatch) is a **consequence**."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Define the term data redundancy.",
+    "marks": 1,
+    "model": [
+     "The same data being stored more than once / unnecessary duplication of data;"
+    ],
+    "tip": "One clear sentence with 'stored more than once'."
+   },
+   {
+    "q": "Define the term data inconsistency.",
+    "marks": 1,
+    "model": [
+     "When different copies of the same data do not match / conflicting versions of the same data exist;"
+    ],
+    "tip": "Use the idea of copies that disagree."
+   },
+   {
+    "q": "State two problems caused by data redundancy.",
+    "marks": 2,
+    "model": [
+     "Wastes storage space;",
+     "Can lead to data inconsistency;",
+     "Updates take longer as every copy must be changed;",
+     "More chance of data entry errors;"
+    ],
+    "tip": "Any two distinct problems."
+   },
+   {
+    "q": "A sports club stores all its data in one table: Booking(BookingID, MemberName, MemberPhone, CourtNumber, Date). Using an example from this table, explain how data inconsistency could occur.",
+    "marks": 2,
+    "model": [
+     "A member's name/phone is stored on every booking they make (redundancy);",
+     "If the member's phone number changes and only some bookings are updated, different records show different numbers;"
+    ],
+    "tip": "Name a specific field and describe a partial update."
+   },
+   {
+    "q": "Explain how the club could redesign this database as a relational database.",
+    "marks": 3,
+    "model": [
+     "Create a separate Member table (MemberID, MemberName, MemberPhone);",
+     "MemberID is the primary key of Member;",
+     "Booking table stores MemberID as a foreign key instead of name and phone;"
+    ],
+    "tip": "Give both tables, the primary key, and the foreign key replacing the repeated fields."
+   },
+   {
+    "q": "Explain how using a relational database reduces data inconsistency.",
+    "marks": 2,
+    "model": [
+     "Data about each entity is stored only once (in its own table);",
+     "So an update only needs to be made in one place / there are no other copies that could be left unchanged;"
+    ],
+    "tip": "Two linked steps: stored once, therefore updated once."
+   },
+   {
+    "q": "Explain how using a relational database reduces data redundancy.",
+    "marks": 2,
+    "model": [
+     "Data is split into separate tables for each entity;",
+     "Tables are linked by keys so details (e.g. customer address) do not need to be repeated in each record;"
+    ],
+    "tip": "Mention linking by keys as the reason repetition is not needed."
+   },
+   {
+    "q": "Give one disadvantage of a relational database compared with a flat file database.",
+    "marks": 1,
+    "model": [
+     "More complex to design / set up;",
+     "Queries are more complex as they may involve more than one table;"
+    ],
+    "tip": "One reasonable disadvantage is enough."
+   },
+   {
+    "q": "A school stores details of students and the clubs they attend in a single table: ClubMembership(StudentName, Form, Address, ClubName, ClubDay, TeacherInCharge). Discuss the problems with this design and explain how a relational database would solve them.",
+    "marks": 6,
+    "model": [
+     "Student details (name, form, address) are repeated for every club the student attends: data redundancy;",
+     "Club details (day, teacher) are repeated for every member of the club: data redundancy;",
+     "Redundancy wastes storage space and makes data entry slower and error-prone;",
+     "If e.g. a club's day or teacher changes and not every row is updated, data becomes inconsistent;",
+     "Relational design: separate Student table (StudentID PK) and Club table (ClubID PK), plus a Membership table holding StudentID and ClubID as foreign keys;",
+     "Each student's and club's details are then stored once, so a change is made in one place and inconsistency is avoided;"
+    ],
+    "tip": "Cover both kinds of repetition, explain the consequences, then give a clear linked-table design with keys."
+   }
+  ],
+  "worked": [
+   {
+    "q": "A vet's flat file has fields AppointmentID, OwnerName, OwnerPhone, PetName, Date. Owner Sam Ito has 5 appointments. Explain the redundancy and inconsistency risk, then redesign it.",
+    "steps": [
+     "Spot repetition: Sam Ito's name and phone appear on all 5 appointment records, so they are stored 5 times: data redundancy.",
+     "Consequence: if Sam's phone changes and only 4 records are updated, two different numbers exist for Sam: data inconsistency.",
+     "Identify entities: Owner and Appointment (pets could be a third table, but two tables address the problem).",
+     "Owner(OwnerID, OwnerName, OwnerPhone) with OwnerID as primary key.",
+     "Appointment(AppointmentID, OwnerID, PetName, Date) with AppointmentID as primary key and OwnerID as foreign key.",
+     "Now Sam's phone is stored once; changing it requires 1 update instead of 5, so the copies cannot disagree."
+    ],
+    "ans": "Owner details move to their own Owner table (primary key OwnerID) and Appointment stores OwnerID as a foreign key, so each phone number is stored once, removing redundancy and preventing inconsistency."
+   },
+   {
+    "q": "Model answer: 'Explain why a relational database is more suitable than a flat file for an online shop.' (4 marks)",
+    "steps": [
+     "Point 1: In a flat file the customer's details would be repeated on every order they place, which is data redundancy and wastes storage.",
+     "Point 2: If a customer changes address, some copies might not be updated, causing data inconsistency so orders could be sent to the wrong address.",
+     "Point 3: A relational database stores customers and orders in separate tables linked by CustomerID (primary key in Customer, foreign key in Order).",
+     "Point 4: Each customer's address is stored once, so it is updated in one place and every order uses the correct, consistent address."
+    ],
+    "ans": "Relational design removes repeated customer details (redundancy) by linking tables with keys, so updates are made once and data stays consistent."
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.6.1",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.412Z"
+ },
+ "cs_aqa.6.2": {
+  "summary": "**SQL (Structured Query Language)** is the standard language used to query and manage data in a relational database. A **SELECT** query retrieves data: **SELECT** names the fields to show, **FROM** names the table(s), **WHERE** gives the condition records must meet, and **ORDER BY ... ASC/DESC** sorts the results. AQA expects you to write and trace queries on **one or two tables**, linking two tables in the WHERE clause by matching the **foreign key to the primary key** (e.g. WHERE Customer.CustomerID = Order.CustomerID).",
+  "core": [
+   {
+    "h": "What SQL is and what a query does",
+    "p": "**SQL** is a language for working with relational databases. A **query** is an instruction that asks the database for specific data. A SELECT query does **not change** the data; it **returns a results table** containing only the fields and records you asked for, in the order you asked for.",
+    "bullets": [
+     "SQL is **declarative**: you state **what** data you want, not how to find it; the DBMS works out how.",
+     "SQL keywords are conventionally written in **CAPITALS** (SELECT, FROM, WHERE, ORDER BY) to make queries readable; field and table names are written as they appear in the database.",
+     "A query can run over **several lines**; the line breaks are just for readability. A semicolon may end the statement.",
+     "The output of a SELECT is itself a table (a set of rows and columns).",
+     "AQA exam questions give you table structures and sample data, then ask you to **write** a query or **state the output** of one."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "SQL",
+      "p": "Structured Query Language: a language used to create, retrieve, update and delete data in relational databases."
+     },
+     {
+      "k": "key",
+      "t": "Basic structure",
+      "p": "SELECT fields FROM table WHERE condition ORDER BY field ASC|DESC"
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "The four clauses",
+    "p": "Each clause has a single job. Learn them as questions the query answers: **which fields? which table? which records? which order?** Only SELECT and FROM are compulsory; WHERE and ORDER BY are added when needed, and they must appear in this order.",
+    "bullets": [
+     "**SELECT**: lists the **fields (columns)** to display, separated by commas.",
+     "**FROM**: names the **table(s)** the data comes from.",
+     "**WHERE**: a **condition** that filters which **records (rows)** are included.",
+     "**ORDER BY**: the field used to **sort** the results, followed by **ASC** (ascending, A to Z, smallest first) or **DESC** (descending, Z to A, largest first).",
+     "Order of clauses is fixed: SELECT, FROM, WHERE, ORDER BY."
+    ],
+    "table": {
+     "head": [
+      "Clause",
+      "Answers the question",
+      "Example"
+     ],
+     "rows": [
+      [
+       "SELECT",
+       "Which fields?",
+       "SELECT Name, Price"
+      ],
+      [
+       "FROM",
+       "Which table?",
+       "FROM Product"
+      ],
+      [
+       "WHERE",
+       "Which records?",
+       "WHERE Price > 2"
+      ],
+      [
+       "ORDER BY",
+       "In what order?",
+       "ORDER BY Price DESC"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Fields vs records",
+      "p": "SELECT chooses **columns**; WHERE chooses **rows**. Mixing these up is the most common reason for losing marks."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "The anatomy of a SELECT query. Each clause has one job: SELECT picks the fields (columns) to show, FROM names the table, WHERE filters the records (rows) and ORDER BY sorts the results ascending or descending.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"200\" y=\"22\" font-size=\"13\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Parts of a SELECT query</text><rect x=\"20\" y=\"38\" width=\"200\" height=\"34\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/><text x=\"32\" y=\"59\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1b2540\" font-weight=\"bold\">SELECT Name, Price</text><rect x=\"20\" y=\"84\" width=\"200\" height=\"34\" rx=\"5\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"32\" y=\"105\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1b2540\" font-weight=\"bold\">FROM Product</text><rect x=\"20\" y=\"130\" width=\"200\" height=\"34\" rx=\"5\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"32\" y=\"151\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1b2540\" font-weight=\"bold\">WHERE Price &gt; 2</text><rect x=\"20\" y=\"176\" width=\"200\" height=\"34\" rx=\"5\" fill=\"#e9d5ff\" stroke=\"#6b21a8\" stroke-width=\"1.5\"/><text x=\"32\" y=\"197\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1b2540\" font-weight=\"bold\">ORDER BY Price DESC</text><line x1=\"224\" y1=\"55\" x2=\"250\" y2=\"55\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar1)\"/><text x=\"258\" y=\"59\" font-size=\"12\" font-family=\"Arial\" fill=\"#1e3a8a\">Which fields?</text><line x1=\"224\" y1=\"101\" x2=\"250\" y2=\"101\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar1)\"/><text x=\"258\" y=\"105\" font-size=\"12\" font-family=\"Arial\" fill=\"#166534\">Which table?</text><line x1=\"224\" y1=\"147\" x2=\"250\" y2=\"147\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar1)\"/><text x=\"258\" y=\"151\" font-size=\"12\" font-family=\"Arial\" fill=\"#92400e\">Which records?</text><line x1=\"224\" y1=\"193\" x2=\"250\" y2=\"193\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar1)\"/><text x=\"258\" y=\"197\" font-size=\"12\" font-family=\"Arial\" fill=\"#6b21a8\">What order?</text><text x=\"200\" y=\"230\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Clauses always in this order</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "SELECT and the * wildcard",
+    "p": "After SELECT, list the field names you want **in the order you want them displayed**, separated by **commas**. To return **every field**, use the **asterisk *** as a wildcard. Only include fields the question asks for: extra or missing fields can cost the mark.",
+    "bullets": [
+     "SELECT Surname, Form FROM Student shows two columns for every student.",
+     "SELECT * FROM Student shows **all fields** of every student.",
+     "No comma after the last field name: SELECT Surname, Form FROM ...",
+     "A field can be used in WHERE or ORDER BY **without** being in the SELECT list.",
+     "Field names with no spaces avoid the need for brackets or quotes around them."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Read the question",
+      "p": "If asked for 'the names and prices', SELECT * is wrong: it returns extra fields. Name exactly the fields required."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "FROM",
+    "p": "**FROM** tells the DBMS which **table** to take the data from. For one table it is just the table name. For a query over **two tables**, both table names are listed, separated by a comma, and the WHERE clause must link them.",
+    "bullets": [
+     "SELECT Title FROM Book",
+     "SELECT Book.Title, Author.Name FROM Book, Author WHERE Book.AuthorID = Author.AuthorID",
+     "Spell the table name exactly as given in the question.",
+     "FROM must come immediately after the SELECT list."
+    ],
+    "table": null,
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "WHERE and comparison operators",
+    "p": "**WHERE** gives a **condition**. The DBMS checks every record; only records for which the condition is **true** appear in the results. Conditions compare a field with a value (or another field) using comparison operators.",
+    "bullets": [
+     "Text (string) values go in **quotation marks**: WHERE Town = 'Leeds' (single or double quotes are accepted).",
+     "Numbers do **not** go in quotes: WHERE Price > 2.50",
+     "Booleans: WHERE Paid = True",
+     "Dates are compared like values, e.g. WHERE OrderDate > '01/01/2025' (earlier dates count as smaller).",
+     "Text comparisons with < and > use alphabetical order, e.g. WHERE Surname < 'M' gives surnames starting A to L.",
+     "Without a WHERE clause, **all** records are returned."
+    ],
+    "table": {
+     "head": [
+      "Operator",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "=",
+       "equal to",
+       "WHERE Form = '10A'"
+      ],
+      [
+       "<> (or !=)",
+       "not equal to",
+       "WHERE Form <> '10A'"
+      ],
+      [
+       "<",
+       "less than",
+       "WHERE Age < 16"
+      ],
+      [
+       ">",
+       "greater than",
+       "WHERE Price > 5"
+      ],
+      [
+       "<=",
+       "less than or equal to",
+       "WHERE Stock <= 10"
+      ],
+      [
+       ">=",
+       "greater than or equal to",
+       "WHERE Score >= 70"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Strict or inclusive",
+      "p": "'at least 70' means >= 70; 'more than 70' means > 70; 'under 16' means < 16. Boundary errors are a common lost mark."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Combining conditions: AND, OR, NOT",
+    "p": "Several conditions can be joined with Boolean operators. **AND** requires **both** conditions to be true; **OR** requires **at least one**; **NOT** reverses a condition. Each side of AND/OR must be a **complete condition** including the field name.",
+    "bullets": [
+     "WHERE Form = '10A' AND Score >= 70: students in 10A who scored at least 70.",
+     "WHERE Town = 'Leeds' OR Town = 'York': people from either town.",
+     "WHERE Price >= 2 AND Price <= 5: a range, both ends included.",
+     "WHERE NOT Town = 'Leeds' is the same as WHERE Town <> 'Leeds'.",
+     "Use brackets when mixing AND and OR to make the meaning clear: WHERE (Town = 'Leeds' OR Town = 'York') AND Age > 18."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Incomplete conditions",
+      "p": "WHERE Town = 'Leeds' OR 'York' is wrong. Write the field again: WHERE Town = 'Leeds' OR Town = 'York'."
+     },
+     {
+      "k": "tip",
+      "t": "AND for one field?",
+      "p": "WHERE Town = 'Leeds' AND Town = 'York' returns nothing: one record cannot have two towns. 'Leeds and York customers' in English means OR in SQL."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "ORDER BY ASC and DESC",
+    "p": "**ORDER BY** sorts the results by a field. **ASC** = ascending (A to Z, 0 to 9, earliest date first). **DESC** = descending (Z to A, largest number first, latest date first). If neither is written, the default is **ascending**, but in exams write ASC or DESC explicitly.",
+    "bullets": [
+     "ORDER BY Surname ASC: alphabetical order.",
+     "ORDER BY Price DESC: most expensive first.",
+     "ORDER BY OrderDate DESC: most recent first.",
+     "Sorting on two fields: ORDER BY Form ASC, Surname ASC sorts by form, then by surname within each form.",
+     "ORDER BY always comes **last** in a SELECT query.",
+     "ORDER BY changes only the order of the **output**, never the order stored in the table."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Highest first = DESC",
+      "p": "'Most popular first', 'highest score first', 'newest first' all mean DESC. 'Alphabetical' means ASC."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing a query: working out the output",
+    "p": "Questions often show a table and a query and ask for the results. Work through the clauses in a logical order: **FROM** (which table), **WHERE** (cross out records that fail), **ORDER BY** (sort what is left), then **SELECT** (keep only the named columns).",
+    "bullets": [
+     "Step 1: find the table named in FROM.",
+     "Step 2: test every record against WHERE; tick those that pass. Watch boundaries (> vs >=).",
+     "Step 3: sort the ticked records by the ORDER BY field and direction.",
+     "Step 4: write out only the SELECT fields, in the SELECT order, as a small table.",
+     "Check: the number of rows equals the number of records that passed WHERE."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Show the output as a table",
+      "p": "Write field names as headings and one row per result. Values must be exactly as in the source data."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Tracing SELECT Name, Price FROM Product WHERE Price > 2 ORDER BY Price DESC. Pen fails the WHERE test (1.20 is not greater than 2); the three green records pass, are sorted from highest to lowest price, and only the Name and Price fields are output.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"200\" y=\"18\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1e3a8a\" text-anchor=\"middle\" font-weight=\"bold\">SELECT Name, Price</text><text x=\"200\" y=\"34\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1e3a8a\" text-anchor=\"middle\" font-weight=\"bold\">FROM Product WHERE Price &gt; 2</text><text x=\"200\" y=\"50\" font-size=\"12\" font-family=\"Courier New\" fill=\"#1e3a8a\" text-anchor=\"middle\" font-weight=\"bold\">ORDER BY Price DESC</text><rect x=\"10\" y=\"66\" width=\"180\" height=\"110\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"66\" width=\"180\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"88\" width=\"180\" height=\"22\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><rect x=\"10\" y=\"110\" width=\"180\" height=\"66\" fill=\"#bbf7d0\" stroke=\"#166534\"/><line x1=\"70\" y1=\"66\" x2=\"70\" y2=\"176\" stroke=\"#1b2540\"/><line x1=\"130\" y1=\"66\" x2=\"130\" y2=\"176\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"132\" x2=\"190\" y2=\"132\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"154\" x2=\"190\" y2=\"154\" stroke=\"#1b2540\"/><text x=\"40\" y=\"81\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">ID</text><text x=\"100\" y=\"81\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"160\" y=\"81\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Price</text><text x=\"40\" y=\"103\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">P1</text><text x=\"100\" y=\"103\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pen</text><text x=\"160\" y=\"103\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1.20</text><text x=\"40\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">P2</text><text x=\"100\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"160\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3.00</text><text x=\"40\" y=\"147\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">P3</text><text x=\"100\" y=\"147\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Bag</text><text x=\"160\" y=\"147\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">8.50</text><text x=\"40\" y=\"169\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">P4</text><text x=\"100\" y=\"169\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"160\" y=\"169\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2.40</text><line x1=\"196\" y1=\"121\" x2=\"228\" y2=\"121\" stroke=\"#1b2540\" stroke-width=\"2\" marker-end=\"url(#ar2)\"/><rect x=\"235\" y=\"66\" width=\"150\" height=\"88\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"66\" width=\"150\" height=\"22\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"310\" y1=\"66\" x2=\"310\" y2=\"154\" stroke=\"#1b2540\"/><line x1=\"235\" y1=\"110\" x2=\"385\" y2=\"110\" stroke=\"#1b2540\"/><line x1=\"235\" y1=\"132\" x2=\"385\" y2=\"132\" stroke=\"#1b2540\"/><text x=\"272\" y=\"81\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"347\" y=\"81\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Price</text><text x=\"272\" y=\"103\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Bag</text><text x=\"347\" y=\"103\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">8.50</text><text x=\"272\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"347\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3.00</text><text x=\"272\" y=\"147\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"347\" y=\"147\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2.40</text><text x=\"100\" y=\"198\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Table: Product</text><text x=\"310\" y=\"176\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Result, sorted DESC</text><text x=\"100\" y=\"218\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\">Red: fails WHERE</text><text x=\"310\" y=\"198\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\">Green rows pass</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Queries over two tables",
+    "p": "AQA requires queries involving **up to two tables**. When fields come from two linked tables, list both tables in FROM and add a **join condition** in WHERE that matches the **foreign key** in one table to the **primary key** in the other. Without it, the DBMS would pair every record of one table with every record of the other, giving meaningless results.",
+    "bullets": [
+     "SELECT Customer.Name, Order.Item FROM Customer, Order WHERE Customer.CustID = Order.CustID",
+     "Use **dot notation** Table.Field when a field name appears in both tables (e.g. CustID), so it is not ambiguous; it is good practice for every field in a two-table query.",
+     "Further conditions are added with AND: ... WHERE Customer.CustID = Order.CustID AND Order.Item = 'Pen'",
+     "ORDER BY works as normal: ORDER BY Customer.Name ASC",
+     "Many textbooks and some mark schemes also accept the JOIN form: SELECT Customer.Name, Order.Item FROM Customer INNER JOIN Order ON Customer.CustID = Order.CustID"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "The link condition",
+      "p": "Two-table query = both tables in FROM **plus** WHERE PrimaryTable.Key = OtherTable.ForeignKey."
+     },
+     {
+      "k": "warn",
+      "t": "Forgetting the join",
+      "p": "Leaving out WHERE Customer.CustID = Order.CustID is the single most common error in two-table questions and usually loses the linking mark."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "A two-table query: SELECT Customer.Name, Order.Item FROM Customer, Order WHERE Customer.CustID = Order.CustID. Each order's foreign key CustID (yellow) is matched to the primary key CustID in Customer, so each item can be shown alongside the correct customer's name.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ar3\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1b2540\"/></marker></defs><text x=\"80\" y=\"22\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Customer</text><text x=\"290\" y=\"22\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Order</text><rect x=\"10\" y=\"30\" width=\"140\" height=\"60\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"30\" width=\"140\" height=\"20\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"50\" width=\"70\" height=\"40\" fill=\"#fde68a\" stroke=\"#92400e\"/><line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"90\" stroke=\"#1b2540\"/><line x1=\"10\" y1=\"70\" x2=\"150\" y2=\"70\" stroke=\"#1b2540\"/><text x=\"45\" y=\"44\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustID</text><text x=\"115\" y=\"44\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"45\" y=\"64\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"115\" y=\"64\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann</text><text x=\"45\" y=\"84\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C2</text><text x=\"115\" y=\"84\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Raj</text><rect x=\"200\" y=\"30\" width=\"180\" height=\"80\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"30\" width=\"180\" height=\"20\" fill=\"#e9d5ff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"50\" width=\"60\" height=\"60\" fill=\"#fde68a\" stroke=\"#92400e\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"110\" stroke=\"#1b2540\"/><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"110\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"70\" x2=\"380\" y2=\"70\" stroke=\"#1b2540\"/><line x1=\"200\" y1=\"90\" x2=\"380\" y2=\"90\" stroke=\"#1b2540\"/><text x=\"230\" y=\"44\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">OrderID</text><text x=\"290\" y=\"44\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">CustID</text><text x=\"350\" y=\"44\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Item</text><text x=\"230\" y=\"64\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"290\" y=\"64\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C2</text><text x=\"350\" y=\"64\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"230\" y=\"84\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"290\" y=\"84\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C1</text><text x=\"350\" y=\"84\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pen</text><text x=\"230\" y=\"104\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"290\" y=\"104\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">C2</text><text x=\"350\" y=\"104\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"200\" y=\"132\" font-size=\"12\" font-family=\"Arial\" fill=\"#92400e\" text-anchor=\"middle\" font-weight=\"bold\">Match CustID values</text><line x1=\"200\" y1=\"137\" x2=\"200\" y2=\"151\" stroke=\"#1b2540\" stroke-width=\"1.5\" marker-end=\"url(#ar3)\"/><rect x=\"110\" y=\"154\" width=\"180\" height=\"80\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"154\" width=\"180\" height=\"20\" fill=\"#bbf7d0\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"154\" x2=\"200\" y2=\"234\" stroke=\"#1b2540\"/><line x1=\"110\" y1=\"194\" x2=\"290\" y2=\"194\" stroke=\"#1b2540\"/><line x1=\"110\" y1=\"214\" x2=\"290\" y2=\"214\" stroke=\"#1b2540\"/><text x=\"155\" y=\"168\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"245\" y=\"168\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Item</text><text x=\"155\" y=\"188\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Raj</text><text x=\"245\" y=\"188\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ink</text><text x=\"155\" y=\"208\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ann</text><text x=\"245\" y=\"208\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pen</text><text x=\"155\" y=\"228\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Raj</text><text x=\"245\" y=\"228\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Pad</text><text x=\"100\" y=\"198\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"end\">Result</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "Writing a query from an English description",
+    "p": "Turn the question into the four parts before writing any SQL. Underline the fields to display, circle the table(s), box the condition words and note any sort order.",
+    "bullets": [
+     "'Show the **title and year** of all **books** published **after 2010**, **newest first**.'",
+     "Fields: Title, Year. Table: Book. Condition: Year > 2010. Order: Year DESC.",
+     "SQL: SELECT Title, Year FROM Book WHERE Year > 2010 ORDER BY Year DESC",
+     "If the question mentions data held in two tables (e.g. author name and book title), you need both tables and the key-matching condition.",
+     "Re-read the question after writing to check every requirement is met and nothing extra is shown."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Mark scheme pattern",
+      "p": "Marks are typically awarded separately for: correct SELECT fields, correct FROM table(s), correct WHERE condition(s) (including the join), and correct ORDER BY. A small slip loses only that part, so attempt every clause."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Precision rules that cost marks",
+    "p": "SQL is precise: a DBMS would reject or misinterpret sloppy syntax, and examiners mark the same way (though they tolerate minor issues such as case or a missing semicolon).",
+    "bullets": [
+     "Use the **exact field and table names** from the question (no spaces added, same spelling).",
+     "Put **string** values in quotes; do **not** quote numbers.",
+     "Separate SELECT fields with commas; separate tables in FROM with a comma.",
+     "Write the field name in each part of a compound condition.",
+     "Use ORDER BY (two words), not SORT BY or ORDER.",
+     "Use = for comparison in WHERE (not ==)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Quotes around numbers",
+      "p": "WHERE Price > '5' may compare as text in some systems. Write WHERE Price > 5."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "Ordering from a catalogue clerk",
+   "p": "A SELECT query is like asking a librarian for information from a filing system: 'From the Book drawer (FROM), find only books published after 2010 (WHERE), arrange them newest first (ORDER BY), and just tell me their title and year (SELECT).' For a two-table query you add: 'and for each book, look up its author card by matching the author number (the key).' Where it breaks down: a librarian understands vague requests and fixes your mistakes, whereas SQL does exactly what you write, so a missing join condition or a wrong operator gives wrong results without complaint."
+  },
+  "terms": [
+   {
+    "t": "SQL",
+    "d": "Structured Query Language: the standard language for querying and manipulating data in relational databases."
+   },
+   {
+    "t": "Query",
+    "d": "A request to retrieve (or change) data in a database."
+   },
+   {
+    "t": "SELECT",
+    "d": "SQL keyword listing the fields to be returned by a query."
+   },
+   {
+    "t": "FROM",
+    "d": "SQL keyword naming the table or tables the data is taken from."
+   },
+   {
+    "t": "WHERE",
+    "d": "SQL keyword introducing a condition that records must meet to be included."
+   },
+   {
+    "t": "ORDER BY",
+    "d": "SQL clause that sorts the results by one or more fields."
+   },
+   {
+    "t": "ASC",
+    "d": "Ascending order: A to Z, smallest to largest, earliest to latest."
+   },
+   {
+    "t": "DESC",
+    "d": "Descending order: Z to A, largest to smallest, latest to earliest."
+   },
+   {
+    "t": "Wildcard *",
+    "d": "Used after SELECT to mean all fields."
+   },
+   {
+    "t": "Condition",
+    "d": "An expression that is true or false for each record, e.g. Price > 5."
+   },
+   {
+    "t": "Comparison operator",
+    "d": "Symbols =, <>, <, >, <=, >= used to compare values."
+   },
+   {
+    "t": "AND",
+    "d": "Boolean operator: both conditions must be true for the record to be selected."
+   },
+   {
+    "t": "OR",
+    "d": "Boolean operator: at least one condition must be true for the record to be selected."
+   },
+   {
+    "t": "Dot notation",
+    "d": "Writing Table.Field to say which table a field belongs to, e.g. Order.CustID."
+   },
+   {
+    "t": "Join condition",
+    "d": "A WHERE condition matching a foreign key to a primary key so records from two tables are correctly paired."
+   },
+   {
+    "t": "Results table",
+    "d": "The set of rows and columns returned by a SELECT query."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "SELECT * FROM Product WHERE Price > 5 when only names were asked for.",
+    "r": "SELECT Name FROM Product WHERE Price > 5 (only the requested fields)."
+   },
+   {
+    "w": "WHERE Town = Leeds",
+    "r": "WHERE Town = 'Leeds' (string values in quotation marks)."
+   },
+   {
+    "w": "WHERE Town = 'Leeds' OR 'York'",
+    "r": "WHERE Town = 'Leeds' OR Town = 'York' (complete condition each side)."
+   },
+   {
+    "w": "WHERE Score > 70 for 'at least 70'.",
+    "r": "WHERE Score >= 70."
+   },
+   {
+    "w": "ORDER BY Score ASC for 'highest first'.",
+    "r": "ORDER BY Score DESC."
+   },
+   {
+    "w": "SELECT Name, Item FROM Customer, Order (no link).",
+    "r": "Add WHERE Customer.CustID = Order.CustID to match foreign key to primary key."
+   },
+   {
+    "w": "Placing ORDER BY before WHERE.",
+    "r": "Clause order is SELECT, FROM, WHERE, ORDER BY."
+   },
+   {
+    "w": "SORT BY Surname or ORDER Surname.",
+    "r": "ORDER BY Surname ASC."
+   },
+   {
+    "w": "Using AND for 'customers from Leeds and York'.",
+    "r": "Use OR: a single record cannot have both towns."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the purpose of the WHERE clause in an SQL SELECT statement.",
+    "marks": 1,
+    "model": [
+     "To specify a condition / criteria that records must meet to be returned / to filter the records;"
+    ],
+    "tip": "WHERE filters rows, not columns."
+   },
+   {
+    "q": "A table Film has fields FilmID, Title, Genre, Year, Rating. Write an SQL query to display the Title and Year of all films in the 'Comedy' genre.",
+    "marks": 3,
+    "model": [
+     "SELECT Title, Year;",
+     "FROM Film;",
+     "WHERE Genre = 'Comedy';"
+    ],
+    "tip": "One mark per clause; remember quotes around 'Comedy'."
+   },
+   {
+    "q": "Write an SQL query to display all fields for films with a Rating of at least 4, sorted with the highest rating first.",
+    "marks": 4,
+    "model": [
+     "SELECT *;",
+     "FROM Film;",
+     "WHERE Rating >= 4;",
+     "ORDER BY Rating DESC;"
+    ],
+    "tip": "'At least' is >=, 'highest first' is DESC."
+   },
+   {
+    "q": "Write an SQL query to display the titles of films released between 2000 and 2009 inclusive, in alphabetical order of title.",
+    "marks": 4,
+    "model": [
+     "SELECT Title FROM Film;",
+     "WHERE Year >= 2000;",
+     "AND Year <= 2009;",
+     "ORDER BY Title ASC;"
+    ],
+    "tip": "Both ends of the range need their own complete condition."
+   },
+   {
+    "q": "Explain the difference between ORDER BY Year ASC and ORDER BY Year DESC.",
+    "marks": 2,
+    "model": [
+     "ASC sorts results in ascending order (oldest/smallest year first);",
+     "DESC sorts results in descending order (newest/largest year first);"
+    ],
+    "tip": "Describe both directions."
+   },
+   {
+    "q": "Product table: (P1, Pen, 1.20), (P2, Ink, 3.00), (P3, Bag, 8.50), (P4, Pad, 2.40) with fields ProductID, Name, Price. State the output of: SELECT Name FROM Product WHERE Price < 3 ORDER BY Name ASC",
+    "marks": 2,
+    "model": [
+     "Pad;",
+     "Pen (in this order, Pad then Pen, and no other rows);"
+    ],
+    "tip": "Ink is exactly 3.00, so it fails < 3."
+   },
+   {
+    "q": "Tables: Student(StudentID, FirstName, Surname, TutorID) and Tutor(TutorID, TutorName, Room). Write an SQL query to display the Surname of each student and the TutorName of their tutor.",
+    "marks": 3,
+    "model": [
+     "SELECT Student.Surname, Tutor.TutorName;",
+     "FROM Student, Tutor;",
+     "WHERE Student.TutorID = Tutor.TutorID;"
+    ],
+    "tip": "Two tables need the key-matching condition in WHERE (an INNER JOIN ... ON version is also accepted)."
+   },
+   {
+    "q": "Using the same tables, write an SQL query to display the FirstName and Surname of all students whose tutor is in Room 'B12', sorted by Surname in alphabetical order.",
+    "marks": 5,
+    "model": [
+     "SELECT Student.FirstName, Student.Surname;",
+     "FROM Student, Tutor;",
+     "WHERE Student.TutorID = Tutor.TutorID;",
+     "AND Tutor.Room = 'B12';",
+     "ORDER BY Student.Surname ASC;"
+    ],
+    "tip": "Join condition plus the filter, combined with AND."
+   },
+   {
+    "q": "A student wrote: SELECT Name, Price FROM Product, Supplier WHERE Price > 10. Explain why this query will not give sensible results when Name is a field of Product only.",
+    "marks": 2,
+    "model": [
+     "There is no condition linking the two tables / matching the foreign key to the primary key;",
+     "So every product record is combined with every supplier record, giving repeated/meaningless rows;"
+    ],
+    "tip": "Name the missing join and its effect."
+   },
+   {
+    "q": "A shop has tables Customer(CustomerID, Name, Town) and Order(OrderID, CustomerID, OrderDate, Total). Write a query to list the Name of each customer from 'Leeds' together with the OrderDate and Total of each of their orders where the Total is over 50, with the most recent orders first.",
+    "marks": 6,
+    "model": [
+     "SELECT Customer.Name, Order.OrderDate, Order.Total;",
+     "FROM Customer, Order;",
+     "WHERE Customer.CustomerID = Order.CustomerID;",
+     "AND Customer.Town = 'Leeds';",
+     "AND Order.Total > 50;",
+     "ORDER BY Order.OrderDate DESC;"
+    ],
+    "tip": "Six requirements, six marks: fields, tables, join, two filters, sort."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Table Pupil(PupilID, Name, Form, Score) contains: (1, Amy, 10A, 72), (2, Ben, 10B, 65), (3, Cara, 10A, 88), (4, Dev, 10A, 70), (5, Eli, 10B, 91). Give the output of SELECT Name, Score FROM Pupil WHERE Form = '10A' AND Score >= 70 ORDER BY Score DESC.",
+    "steps": [
+     "FROM: use table Pupil.",
+     "WHERE Form = '10A': keep Amy (72), Cara (88), Dev (70). Ben and Eli are 10B so are removed.",
+     "AND Score >= 70: Amy 72 yes, Cara 88 yes, Dev 70 yes (70 >= 70 is true).",
+     "ORDER BY Score DESC: Cara 88, Amy 72, Dev 70.",
+     "SELECT Name, Score: output only these two columns."
+    ],
+    "ans": "Cara 88; Amy 72; Dev 70 (three rows, in that order)."
+   },
+   {
+    "q": "Tables Book(BookID, Title, AuthorID, Year) and Author(AuthorID, AuthorName). Write a query to show each book's Title and its AuthorName for books published before 2000, in alphabetical order of title.",
+    "steps": [
+     "Fields needed: Title (from Book) and AuthorName (from Author), so two tables are needed.",
+     "SELECT Book.Title, Author.AuthorName",
+     "FROM Book, Author",
+     "Link the tables: AuthorID is the primary key of Author and a foreign key in Book: WHERE Book.AuthorID = Author.AuthorID",
+     "Add the filter with AND: AND Book.Year < 2000",
+     "Sort: ORDER BY Book.Title ASC"
+    ],
+    "ans": "SELECT Book.Title, Author.AuthorName FROM Book, Author WHERE Book.AuthorID = Author.AuthorID AND Book.Year < 2000 ORDER BY Book.Title ASC"
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.6.2",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.422Z"
+ },
+ "cs_aqa.6.3": {
+  "summary": "As well as retrieving data, SQL is used to **change** the data in a relational database. **INSERT INTO** adds a **new record** to a table, **UPDATE ... SET ... WHERE** changes the **values of fields in existing records**, and **DELETE FROM ... WHERE** removes **whole records**. The **WHERE** clause decides which records are affected: leaving it out of an UPDATE or DELETE changes or removes **every record** in the table, so writing a precise condition (usually on the primary key) is essential.",
+  "core": [
+   {
+    "h": "Changing data with SQL",
+    "p": "AQA requires you to be able to use SQL to **insert data into** a relational database using INSERT INTO, and to **edit and delete** data using UPDATE and DELETE. Unlike SELECT, these commands **permanently change** the stored data and do not return a results table.",
+    "bullets": [
+     "**INSERT INTO**: add a new record (row).",
+     "**UPDATE**: edit field values in one or more existing records.",
+     "**DELETE**: remove one or more whole records.",
+     "All three act on **one table** at a time.",
+     "UPDATE and DELETE use a **WHERE** condition, written exactly as in SELECT queries, to choose which records are affected.",
+     "Keywords in capitals, string values in quotes, numbers not in quotes: the same rules as SELECT."
+    ],
+    "table": {
+     "head": [
+      "Command",
+      "What it does",
+      "General form"
+     ],
+     "rows": [
+      [
+       "INSERT INTO",
+       "Adds a new record",
+       "INSERT INTO table (field1, field2) VALUES (value1, value2)"
+      ],
+      [
+       "UPDATE",
+       "Changes values in existing records",
+       "UPDATE table SET field1 = value1 WHERE condition"
+      ],
+      [
+       "DELETE",
+       "Removes whole records",
+       "DELETE FROM table WHERE condition"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Three verbs",
+      "p": "INSERT adds rows, UPDATE changes values, DELETE removes rows."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "INSERT INTO: syntax",
+    "p": "**INSERT INTO** adds **one new record** to a table. You name the table, list the fields in brackets, then give the matching values in brackets after **VALUES**. Values are matched to fields **by position**: the first value goes into the first listed field, and so on.",
+    "bullets": [
+     "INSERT INTO Pupil (PupilID, Name, Form) VALUES (4, 'Dev', '10C')",
+     "The number of values must equal the number of fields listed, in the **same order**.",
+     "Each value must match the field's **data type**: strings and dates in quotes, numbers without, Booleans as True/False.",
+     "Fields left out of the list are left empty (or take a default value), so the field list lets you insert partial records.",
+     "Shortened form when supplying a value for **every** field in the table's order: INSERT INTO Pupil VALUES (4, 'Dev', '10C')"
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Safer with field names",
+      "p": "Listing the field names makes your intent clear and still works if the table's column order is different. In exam answers it is the clearest way to earn every mark."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "INSERT INTO adds one new record. The values (4, 'Dev', '10C') are matched in order to the fields PupilID, Name and Form, and appear as a new row in the Pupil table.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"18\" font-size=\"12\" font-family=\"Courier New\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">INSERT INTO Pupil</text><text x=\"200\" y=\"34\" font-size=\"12\" font-family=\"Courier New\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">(PupilID, Name, Form)</text><text x=\"200\" y=\"50\" font-size=\"12\" font-family=\"Courier New\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">VALUES (4, 'Dev', '10C')</text><rect x=\"30\" y=\"66\" width=\"270\" height=\"88\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"66\" width=\"270\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"154\" width=\"270\" height=\"22\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"120\" y1=\"66\" x2=\"120\" y2=\"176\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"66\" x2=\"210\" y2=\"176\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"132\" x2=\"300\" y2=\"132\" stroke=\"#1b2540\"/><text x=\"75\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">PupilID</text><text x=\"165\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"255\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Form</text><text x=\"75\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"165\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Amy</text><text x=\"255\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"75\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"165\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ben</text><text x=\"255\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10B</text><text x=\"75\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"165\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Cara</text><text x=\"255\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"75\" y=\"169\" font-size=\"12\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"165\" y=\"169\" font-size=\"12\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">Dev</text><text x=\"255\" y=\"169\" font-size=\"12\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\" font-weight=\"bold\">10C</text><line x1=\"304\" y1=\"165\" x2=\"314\" y2=\"165\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"318\" y=\"169\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\">New record</text><text x=\"165\" y=\"202\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Values matched in order</text><text x=\"165\" y=\"222\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Table: Pupil</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "INSERT INTO: rules and pitfalls",
+    "p": "The DBMS checks a new record before storing it. Two checks matter most at GCSE: the **primary key must be unique**, and values must fit the field **data types**. A foreign key value should also match an existing record in the linked table.",
+    "bullets": [
+     "Inserting PupilID 2 when a record with PupilID 2 already exists is **rejected**: duplicate primary key.",
+     "Inserting 'ten' into an Integer field is rejected: wrong data type.",
+     "Inserting an Order with CustomerID 99 when there is no customer 99 breaks the link (referential integrity).",
+     "INSERT adds **exactly one** record per VALUES list; it never changes existing records.",
+     "No WHERE clause is used with INSERT INTO: the new record is not 'placed' anywhere in particular."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "No WHERE with INSERT",
+      "p": "INSERT INTO Pupil VALUES (...) WHERE ... is wrong. To change an existing record use UPDATE."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "UPDATE: syntax",
+    "p": "**UPDATE** changes values in records that **already exist**. Name the table, use **SET** to give each field its new value, then a **WHERE** condition to say which record(s) to change. Every record that meets the condition is changed.",
+    "bullets": [
+     "UPDATE Pupil SET Form = '11B' WHERE PupilID = 2",
+     "Several fields at once, separated by commas: UPDATE Pupil SET Form = '11B', Name = 'Benji' WHERE PupilID = 2",
+     "New values can be **calculated from the old value**: UPDATE Product SET Price = Price * 1.1 (a 10 percent rise for every product).",
+     "UPDATE Product SET Stock = Stock - 1 WHERE ProductID = 'P3' reduces one product's stock by 1.",
+     "The WHERE condition can use any operators: UPDATE Pupil SET Form = '11A' WHERE Form = '10A' moves the whole form up a year."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Pattern",
+      "p": "UPDATE table SET field = newValue WHERE condition"
+     },
+     {
+      "k": "tip",
+      "t": "Use the primary key",
+      "p": "To change **one particular** record, put the **primary key** in the WHERE clause (WHERE PupilID = 2). A condition such as WHERE Name = 'Ben' could match several pupils."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "UPDATE changes field values in existing records. Only the record that meets the WHERE condition (PupilID = 2) has its Form changed from 10B to 11B; the other records are untouched. Without the WHERE clause every pupil's Form would become 11B.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"18\" font-size=\"12\" font-family=\"Courier New\" fill=\"#92400e\" text-anchor=\"middle\" font-weight=\"bold\">UPDATE Pupil</text><text x=\"200\" y=\"34\" font-size=\"12\" font-family=\"Courier New\" fill=\"#92400e\" text-anchor=\"middle\" font-weight=\"bold\">SET Form = '11B'</text><text x=\"200\" y=\"50\" font-size=\"12\" font-family=\"Courier New\" fill=\"#92400e\" text-anchor=\"middle\" font-weight=\"bold\">WHERE PupilID = 2</text><rect x=\"30\" y=\"66\" width=\"270\" height=\"88\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"66\" width=\"270\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"110\" width=\"270\" height=\"22\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"66\" x2=\"120\" y2=\"154\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"66\" x2=\"210\" y2=\"154\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"132\" x2=\"300\" y2=\"132\" stroke=\"#1b2540\"/><text x=\"75\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">PupilID</text><text x=\"165\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"255\" y=\"81\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Form</text><text x=\"75\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"165\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Amy</text><text x=\"255\" y=\"103\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"75\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"165\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ben</text><text x=\"255\" y=\"125\" font-size=\"12\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">11B</text><text x=\"75\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"165\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Cara</text><text x=\"255\" y=\"147\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><line x1=\"304\" y1=\"121\" x2=\"314\" y2=\"121\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"318\" y=\"125\" font-size=\"11\" font-family=\"Arial\" fill=\"#92400e\">was 10B</text><text x=\"165\" y=\"182\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Only matching record changes</text><text x=\"165\" y=\"204\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">No WHERE: every record changes</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "UPDATE: what can go wrong",
+    "p": "UPDATE is powerful because it affects **every** record matching the condition. A missing or loose WHERE clause can silently overwrite large amounts of data, and there is no undo in a basic DBMS.",
+    "bullets": [
+     "UPDATE Pupil SET Form = '11B' with **no WHERE** sets every pupil's form to 11B.",
+     "A WHERE on a non-unique field (e.g. Surname = 'Smith') may change more records than intended.",
+     "Do not use UPDATE to add a new record: if no record matches the WHERE, **nothing** changes.",
+     "Use = in SET to assign, and = in WHERE to compare: they look the same but do different jobs.",
+     "Do not write the word TABLE: UPDATE Pupil, not UPDATE TABLE Pupil."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Missing WHERE",
+      "p": "The most serious SQL mistake: UPDATE or DELETE without WHERE affects **all records** in the table."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "DELETE: syntax",
+    "p": "**DELETE FROM** removes **whole records** from a table. You name the table and give a **WHERE** condition; every record meeting the condition is removed. You cannot delete a single field value with DELETE (to blank a value, use UPDATE).",
+    "bullets": [
+     "DELETE FROM Pupil WHERE PupilID = 3 removes one specific pupil.",
+     "DELETE FROM Pupil WHERE Form = '10A' removes every pupil in 10A.",
+     "DELETE FROM Order WHERE OrderDate < '01/01/2020' removes all old orders.",
+     "No field list is needed: the whole row goes. DELETE Name FROM Pupil is wrong.",
+     "DELETE FROM Pupil with **no WHERE** removes **every record**, leaving an empty table (the table structure itself remains)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Pattern",
+      "p": "DELETE FROM table WHERE condition"
+     },
+     {
+      "k": "warn",
+      "t": "Not DELETE *",
+      "p": "Do not write DELETE * FROM ... in AQA answers; the standard form is DELETE FROM table WHERE condition."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "DELETE FROM removes whole records. Every record meeting the condition Form = '10A' (Amy and Cara, struck through in red) is removed; Ben and Dev remain because their records do not meet the condition.",
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"200\" y=\"18\" font-size=\"12\" font-family=\"Courier New\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">DELETE FROM Pupil</text><text x=\"200\" y=\"34\" font-size=\"12\" font-family=\"Courier New\" fill=\"#b91c1c\" text-anchor=\"middle\" font-weight=\"bold\">WHERE Form = '10A'</text><rect x=\"30\" y=\"50\" width=\"270\" height=\"110\" fill=\"#ffffff\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"50\" width=\"270\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1b2540\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"72\" width=\"270\" height=\"22\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><rect x=\"30\" y=\"116\" width=\"270\" height=\"22\" fill=\"#fecaca\" stroke=\"#b91c1c\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"160\" stroke=\"#1b2540\"/><line x1=\"210\" y1=\"50\" x2=\"210\" y2=\"160\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"94\" x2=\"300\" y2=\"94\" stroke=\"#1b2540\"/><line x1=\"30\" y1=\"138\" x2=\"300\" y2=\"138\" stroke=\"#1b2540\"/><text x=\"75\" y=\"65\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">PupilID</text><text x=\"165\" y=\"65\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Name</text><text x=\"255\" y=\"65\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\" font-weight=\"bold\">Form</text><text x=\"75\" y=\"87\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">1</text><text x=\"165\" y=\"87\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Amy</text><text x=\"255\" y=\"87\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"75\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">2</text><text x=\"165\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Ben</text><text x=\"255\" y=\"109\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10B</text><text x=\"75\" y=\"131\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">3</text><text x=\"165\" y=\"131\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Cara</text><text x=\"255\" y=\"131\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10A</text><text x=\"75\" y=\"153\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">4</text><text x=\"165\" y=\"153\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Dev</text><text x=\"255\" y=\"153\" font-size=\"12\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">10C</text><line x1=\"36\" y1=\"83\" x2=\"294\" y2=\"83\" stroke=\"#b91c1c\" stroke-width=\"2\"/><line x1=\"36\" y1=\"127\" x2=\"294\" y2=\"127\" stroke=\"#b91c1c\" stroke-width=\"2\"/><text x=\"308\" y=\"87\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\">Deleted</text><text x=\"308\" y=\"131\" font-size=\"11\" font-family=\"Arial\" fill=\"#b91c1c\">Deleted</text><text x=\"165\" y=\"186\" font-size=\"11\" font-family=\"Arial\" fill=\"#1b2540\" text-anchor=\"middle\">Whole records removed</text><text x=\"165\" y=\"206\" font-size=\"11\" font-family=\"Arial\" fill=\"#166534\" text-anchor=\"middle\">Ben and Dev remain</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "DELETE in a relational database",
+    "p": "Because tables are linked by keys, deleting a record can affect related records in another table. If a customer is deleted but their orders remain, those orders contain a **foreign key that no longer matches any primary key**, so they point to nothing.",
+    "bullets": [
+     "Deleting Customer C1 while Order records still contain CustID C1 leaves 'orphan' orders.",
+     "A well-configured DBMS can **block** such a delete or also delete the linked records, to keep referential integrity.",
+     "Safer approach in practice: delete the dependent records (orders) first, or keep the customer record.",
+     "Deleting an Order record never affects the Customer table: deleting from the 'many' side is safe."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Higher-level answers",
+      "p": "In an extended question, mentioning that deleting a record whose primary key is used as a foreign key elsewhere can break the links shows grade 9 understanding."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Choosing the right command",
+    "p": "Exam questions describe a change in English. Decide first whether a record is being **added**, **changed** or **removed**.",
+    "bullets": [
+     "'A new member joins' -> INSERT INTO.",
+     "'A member changes their phone number' -> UPDATE ... SET Phone = ... WHERE MemberID = ...",
+     "'All prices rise by 5%' -> UPDATE Product SET Price = Price * 1.05 (no WHERE needed because every record should change).",
+     "'A member leaves' -> DELETE FROM Member WHERE MemberID = ...",
+     "'Remove a member's phone number but keep the member' -> UPDATE (set Phone to an empty value), not DELETE."
+    ],
+    "table": {
+     "head": [
+      "Situation",
+      "Command",
+      "Uses WHERE?"
+     ],
+     "rows": [
+      [
+       "Add a record",
+       "INSERT INTO ... VALUES",
+       "No"
+      ],
+      [
+       "Change some values",
+       "UPDATE ... SET",
+       "Yes (unless every record should change)"
+      ],
+      [
+       "Remove records",
+       "DELETE FROM",
+       "Yes (unless emptying the table)"
+      ]
+     ]
+    },
+    "callouts": [],
+    "fig": []
+   },
+   {
+    "h": "Writing values correctly",
+    "p": "The same value-formatting rules apply to VALUES lists, SET assignments and WHERE conditions. Getting them right shows you understand data types.",
+    "bullets": [
+     "**Strings**: in quotation marks: 'Dev', '10C', 'B12'.",
+     "**Integers and reals**: no quotes: 4, 2.99.",
+     "**Booleans**: True or False, no quotes.",
+     "**Dates**: in quotes in a consistent format, e.g. '15/09/2025'.",
+     "Codes containing letters or leading zeros (e.g. phone '01632 960123', product 'P3') are **strings**, so quote them.",
+     "Separate multiple values or assignments with **commas**."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Field list vs value list",
+      "p": "Field names in INSERT brackets are not quoted; the values are quoted only if they are strings or dates."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "Tracing changes to a table",
+    "p": "Some questions ask you to show the contents of a table after one or more commands run. Apply each command **in order** to the current state of the table.",
+    "bullets": [
+     "INSERT: add the new row; the existing rows are unchanged.",
+     "UPDATE: find every row that meets WHERE, change only the fields named in SET.",
+     "DELETE: find every row that meets WHERE and remove the entire row.",
+     "Later commands act on the table as already changed by earlier ones.",
+     "Check the record count: INSERT adds 1; DELETE removes as many as match; UPDATE leaves the count unchanged."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Order matters",
+      "p": "If an UPDATE moves a pupil into 10A and then DELETE removes all of 10A, that pupil is deleted too."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "A class register",
+   "p": "Think of a table as a teacher's register. INSERT INTO is writing a new pupil's line at the bottom when they join. UPDATE is crossing out and correcting one entry on an existing line, such as a new form group, after finding the right pupil by their unique number. DELETE is striking out a pupil's entire line when they leave. The WHERE clause is the teacher's finger pointing to the right line; forget it and the change is applied to every line in the register. Where it breaks down: a paper register keeps crossed-out lines visible and the teacher would notice a silly change, but a DBMS removes data permanently and carries out exactly what the SQL says without questioning it."
+  },
+  "terms": [
+   {
+    "t": "INSERT INTO",
+    "d": "SQL command that adds a new record to a table."
+   },
+   {
+    "t": "VALUES",
+    "d": "Keyword in INSERT INTO followed by the list of data items for the new record, in field order."
+   },
+   {
+    "t": "UPDATE",
+    "d": "SQL command that changes values in existing records of a table."
+   },
+   {
+    "t": "SET",
+    "d": "Keyword in UPDATE that assigns new values to named fields."
+   },
+   {
+    "t": "DELETE FROM",
+    "d": "SQL command that removes whole records from a table."
+   },
+   {
+    "t": "WHERE",
+    "d": "Clause giving the condition that decides which records an UPDATE or DELETE affects."
+   },
+   {
+    "t": "Record",
+    "d": "One row of a table: all the data about one item."
+   },
+   {
+    "t": "Field",
+    "d": "One column of a table: a single attribute stored for every record."
+   },
+   {
+    "t": "Primary key",
+    "d": "A field that uniquely identifies each record; ideal in WHERE to target one record."
+   },
+   {
+    "t": "Foreign key",
+    "d": "A field in one table that is the primary key of another table."
+   },
+   {
+    "t": "Duplicate key",
+    "d": "An attempt to insert a primary key value that already exists; the DBMS rejects it."
+   },
+   {
+    "t": "Referential integrity",
+    "d": "Ensuring every foreign key value matches an existing primary key in the linked table."
+   },
+   {
+    "t": "Orphan record",
+    "d": "A record whose foreign key refers to a record that has been deleted."
+   },
+   {
+    "t": "Data type",
+    "d": "The kind of data a field holds, which inserted and updated values must match."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "INSERT INTO Pupil (4, 'Dev', '10C')",
+    "r": "INSERT INTO Pupil (PupilID, Name, Form) VALUES (4, 'Dev', '10C') (VALUES keyword required)."
+   },
+   {
+    "w": "UPDATE Pupil Form = '11B' WHERE PupilID = 2",
+    "r": "UPDATE Pupil SET Form = '11B' WHERE PupilID = 2 (SET keyword required)."
+   },
+   {
+    "w": "UPDATE Pupil SET Form = '11B' (to change one pupil).",
+    "r": "Add WHERE PupilID = 2, otherwise every record is changed."
+   },
+   {
+    "w": "DELETE Name FROM Pupil WHERE PupilID = 3",
+    "r": "DELETE FROM Pupil WHERE PupilID = 3: DELETE removes whole records, not single fields."
+   },
+   {
+    "w": "DELETE FROM Pupil (to remove one pupil).",
+    "r": "DELETE FROM Pupil WHERE PupilID = 3; without WHERE every record is deleted."
+   },
+   {
+    "w": "Using UPDATE to add a new customer.",
+    "r": "Use INSERT INTO; UPDATE only changes records that already exist."
+   },
+   {
+    "w": "INSERT INTO Product VALUES (P5, Ruler, '1.50')",
+    "r": "INSERT INTO Product VALUES ('P5', 'Ruler', 1.50): strings quoted, numbers not."
+   },
+   {
+    "w": "Targeting a record with WHERE Name = 'Ben'.",
+    "r": "Use the primary key, WHERE PupilID = 2, because names may not be unique."
+   },
+   {
+    "w": "Putting WHERE on an INSERT INTO statement.",
+    "r": "INSERT INTO has no WHERE clause; it simply adds a new record."
+   }
+  ],
+  "exam": [
+   {
+    "q": "State the SQL command used to add a new record to a table.",
+    "marks": 1,
+    "model": [
+     "INSERT (INTO);"
+    ],
+    "tip": "One word answer is fine."
+   },
+   {
+    "q": "Explain the difference between the SQL commands UPDATE and DELETE.",
+    "marks": 2,
+    "model": [
+     "UPDATE changes/edits the values of fields in existing records;",
+     "DELETE removes whole records from the table;"
+    ],
+    "tip": "Contrast what each does to records."
+   },
+   {
+    "q": "A table Member has fields MemberID, FirstName, Surname, Phone. Write an SQL statement to add a new member: MemberID 107, FirstName Zara, Surname Okafor, Phone 07700 900123.",
+    "marks": 3,
+    "model": [
+     "INSERT INTO Member;",
+     "(MemberID, FirstName, Surname, Phone) (field list, or omitted if all values given in order);",
+     "VALUES (107, 'Zara', 'Okafor', '07700 900123');"
+    ],
+    "tip": "Phone is a string so needs quotes; 107 is a number so does not."
+   },
+   {
+    "q": "Write an SQL statement to change the phone number of member 107 to 07700 900456.",
+    "marks": 3,
+    "model": [
+     "UPDATE Member;",
+     "SET Phone = '07700 900456';",
+     "WHERE MemberID = 107;"
+    ],
+    "tip": "Target the record by its primary key."
+   },
+   {
+    "q": "Write an SQL statement to remove member 102 from the Member table.",
+    "marks": 2,
+    "model": [
+     "DELETE FROM Member;",
+     "WHERE MemberID = 102;"
+    ],
+    "tip": "No field list after DELETE."
+   },
+   {
+    "q": "A student wrote: DELETE FROM Member. Explain the effect of this statement.",
+    "marks": 2,
+    "model": [
+     "There is no WHERE clause;",
+     "So every record in the Member table would be deleted (the table becomes empty);"
+    ],
+    "tip": "Identify the missing WHERE and its consequence."
+   },
+   {
+    "q": "Explain why it is better to use MemberID rather than Surname in the WHERE clause when updating a member's details.",
+    "marks": 2,
+    "model": [
+     "MemberID is the primary key so it is unique / identifies exactly one record;",
+     "Surname may not be unique, so several members' records could be changed by mistake;"
+    ],
+    "tip": "Link uniqueness to the risk of changing the wrong records."
+   },
+   {
+    "q": "A table Product has fields ProductID, Name, Price, Stock. Write one SQL statement that increases the price of every product by 10%.",
+    "marks": 3,
+    "model": [
+     "UPDATE Product;",
+     "SET Price = Price * 1.1;",
+     "No WHERE clause (so all records are updated);"
+    ],
+    "tip": "The new value is calculated from the old value of the same field."
+   },
+   {
+    "q": "Write an SQL statement that removes all products that have a Stock of 0 and a Price of less than 1.00.",
+    "marks": 3,
+    "model": [
+     "DELETE FROM Product;",
+     "WHERE Stock = 0;",
+     "AND Price < 1.00;"
+    ],
+    "tip": "Both conditions must be complete and joined with AND."
+   },
+   {
+    "q": "A school database has tables Student(StudentID, Name, Form) and ClubMember(ClubMemberID, StudentID, ClubName). Student S14 has left the school and is in two clubs. Describe, with SQL, how the database should be updated, and explain why the order of the statements matters.",
+    "marks": 6,
+    "model": [
+     "DELETE FROM ClubMember;",
+     "WHERE StudentID = 'S14';",
+     "DELETE FROM Student;",
+     "WHERE StudentID = 'S14';",
+     "Delete the ClubMember records first because StudentID there is a foreign key referring to the Student table;",
+     "Deleting the Student record first would leave ClubMember records whose foreign key matches no student (orphan records / loss of referential integrity), or the DBMS may refuse the delete;"
+    ],
+    "tip": "Give correct SQL for both tables and explain the key-link reasoning."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Table Stock(ItemID, Name, Qty) holds (1, Pen, 40), (2, Pad, 15), (3, Ink, 0). Show the table after these run in order: INSERT INTO Stock (ItemID, Name, Qty) VALUES (4, 'Ruler', 25); UPDATE Stock SET Qty = Qty - 5 WHERE Qty < 30; DELETE FROM Stock WHERE Qty <= 0.",
+    "steps": [
+     "INSERT: add (4, Ruler, 25). Table: Pen 40, Pad 15, Ink 0, Ruler 25.",
+     "UPDATE WHERE Qty < 30: Pad 15, Ink 0 and Ruler 25 match (Pen 40 does not).",
+     "Subtract 5 from each match: Pad 10, Ink -5, Ruler 20. Pen stays 40.",
+     "DELETE WHERE Qty <= 0: Ink (-5) matches and is removed.",
+     "Final count check: 3 + 1 inserted - 1 deleted = 3 records."
+    ],
+    "ans": "(1, Pen, 40), (2, Pad, 10), (4, Ruler, 20)."
+   },
+   {
+    "q": "A library table Book(BookID, Title, Author, OnLoan) needs three changes: add book B210 'Holes' by Louis Sachar, not on loan; mark book B105 as on loan; remove book B033. Write the SQL.",
+    "steps": [
+     "Adding a record needs INSERT INTO with values matching the field types: BookID and text in quotes, OnLoan is Boolean.",
+     "INSERT INTO Book (BookID, Title, Author, OnLoan) VALUES ('B210', 'Holes', 'Louis Sachar', False)",
+     "Changing an existing value needs UPDATE with SET and a WHERE on the primary key.",
+     "UPDATE Book SET OnLoan = True WHERE BookID = 'B105'",
+     "Removing a record needs DELETE FROM with WHERE on the primary key.",
+     "DELETE FROM Book WHERE BookID = 'B033'"
+    ],
+    "ans": "INSERT INTO Book (BookID, Title, Author, OnLoan) VALUES ('B210', 'Holes', 'Louis Sachar', False); UPDATE Book SET OnLoan = True WHERE BookID = 'B105'; DELETE FROM Book WHERE BookID = 'B033'"
+   }
+  ],
+  "svg": [],
+  "pid": "cs_aqa.6.3",
+  "sid": "cs_aqa",
+  "v": 2,
+  "src": "pre",
+  "by": "claude/claude-opus-5-5",
+  "ts": "2026-12-12T01:34:03.444Z"
+ }
+}

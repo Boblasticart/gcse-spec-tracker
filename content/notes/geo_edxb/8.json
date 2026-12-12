@@ -1697,5 +1697,513 @@
   "src": "pre",
   "by": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
   "ts": "2026-12-11T02:10:07.872Z"
+ },
+ "geo_edxb.8.2": {
+  "summary": "Primary fieldwork on a river involves selecting appropriate methods, collecting quantitative and qualitative data, and ensuring accuracy and safety. Methods include longitudinal profiling, cross‑section surveys, flow measurement (velocity, discharge), sediment sampling and water quality testing. Each method must be linked to the research question, recorded systematically, and evaluated for reliability and limitations.",
+  "core": [
+   {
+    "h": "1. Choosing the River Site",
+    "p": "The first step is to pick a river stretch that will answer the enquiry. Consider accessibility, safety, representativeness and the presence of key features such as bends, confluences or flood‑plains.",
+    "bullets": [
+     "Use OS maps and satellite imagery to locate potential sites.",
+     "Check landowner permission and any protected status.",
+     "Ensure a safe working distance from fast‑flowing water.",
+     "Select a reach that shows variation in gradient or channel type if needed."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Site selection tip",
+      "p": "A 500 m stretch is usually sufficient for longitudinal profiling while still manageable in a day."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "2. Longitudinal Profile Survey",
+    "p": "A longitudinal profile records the change in river elevation along the chosen reach, showing gradient and potential energy.",
+    "bullets": [
+     "Use a handheld GPS or a surveyor’s levelling staff with a spirit level.",
+     "Record elevation at regular intervals (e.g., every 10 m).",
+     "Plot distance (x‑axis) against elevation (y‑axis) on graph paper or digitally."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Longitudinal profile",
+      "p": "A graph showing river elevation against downstream distance."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Longitudinal profile of a 500 m river reach showing steep upper section and gentle lower section.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <polyline points=\"30,200 80,150 130,120 180,100 230,90 280,85 330,80\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"30\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">0 m</text><text x=\"330\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">500 m</text><text x=\"10\" y=\"30\" font-size=\"12\" fill=\"#1b2540\">Elevation (m)</text><text x=\"10\" y=\"210\" font-size=\"12\" fill=\"#1b2540\">0</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "3. Cross‑Section Survey",
+    "p": "Cross‑sections reveal channel shape, width, depth and bank angles – essential for flood‑risk analysis.",
+    "bullets": [
+     "Select at least three evenly spaced stations (e.g., every 100 m).",
+     "Use a weighted tape or laser rangefinder from one bank to the other.",
+     "Measure depth at regular intervals (e.g., every 0.5 m).",
+     "Record bank material and vegetation."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why multiple stations?",
+      "p": "They capture variation in channel form, which influences flow velocity and flood storage."
+     }
+    ],
+    "fig": [
+     {
+      "cap": "Typical river cross‑section showing measurement points for width and depth.",
+      "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"50\" y=\"50\" width=\"300\" height=\"150\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/> <line x1=\"150\" y1=\"200\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <line x1=\"250\" y1=\"200\" x2=\"250\" y2=\"140\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"45\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">Bank</text><text x=\"345\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">Bank</text><text x=\"145\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">Depth</text></svg>"
+     }
+    ]
+   },
+   {
+    "h": "4. Flow Velocity Measurement (Current Meter)",
+    "p": "Velocity is measured with a handheld current meter (e.g., a propeller or electromagnetic device).",
+    "bullets": [
+     "Take readings at 0.6 × depth (mid‑depth) and at 0.2 × depth from each bank (surface‑adjusted).",
+     "Average the three readings to obtain mean velocity (V̅).",
+     "Record water temperature – it affects instrument calibration."
+    ],
+    "table": {
+     "head": [
+      "Position",
+      "Depth fraction",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Mid‑depth",
+       "0.6 × depth",
+       "Represents bulk flow"
+      ],
+      [
+       "Near‑bank",
+       "0.2 × depth",
+       "Accounts for slower water near banks"
+      ]
+     ]
+    },
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common error",
+      "p": "Do NOT use surface velocity alone; it over‑estimates discharge."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "5. Discharge Calculation (Continuity Equation)",
+    "p": "Discharge (Q) is the volume of water passing a cross‑section per unit time.",
+    "bullets": [
+     "Q = A × V̅",
+     "A = width × average depth (or calculate area from detailed cross‑section).",
+     "Repeat at each cross‑section to see how discharge changes downstream."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Discharge",
+      "p": "The product of cross‑sectional area and mean velocity (m³ s⁻¹)."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "6. Sediment Sampling (Bedload & Suspended Load)",
+    "p": "Sediment data explain erosion and deposition patterns, key for flood‑risk and river management.",
+    "bullets": [
+     "Bedload: use a hand‑rake or pebble‑cutter at each cross‑section; weigh and size‑classify collected material.",
+     "Suspended load: collect water in a 1 L bottle, filter through a pre‑weighed filter paper, dry and weigh residue.",
+     "Record grain‑size distribution (e.g., <0.063 mm, 0.063‑0.2 mm, >0.2 mm)."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why both loads?",
+      "p": "Bedload moves the riverbed, while suspended load influences water turbidity and flood conveyance."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "7. Water Quality Testing",
+    "p": "Basic physico‑chemical parameters help assess river health and potential pressures.",
+    "bullets": [
+     "pH meter – record to one decimal place.",
+     "Dissolved oxygen (DO) probe – note temperature‑corrected value.",
+     "Electrical conductivity (EC) – indicates ion concentration.",
+     "Take three replicate samples at each station for reliability."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Field safety",
+      "p": "Wear waterproof gloves and avoid sampling after heavy rain to prevent skewed results."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "8. Photographic & Sketch Evidence",
+    "p": "Visual records support quantitative data and aid later evaluation.",
+    "bullets": [
+     "Take a wide‑angle photo of each cross‑section station.",
+     "Sketch bank vegetation, erosion features (e.g., cut‑banks, point bars).",
+     "Include a scale bar (e.g., 1 m) in every photo."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Field sketch",
+      "p": "A hand‑drawn diagram that records spatial features not captured by instruments."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "9. Data Recording & Organisation",
+    "p": "Accurate, systematic recording is essential for later analysis and for meeting the assessment criteria.",
+    "bullets": [
+     "Use a waterproof field notebook or a tablet with backup.",
+     "Enter data in tables immediately: elevation, width, depth, velocity, discharge, sediment mass, water quality.",
+     "Number each entry and cross‑reference with photographs/sketches.",
+     "Check units and significant figures on the spot."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "warn",
+      "t": "Common trap",
+      "p": "Leaving blanks for later completion leads to lost or inaccurate data."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "10. Safety, Ethics & Environmental Impact",
+    "p": "Fieldwork must be safe, ethical and minimise disturbance to the river ecosystem.",
+    "bullets": [
+     "Carry a first‑aid kit, life‑jacket and a rope for steep banks.",
+     "Never work alone – use a buddy system.",
+     "Obtain permission from landowners and follow any protected‑area regulations.",
+     "Return any disturbed sediment to its original location where possible."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "key",
+      "t": "Why ethics matter",
+      "p": "Marks are awarded for recognising the impact of data collection on the river environment."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "11. Evaluating Method Reliability",
+    "p": "Evaluation is a required part of the enquiry; consider accuracy, precision and representativeness.",
+    "bullets": [
+     "Instrument error: ±0.5 m s⁻¹ for velocity meters, ±0.1 m for depth gauges.",
+     "Human error: timing of current‑meter readings, inconsistent sampling depth.",
+     "Temporal limitation: data represent a snapshot, not seasonal variation.",
+     "Spatial limitation: only one reach surveyed – may not reflect whole basin."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "tip",
+      "t": "Exam tip",
+      "p": "Link each limitation directly to the research question for maximum marks."
+     }
+    ],
+    "fig": []
+   },
+   {
+    "h": "12. Linking Methods to the Enquiry",
+    "p": "Every method must be justified as the best way to answer the specific question about flood risk, sediment transport or water quality.",
+    "bullets": [
+     "If the enquiry asks about flood‑risk, emphasise discharge and cross‑section data.",
+     "For sediment‑transport questions, focus on bedload and suspended‑load sampling.",
+     "When water‑quality pressures are the focus, highlight pH, DO and EC measurements."
+    ],
+    "table": null,
+    "callouts": [
+     {
+      "k": "def",
+      "t": "Primary fieldwork method",
+      "p": "A data‑collection technique carried out by the student on site, forming the core evidence for the enquiry."
+     }
+    ],
+    "fig": []
+   }
+  ],
+  "analogy": {
+   "t": "River as a Highway",
+   "p": "Think of a river like a busy highway: the longitudinal profile is the road’s elevation map, cross‑sections are the lane widths, velocity is the speed of traffic, and discharge is the total number of cars passing per hour. Just as traffic flow changes when the road narrows or steepens, water flow changes with channel shape and gradient. The analogy breaks down because rivers can erode and change shape, whereas a highway’s geometry is fixed."
+  },
+  "terms": [
+   {
+    "t": "Longitudinal profile",
+    "d": "A graph of river elevation against downstream distance."
+   },
+   {
+    "t": "Cross‑section",
+    "d": "A vertical slice of the river channel showing width, depth and bank shape."
+   },
+   {
+    "t": "Mean velocity (V̅)",
+    "d": "Average speed of water across a cross‑section, usually measured in m s⁻¹."
+   },
+   {
+    "t": "Discharge (Q)",
+    "d": "Volume of water flowing past a point per unit time; Q = A × V̅ (m³ s⁻¹)."
+   },
+   {
+    "t": "Bedload",
+    "d": "Coarse sediment that rolls, slides or hops along the river bed."
+   },
+   {
+    "t": "Suspended load",
+    "d": "Fine sediment kept in suspension by turbulence."
+   },
+   {
+    "t": "pH",
+    "d": "Measure of water acidity or alkalinity on a scale of 0‑14."
+   },
+   {
+    "t": "Dissolved oxygen (DO)",
+    "d": "Amount of oxygen dissolved in water, indicating water quality."
+   },
+   {
+    "t": "Electrical conductivity (EC)",
+    "d": "Ability of water to conduct electricity, reflecting ion concentration."
+   },
+   {
+    "t": "Current meter",
+    "d": "Hand‑held instrument (propeller or electromagnetic) used to measure water velocity."
+   },
+   {
+    "t": "Continuity equation",
+    "d": "Mathematical expression Q = A × V̅ linking area, velocity and discharge."
+   },
+   {
+    "t": "Field sketch",
+    "d": "Hand‑drawn diagram recording spatial features observed on site."
+   },
+   {
+    "t": "Sampling replicate",
+    "d": "Taking multiple samples at the same station to improve reliability."
+   },
+   {
+    "t": "Instrument error",
+    "d": "The inherent limitation of a measuring device, expressed as ± value."
+   },
+   {
+    "t": "Human error",
+    "d": "Mistakes made by the observer, such as mis‑reading instruments or timing errors."
+   },
+   {
+    "t": "Representativeness",
+    "d": "Degree to which the sampled reach reflects conditions of the whole river basin."
+   },
+   {
+    "t": "Safety protocol",
+    "d": "Procedures (life‑jacket, buddy system, first aid) to minimise risk during fieldwork."
+   }
+  ],
+  "mistakes": [
+   {
+    "w": "Only measure surface velocity and use it as discharge",
+    "r": "Take velocity at 0.6 × depth and near‑bank positions; average them to obtain mean velocity."
+   },
+   {
+    "w": "Use a single cross‑section for the whole reach",
+    "r": "Survey at least three evenly spaced cross‑sections to capture channel variability."
+   },
+   {
+    "w": "Record depth only at the deepest point",
+    "r": "Measure depth at regular intervals across the width to calculate accurate area."
+   },
+   {
+    "w": "Ignore temperature when using a current meter",
+    "r": "Record water temperature and apply the instrument’s temperature correction factor."
+   },
+   {
+    "w": "Do not calibrate pH meter before use",
+    "r": "Calibrate pH meter with standard buffers (pH 4, 7, 10) on site."
+   },
+   {
+    "w": "Leave gaps in data tables to fill later",
+    "r": "Enter data immediately; blanks lead to loss of accuracy and marks."
+   },
+   {
+    "w": "Collect sediment only from one bank",
+    "r": "Sample bedload from both banks and the centre to obtain a representative grain‑size distribution."
+   },
+   {
+    "w": "Take photographs without a scale bar",
+    "r": "Include a 1 m scale bar in every photo for later measurement."
+   },
+   {
+    "w": "Assume discharge is constant downstream",
+    "r": "Calculate discharge at each cross‑section; it may change due to tributary input or losses."
+   },
+   {
+    "w": "Never mention safety in the evaluation",
+    "r": "Discuss safety measures and any limitations they imposed on data collection for full marks."
+   }
+  ],
+  "exam": [
+   {
+    "q": "Explain why velocity measurements are taken at 0.6 × depth and 0.2 × depth from each bank when calculating mean river velocity.",
+    "marks": 4,
+    "model": [
+     "0.6 × depth gives a value close to the average velocity of the whole water column (bulk flow).",
+     "0.2 × depth from each bank accounts for slower water near the banks.",
+     "Averaging the three readings reduces error and provides a more accurate V̅."
+    ],
+    "tip": "Mention the velocity profile (faster centre, slower edges) – examiners look for this reasoning."
+   },
+   {
+    "q": "A student measures river width as 12 m and records depths of 0.8 m, 1.2 m and 0.6 m at three equally spaced points across the channel. Calculate the cross‑sectional area.",
+    "marks": 3,
+    "model": [
+     "Area = average depth × width.",
+     "Average depth = (0.8+1.2+0.6)/3 = 0.87 m.",
+     "Area = 0.87 m × 12 m = 10.44 m²."
+    ],
+    "tip": "Show the averaging step – it earns the mark for method."
+   },
+   {
+    "q": "State two limitations of using a handheld current meter for measuring river velocity.",
+    "marks": 2,
+    "model": [
+     "Instrument error (±0.5 m s⁻¹).",
+     "Human reaction time when timing the propeller."
+    ],
+    "tip": "Give one technical and one human‑error limitation for maximum marks."
+   },
+   {
+    "q": "Describe how you would collect a suspended‑load sample and how you would determine its concentration.",
+    "marks": 6,
+    "model": [
+     "Collect 1 L of river water in a clean bottle.",
+     "Filter the water through a pre‑weighed filter paper using a portable filter holder.",
+     "Dry the filter in a portable oven or air‑dry for a set time.",
+     "Weigh the dried filter; subtract the pre‑weighed mass to obtain sediment mass.",
+     "Calculate concentration = sediment mass (g) / volume filtered (L).",
+     "Repeat three times for reliability."
+    ],
+    "tip": "Include the need for replicates and mention drying to constant weight."
+   },
+   {
+    "q": "Why is it important to take photographs with a scale bar when conducting river fieldwork?",
+    "marks": 2,
+    "model": [
+     "A scale bar allows measurements to be taken from the image later.",
+     "It ensures that features can be compared quantitatively between sites."
+    ],
+    "tip": "Link directly to later analysis – examiners reward this link."
+   },
+   {
+    "q": "A river reach has a mean velocity of 0.9 m s⁻¹ and a cross‑sectional area of 8.5 m². Calculate the discharge and state the units.",
+    "marks": 3,
+    "model": [
+     "Q = A × V̅ = 8.5 m² × 0.9 m s⁻¹ = 7.65 m³ s⁻¹.",
+     "Units are cubic metres per second (m³ s⁻¹)."
+    ],
+    "tip": "Show the formula before substituting numbers."
+   },
+   {
+    "q": "List three pieces of equipment you would need for a primary fieldwork investigation of a river and give one safety consideration for each.",
+    "marks": 6,
+    "model": [
+     "Current meter – keep dry and check battery before use.",
+     "Portable pH meter – calibrate with buffers on site.",
+     "Weighted tape measure – use a rope and wear gloves when measuring steep banks."
+    ],
+    "tip": "Pair each item with a relevant safety or accuracy point."
+   },
+   {
+    "q": "Explain how the longitudinal profile can help predict flood risk in the upper versus lower reaches of a river.",
+    "marks": 8,
+    "model": [
+     "A steep gradient in the upper reach gives high flow velocity, reducing water depth and flood risk.",
+     "A gentle gradient in the lower reach slows water, increasing depth and likelihood of over‑bank flow.",
+     "The profile shows where energy is lost, indicating potential zones of water storage and inundation.",
+     "Link to discharge calculations – lower gradient leads to higher discharge for the same rainfall input."
+    ],
+    "tip": "Structure answer: describe profile, relate gradient to velocity, then to flood risk."
+   },
+   {
+    "q": "During a field trip you notice that the river bank is heavily vegetated. How might this affect your cross‑section measurements and subsequent analysis?",
+    "marks": 4,
+    "model": [
+     "Vegetation can obscure the true bank line, leading to over‑estimation of width.",
+     "Roots may create irregularities in depth measurements.",
+     "You should note vegetation and, if possible, measure to the edge of the root zone for consistency.",
+     "Failure to account for it may cause errors in area and discharge calculations."
+    ],
+    "tip": "Mention both measurement error and how to mitigate it."
+   }
+  ],
+  "worked": [
+   {
+    "q": "Calculate discharge using the following data: width = 15 m, depth measurements across the width = 0.5 m, 0.7 m, 0.9 m, 0.8 m, 0.6 m; mean velocity = 1.2 m s⁻¹.",
+    "steps": [
+     "Average depth = (0.5+0.7+0.9+0.8+0.6)/5 = 0.7 m.",
+     "Area = width × average depth = 15 m × 0.7 m = 10.5 m².",
+     "Discharge Q = A × V̅ = 10.5 m² × 1.2 m s⁻¹ = 12.6 m³ s⁻¹."
+    ],
+    "ans": "Q = 12.6 m³ s⁻¹"
+   },
+   {
+    "q": "A suspended‑load sample yields 0.35 g of sediment from 500 mL of water. Determine the concentration in mg L⁻¹.",
+    "steps": [
+     "Convert 0.35 g to mg: 0.35 g × 1000 = 350 mg.",
+     "Convert 500 mL to L: 500 mL = 0.5 L.",
+     "Concentration = 350 mg / 0.5 L = 700 mg L⁻¹."
+    ],
+    "ans": "700 mg L⁻¹"
+   },
+   {
+    "q": "You measured velocity at three points: 0.8 m s⁻¹ (mid‑depth), 0.5 m s⁻¹ (0.2 × depth near left bank), 0.6 m s⁻¹ (0.2 × depth near right bank). Calculate the mean velocity.",
+    "steps": [
+     "Mean velocity V̅ = (0.8 + 0.5 + 0.6) / 3 = 1.9 / 3 = 0.63 m s⁻¹."
+    ],
+    "ans": "V̅ = 0.63 m s⁻¹"
+   }
+  ],
+  "svg": [
+   {
+    "cap": "Longitudinal profile of a river reach showing change in gradient.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"30\" y=\"30\" width=\"340\" height=\"180\" fill=\"#dbeafe\" stroke=\"#1b2540\"/> <polyline points=\"30,200 80,150 130,120 180,100 230,90 280,85 330,80\" fill=\"none\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"30\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">0 m</text><text x=\"330\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">500 m</text><text x=\"10\" y=\"30\" font-size=\"12\" fill=\"#1b2540\">Elevation (m)</text></svg>"
+   },
+   {
+    "cap": "Typical river cross‑section with measurement points for width and depth.",
+    "svg": "<svg viewBox=\"0 0 400 240\"><rect x=\"50\" y=\"50\" width=\"300\" height=\"150\" fill=\"#fde68a\" stroke=\"#1b2540\"/> <line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#1b2540\" stroke-width=\"2\"/> <line x1=\"150\" y1=\"200\" x2=\"150\" y2=\"120\" stroke=\"#1b2540\" stroke-width=\"2\"/> <line x1=\"250\" y1=\"200\" x2=\"250\" y2=\"140\" stroke=\"#1b2540\" stroke-width=\"2\"/> <text x=\"45\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">Bank</text><text x=\"345\" y=\"215\" font-size=\"12\" fill=\"#1b2540\">Bank</text><text x=\"145\" y=\"115\" font-size=\"12\" fill=\"#1b2540\">Depth</text></svg>"
+   }
+  ],
+  "pid": "geo_edxb.8.2",
+  "sid": "geo_edxb",
+  "v": 2,
+  "src": "pre",
+  "by": "groq/openai/gpt-oss-120b",
+  "ts": "2026-12-12T01:49:11.600Z"
  }
 }
