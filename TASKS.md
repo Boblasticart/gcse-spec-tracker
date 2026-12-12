@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       running since 2026-12-11 01:10 UTC, session session_01Sm3c8iW7iHBrAKHTSL42NN
+RUN LOCK:       running since 2026-12-12 01:10 UTC, session session_01Sm3c8hAnb47sV5aMVvMBJ9
 CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-11 run IN PROGRESS (if still here, it was cut off). 10 Dec run (cut off before logging): 22 pe_aqa + 66 cs_edx. 11 Dec so far: 61 cs_eduqas (finished) + 11 cs_aqa (0.0-1.4). Next: cs_aqa 1.5 onwards, then (backwards through pipeline order) rs_ocr. Subagents: 4 points each, ~100k tokens each; brief = scratchpad brief.md style (prompt, write, check until OK).
