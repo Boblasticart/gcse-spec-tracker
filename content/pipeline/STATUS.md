@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-12 02:50 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-13 01:28 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**3953 of 5168 done** (76%). This run: 181 saved, 119 failed the checks.
+**4244 of 5168 done** (82%). This run: 243 saved, 57 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -38,12 +38,13 @@ Last run finished: 2026-12-12 02:50 UTC. This file is written by the pipeline af
 | geo_eduqasb (finished) | 59 | 59 |
 | geo_edxa | 80 | 81 |
 | geo_edxb | 66 | 73 |
-| geo_ocra | 49 | 56 |
-| geo_ocrb | 64 | 78 |
-| rs_aqaa | 155 | 162 |
-| rs_aqab | 96 | 115 |
-| rs_eduqas | 69 | 112 |
-| rs_edxa | 15 | 288 |
+| geo_ocra | 53 | 56 |
+| geo_ocrb | 75 | 78 |
+| rs_aqaa (finished) | 162 | 162 |
+| rs_aqab (finished) | 115 | 115 |
+| rs_eduqas | 110 | 112 |
+| rs_edxa | 176 | 288 |
+| rs_ocr | 48 | 173 |
 | cs_aqa (finished) | 59 | 59 |
 | cs_eduqas (finished) | 61 | 61 |
 | cs_edx (finished) | 66 | 66 |
@@ -55,9 +56,9 @@ Last run finished: 2026-12-12 02:50 UTC. This file is written by the pipeline af
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 6 specs. Waiting for another try: 109 items.
+Not started yet: 5 specs. Waiting for another try: 54 items.
 
-**Stuck (failed 6 runs, needs a person to look): 10**
+**Stuck (failed 6 runs, needs a person to look): 13**
 
 - geo_edxa.14.4: geo_edxa.14.4 figure 1: overlap: "Main B-Road" overlaps "8 p/10m"
 - geo_edxb.0.2: 1 worked examples (expected at least 2)
@@ -69,29 +70,32 @@ Not started yet: 6 specs. Waiting for another try: 109 items.
 - geo_edxb.13.3: groq/openai/gpt-oss-120b failed: The AI did not return JSON. (21663 characters, ending "roven reserves</text></svg>" } ] }")
 - geo_ocra.1.0: figure 3: figure is not a usable SVG
 - geo_ocra.1.4: gemini/gemini-3.6-flash failed: The AI did not return JSON. (38380 characters, ending "en of Migrants</text></svg>" } ] }")
+- geo_ocra.5.3: groq/openai/gpt-oss-120b failed: The reply stopped early (length) after 22784 characters.
+- geo_ocrb.7.5: groq/openai/gpt-oss-120b failed: The AI did not return JSON. (22773 characters, ending "ow | Improving</text></svg>" } ] }")
+- geo_ocrb.9.0: openrouter/nvidia/nemotron-3-ultra-550b-a55b:free failed: The reply stopped early (length) after 28556 characters.
 
 ## AI providers
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 339 |
-| groq | 35 |
+| gemini | 316 |
+| groq | 41 |
 | openrouter | 45 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 231 | 205 |  |
-| gemini/gemini-3.8-flash | 59 | 37 |  |
-| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 32 | 38 |  |
-| openrouter/particle-ai/particle-1:free | 31 | 100 |  |
-| groq/openai/gpt-oss-120b | 18 | 40 |  |
-| gemini/gemini-3.6-flash | 15 | 36 |  |
+| gemini/gemini-flash-lite-latest | 379 | 287 |  |
+| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 58 | 47 |  |
+| groq/openai/gpt-oss-120b | 46 | 48 |  |
+| gemini/gemini-3.6-flash | 35 | 36 |  |
+| gemini/gemini-3.8-flash | 15 | 6 |  |
 | gemini/gemini-3.7-flash | 6 | 2 |  |
+| gemini/gemini-3.5-flash | 4 | 4 |  |
 | gemini/gemini-3-flash-preview | 2 | 15 | skipped for now |
 | gemini/gemini-3.5-flash-lite | 1 | 10 | skipped for now |
 | groq/openai/gpt-oss-20b | 1 | 9 | skipped for now |
+| groq/qwen/qwen3.8-27b | 1 | 6 |  |
+| gemini/gemini-flash-latest | 1 | 0 |  |
 | openrouter/meta/muse-ember-1.1:free | 0 | 11 | skipped for now |
-| gemini/gemini-3.5-flash | 0 | 4 |  |
 | gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
 | gemini/gemini-3.1-flash-lite-preview | 0 | 13 | skipped for now |
-| groq/qwen/qwen3.8-27b | 0 | 5 |  |
