@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-14 01:18 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-15 07:21 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**4551 of 5168 done** (88%). This run: 223 saved, 77 failed the checks.
+**4769 of 5168 done** (92%). This run: 218 saved, 82 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -43,8 +43,8 @@ Last run finished: 2026-12-14 01:18 UTC. This file is written by the pipeline af
 | rs_aqaa (finished) | 162 | 162 |
 | rs_aqab (finished) | 115 | 115 |
 | rs_eduqas (finished) | 112 | 112 |
-| rs_edxa | 282 | 288 |
-| rs_edxb | 114 | 448 |
+| rs_edxa (finished) | 288 | 288 |
+| rs_edxb | 326 | 448 |
 | rs_ocr | 132 | 173 |
 | cs_aqa (finished) | 59 | 59 |
 | cs_eduqas (finished) | 61 | 61 |
@@ -57,7 +57,7 @@ Last run finished: 2026-12-14 01:18 UTC. This file is written by the pipeline af
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 4 specs. Waiting for another try: 77 items.
+Not started yet: 4 specs. Waiting for another try: 82 items.
 
 **Stuck (failed 6 runs, needs a person to look): 13**
 
@@ -79,19 +79,18 @@ Not started yet: 4 specs. Waiting for another try: 77 items.
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 322 |
-| groq | 46 |
-| openrouter | 0 |
+| gemini | 320 |
+| groq | 51 |
+| openrouter | 46 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 525 | 388 |  |
-| groq/openai/gpt-oss-120b | 86 | 53 |  |
+| gemini/gemini-flash-lite-latest | 675 | 486 |  |
+| groq/openai/gpt-oss-120b | 128 | 59 |  |
+| gemini/gemini-3.6-flash | 73 | 41 |  |
 | openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 58 | 47 |  |
-| gemini/gemini-3.6-flash | 56 | 40 |  |
-| gemini/gemini-3.8-flash | 26 | 14 |  |
-| gemini/gemini-3.7-flash | 8 | 3 |  |
-| gemini/gemini-3.5-flash | 4 | 4 |  |
+| gemini/gemini-3.8-flash | 33 | 16 |  |
+| gemini/gemini-3.5-flash | 6 | 4 |  |
 | groq/qwen/qwen3.8-27b | 3 | 6 |  |
 | gemini/gemini-3-flash-preview | 2 | 15 | skipped for now |
 | gemini/gemini-flash-latest | 2 | 0 |  |
