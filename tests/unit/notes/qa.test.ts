@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { LEGACY_COURSE, type LegacySubjectId } from "@/content";
-import { qaFigure, qaNote } from "@/lib/notes/qa";
+import { qaFigure, qaNote, thinksAloud } from "@/lib/notes/qa";
 
 const DIR = join(__dirname, "..", "..", "..", "data", "notes");
 const read = (f: string): Record<string, unknown> => JSON.parse(readFileSync(join(DIR, f), "utf8")) as Record<string, unknown>;
@@ -39,6 +39,17 @@ describe("note QA gate", () => {
     expect(qaNote(good, { pid: "phy.0.2", course: "physics" }).errors).toContain("pid is phy.0.1, expected phy.0.2");
     expect(qaNote({ ...good, summary: `${String(good.summary)} <script>x</script>` }, { pid: "phy.0.1", course: "physics" }).errors).toContain("text contains HTML tags");
     expect(qaNote({ ...good, summary: "x".repeat(130_000) }, { pid: "phy.0.1", course: "physics" }).errors.join()).toMatch(/max 120000/);
+  });
+
+  it("catches the writer correcting itself, but not ordinary uses of the words", () => {
+    for (const s of ["5a = 82? Wait: 5a - 16 = 66", "Wait, recalculate m1", "13y = 32 -> wait, let's adjust numbers for a clean answer", "1025mm (Wait, arithmetic check)", "Let's re-check the values"]) {
+      expect(thinksAloud({ steps: [s] }), s).toBe(true);
+    }
+    for (const s of ["Wait after each change so the air returns to room temperature.", "We want eight and we won't wait!", "The longer the wait, the further the cliff", "Let me think", "Reread the question"]) {
+      expect(thinksAloud({ steps: [s] }), s).toBe(false);
+    }
+    const muddled = { ...good, worked: [{ q: "Find x", steps: ["Wait, re-read the question"], ans: "3" }] };
+    expect(qaNote(muddled, { pid: "phy.0.1", course: "physics" }).errors.join()).toMatch(/worked: text has the writer correcting itself/);
   });
 
   it("checks figures with the app's sanitiser and catches labels outside the picture", () => {

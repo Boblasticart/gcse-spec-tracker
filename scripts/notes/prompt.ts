@@ -36,6 +36,7 @@ export function buildNotePrompt(ref: PointRef, retryErrors: readonly string[] = 
     m.worked > 0
       ? `- worked: ${m.worked} to ${m.worked + 1} worked examples (with numbers if the point involves calculation; otherwise model answers or applied examples), each {q,steps:[..],ans}.`
       : "- worked: worked examples or model paragraphs if they help, otherwise [].",
+    "- Work out every question and example fully BEFORE you write it: check the numbers fit the question, the answer is right and the marks match the model lines. Never leave rough working, second thoughts or corrections (\"wait\", \"let's re-check\") in the notes.",
     "- Use **double asterisks** to bold a key phrase. Plain text equations. No HTML anywhere outside SVG.",
   ];
   if (retryErrors.length) {

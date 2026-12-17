@@ -55,7 +55,8 @@ function useShardNote(shard: string | null | undefined, pid: string): unknown {
   return state.key === key ? state.note : undefined;
 }
 
-export function NoteReader({ pid, prepared, shard, children }: { pid: string; prepared: boolean; shard?: string | null; children?: ReactNode }) {
+/** `notePid` = the point whose note is shown, when it is another spec's (progress is always saved under `pid`). */
+export function NoteReader({ pid, notePid, prepared, shard, children }: { pid: string; notePid?: string; prepared: boolean; shard?: string | null; children?: ReactNode }) {
   const ref = getPoint(pid);
   const { user } = useSession();
   const prompt = useSignInPrompt();
@@ -65,7 +66,7 @@ export function NoteReader({ pid, prepared, shard, children }: { pid: string; pr
   const sid = ref?.subject.id ?? "";
   const progressPath = `progress/${sid}`;
   const progress = useDoc(progressPath);
-  const shardNote = useShardNote(shard, pid);
+  const shardNote = useShardNote(shard, notePid ?? pid);
   const shardLoading = shardNote === undefined;
   const hasNote = prepared || aiNoteRaw !== undefined || (shardNote !== undefined && shardNote !== null);
   const read = isNoteRead(progress, pid);

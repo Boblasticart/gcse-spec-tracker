@@ -93,6 +93,15 @@ describe("pipeline engine", () => {
 });
 
 describe("note repairs", () => {
+  it("drops questions where the model corrects itself, if enough good ones remain", () => {
+    const q = (s: string) => ({ q: "Q", marks: 1, model: [s], tip: "" });
+    const exam = [q("a"), q("b"), q("c"), q("d"), q("Wait, let's re-check: 5")];
+    const { note, repairs } = repairNote({ exam }, "text");
+    expect((note as { exam: unknown[] }).exam).toHaveLength(4);
+    expect(repairs).toContain("dropped 1 muddled exam");
+    expect((repairNote({ exam: exam.slice(1) }, "text").note as { exam: unknown[] }).exam).toHaveLength(4);
+  });
+
   it("renames mislabelled fields and drops incomplete items", () => {
     const { note, repairs } = repairNote(
       {

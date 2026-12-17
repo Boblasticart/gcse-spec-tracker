@@ -18,12 +18,13 @@ export default async function NotesPage({ params }: PageProps<"/notes/[pid]">) {
   const { pid } = await params;
   const ref = getPoint(pid);
   if (!ref) notFound();
-  // Catalogue specs: the browser loads the note from a static file. Legacy specs: read here.
-  const shard = noteShardPath(pid);
-  const note = shard ? null : await readPreparedNote(pid);
+  // Combined Science shows the separate sciences' notes. Catalogue specs: the browser loads the note from a static file. Legacy specs: read here.
+  const notePid = ref.point.noteFrom ?? pid;
+  const shard = noteShardPath(notePid);
+  const note = shard ? null : await readPreparedNote(notePid);
   return (
     <TrackerShell subject={ref.subject} view="spec" reader>
-      <NoteReader pid={pid} prepared={!!note} shard={shard}>
+      <NoteReader pid={pid} notePid={notePid} prepared={!!note} shard={shard}>
         {note ? (
           <>
             <p className="text-sm text-muted">

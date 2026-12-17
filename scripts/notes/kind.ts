@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 import { CATALOGUE, allPoints, getPoint } from "@/content";
 import { COURSE_DEPTH, MINIMUMS, qaNote } from "@/lib/notes/qa";
-import { isLegacySpecId, noteShardPath } from "@/lib/notes/store";
+import { hasLegacyNotes, noteShardPath } from "@/lib/notes/store";
 
 import { readJson, writeJson, type Kind } from "../pipeline/engine";
 import { buildNotePrompt } from "./prompt";
@@ -55,8 +55,9 @@ export function notesKind(dir: string, specIds: readonly string[] | null): Kind 
       const specs = [...CATALOGUE].sort((a, b) => COURSE_ORDER.indexOf(a.course) - COURSE_ORDER.indexOf(b.course));
       for (const s of specs) {
         // Legacy specs already have their notes (data/notes): never rewritten.
-        if (isLegacySpecId(s.id) || (specIds && !specIds.includes(s.id))) continue;
+        if (hasLegacyNotes(s.id) || (specIds && !specIds.includes(s.id))) continue;
         for (const p of allPoints(s)) {
+          if (p.noteFrom) continue; // shows another spec's note
           const file = fileOf(p.id);
           if (!file) continue;
           if (!shards.has(file)) shards.set(file, readJson<Record<string, unknown>>(file, {}));

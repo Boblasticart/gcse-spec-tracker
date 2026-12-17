@@ -40,13 +40,23 @@ export interface RawSpec {
   readonly tier?: "Foundation" | "Higher";
   /** Official specification document the points were read from. */
   readonly source?: string;
-  readonly papers: readonly { readonly name: string; readonly topics: readonly { readonly name: string; readonly points: readonly string[] }[] }[];
+  readonly papers: readonly {
+    readonly name: string;
+    readonly topics: readonly {
+      readonly name: string;
+      readonly points: readonly string[];
+      /** Reuse notes written for other specs: the point id whose note each point shows, one per point. */
+      readonly notes?: readonly string[];
+    }[];
+  }[];
 }
 
 /** One spec point. `id` is `${topicId}.${index}`, exactly as the legacy tracker numbers it. */
 export interface SpecPoint {
   readonly id: string;
   readonly text: string;
+  /** Set when this point shows the note written for another spec's point (e.g. Combined Science reusing Biology). */
+  readonly noteFrom?: string;
 }
 
 /** A topic. `id` is `${subjectId}.${n}`, numbered across all of a subject's papers. */

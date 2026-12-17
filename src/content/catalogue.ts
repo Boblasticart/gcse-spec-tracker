@@ -63,7 +63,11 @@ export function buildSpec(raw: RawSpec): Spec {
       name: paper.name,
       topics: paper.topics.map((topic) => {
         const id = `${raw.id}.${t++}`;
-        return { id, name: topic.name, points: topic.points.map((text, i) => ({ id: `${id}.${i}`, text })) };
+        return {
+          id,
+          name: topic.name,
+          points: topic.points.map((text, i) => ({ id: `${id}.${i}`, text, ...(topic.notes?.[i] ? { noteFrom: topic.notes[i] } : {}) })),
+        };
       }),
     })),
   };

@@ -5,7 +5,7 @@
  * can't be drawn) when enough good ones remain. Whatever is left still has to
  * pass the full gate.
  */
-import { MINIMUMS, qaFigure, type Depth } from "@/lib/notes/qa";
+import { MINIMUMS, qaFigure, thinksAloud, type Depth } from "@/lib/notes/qa";
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => !!v && typeof v === "object" && !Array.isArray(v);
@@ -119,6 +119,17 @@ export function repairNote(raw: unknown, depth: Depth): { note: unknown; repairs
     const ans = text(pick(o, ["ans", "answer", "final", "result"]));
     return q && steps.length && ans ? { ...o, q, steps, ans } : null;
   });
+
+  // Questions where the model corrects itself part-way are wrong somewhere: drop them if enough good ones remain.
+  for (const key of ["exam", "worked", "mistakes"] as const) {
+    const list = note[key];
+    if (!Array.isArray(list)) continue;
+    const good = list.filter((v) => !thinksAloud(v));
+    if (good.length < list.length && good.length >= min[key]) {
+      repairs.push(`dropped ${list.length - good.length} muddled ${key}`);
+      note[key] = good;
+    }
+  }
 
   // Empty core sections (no heading or no content) go if enough full ones remain.
   if (Array.isArray(note.core)) {

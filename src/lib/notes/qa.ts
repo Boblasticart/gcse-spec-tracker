@@ -66,6 +66,25 @@ const str = (v: unknown): string => (typeof v === "string" ? v : "");
 /** A real HTML tag (name, then only attributes), so maths such as "a<b and c>d" is not mistaken for one. */
 export const HTML_TAG = /<\/?(script|style|iframe|img|a|div|span|p|b|i|br|svg|object|embed)(\s+[a-z-]+\s*=\s*("[^"]*"|'[^']*'|[^\s"'<>]+))*\s*\/?>/i;
 
+/**
+ * The AI "thinking aloud" inside a note ("Wait, let's re-check..."): it noticed its own
+ * question or sum was wrong and left the muddle in. Found in 40 published notes on 2026-12-17.
+ */
+export const THINKING_ALOUD =
+  /\bWait(?::|!|,) ?(?:let|we\b|check|re-?\w+|if\b|no\b|use\b|with\b|first\b|separate|find|sign|angle|arithmetic|larger|left|x\b|\d|'|[A-Z(])|(?:[?.>] ?|\()(?:wait|Wait)\b[,:]|\bwait, (?:let|check|re-?check|re-?calc|if|we|no|actually|use)\b|\b(?:[Ll]et's|[Ll]et us|[Ll]et me) (?:re-?(?:check|calculate|evaluate|examine|verify)\b|adjust\b|use clean)|\b[Aa]djust(?:ing)? the (?:question|problem|numbers)\b/;
+
+/** Every piece of text in a value, leaving out diagrams. */
+function* strings(v: unknown): Generator<string> {
+  if (typeof v === "string") yield v;
+  else if (Array.isArray(v)) for (const x of v) yield* strings(x);
+  else if (isObj(v)) for (const [k, x] of Object.entries(v)) if (k !== "svg" || Array.isArray(x)) yield* strings(x);
+}
+
+export function thinksAloud(v: unknown): boolean {
+  for (const s of strings(v)) if (THINKING_ALOUD.test(s)) return true;
+  return false;
+}
+
 function elements(node: XmlElement, out: XmlElement[] = []): XmlElement[] {
   out.push(node);
   for (const c of node.children) if (c.kind === "element") elements(c, out);
@@ -155,6 +174,9 @@ export function qaNote(raw: unknown, opts: { pid: string; course: CourseId }): Q
   // Text is shown as text, never as HTML: stray tags mean the model got the format wrong.
   const text = JSON.stringify({ ...raw, svg: undefined, core: core.map((c) => (isObj(c) ? { ...c, fig: undefined } : c)) });
   if (HTML_TAG.test(text)) errors.push("text contains HTML tags");
+  for (const [k, v] of Object.entries(raw)) {
+    if (thinksAloud(v)) errors.push(`${k}: text has the writer correcting itself ("Wait, let's re-check"); give only finished, checked working`);
+  }
 
   return { ok: errors.length === 0, errors, warnings };
 }

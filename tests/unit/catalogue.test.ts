@@ -91,6 +91,29 @@ describe("spec catalogue", () => {
     }
   });
 
+  it("points reused notes at real points of the separate sciences, one per point, without triple-only content", () => {
+    const comb = getSubject("comb_edx")!;
+    expect(comb.course).toBe("combsci");
+    const raw = EXTRA_SPECS_FOR_TEST.filter((s) => s.papers.some((p) => p.topics.some((t) => t.notes)));
+    expect(raw.map((s) => s.id)).toContain("comb_edx");
+    for (const s of raw) {
+      const seen = new Set<string>();
+      for (const t of s.papers.flatMap((p) => p.topics)) {
+        expect(t.notes, `${s.id} ${t.name}`).toHaveLength(t.points.length);
+        t.notes!.forEach((pid, i) => {
+          const from = getPoint(pid);
+          expect(from?.subject.board, pid).toBe(s.board);
+          expect(from?.point.noteFrom, pid).toBeUndefined();
+          expect(from?.point.text.replace(" (some triple)", ""), pid).toBe(t.points[i]);
+          expect(t.points[i], pid).not.toMatch(/triple/);
+          expect(seen.has(pid), pid).toBe(false);
+          seen.add(pid);
+        });
+      }
+    }
+    expect(getPoint("comb_edx.0.0")?.point.noteFrom).toBe("bio_edx.0.0");
+  });
+
   it("never reuses a legacy id for a catalogue spec", () => {
     const ids = CATALOGUE.map((s) => s.id);
     expect(new Set(ids).size).toBe(ids.length);
