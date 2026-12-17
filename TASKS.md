@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       running since 2026-12-13 01:12 UTC, session session_01Sm3c8ibrjUJ7NbncZJrcD4
+RUN LOCK:       running since 2026-12-17 01:10 UTC, session session_01Sm3c8jdH6ZbrPvMR9kaqE1
 CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-12 01:55 UTC. 98 Claude notes: cs_aqa 1.5-7.3 (cs_aqa finished), the 2 stuck geo points (geo_eduqasa.4.6, geo_eduqasb.1.11), rs_ocr 0.0-6.1. 11 Dec run (cut off before logging) did 61 cs_eduqas + 11 cs_aqa. Next: rs_ocr 6.2 onwards. Note: the Write notes schedule is drifting later each day (last start 2026-12-11 01:42 UTC); if none started in 26h, set run-request.json "run". Subagents: 4 points each, ~100k tokens each; brief = scratchpad brief.md style (prompt, write, check until OK).
