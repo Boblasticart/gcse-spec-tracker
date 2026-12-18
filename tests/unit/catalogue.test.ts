@@ -112,6 +112,9 @@ describe("spec catalogue", () => {
       }
     }
     expect(getPoint("comb_edx.0.0")?.point.noteFrom).toBe("bio_edx.0.0");
+    expect(raw.map((s) => s.id)).toContain("comb_ocrb");
+    expect(getSubject("comb_ocrb")?.board).toBe("OCR");
+    expect(getPoint("comb_ocrb.0.0")?.point.noteFrom).toBe("bio_ocrb.0.0");
   });
 
   it("never reuses a legacy id for a catalogue spec", () => {
