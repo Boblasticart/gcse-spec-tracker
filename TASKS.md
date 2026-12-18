@@ -5,16 +5,16 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       running since 2026-12-18 01:10 UTC, session session_01Sm3c8ik4bnKKdH9GuA5n1D
-CURRENT JOB:    none (J2b done; J3 Maths carries on by itself via the daily pipeline run)
+RUN LOCK:       none
+CURRENT JOB:    none (J6 blocked on spec PDFs; J14 waits for the pipeline to finish the last 3 Business notes)
 CURRENT STEPS:  none
-LAST RUN ENDED: 2026-12-12 01:55 UTC. 98 Claude notes: cs_aqa 1.5-7.3 (cs_aqa finished), the 2 stuck geo points (geo_eduqasa.4.6, geo_eduqasb.1.11), rs_ocr 0.0-6.1. 11 Dec run (cut off before logging) did 61 cs_eduqas + 11 cs_aqa. Next: rs_ocr 6.2 onwards. Note: the Write notes schedule is drifting later each day (last start 2026-12-11 01:42 UTC); if none started in 26h, set run-request.json "run". Subagents: 4 points each, ~100k tokens each; brief = scratchpad brief.md style (prompt, write, check until OK).
+LAST RUN ENDED: 2026-12-18 01:50 UTC. Took a stale lock (17 Dec run was cut off after its 01:29 commit, which was green). Added Combined Science OCR J260 (reuses J257/8/9 notes). Fixed 2 e2e tests that used bus.0.0 (the pipeline wrote its note). Spot-checked 5 maths notes from files (preview blocked from runs). Listed J3, J4, J5, J7-J13 and the Combined Science part of J6 as ready for the owner. Notes: 5204/5207, pipeline retrying 3 Business points. Next: when bus shows 39/39, list J14; otherwise only the pipeline check until the owner sends spec PDFs.
 ```
 
 ## Claude is also writing notes (owner asked in chat, 2026-11-16; restarted 2026-11-20: "lets utilise groq key more until limit and well let you write notes lets aim for 500 every day")
 
 - **Goal set by the owner (2026-11-20): about 500 new notes a day, wanted by Friday 27 Nov.** Pipeline plus Claude together. If that isn't reachable, the owner will get more AI keys: say plainly in each message how many were made and how far short of 500 it is.
-- **Every nightly run, after the pipeline check, writes notes with the rest of its usage.** Claude-written notes go through the same repairs and quality gate (`scripts/notes/add.ts`), are saved to the same files and marked `by: claude/...`; the pipeline skips points that already have a note.
+- **18 Dec 2026: every spec point now has a note except 3 Business ones the pipeline is retrying, so there is nothing left for Claude to write.** Earlier rule: every nightly run, after the pipeline check, writes notes with the rest of its usage. Claude-written notes go through the same repairs and quality gate (`scripts/notes/add.ts`), are saved to the same files and marked `by: claude/...`; the pipeline skips points that already have a note.
 - How: list missing points (kind.items() where !done), then hand 3 points each to a few general-purpose subagents in parallel: each runs `tsx scripts/notes/add.ts prompt <id>`, writes `<id>.json` in the scratchpad, runs `add.ts check <file> <okdir>` and fixes until OK. Then `tsx scripts/notes/add.ts save <okdir> claude/<model>`, commit, push. About 35k tokens per note. The check needs Playwright: if `@playwright/test` is missing, make a stand-in package that re-exports /opt/npm-tools/node_modules/playwright and set `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 - To avoid clashing with the pipeline (which is on maths, then English), Claude works on the sciences: `bio_edx` first, then `chem_edx`, `phy_edx`, then the OCR sciences. Only topic files are touched, never progress.json / failures.json.
 - Done so far: 18 bio_edx notes (16 Nov) + 12 (20 Nov: bio_edx 0.2, 0.3, 0.6, 0.7, 0.10, 0.11, 1.0, 1.3, 1.4, 1.7, 1.8, 1.11) + 12 (21 Nov: bio_edx 1.12, 2.3-2.13) + 60 (22 Nov: bio_edx 2.14-6.13, 4 rounds of 5 subagents x 3 points) + 76 (23 Nov: bio_edx 6.14-8.14, so bio_edx is finished; chem_edx 0.0-3.14) + chem_edx 4.0-9.17 and phy_edx 0.0-4.2 (24-25 Nov) + 75 (26 Nov: phy_edx 4.3-12.5) + 80 (27 Nov: phy_edx 12.6-14.6, phy_ocra 0.0-11.2) + 82 (28 Nov: phy_ocra 11.4-20.4, phy_ocrb 0.0-3.10). + 60 (29 Nov: phy_ocrb 3.11-7.2, chem_ocrb 0.0-7.3, chem_ocra 0.0-2.0; cut off before logging) + 3 Dec: the 9 stuck points (bio_ocrb x4, chem_ocra x3, maths_eduqas x2, so all sciences and all maths are finished), bus_ocr (finished), bus_eduqas (finished), bus_aqa 0.0-0.6 (99 that day). + 12 Dec: 98 (cs_aqa 1.5-7.3, geo stuck x2, rs_ocr 0.0-6.1). Claude now works on Business (last in the pipeline's order, so no clash): bus_eduqas, then bus_aqa, then PE. The check needs `@playwright/test`, and Node ignores NODE_PATH for imports: put the stand-in package at `node_modules/@playwright/test` inside the repo (gitignored) or use an import resolve hook that falls back to /opt/npm-tools/node_modules. Stop when the owner says stop.
@@ -31,24 +31,13 @@ LAST RUN ENDED: 2026-12-12 01:55 UTC. 98 Claude notes: cs_aqa 1.5-7.3 (cs_aqa fi
 
 The spec codes below are a starting list. Check each against the board's own website, and record withdrawn or renamed specs here. Spec-point lists come from the official specification documents, read with WebFetch.
 
-2. **J3 Maths:** AQA 8300, OCR J560, Eduqas (Higher and Foundation where the spec has tiers).
-   - Steps: [x] 1. every point of maths_aqa_h, maths_aqa_f, maths_ocr_h, maths_eduqas_h, maths_eduqas_f has a note that passed QA (the pipeline does this). [ ] 2. Add OCR J560 Foundation (needs the spec PDF from the owner). [ ] 3. Spot-check 5 maths notes on the preview, then list J3 under "Ready for the owner's OK".
-   - 2026-11-15: with the owner approving the four board websites in chat, ALL specs were read in one sitting: 52 catalogue specs, about 5,200 points, in content/specs/ (sources in each file). Every subject job (J3 to J14) now only needs its notes written by the Write notes workflow, plus checks.
-   - Not offered any more (skipped): Eduqas GCSE Biology/Chemistry/Physics (withdrawn), Eduqas French/Spanish (discontinued 2025), OCR French/Spanish (withdrawn 2017).
-   - Still to add: Combined Science specs (AQA 8464/8465, Edexcel 1SC0, OCR J250/J260) reusing the separate-science notes; OCR J560 Foundation (tier columns unreadable).
-3. **J4 English Language:** AQA 8700, Edexcel 1EN0, OCR J351, Eduqas.
-4. **J5 English Literature:** AQA 8702, OCR J352, Eduqas.
-5. **J6 Sciences** (Combined, Biology, Chemistry, Physics):
-   - Separate sciences: Edexcel 1BI0/1CH0/1PH0, OCR Gateway A J247/J248/J249, OCR Twenty First Century B J257/J258/J259, Eduqas.
-   - Combined Science: AQA Trilogy 8464 and Synergy 8465 (reuse AQA notes), Edexcel 1SC0, OCR Gateway A J250, OCR Twenty First Century B J260, Eduqas. These reuse the same board's separate-science notes, with triple-only content marked.
-6. **J7 History:** AQA 8145, Edexcel 1HI0, OCR A J410, OCR B J411, Eduqas.
-7. **J8 Geography:** Edexcel A 1GA0, Edexcel B 1GB0, OCR A J383, OCR B J384, Eduqas A, Eduqas B.
-8. **J9 Religious Studies:** AQA A 8062, AQA B 8063, Edexcel A 1RA0, Edexcel B 1RB0, OCR J625, Eduqas.
-9. **J10 French:** AQA 8652, Edexcel 1FR1, Eduqas (check whether OCR still offers it).
-10. **J11 Spanish:** AQA 8692, Edexcel 1SP1, Eduqas (check OCR).
-11. **J12 Computer Science:** AQA 8525, Edexcel 1CP2, Eduqas.
-12. **J13 PE:** AQA 8582, Edexcel 1PE0, OCR J587, Eduqas.
-13. **J14 Business:** AQA 8132, Edexcel 1BS0 (spec list exists, no notes yet), OCR J204, Eduqas.
+1. **J6 Sciences** (Combined, Biology, Chemistry, Physics):
+   - Done: all separate sciences (Edexcel, OCR Gateway A, OCR Twenty First Century B); Combined Science Edexcel 1SC0 (17 Dec) and OCR J260 (18 Dec), both reusing the separate-science notes without triple-only points.
+   - Blocked, needs the owner (see "Waiting on the owner"): AQA Trilogy 8464 (the AQA Physics list has no triple-only markers, and its Biology/Chemistry markers may be incomplete), OCR Gateway A J250 (the J247 Biology list has no triple-only markers), AQA Synergy 8465 (different layout, needs its own spec). Eduqas sciences are withdrawn.
+   - Runs skip this job while it is blocked.
+2. **J14 Business:** AQA, OCR, Eduqas finished; Edexcel 1BS0 (`bus`) 36 of 39, the pipeline is retrying the last 3. When it shows 39/39, list J14 under "Ready for the owner's OK".
+- **J3 step 2 (OCR J560 Foundation):** blocked until the owner attaches the spec PDF in a chat; then add `maths_ocr_f` and let the pipeline write its notes.
+- Spec facts recorded while reading (2026-11-15): Eduqas GCSE Biology/Chemistry/Physics withdrawn, Eduqas French/Spanish discontinued 2025, OCR French/Spanish withdrawn 2017.
 
 Each subject job is done when every listed spec's points are in the catalogue, every point has a note that passed QA, and the preview shows them.
 
@@ -56,6 +45,9 @@ Each subject job is done when every listed spec's points are in the catalogue, e
 
 - [ ] J2 Note-writing pipeline: notes written by Gemini/Groq/OpenRouter in GitHub, every note checked (layout, depth, safe diagrams, no overlapping or cut-off labels) before it is saved; first 11 AQA Maths notes passed. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_f.0.0
 - [ ] J2b Automatic pipeline: general engine runs any job on the same AI keys; notes job on it; custom jobs via JSON config; notes auto-publish to main; 186+ notes written and published so far. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_f.0.0
+- [ ] J3 Maths: AQA 8300 (H+F), OCR J560 Higher, Eduqas (H+F), every point has a checked note; 5 notes spot-checked from their files on 18 Dec (the preview can't be opened from the nightly runs). OCR Foundation still waits for its PDF. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_h.3.4
+- [ ] J4 English Language (AQA, Edexcel, OCR, Eduqas), J5 English Literature (AQA, OCR, Eduqas), J7 History (5 specs), J8 Geography (6), J9 Religious Studies (6), J10 French (AQA, Edexcel), J11 Spanish (AQA, Edexcel), J12 Computer Science (AQA, Edexcel, Eduqas), J13 PE (4): every point has a checked note. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/englang_aqa.0.0
+- [ ] J6 part: Combined Science Edexcel 1SC0 and OCR J260, showing the separate-science notes. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/comb_ocrb.0.0
 
 ## AI keys for the note writer (owner fills in)
 
@@ -68,7 +60,7 @@ Add each key as a GitHub secret: repo **Settings → Secrets and variables → A
 
 ## Waiting on the owner
 
-- **Needed for J3 step 2 only (all other specs were read on 2026-11-15):** nightly runs cannot read the exam boards' websites (each site needs permission nobody is there to give). The owner attaches the OCR J560 Maths specification PDF in a chat, and a run adds the Foundation tier from it. Runs must not fetch board sites any other way.
+- **Spec PDFs, attached in a chat (nightly runs cannot read the exam boards' websites and must not fetch them any other way):** OCR J560 Maths (for the Foundation tier); AQA Combined Science Trilogy 8464 and Synergy 8465; OCR Gateway Combined Science A J250. Each one lets a run add that spec.
 - Delete the leftover branch `ci-probe` on GitHub (optional, harmless).
 - Delete the duplicate Vercel project `gcse-spec-tracker-ocwb` (optional).
 
