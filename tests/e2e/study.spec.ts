@@ -118,17 +118,17 @@ test("quiz, submitquiz, retake and newquiz", async ({ page }) => {
 
 test("wnote: a point with no prepared note gets notes written by AI and saved", async ({ page }) => {
   await signUpAndVerify(page);
-  await page.goto("/notes/bus.0.0");
+  await page.goto("/notes/phy_fixture.1.0"); // made-up test spec: never has a prepared note
   await expect(page.getByText("Written by AI when you opened it.", { exact: false })).toBeVisible();
   await expect(page.getByText("Mock revision note.")).toBeVisible();
-  await expect(page.getByTestId("note-crumb")).toContainText("1/4 read");
+  await expect(page.getByTestId("note-crumb")).toContainText("1/1 read");
   await expectSaved(page);
   await page.reload();
   await expect(page.getByText("Mock revision note.")).toBeVisible();
 });
 
 test("perm: signed out, AI features ask you to sign in instead", async ({ page }) => {
-  await page.goto("/notes/bus.0.0");
+  await page.goto("/notes/phy_fixture.1.0"); // made-up test spec: never has a prepared note
   await expect(page.getByTestId("note-missing")).toContainText("Sign in to see notes saved to your account.");
   await page.getByTestId("note-missing").getByRole("button", { name: "Sign in" }).click();
   await expect(page.getByRole("dialog", { name: "Sign in to see your notes" })).toBeVisible();
