@@ -1,0 +1,64 @@
+name: School subjects
+
+# Downloads the DfE's school-level GCSE entries and rebuilds
+# content/schools/schools.json (used by the welcome page's school search).
+# Starts when content/schools/run-request.json changes on `rebuild`, by hand
+# (once this file is on main) or once a year after the new data comes out.
+on:
+  push:
+    branches: [rebuild]
+    paths: [content/schools/run-request.json]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 1 6 *"
+
+concurrency:
+  group: school-subjects
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: rebuild
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Download
+        run: |
+          set -u
+          mkdir -p /tmp/ks4 && cd /tmp/ks4
+          ok=""
+          for url in \
+            "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/49abed18-1c61-489f-afc0-11f501335da1/csv" \
+            "https://api.education.gov.uk/statistics/v1/data-sets/1ae39901-b462-df76-b108-640a078d7944/csv" \
+            "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/914fe46b-0626-4a8d-a7c6-da6edc40c306/csv"; do
+            echo "Trying $url"
+            if curl -fsSL --retry 3 -A "gcse-spec-tracker (github.com/Boblasticart)" -o dl "$url"; then
+              magic=$(head -c 2 dl | od -An -tx1 | tr -d ' ')
+              if [ "$magic" = "504b" ]; then unzip -o -q dl -d z && f=$(find z -name '*.csv' -size +1M | head -1) && mv "$f" data.csv
+              elif [ "$magic" = "1f8b" ]; then gunzip -c dl > data.csv
+              else mv dl data.csv; fi
+              if [ -s data.csv ] && head -1 data.csv | grep -qi school_urn; then ok=1; break; fi
+              echo "Not the expected file:"; head -c 300 data.csv || true; echo
+            fi
+          done
+          [ -n "$ok" ] || { echo "Could not download the school data"; exit 1; }
+          ls -la data.csv && head -2 data.csv
+      - name: Build
+        run: node scripts/schools/build.mjs /tmp/ks4/data.csv
+      - name: Commit
+        run: |
+          git config user.name "school-subjects[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/schools/schools.json content/schools/unmatched.txt
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Schools: rebuild school subject list from DfE KS4 data"
+          for i in 1 2 3; do git pull --rebase -q origin rebuild && git push -q origin HEAD:rebuild && exit 0; sleep 5; done
+          exit 1
