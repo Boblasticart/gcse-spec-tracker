@@ -169,14 +169,17 @@ body {
   }
 }
 
-/* Pages ease in (a short fade and rise) when they open. */
+/*
+ * Pages ease in (a short rise out of a soft blur) when they open. Opacity is
+ * left alone so text never has low contrast, even mid-animation.
+ */
 main#main {
-  animation: page-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: page-in 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 @keyframes page-in {
   from {
-    opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(10px);
+    filter: blur(3px);
   }
 }
 
