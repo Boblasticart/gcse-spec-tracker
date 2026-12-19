@@ -5,15 +5,10 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       running since 2026-12-19 21:00 UTC, session live chat with the owner (session_01Sm3c8kiD2x2ExFZfeDMyHv)
-CURRENT JOB:    J15 Sign-in for everything, welcome step (year + school), school GCSE options, then go live
-CURRENT STEPS:
-- [x] 1. School data: GitHub Actions workflow builds content/schools/schools.json from DfE KS4 2024/25 school-level subject entries (England)
-- [x] 2. Every page needs sign-in (spec, notes, papers too); front page = sign up / sign in
-- [x] 3. Welcome page: year group + school search (pre-ticks the school's subjects) or manual subject menu; saves settings/profile + settings/boards; app pages send new accounts there
-- [x] 4. Courses we can't offer yet (OCR J560 Foundation, AQA 8464, AQA 8465, OCR J250) shown as "not on the site yet"
-- [ ] 5. Go live: fast-forward main to rebuild (owner OK given in chat 2026-12-19: "lets add them to our site", after sign-in is required)
-LAST RUN ENDED: 2026-12-19 01:40 UTC. Pipeline healthy (last run 18 Dec 15:14). Only bus.2.3 was left (failed twice on gemini: no exam questions), so Claude wrote it with add.ts (passed the check, CI green) and J14 is listed as ready. Notes: 5207/5207 (STATUS.md recounts on the next pipeline run, which also publishes bus.2.3 live). Next: nothing to do until the owner sends spec PDFs or ticks a ready line; runs only check the pipeline.
+RUN LOCK:       none
+CURRENT JOB:    none (J6 / J3 step 2 left as they are: owner said leave the specs we can't add)
+CURRENT STEPS:  none
+LAST RUN ENDED: 2026-12-19 21:15 UTC (live chat with the owner). J15 done and live: every page needs sign-in, new accounts get a welcome page (year, school search from DfE 2024/25 GCSE entries for 4,856 schools in England, or subjects by hand), the 4 missing specs show as "not on the site yet". main fast-forwarded to rebuild with the owner's OK, so every "Ready" line went live. Next: nothing queued; runs only check the pipeline.
 ```
 
 ## Claude is also writing notes (owner asked in chat, 2026-11-16; restarted 2026-11-20: "lets utilise groq key more until limit and well let you write notes lets aim for 500 every day")
@@ -26,7 +21,6 @@ LAST RUN ENDED: 2026-12-19 01:40 UTC. Pipeline healthy (last run 18 Dec 15:14). 
 
 ## Queue (top = next)
 
-- **J15 (owner, chat 2026-12-19):** "Leave the ones you cant add but note we dont have them and lets add them to the our site. Before we add we now require a sign in or sign up by any user to unlock our site so make sure users can make accounts and email is sent and then let the student pick there year and school. For all the schools ... find there gcse options let them pick with an option box where they can search there school and if there school isnt there they can add there subjects manually from a menu of all the subjects we offer." Steps under CURRENT STEPS. Decisions: school options come from the DfE's published 2024/25 GCSE entries per school (England only; no source lists every school's options); years offered: 9, 10, 11, other/resitting.
 
 
 **The big goal.** The same kind of notes as the existing ones (summary, core sections, terms, mistakes, exam questions, worked examples, diagrams) for every spec point of the 15 most-entered GCSE subjects, for each board that offers them (AQA, Edexcel, OCR, Eduqas). Owner's choices on 2026-11-12:
@@ -50,12 +44,7 @@ Each subject job is done when every listed spec's points are in the catalogue, e
 
 ## Ready for the owner's OK (on the preview, not live yet)
 
-- [ ] J2 Note-writing pipeline: notes written by Gemini/Groq/OpenRouter in GitHub, every note checked (layout, depth, safe diagrams, no overlapping or cut-off labels) before it is saved; first 11 AQA Maths notes passed. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_f.0.0
-- [ ] J2b Automatic pipeline: general engine runs any job on the same AI keys; notes job on it; custom jobs via JSON config; notes auto-publish to main; 186+ notes written and published so far. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_f.0.0
-- [ ] J3 Maths: AQA 8300 (H+F), OCR J560 Higher, Eduqas (H+F), every point has a checked note; 5 notes spot-checked from their files on 18 Dec (the preview can't be opened from the nightly runs). OCR Foundation still waits for its PDF. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/maths_aqa_h.3.4
-- [ ] J4 English Language (AQA, Edexcel, OCR, Eduqas), J5 English Literature (AQA, OCR, Eduqas), J7 History (5 specs), J8 Geography (6), J9 Religious Studies (6), J10 French (AQA, Edexcel), J11 Spanish (AQA, Edexcel), J12 Computer Science (AQA, Edexcel, Eduqas), J13 PE (4): every point has a checked note. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/englang_aqa.0.0
-- [ ] J14 Business: AQA, Edexcel, OCR, Eduqas, every point has a checked note (last one, bus.2.3, written by Claude on 19 Dec). Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/bus.2.3
-- [ ] J6 part: Combined Science Edexcel 1SC0 and OCR J260, showing the separate-science notes. Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/notes/comb_ocrb.0.0
+(none: everything went live on 2026-12-19 with the owner's OK in chat)
 
 ## AI keys for the note writer (owner fills in)
 
@@ -68,7 +57,7 @@ Add each key as a GitHub secret: repo **Settings → Secrets and variables → A
 
 ## Waiting on the owner
 
-- **Spec PDFs, attached in a chat (nightly runs cannot read the exam boards' websites and must not fetch them any other way):** OCR J560 Maths (for the Foundation tier); AQA Combined Science Trilogy 8464 and Synergy 8465; OCR Gateway Combined Science A J250. Each one lets a run add that spec.
+- **Spec PDFs (owner, 2026-12-19: leave these for now; they show on the site as "not on the site yet"), attached in a chat (nightly runs cannot read the exam boards' websites and must not fetch them any other way):** OCR J560 Maths (for the Foundation tier); AQA Combined Science Trilogy 8464 and Synergy 8465; OCR Gateway Combined Science A J250. Each one lets a run add that spec.
 - Delete the leftover branch `ci-probe` on GitHub (optional, harmless).
 - Delete the duplicate Vercel project `gcse-spec-tracker-ocwb` (optional).
 
