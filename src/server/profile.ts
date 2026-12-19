@@ -1,5 +1,6 @@
 import "server-only";
 
+import type { Prisma } from "@prisma/client";
 import { z } from "zod";
 
 import { BOARDS_PATH, CATALOGUE, COURSES, PROFILE_PATH, YEARS, asProfile, boardsFromPicks, type CourseId, type ProfileDoc } from "@/content";
@@ -55,8 +56,8 @@ export const saveProfileRoute = handler(async (request: Request) => {
   await putDocs(
     user.id,
     [
-      { path: PROFILE_PATH, data: { ...profile }, baseVersion: oldProfile?.version ?? 0 },
-      { path: BOARDS_PATH, data: boardsFromPicks(oldBoards?.data, picks), baseVersion: oldBoards?.version ?? 0 },
+      { path: PROFILE_PATH, data: profile as unknown as Prisma.InputJsonValue, baseVersion: oldProfile?.version ?? 0 },
+      { path: BOARDS_PATH, data: boardsFromPicks(oldBoards?.data, picks) as unknown as Prisma.InputJsonValue, baseVersion: oldBoards?.version ?? 0 },
     ],
     { force: true },
   );
