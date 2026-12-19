@@ -8,10 +8,10 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 RUN LOCK:       running since 2026-12-19 21:00 UTC, session live chat with the owner (session_01Sm3c8kiD2x2ExFZfeDMyHv)
 CURRENT JOB:    J15 Sign-in for everything, welcome step (year + school), school GCSE options, then go live
 CURRENT STEPS:
-- [ ] 1. School data: GitHub Actions workflow builds content/schools/schools.json from DfE KS4 2024/25 school-level subject entries (England)
-- [ ] 2. Every page needs sign-in (spec, notes, papers too); front page = sign up / sign in
-- [ ] 3. Welcome page: year group + school search (pre-ticks the school's subjects) or manual subject menu; saves settings/profile + settings/boards; app pages send new accounts there
-- [ ] 4. Courses we can't offer yet (OCR J560 Foundation, AQA 8464, AQA 8465, OCR J250) shown as "not on the site yet"
+- [x] 1. School data: GitHub Actions workflow builds content/schools/schools.json from DfE KS4 2024/25 school-level subject entries (England)
+- [x] 2. Every page needs sign-in (spec, notes, papers too); front page = sign up / sign in
+- [x] 3. Welcome page: year group + school search (pre-ticks the school's subjects) or manual subject menu; saves settings/profile + settings/boards; app pages send new accounts there
+- [x] 4. Courses we can't offer yet (OCR J560 Foundation, AQA 8464, AQA 8465, OCR J250) shown as "not on the site yet"
 - [ ] 5. Go live: fast-forward main to rebuild (owner OK given in chat 2026-12-19: "lets add them to our site", after sign-in is required)
 LAST RUN ENDED: 2026-12-19 01:40 UTC. Pipeline healthy (last run 18 Dec 15:14). Only bus.2.3 was left (failed twice on gemini: no exam questions), so Claude wrote it with add.ts (passed the check, CI green) and J14 is listed as ready. Notes: 5207/5207 (STATUS.md recounts on the next pipeline run, which also publishes bus.2.3 live). Next: nothing to do until the owner sends spec PDFs or ticks a ready line; runs only check the pipeline.
 ```
