@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
+RUN LOCK:       running since 2026-12-19 01:12 UTC, session session_01Sm3c8kvQ21rjtifjDsgmeA
 CURRENT JOB:    none (J6 blocked on spec PDFs; J14 waits for the pipeline to finish the last 3 Business notes)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-18 01:50 UTC. Took a stale lock (17 Dec run was cut off after its 01:29 commit, which was green). Added Combined Science OCR J260 (reuses J257/8/9 notes). Fixed 2 e2e tests that used bus.0.0 (the pipeline wrote its note). Spot-checked 5 maths notes from files (preview blocked from runs). Listed J3, J4, J5, J7-J13 and the Combined Science part of J6 as ready for the owner. Notes: 5204/5207, pipeline retrying 3 Business points. Next: when bus shows 39/39, list J14; otherwise only the pipeline check until the owner sends spec PDFs.
