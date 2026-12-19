@@ -5,9 +5,14 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
-CURRENT JOB:    none (J6 blocked on spec PDFs)
-CURRENT STEPS:  none
+RUN LOCK:       running since 2026-12-19 21:00 UTC, session live chat with the owner (session_01Sm3c8kiD2x2ExFZfeDMyHv)
+CURRENT JOB:    J15 Sign-in for everything, welcome step (year + school), school GCSE options, then go live
+CURRENT STEPS:
+- [ ] 1. School data: GitHub Actions workflow builds content/schools/schools.json from DfE KS4 2024/25 school-level subject entries (England)
+- [ ] 2. Every page needs sign-in (spec, notes, papers too); front page = sign up / sign in
+- [ ] 3. Welcome page: year group + school search (pre-ticks the school's subjects) or manual subject menu; saves settings/profile + settings/boards; app pages send new accounts there
+- [ ] 4. Courses we can't offer yet (OCR J560 Foundation, AQA 8464, AQA 8465, OCR J250) shown as "not on the site yet"
+- [ ] 5. Go live: fast-forward main to rebuild (owner OK given in chat 2026-12-19: "lets add them to our site", after sign-in is required)
 LAST RUN ENDED: 2026-12-19 01:40 UTC. Pipeline healthy (last run 18 Dec 15:14). Only bus.2.3 was left (failed twice on gemini: no exam questions), so Claude wrote it with add.ts (passed the check, CI green) and J14 is listed as ready. Notes: 5207/5207 (STATUS.md recounts on the next pipeline run, which also publishes bus.2.3 live). Next: nothing to do until the owner sends spec PDFs or ticks a ready line; runs only check the pipeline.
 ```
 
@@ -20,6 +25,9 @@ LAST RUN ENDED: 2026-12-19 01:40 UTC. Pipeline healthy (last run 18 Dec 15:14). 
 - Done so far: 18 bio_edx notes (16 Nov) + 12 (20 Nov: bio_edx 0.2, 0.3, 0.6, 0.7, 0.10, 0.11, 1.0, 1.3, 1.4, 1.7, 1.8, 1.11) + 12 (21 Nov: bio_edx 1.12, 2.3-2.13) + 60 (22 Nov: bio_edx 2.14-6.13, 4 rounds of 5 subagents x 3 points) + 76 (23 Nov: bio_edx 6.14-8.14, so bio_edx is finished; chem_edx 0.0-3.14) + chem_edx 4.0-9.17 and phy_edx 0.0-4.2 (24-25 Nov) + 75 (26 Nov: phy_edx 4.3-12.5) + 80 (27 Nov: phy_edx 12.6-14.6, phy_ocra 0.0-11.2) + 82 (28 Nov: phy_ocra 11.4-20.4, phy_ocrb 0.0-3.10). + 60 (29 Nov: phy_ocrb 3.11-7.2, chem_ocrb 0.0-7.3, chem_ocra 0.0-2.0; cut off before logging) + 3 Dec: the 9 stuck points (bio_ocrb x4, chem_ocra x3, maths_eduqas x2, so all sciences and all maths are finished), bus_ocr (finished), bus_eduqas (finished), bus_aqa 0.0-0.6 (99 that day). + 12 Dec: 98 (cs_aqa 1.5-7.3, geo stuck x2, rs_ocr 0.0-6.1). Claude now works on Business (last in the pipeline's order, so no clash): bus_eduqas, then bus_aqa, then PE. The check needs `@playwright/test`, and Node ignores NODE_PATH for imports: put the stand-in package at `node_modules/@playwright/test` inside the repo (gitignored) or use an import resolve hook that falls back to /opt/npm-tools/node_modules. Stop when the owner says stop.
 
 ## Queue (top = next)
+
+- **J15 (owner, chat 2026-12-19):** "Leave the ones you cant add but note we dont have them and lets add them to the our site. Before we add we now require a sign in or sign up by any user to unlock our site so make sure users can make accounts and email is sent and then let the student pick there year and school. For all the schools ... find there gcse options let them pick with an option box where they can search there school and if there school isnt there they can add there subjects manually from a menu of all the subjects we offer." Steps under CURRENT STEPS. Decisions: school options come from the DfE's published 2024/25 GCSE entries per school (England only; no source lists every school's options); years offered: 9, 10, 11, other/resitting.
+
 
 **The big goal.** The same kind of notes as the existing ones (summary, core sections, terms, mistakes, exam questions, worked examples, diagrams) for every spec point of the 15 most-entered GCSE subjects, for each board that offers them (AQA, Edexcel, OCR, Eduqas). Owner's choices on 2026-11-12:
 
