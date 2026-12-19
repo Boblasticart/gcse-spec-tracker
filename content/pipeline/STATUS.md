@@ -1,10 +1,10 @@
 # Pipeline status
 
-Last run finished: 2026-12-18 15:14 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-19 14:24 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
-**5206 of 5207 done** (99%). This run: 2 saved, 1 failed the checks.
+**5207 of 5207 done** (100%). This run: 0 saved, 0 failed the checks.
 
 | Spec | Done | Of |
 | --- | ---: | ---: |
@@ -57,36 +57,25 @@ Last run finished: 2026-12-18 15:14 UTC. This file is written by the pipeline af
 | pe_eduqas (finished) | 37 | 37 |
 | pe_edx (finished) | 57 | 57 |
 | pe_ocr (finished) | 32 | 32 |
-| bus | 38 | 39 |
+| bus (finished) | 39 | 39 |
 | bus_aqa (finished) | 50 | 50 |
 | bus_eduqas (finished) | 37 | 37 |
 | bus_ocr (finished) | 46 | 46 |
 
-Not started yet: 0 specs. Waiting for another try: 1 items.
+Not started yet: 0 specs. Waiting for another try: 0 items.
 
 ## AI providers
 
 | Provider | Requests today |
 | --- | ---: |
-| gemini | 3 |
+| gemini | 0 |
 | groq | 0 |
 | openrouter | 0 |
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| gemini/gemini-flash-lite-latest | 846 | 658 |  |
-| groq/openai/gpt-oss-120b | 209 | 73 |  |
-| gemini/gemini-3.6-flash | 119 | 45 |  |
 | gemini/gemini-3.8-flash | 61 | 24 |  |
-| openrouter/nvidia/nemotron-3-ultra-550b-a55b:free | 58 | 47 |  |
 | openrouter/meta/muse-ember-1.1:free | 17 | 28 |  |
 | gemini/gemini-flash-latest | 9 | 0 |  |
-| gemini/gemini-3.5-flash | 8 | 4 |  |
-| groq/qwen/qwen3.8-27b | 6 | 6 |  |
-| gemini/gemini-3-flash-preview | 2 | 15 | skipped for now |
 | gemini/gemini-3.7-flash | 2 | 0 |  |
-| gemini/gemini-3.5-flash-lite | 1 | 10 | skipped for now |
-| groq/openai/gpt-oss-20b | 1 | 9 | skipped for now |
-| gemini/gemini-3.1-flash-lite | 0 | 13 | skipped for now |
-| gemini/gemini-3.1-flash-lite-preview | 0 | 13 | skipped for now |
 | openrouter/~z-ai/glm-latest:free | 0 | 10 | skipped for now |
