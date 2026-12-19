@@ -44,7 +44,7 @@ Each subject job is done when every listed spec's points are in the catalogue, e
 
 ## Ready for the owner's OK (on the preview, not live yet)
 
-(none: everything went live on 2026-12-19 with the owner's OK in chat)
+- [ ] Design polish (owner asked 2026-12-19): soft animated background, pages ease in, logo in the header, tidier subjects and exam boards panel (subjects you take as neat rows, others as "+ Subject" buttons). Preview: https://gcse-spec-tracker-git-rebuild-boblasticart.vercel.app/dashboard
 
 ## AI keys for the note writer (owner fills in)
 
