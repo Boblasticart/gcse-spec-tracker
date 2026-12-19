@@ -123,39 +123,40 @@ body {
   background-size: 22px 22px;
   mask-image: radial-gradient(ellipse 80% 55% at 50% 0%, #000 30%, transparent 75%);
 }
+/* Soft glows are radial gradients (no blur filter), so they stay cheap to draw on any device. */
 .app-bg span {
   position: absolute;
   border-radius: 9999px;
-  filter: blur(80px);
-  opacity: var(--glow, 0.16);
+  background: radial-gradient(closest-side, var(--c), transparent);
+  opacity: var(--glow, 0.2);
   will-change: transform;
 }
 .dark .app-bg span {
-  --glow: 0.22;
+  --glow: 0.28;
 }
 .app-bg span:nth-child(1) {
-  width: 520px;
-  height: 520px;
+  width: 720px;
+  height: 720px;
   left: -140px;
   top: -180px;
-  background: #6366f1;
+  --c: #6366f1;
   animation: glow-a 38s ease-in-out infinite alternate;
 }
 .app-bg span:nth-child(2) {
-  width: 440px;
-  height: 440px;
+  width: 620px;
+  height: 620px;
   right: -120px;
   top: 8%;
-  background: #8b5cf6;
+  --c: #8b5cf6;
   animation: glow-b 46s ease-in-out infinite alternate;
 }
 .app-bg span:nth-child(3) {
-  width: 380px;
-  height: 380px;
+  width: 560px;
+  height: 560px;
   left: 35%;
   bottom: -220px;
-  background: #0ea5e9;
-  --glow: 0.1;
+  --c: #0ea5e9;
+  --glow: 0.14;
   animation: glow-a 54s ease-in-out infinite alternate-reverse;
 }
 @keyframes glow-a {
@@ -170,16 +171,15 @@ body {
 }
 
 /*
- * Pages ease in (a short rise out of a soft blur) when they open. Opacity is
+ * Pages ease in (a short rise) when they open. Opacity is
  * left alone so text never has low contrast, even mid-animation.
  */
 main#main {
-  animation: page-in 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: page-in 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 @keyframes page-in {
   from {
     transform: translateY(10px);
-    filter: blur(3px);
   }
 }
 
