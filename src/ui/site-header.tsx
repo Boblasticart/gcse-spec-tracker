@@ -38,8 +38,10 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-bg/80 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-5xl items-center gap-2 px-4 sm:gap-4">
-        <Link href="/" onClick={close} className="min-w-0 truncate font-heading text-base font-bold tracking-tight sm:text-lg">
-          GCSE Spec Tracker
+        <Link href="/" onClick={close} className="flex min-w-0 items-center gap-2 font-heading text-base font-bold tracking-tight sm:text-lg">
+          {/* eslint-disable-next-line @next/next/no-img-element -- tiny static icon */}
+          <img src="/icons/icon-192.png" alt="" width={28} height={28} className="size-7 shrink-0" />
+          <span className="truncate">GCSE Spec Tracker</span>
         </Link>
         <div className="ml-auto flex shrink-0 items-center gap-2">
           {user ? <SyncStatus /> : null}

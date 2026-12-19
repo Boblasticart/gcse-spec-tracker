@@ -98,9 +98,96 @@ html {
   background: var(--bg);
 }
 
+/* The page colour sits on <html>, so the animated backdrop below can show through <body>. */
 body {
-  background: var(--bg);
+  background: transparent;
   color: var(--fg);
+}
+
+/*
+ * Backdrop: a faint dot grid and three slow-drifting soft glows in the brand
+ * colours. Fixed behind everything, never takes clicks, still with reduced motion.
+ */
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.app-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(color-mix(in oklab, var(--fg) 9%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 80% 55% at 50% 0%, #000 30%, transparent 75%);
+}
+.app-bg span {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: var(--glow, 0.16);
+  will-change: transform;
+}
+.dark .app-bg span {
+  --glow: 0.22;
+}
+.app-bg span:nth-child(1) {
+  width: 520px;
+  height: 520px;
+  left: -140px;
+  top: -180px;
+  background: #6366f1;
+  animation: glow-a 38s ease-in-out infinite alternate;
+}
+.app-bg span:nth-child(2) {
+  width: 440px;
+  height: 440px;
+  right: -120px;
+  top: 8%;
+  background: #8b5cf6;
+  animation: glow-b 46s ease-in-out infinite alternate;
+}
+.app-bg span:nth-child(3) {
+  width: 380px;
+  height: 380px;
+  left: 35%;
+  bottom: -220px;
+  background: #0ea5e9;
+  --glow: 0.1;
+  animation: glow-a 54s ease-in-out infinite alternate-reverse;
+}
+@keyframes glow-a {
+  to {
+    transform: translate(120px, 80px) scale(1.15);
+  }
+}
+@keyframes glow-b {
+  to {
+    transform: translate(-100px, 120px) scale(0.9);
+  }
+}
+
+/* Pages ease in (a short fade and rise) when they open. */
+main#main {
+  animation: page-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Tidy dropdowns: no browser arrow, our own chevron. */
+.select-pill {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%2371717a'%3E%3Cpath d='M5.2 7.7a.75.75 0 0 1 1.06.02L10 11.6l3.74-3.88a.75.75 0 1 1 1.08 1.04l-4.28 4.44a.75.75 0 0 1-1.08 0L5.18 8.76a.75.75 0 0 1 .02-1.06Z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+  background-size: 1rem;
+  padding-right: 2rem;
 }
 
 /* One visible focus style everywhere (keyboard only). */

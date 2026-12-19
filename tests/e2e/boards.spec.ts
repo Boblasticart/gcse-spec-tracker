@@ -14,7 +14,7 @@ test("switching a subject's board shows that spec and keeps earlier progress", a
   const boards = page.locator("#boards");
   await expect(boards.getByRole("heading", { name: "Check your subjects and exam boards" })).toBeVisible();
   await expect(boards.getByLabel("Physics", { exact: true })).toHaveValue("phy");
-  await expect(boards.getByLabel("French", { exact: true })).toHaveValue("");
+  await expect(boards.getByRole("button", { name: "Add French" })).toBeVisible();
 
   // Some progress on the default (AQA) Physics spec.
   await page.goto("/spec/phy");
@@ -25,6 +25,7 @@ test("switching a subject's board shows that spec and keeps earlier progress", a
   // Switch Physics to another board and start French.
   await page.goto("/dashboard");
   await page.locator("#boards").getByLabel("Physics", { exact: true }).selectOption("phy_fixture");
+  await page.locator("#boards").getByRole("button", { name: "Add French" }).click();
   await page.locator("#boards").getByLabel("French", { exact: true }).selectOption("fr_fixture");
   await expectSaved(page);
   await expect(page.getByRole("heading", { name: "Your subjects and exam boards" })).toBeVisible();

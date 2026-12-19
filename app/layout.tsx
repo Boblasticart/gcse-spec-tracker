@@ -45,6 +45,11 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         >
           Skip to content
         </a>
+        <div className="app-bg" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </div>
         <Providers initialUser={user}>
           <SiteHeader />
           {children}

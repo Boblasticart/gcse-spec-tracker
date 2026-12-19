@@ -219,7 +219,7 @@ export function WelcomeForm({ next }: { next: string }) {
                       aria-label={`${c.name} exam board`}
                       value={picks[c.id]}
                       onChange={(e) => setPicks((p) => ({ ...p, [c.id]: e.target.value }))}
-                      className="w-full rounded-lg border border-line-strong bg-surface px-3 py-2 text-sm"
+                      className="select-pill w-full cursor-pointer rounded-lg border border-line-strong bg-surface px-3 py-2 text-sm"
                     >
                       {c.specs.map((s) => (
                         <option key={s.id} value={s.id}>
