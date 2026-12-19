@@ -44,10 +44,7 @@ export function WelcomeForm({ next }: { next: string }) {
   useEffect(() => {
     if (school || manual) return;
     const q = query.trim();
-    if (q.length < 2) {
-      setResults(null);
-      return;
-    }
+    if (q.length < 2) return;
     let live = true;
     const t = setTimeout(async () => {
       const res = await api<{ schools: SchoolHit[]; year: string }>(`/api/schools?q=${encodeURIComponent(q)}`);
@@ -89,6 +86,7 @@ export function WelcomeForm({ next }: { next: string }) {
     });
 
   const chosen = Object.keys(picks).length;
+  const shown = query.trim().length >= 2 ? results : null;
   const ready = !!year && (!!school || manual) && chosen > 0;
 
   const submit = async (e: FormEvent<HTMLFormElement>): Promise<void> => {
@@ -170,10 +168,10 @@ export function WelcomeForm({ next }: { next: string }) {
             <p id={`${searchId}-hint`} className="mt-1 text-xs text-muted">
               Schools in England that entered students for GCSEs{dataYear ? ` in ${dataYear}` : ""}.
             </p>
-            {results ? (
-              results.length > 0 ? (
+            {shown ? (
+              shown.length > 0 ? (
                 <ul className="mt-2 max-h-72 overflow-y-auto rounded-lg border border-line" aria-label="Matching schools">
-                  {results.map((s) => (
+                  {shown.map((s) => (
                     <li key={s.urn} className="border-b border-line last:border-b-0">
                       <button type="button" onClick={() => chooseSchool(s)} className="w-full px-3 py-2 text-left hover:bg-accent-soft focus-visible:bg-accent-soft">
                         <span className="font-medium">{s.name}</span> <span className="text-sm text-muted">· {s.la}</span>
