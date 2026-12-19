@@ -75,7 +75,7 @@ test("account: download all my data, then delete the account", async ({ page }) 
 });
 
 test("unknown pages show a friendly 404", async ({ page }) => {
-  const res = await page.goto("/spec/not-a-subject");
+  const res = await page.goto("/no-such-page");
   expect(res?.status()).toBe(404);
   await expect(page.getByRole("heading", { name: "We can't find that page" })).toBeVisible();
 });

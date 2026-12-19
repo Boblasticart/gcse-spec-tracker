@@ -88,11 +88,28 @@ export function alert(page: Page, text: string) {
   return page.getByRole("alert").filter({ hasText: text });
 }
 
-/** Makes a new verified account and lands on the dashboard. */
+/**
+ * Skips the welcome page by saving a profile straight to the account (the
+ * welcome page itself is tested in welcome.spec.ts). Subjects and boards are
+ * left as they were, so the eight default subjects show.
+ */
+export async function finishWelcome(page: Page, next = "/dashboard"): Promise<void> {
+  await expect(page).toHaveURL(/\/welcome/);
+  const origin = new URL(page.url()).origin;
+  const res = await page.request.put("/api/docs", {
+    headers: { Origin: origin },
+    data: { changes: [{ path: "settings/profile", data: { year: "10", school: null, v: 1 }, baseVersion: 0 }] },
+  });
+  expect(res.ok()).toBe(true);
+  await page.goto(next);
+  await expect(page).toHaveURL(new RegExp(`${next.replace(/[/.]/g, "\\$&")}$`));
+}
+
+/** Makes a new verified account, skips the welcome page and lands on the dashboard. */
 export async function signUpAndVerify(page: Page, email = uniqueEmail()): Promise<string> {
   await startSignUp(page, email);
   await typeCode(page, await waitForCode(email));
-  await expect(page).toHaveURL(/\/dashboard$/);
+  await finishWelcome(page);
   return email;
 }
 

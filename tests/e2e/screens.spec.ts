@@ -32,6 +32,7 @@ async function putDocs(page: Page, docs: Record<string, unknown>): Promise<void>
 }
 
 test("tab and view: subject tabs and view chips switch screens and keep the view", async ({ page }) => {
+  await signUpAndVerify(page);
   await page.goto("/spec/phy");
   await page.getByRole("navigation", { name: "Subjects" }).getByRole("link", { name: /Biology/ }).click();
   await expect(page).toHaveURL(/\/spec\/bio$/);
@@ -117,7 +118,8 @@ test("note and back: the reader renders prepared notes, marks them read and retu
   await expect(page.locator('[data-topic="phy.0"]').getByTestId("quiz-meta")).toContainText(`2/${ENERGY_POINTS} notes read`);
 });
 
-test("note: signed-out visitors can read prepared notes; the last point offers the topic quiz", async ({ page }) => {
+test("note: the last point of a topic offers the topic quiz", async ({ page }) => {
+  await signUpAndVerify(page);
   await page.goto("/notes/phy.0.8");
   await expect(page.getByRole("heading", { level: 1, name: "Comparing reliability, cost and environmental impact" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Quiz me on this topic" })).toHaveAttribute("href", "/quiz/phy.0");
@@ -139,12 +141,6 @@ test("pdone: practice papers can be marked attempted and it is saved", async ({ 
   await paper.getByRole("button", { name: /Attempted/ }).click();
   await expect(paper.getByRole("button", { name: /Mark attempted/ })).toHaveAttribute("aria-pressed", "false");
   await expectSaved(page);
-});
-
-test("pdone: signed-out visitors are asked to sign in", async ({ page }) => {
-  await page.goto("/papers/phy");
-  await page.locator('[data-paper="Physics_4.1_Energy"]').getByRole("button", { name: /Mark attempted/ }).click();
-  await expect(page.getByRole("dialog", { name: "Sign in to tick off practice papers" })).toBeVisible();
 });
 
 test("improve, master and more: three correct in a row asks for a decision", async ({ page }) => {

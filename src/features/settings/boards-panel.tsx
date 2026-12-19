@@ -1,7 +1,7 @@
 "use client";
 
 import { useDocs, useEngine } from "@/client/sync/react";
-import { BOARDS_PATH, CATALOGUE, COURSES, NOT_TAKING, asBoards, chosenSpecId, specLabel, specsForCourse, withBoard, type CourseId } from "@/content";
+import { BOARDS_PATH, CATALOGUE, COURSES, NOT_TAKING, asBoards, chosenSpecId, specLabel, specsForCourse, unavailableFor, withBoard, type CourseId } from "@/content";
 import { Button } from "@/ui/button";
 import { cardClass } from "@/ui/card";
 
@@ -53,6 +53,11 @@ export function BoardsPanel({ placement }: { placement: "top" | "settings" }) {
                 {c.specs.map((s) => (
                   <option key={s.id} value={s.id}>
                     {specLabel(s)}
+                  </option>
+                ))}
+                {unavailableFor(c.id).map((m) => (
+                  <option key={m} disabled>
+                    {m} (not on the site yet)
                   </option>
                 ))}
                 <option value={NOT_TAKING}>Not taking</option>

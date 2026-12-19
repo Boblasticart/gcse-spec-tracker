@@ -7,6 +7,7 @@ import type { LegacyPrompt, PracticePaper, SpecPoint, Subject, SubjectId, Topic 
 
 export * from "./types";
 export * from "./catalogue";
+export * from "./profile";
 export { PAPERS, LEGACY_PROMPTS, SPEC };
 
 export interface PointRef {

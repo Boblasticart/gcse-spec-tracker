@@ -4,7 +4,7 @@ import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 
-import { signUpAndVerify } from "./helpers";
+import { finishWelcome, startSignUp, typeCode, uniqueEmail, waitForCode } from "./helpers";
 
 declare global {
   interface Window {
@@ -41,7 +41,7 @@ async function expectNoFlash(page: Page, dark: boolean): Promise<void> {
 test.describe("theme", () => {
   test("a stored dark theme is applied before the first paint", async ({ page }) => {
     await watchThemeClass(page, "dark");
-    await page.goto("/spec/phy");
+    await page.goto("/auth/sign-in");
     await expectNoFlash(page, true);
   });
 
@@ -86,17 +86,23 @@ test.describe("accessibility", () => {
   for (const theme of ["light", "dark"]) {
     test(`public pages have no serious axe issues (${theme})`, async ({ page }) => {
       await page.addInitScript((t) => localStorage.setItem("gst-theme", t), theme);
-      for (const path of ["/", "/spec/phy", "/papers/bio", "/auth/sign-in", "/auth/sign-up"]) {
+      for (const path of ["/", "/auth/sign-in", "/auth/sign-up"]) {
         await page.goto(path);
-        if (path === "/spec/phy") await page.getByText("4.1 Energy", { exact: true }).click();
         await expectNoSeriousIssues(page, `${path} (${theme})`);
       }
     });
   }
 
   test("signed-in pages have no serious axe issues, and the skip link works", async ({ page }) => {
-    await signUpAndVerify(page);
+    const email = uniqueEmail();
+    await startSignUp(page, email);
+    await typeCode(page, await waitForCode(email));
+    await expect(page).toHaveURL(/\/welcome/);
+    await expectNoSeriousIssues(page, "/welcome");
+    await finishWelcome(page);
     await expectNoSeriousIssues(page, "/dashboard");
+    await page.goto("/papers/bio");
+    await expectNoSeriousIssues(page, "/papers/bio signed in");
     await page.goto("/spec/chem");
     await page.getByText("4.3 Quantitative chemistry", { exact: true }).click();
     await expectNoSeriousIssues(page, "/spec/chem signed in");
@@ -113,21 +119,44 @@ test.describe("accessibility", () => {
 test("screenshots at 375 px and 1280 px", async ({ page }, testInfo) => {
   const dir = join(process.cwd(), "screenshots");
   mkdirSync(dir, { recursive: true });
-  for (const theme of ["light", "dark"]) {
-    await page.addInitScript((t) => localStorage.setItem("gst-theme", t), theme);
-    for (const width of [375, 1280]) {
-      await page.setViewportSize({ width, height: width === 375 ? 812 : 900 });
-      for (const [name, path] of [
-        ["home", "/"],
-        ["spec", "/spec/phy"],
-        ["sign-in", "/auth/sign-in"],
-      ] as const) {
-        await page.goto(path);
-        if (name === "spec") await page.getByText("4.1 Energy", { exact: true }).click();
-        const file = join(dir, `${name}-${width}-${theme}.png`);
-        await page.screenshot({ path: file, fullPage: name !== "spec" });
-        await testInfo.attach(`${name}-${width}-${theme}`, { path: file, contentType: "image/png" });
+  const shoot = async (name: string, width: number, theme: string, full = true): Promise<void> => {
+    const file = join(dir, `${name}-${width}-${theme}.png`);
+    await page.screenshot({ path: file, fullPage: full });
+    await testInfo.attach(`${name}-${width}-${theme}`, { path: file, contentType: "image/png" });
+  };
+  const sizes = async (fn: (width: number, theme: string) => Promise<void>): Promise<void> => {
+    for (const theme of ["light", "dark"]) {
+      await page.evaluate((t) => localStorage.setItem("gst-theme", t), theme);
+      for (const width of [375, 1280]) {
+        await page.setViewportSize({ width, height: width === 375 ? 812 : 900 });
+        await fn(width, theme);
       }
     }
-  }
+  };
+  await page.goto("/");
+  await sizes(async (width, theme) => {
+    for (const [name, path] of [
+      ["home", "/"],
+      ["sign-in", "/auth/sign-in"],
+    ] as const) {
+      await page.goto(path);
+      await shoot(name, width, theme);
+    }
+  });
+  const email = uniqueEmail();
+  await startSignUp(page, email);
+  await typeCode(page, await waitForCode(email));
+  await expect(page).toHaveURL(/\/welcome/);
+  await sizes(async (width, theme) => {
+    await page.reload();
+    await page.getByLabel("Search for your school").fill("crofton");
+    await expect(page.getByRole("list", { name: "Matching schools" })).toBeVisible();
+    await shoot("welcome", width, theme);
+  });
+  await finishWelcome(page);
+  await sizes(async (width, theme) => {
+    await page.goto("/spec/phy");
+    await page.getByText("4.1 Energy", { exact: true }).click();
+    await shoot("spec", width, theme, false);
+  });
 });

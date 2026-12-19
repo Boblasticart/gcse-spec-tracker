@@ -43,12 +43,6 @@ test("a ticked point is saved to the account and shows on another browser", asyn
   );
 });
 
-test("signed-out visitors are asked to sign in when they tick a point", async ({ page }) => {
-  const status = await openEnergyTopic(page);
-  await status.getByRole("button", { name: "Done", exact: true }).click();
-  await expect(page.getByRole("dialog", { name: "Sign in to track your progress" })).toBeVisible();
-});
-
 test("the old tracker's export file can be imported", async ({ page }) => {
   await signUpAndVerify(page);
   await page.getByLabel("Choose an export file to import").setInputFiles(join(process.cwd(), "tests", "fixtures", "tracker-export-small.json"));

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { alert, codeBoxes, PASSWORD, setClock, startSignUp, typeCode, uniqueEmail, waitForCode, wrongCode } from "./helpers";
+import { alert, codeBoxes, finishWelcome, PASSWORD, setClock, startSignUp, typeCode, uniqueEmail, waitForCode, wrongCode } from "./helpers";
 
 test.afterEach(async ({ request }) => {
   await setClock(request, 0);
@@ -13,7 +13,9 @@ test("sign up, verify, use the dashboard, sign out, then get blocked", async ({ 
   const code = await waitForCode(email);
   await typeCode(page, code); // auto-submits on the sixth digit
 
-  await expect(page).toHaveURL(/\/dashboard$/);
+  // New accounts go to the welcome page first.
+  await expect(page).toHaveURL(/\/welcome\?next=%2Fdashboard$/);
+  await finishWelcome(page);
   await expect(page.getByTestId("dashboard-email")).toHaveText(email);
 
   await page.getByRole("button", { name: "Sign out" }).click();
@@ -61,7 +63,7 @@ test("a wrong code shows a clear error and the right one still works", async ({ 
     data.setData("text/plain", value);
     el.dispatchEvent(new ClipboardEvent("paste", { clipboardData: data, bubbles: true, cancelable: true }));
   }, `${code.slice(0, 3)} ${code.slice(3)}`);
-  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page).toHaveURL(/\/welcome/);
 });
 
 test("an expired code says so and a new code works", async ({ page, request }) => {
@@ -78,7 +80,7 @@ test("an expired code says so and a new code works", async ({ page, request }) =
   await expect(page.getByRole("status").filter({ hasText: "We've sent you a new code" })).toBeVisible();
   const second = await waitForCode(email, first);
   await typeCode(page, second);
-  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page).toHaveURL(/\/welcome/);
 });
 
 test("too many wrong codes kills the code until a new one is sent", async ({ page, request }) => {
@@ -97,24 +99,17 @@ test("too many wrong codes kills the code until a new one is sent", async ({ pag
   await page.getByRole("button", { name: "Send a new code" }).click();
   const fresh = await waitForCode(email, code);
   await typeCode(page, fresh);
-  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page).toHaveURL(/\/welcome/);
 });
 
-test("signed-out visitors can browse, and gated buttons ask them to sign in", async ({ page }) => {
-  await page.goto("/spec/phy");
-  await expect(page.getByRole("heading", { level: 1, name: "Physics" })).toBeVisible();
-  await page.getByText("4.1 Energy", { exact: true }).click();
-  await page
-    .getByRole("group", { name: "Status of Energy stores and transfers in a system" })
-    .getByRole("button", { name: "Done", exact: true })
-    .click();
-  const dialog = page.getByRole("dialog", { name: "Sign in to track your progress" });
-  await expect(dialog).toBeVisible();
-  await expect(dialog.getByRole("link", { name: "Sign in" })).toHaveAttribute("href", "/auth/sign-in?next=%2Fspec%2Fphy");
-  await dialog.getByRole("button", { name: "Not now" }).click();
-  await expect(dialog).toBeHidden();
-
+test("signed-out visitors only see the front page and are sent to sign in everywhere else", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "Go to my dashboard" }).click();
-  await expect(page.getByRole("dialog", { name: "Sign in to start tracking" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "GCSE Spec Tracker" })).toBeVisible();
+  await expect(page.getByRole("main").getByRole("link", { name: "Make an account" })).toHaveAttribute("href", "/auth/sign-up");
+  for (const path of ["/spec/phy", "/notes/phy.0.0", "/papers/phy", "/dashboard", "/welcome"]) {
+    await page.goto(path);
+    await expect(page, path).toHaveURL(new RegExp(`/auth/sign-in\\?next=${encodeURIComponent(path).replace(/[.]/g, "\\.")}$`));
+  }
+  const schools = await page.request.get("/api/schools?q=school");
+  expect(schools.status()).toBe(401);
 });

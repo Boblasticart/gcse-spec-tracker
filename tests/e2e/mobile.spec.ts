@@ -68,18 +68,19 @@ for (const width of WIDTHS) {
     test.use({ viewport: { width, height: 800 }, hasTouch: true, isMobile: true });
 
     test("signed-out pages fit the screen", async ({ page }) => {
-      for (const path of ["/", "/auth/sign-in", "/auth/sign-up", "/papers/phy", "/notes/phy.0.0", "/notes/eng.4.0"]) {
+      for (const path of ["/", "/auth/sign-in", "/auth/sign-up"]) {
         await page.goto(path);
         await check(page, path);
       }
-      await page.goto("/spec/phy");
-      await page.locator('[data-topic="phy.0"] > button[aria-expanded]').click();
-      await check(page, "/spec/phy (open topic)");
     });
 
     test("signed-in pages fit the screen", async ({ page }) => {
       await signUpAndVerify(page);
       await check(page, "/dashboard");
+      for (const path of ["/notes/phy.0.0", "/notes/eng.4.0"]) {
+        await page.goto(path);
+        await check(page, path);
+      }
       await page.goto("/spec/phy");
       await page.locator('[data-topic="phy.0"] > button[aria-expanded]').click();
       await page.getByRole("group", { name: "Status of Efficiency calculations" }).getByRole("button", { name: "Needs work", exact: true }).click();

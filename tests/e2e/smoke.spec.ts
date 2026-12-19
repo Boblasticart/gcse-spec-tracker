@@ -1,9 +1,9 @@
 import { expect, test } from "@playwright/test";
 
-test("home page lists every subject", async ({ page }) => {
+test("the front page asks visitors to make an account or sign in", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: "GCSE Spec Tracker" })).toBeVisible();
-  await expect(page.getByRole("list", { name: "Subjects" }).getByRole("listitem")).toHaveCount(8);
+  await expect(page.getByRole("main").getByRole("link", { name: "Sign in" })).toBeVisible();
 });
 
 test("legacy content is served at the old URLs", async ({ request }) => {
