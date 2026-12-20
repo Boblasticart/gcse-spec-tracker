@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
+RUN LOCK:       running since 2026-12-20 01:10 UTC, session session_01Sm3c8jjbqpz9iFgow6JWWE
 CURRENT JOB:    none (J6 / J3 step 2 left as they are: owner said leave the specs we can't add)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-19 21:15 UTC (live chat with the owner). J15 done and live: every page needs sign-in, new accounts get a welcome page (year, school search from DfE 2024/25 GCSE entries for 4,856 schools in England, or subjects by hand), the 4 missing specs show as "not on the site yet". main fast-forwarded to rebuild with the owner's OK, so every "Ready" line went live. Next: nothing queued; runs only check the pipeline.
