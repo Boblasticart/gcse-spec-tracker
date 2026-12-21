@@ -4,6 +4,8 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 
 ## Status
 
+**PAUSED by the owner (chat, 2026-12-21: "end the schedule task for now").** Any run that starts: stop at once, change nothing, send no message. Remove this line only when the owner asks to restart.
+
 ```
 RUN LOCK:       none
 CURRENT JOB:    none (J6 / J3 step 2 left as they are: owner said leave the specs we can't add)
