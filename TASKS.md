@@ -5,7 +5,7 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       none
+RUN LOCK:       running since 2026-12-22 01:10 UTC, session session_01Sm3c8kC3aVGSJEWP47THMH
 CURRENT JOB:    none (J6 / J3 step 2 left as they are: owner said leave the specs we can't add)
 CURRENT STEPS:  none
 LAST RUN ENDED: 2026-12-21 01:13 UTC (nightly). Nothing to build: all 5,207 notes done, pipeline healthy (last ran 20 Dec 14:41 UTC), no stuck items. Design polish still waiting for the owner's OK on the preview; J6 / J3 step 2 left as the owner asked.
