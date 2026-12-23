@@ -5,10 +5,10 @@ Runs read **only this file and `docs/CONTEXT.md`**. Keep this file short: finish
 ## Status
 
 ```
-RUN LOCK:       running since 2026-12-23 01:11 UTC, session session_01Sm3c8k9ZkVBLk5u6VejcgP
+RUN LOCK:       none
 CURRENT JOB:    none (J6 / J3 step 2 left as they are: owner said leave the specs we can't add)
 CURRENT STEPS:  none
-LAST RUN ENDED: 2026-12-22 01:15 UTC (nightly). Nothing to build: all 5,207 notes done, pipeline healthy (last ran 21 Dec 18:00 UTC), no stuck items. Design polish still waiting for the owner's OK. Note: the owner asked on 21 Dec to end the schedule, but the scheduled task was still switched on and fired; this run did not switch it off (left for the owner).
+LAST RUN ENDED: 2026-12-23 01:13 UTC (nightly). Nothing to build: all 5,207 notes done, pipeline healthy (last ran 22 Dec 15:59 UTC), no stuck items. Design polish still waiting for the owner's OK. The owner asked on 21 Dec to end the schedule; the scheduled task is still switched on and fired again; left for the owner to switch off.
 ```
 
 ## Claude is also writing notes (owner asked in chat, 2026-11-16; restarted 2026-11-20: "lets utilise groq key more until limit and well let you write notes lets aim for 500 every day")
