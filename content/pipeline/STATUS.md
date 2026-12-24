@@ -1,6 +1,6 @@
 # Pipeline status
 
-Last run finished: 2026-12-23 15:53 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-24 15:47 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
@@ -74,6 +74,4 @@ Not started yet: 0 specs. Waiting for another try: 0 items.
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| openrouter/meta/muse-ember-1.1:free | 17 | 28 |  |
-| gemini/gemini-3.7-flash | 2 | 0 |  |
 | openrouter/~z-ai/glm-latest:free | 0 | 10 | skipped for now |
