@@ -1,6 +1,6 @@
 # Pipeline status
 
-Last run finished: 2026-12-24 15:47 UTC. This file is written by the pipeline after every run.
+Last run finished: 2026-12-25 15:51 UTC. This file is written by the pipeline after every run.
 
 ## notes
 
@@ -74,4 +74,3 @@ Not started yet: 0 specs. Waiting for another try: 0 items.
 
 | Model | Passed | Failed | |
 | --- | ---: | ---: | --- |
-| openrouter/~z-ai/glm-latest:free | 0 | 10 | skipped for now |
